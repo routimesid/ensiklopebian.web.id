@@ -684,6 +684,18 @@
     "description": "Sakina dan Naufal membawa layangan tosca-kuning ke lapangan festival."
   },
   {
+    "code": "gema-di-dalam-gua",
+    "id": "gema-di-dalam-gua",
+    "title": "Gema di Dalam Gua",
+    "category": "fakta",
+    "label": "Ensiklopedia dan Fakta",
+    "cover": "cover.webp",
+    "pages": 11,
+    "bytes": 2521773,
+    "durationMs": 51816,
+    "description": "Kirana dan Pak Darma tiba di mulut gua pagi ini."
+  },
+  {
     "code": "hari-pertama-sekolah-baru",
     "id": "hari-pertama-sekolah-baru",
     "title": "Hari Pertama Sekolah Baru",

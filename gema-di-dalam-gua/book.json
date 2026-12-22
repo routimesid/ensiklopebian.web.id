@@ -1,0 +1,557 @@
+{
+ "version": 1,
+ "id": "gema-di-dalam-gua",
+ "title": "Gema di Dalam Gua",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Kirana dan Pak Darma tiba di mulut gua pagi ini.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Kirana",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "dan",
+     "startMs": 560,
+     "endMs": 880
+    },
+    {
+     "token": "Pak",
+     "startMs": 880,
+     "endMs": 1240
+    },
+    {
+     "token": "Darma",
+     "startMs": 1240,
+     "endMs": 1680
+    },
+    {
+     "token": "tiba",
+     "startMs": 1680,
+     "endMs": 2360
+    },
+    {
+     "token": "di",
+     "startMs": 2360,
+     "endMs": 2640
+    },
+    {
+     "token": "mulut",
+     "startMs": 2640,
+     "endMs": 3100
+    },
+    {
+     "token": "gua",
+     "startMs": 3100,
+     "endMs": 3260
+    },
+    {
+     "token": "pagi",
+     "startMs": 3260,
+     "endMs": 3760
+    },
+    {
+     "token": "ini.",
+     "startMs": 3760,
+     "endMs": 4020
+    }
+   ]
+  },
+  {
+   "text": "Pak Darma menyalakan senter merah sebelum masuk ke gua.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Pak",
+     "startMs": 0,
+     "endMs": 220
+    },
+    {
+     "token": "Darma",
+     "startMs": 220,
+     "endMs": 660
+    },
+    {
+     "token": "menyalakan",
+     "startMs": 660,
+     "endMs": 1620
+    },
+    {
+     "token": "senter",
+     "startMs": 1620,
+     "endMs": 2100
+    },
+    {
+     "token": "merah",
+     "startMs": 2100,
+     "endMs": 2640
+    },
+    {
+     "token": "sebelum",
+     "startMs": 2640,
+     "endMs": 3400
+    },
+    {
+     "token": "masuk",
+     "startMs": 3400,
+     "endMs": 3740
+    },
+    {
+     "token": "ke",
+     "startMs": 3740,
+     "endMs": 4030
+    },
+    {
+     "token": "gua.",
+     "startMs": 4030,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Di dalam gua, udara terasa sejuk dan tenang.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "dalam",
+     "startMs": 260,
+     "endMs": 580
+    },
+    {
+     "token": "gua,",
+     "startMs": 580,
+     "endMs": 980
+    },
+    {
+     "token": "udara",
+     "startMs": 1580,
+     "endMs": 2040
+    },
+    {
+     "token": "terasa",
+     "startMs": 2040,
+     "endMs": 2840
+    },
+    {
+     "token": "sejuk",
+     "startMs": 2840,
+     "endMs": 3480
+    },
+    {
+     "token": "dan",
+     "startMs": 3480,
+     "endMs": 4020
+    },
+    {
+     "token": "tenang.",
+     "startMs": 4020,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Kirana berseru, “Halo!” ke arah dinding batu gua.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Kirana",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "berseru,",
+     "startMs": 520,
+     "endMs": 1380
+    },
+    {
+     "token": "“Halo!”",
+     "startMs": 1500,
+     "endMs": 1760
+    },
+    {
+     "token": "ke",
+     "startMs": 2340,
+     "endMs": 2540
+    },
+    {
+     "token": "arah",
+     "startMs": 2540,
+     "endMs": 3080
+    },
+    {
+     "token": "dinding",
+     "startMs": 3080,
+     "endMs": 3440
+    },
+    {
+     "token": "batu",
+     "startMs": 3440,
+     "endMs": 3920
+    },
+    {
+     "token": "gua.",
+     "startMs": 3920,
+     "endMs": 4120
+    }
+   ]
+  },
+  {
+   "text": "“Halo... halo...” suara itu kembali terdengar lebih pelan.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "“Halo...",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "halo...”",
+     "startMs": 880,
+     "endMs": 1140
+    },
+    {
+     "token": "suara",
+     "startMs": 1800,
+     "endMs": 2140
+    },
+    {
+     "token": "itu",
+     "startMs": 2140,
+     "endMs": 2460
+    },
+    {
+     "token": "kembali",
+     "startMs": 2460,
+     "endMs": 3040
+    },
+    {
+     "token": "terdengar",
+     "startMs": 3040,
+     "endMs": 3660
+    },
+    {
+     "token": "lebih",
+     "startMs": 3660,
+     "endMs": 4020
+    },
+    {
+     "token": "pelan.",
+     "startMs": 4020,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Kirana terkejut, lalu tersenyum mendengar suara yang kembali.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Kirana",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "terkejut,",
+     "startMs": 540,
+     "endMs": 1220
+    },
+    {
+     "token": "lalu",
+     "startMs": 1220,
+     "endMs": 2120
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 2120,
+     "endMs": 2880
+    },
+    {
+     "token": "mendengar",
+     "startMs": 2880,
+     "endMs": 3460
+    },
+    {
+     "token": "suara",
+     "startMs": 3460,
+     "endMs": 3860
+    },
+    {
+     "token": "yang",
+     "startMs": 3860,
+     "endMs": 4080
+    },
+    {
+     "token": "kembali.",
+     "startMs": 4080,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Pak Darma berkata, suara berjalan melalui udara di gua.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Pak",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "Darma",
+     "startMs": 260,
+     "endMs": 580
+    },
+    {
+     "token": "berkata,",
+     "startMs": 580,
+     "endMs": 1200
+    },
+    {
+     "token": "suara",
+     "startMs": 1740,
+     "endMs": 2140
+    },
+    {
+     "token": "berjalan",
+     "startMs": 2140,
+     "endMs": 2740
+    },
+    {
+     "token": "melalui",
+     "startMs": 2740,
+     "endMs": 3300
+    },
+    {
+     "token": "udara",
+     "startMs": 3300,
+     "endMs": 3800
+    },
+    {
+     "token": "di",
+     "startMs": 3800,
+     "endMs": 4090
+    },
+    {
+     "token": "gua.",
+     "startMs": 4090,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Suara Kirana menabrak dinding batu, lalu memantul kembali.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Suara",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "Kirana",
+     "startMs": 460,
+     "endMs": 960
+    },
+    {
+     "token": "menabrak",
+     "startMs": 960,
+     "endMs": 1720
+    },
+    {
+     "token": "dinding",
+     "startMs": 1720,
+     "endMs": 2080
+    },
+    {
+     "token": "batu,",
+     "startMs": 2080,
+     "endMs": 2680
+    },
+    {
+     "token": "lalu",
+     "startMs": 2900,
+     "endMs": 3300
+    },
+    {
+     "token": "memantul",
+     "startMs": 3300,
+     "endMs": 4140
+    },
+    {
+     "token": "kembali.",
+     "startMs": 4140,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "Pantulan suara yang kembali itulah yang disebut gema.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Pantulan",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "suara",
+     "startMs": 440,
+     "endMs": 900
+    },
+    {
+     "token": "yang",
+     "startMs": 900,
+     "endMs": 1140
+    },
+    {
+     "token": "kembali",
+     "startMs": 1140,
+     "endMs": 1780
+    },
+    {
+     "token": "itulah",
+     "startMs": 1780,
+     "endMs": 2600
+    },
+    {
+     "token": "yang",
+     "startMs": 2600,
+     "endMs": 2800
+    },
+    {
+     "token": "disebut",
+     "startMs": 2800,
+     "endMs": 3380
+    },
+    {
+     "token": "gema.",
+     "startMs": 3380,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Di tempat terbuka, suara menyebar dan tidak memantul jelas.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "tempat",
+     "startMs": 320,
+     "endMs": 760
+    },
+    {
+     "token": "terbuka,",
+     "startMs": 760,
+     "endMs": 1300
+    },
+    {
+     "token": "suara",
+     "startMs": 1680,
+     "endMs": 1960
+    },
+    {
+     "token": "menyebar",
+     "startMs": 1960,
+     "endMs": 2720
+    },
+    {
+     "token": "dan",
+     "startMs": 2720,
+     "endMs": 3000
+    },
+    {
+     "token": "tidak",
+     "startMs": 3000,
+     "endMs": 3540
+    },
+    {
+     "token": "memantul",
+     "startMs": 3540,
+     "endMs": 4200
+    },
+    {
+     "token": "jelas.",
+     "startMs": 4200,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Kirana melambai ke gua, lalu pulang membawa cerita gema.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Kirana",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "melambai",
+     "startMs": 540,
+     "endMs": 1100
+    },
+    {
+     "token": "ke",
+     "startMs": 1100,
+     "endMs": 1400
+    },
+    {
+     "token": "gua,",
+     "startMs": 1400,
+     "endMs": 1760
+    },
+    {
+     "token": "lalu",
+     "startMs": 2360,
+     "endMs": 2520
+    },
+    {
+     "token": "pulang",
+     "startMs": 2520,
+     "endMs": 3100
+    },
+    {
+     "token": "membawa",
+     "startMs": 3100,
+     "endMs": 3540
+    },
+    {
+     "token": "cerita",
+     "startMs": 3540,
+     "endMs": 4140
+    },
+    {
+     "token": "gema.",
+     "startMs": 4140,
+     "endMs": 4740
+    }
+   ]
+  }
+ ]
+}
