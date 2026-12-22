@@ -468,6 +468,18 @@
     "description": "Fandi membawa papan congklak kayu ke beranda rumah Nadia."
   },
   {
+    "code": "besar-dan-kecil",
+    "id": "besar-dan-kecil",
+    "title": "Besar dan Kecil",
+    "category": "calistung",
+    "label": "Baca Tulis dan Hitung",
+    "cover": "cover.webp",
+    "pages": 8,
+    "bytes": 2009542,
+    "durationMs": 42816,
+    "description": "Nadia dan Fajar datang ke taman membawa bola merah dan bola biru."
+  },
+  {
     "code": "buang-sampah-pada-tempatnya",
     "id": "buang-sampah-pada-tempatnya",
     "title": "Buang Sampah pada Tempatnya",

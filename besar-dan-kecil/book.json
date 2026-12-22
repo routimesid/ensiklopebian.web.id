@@ -1,0 +1,491 @@
+{
+ "version": 1,
+ "id": "besar-dan-kecil",
+ "title": "Besar dan Kecil",
+ "locale": "id-ID",
+ "category": "calistung",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Nadia dan Fajar datang ke taman membawa bola merah dan bola biru.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Nadia",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "dan",
+     "startMs": 540,
+     "endMs": 840
+    },
+    {
+     "token": "Fajar",
+     "startMs": 840,
+     "endMs": 1500
+    },
+    {
+     "token": "datang",
+     "startMs": 1500,
+     "endMs": 1980
+    },
+    {
+     "token": "ke",
+     "startMs": 1980,
+     "endMs": 2080
+    },
+    {
+     "token": "taman",
+     "startMs": 2080,
+     "endMs": 2460
+    },
+    {
+     "token": "membawa",
+     "startMs": 2460,
+     "endMs": 3080
+    },
+    {
+     "token": "bola",
+     "startMs": 3080,
+     "endMs": 3450
+    },
+    {
+     "token": "merah",
+     "startMs": 3450,
+     "endMs": 3820
+    },
+    {
+     "token": "dan",
+     "startMs": 3820,
+     "endMs": 4220
+    },
+    {
+     "token": "bola",
+     "startMs": 4220,
+     "endMs": 4640
+    },
+    {
+     "token": "biru.",
+     "startMs": 4640,
+     "endMs": 5060
+    }
+   ]
+  },
+  {
+   "text": "Bola merah itu besar, sedangkan bola biru itu kecil sekali.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Bola",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "merah",
+     "startMs": 380,
+     "endMs": 760
+    },
+    {
+     "token": "itu",
+     "startMs": 760,
+     "endMs": 960
+    },
+    {
+     "token": "besar,",
+     "startMs": 960,
+     "endMs": 1500
+    },
+    {
+     "token": "sedangkan",
+     "startMs": 1860,
+     "endMs": 2380
+    },
+    {
+     "token": "bola",
+     "startMs": 2380,
+     "endMs": 2920
+    },
+    {
+     "token": "biru",
+     "startMs": 2920,
+     "endMs": 3340
+    },
+    {
+     "token": "itu",
+     "startMs": 3340,
+     "endMs": 3580
+    },
+    {
+     "token": "kecil",
+     "startMs": 3580,
+     "endMs": 4220
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4220,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Fajar memeluk bola besar; Nadia memegang bola kecil dengan satu tangan.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Fajar",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "memeluk",
+     "startMs": 600,
+     "endMs": 1200
+    },
+    {
+     "token": "bola",
+     "startMs": 1200,
+     "endMs": 1420
+    },
+    {
+     "token": "besar;",
+     "startMs": 1420,
+     "endMs": 1880
+    },
+    {
+     "token": "Nadia",
+     "startMs": 2420,
+     "endMs": 2860
+    },
+    {
+     "token": "memegang",
+     "startMs": 2860,
+     "endMs": 3500
+    },
+    {
+     "token": "bola",
+     "startMs": 3500,
+     "endMs": 3740
+    },
+    {
+     "token": "kecil",
+     "startMs": 3740,
+     "endMs": 4240
+    },
+    {
+     "token": "dengan",
+     "startMs": 4240,
+     "endMs": 4500
+    },
+    {
+     "token": "satu",
+     "startMs": 4500,
+     "endMs": 5020
+    },
+    {
+     "token": "tangan.",
+     "startMs": 5020,
+     "endMs": 5520
+    }
+   ]
+  },
+  {
+   "text": "Pohon di taman sangat besar, bunga kuning di bawahnya sangat kecil.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Pohon",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "di",
+     "startMs": 500,
+     "endMs": 710
+    },
+    {
+     "token": "taman",
+     "startMs": 710,
+     "endMs": 920
+    },
+    {
+     "token": "sangat",
+     "startMs": 920,
+     "endMs": 1660
+    },
+    {
+     "token": "besar,",
+     "startMs": 1660,
+     "endMs": 2220
+    },
+    {
+     "token": "bunga",
+     "startMs": 2780,
+     "endMs": 3040
+    },
+    {
+     "token": "kuning",
+     "startMs": 3040,
+     "endMs": 3500
+    },
+    {
+     "token": "di",
+     "startMs": 3500,
+     "endMs": 3680
+    },
+    {
+     "token": "bawahnya",
+     "startMs": 3680,
+     "endMs": 4200
+    },
+    {
+     "token": "sangat",
+     "startMs": 4200,
+     "endMs": 4980
+    },
+    {
+     "token": "kecil.",
+     "startMs": 4980,
+     "endMs": 5440
+    }
+   ]
+  },
+  {
+   "text": "Di kandang sebelah taman, seekor gajah abu-abu tampak sangat besar.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "kandang",
+     "startMs": 260,
+     "endMs": 840
+    },
+    {
+     "token": "sebelah",
+     "startMs": 840,
+     "endMs": 1220
+    },
+    {
+     "token": "taman,",
+     "startMs": 1220,
+     "endMs": 1640
+    },
+    {
+     "token": "seekor",
+     "startMs": 2080,
+     "endMs": 2560
+    },
+    {
+     "token": "gajah",
+     "startMs": 2560,
+     "endMs": 3120
+    },
+    {
+     "token": "abu-abu",
+     "startMs": 3120,
+     "endMs": 3740
+    },
+    {
+     "token": "tampak",
+     "startMs": 3740,
+     "endMs": 4200
+    },
+    {
+     "token": "sangat",
+     "startMs": 4200,
+     "endMs": 4860
+    },
+    {
+     "token": "besar.",
+     "startMs": 4860,
+     "endMs": 5260
+    }
+   ]
+  },
+  {
+   "text": "Di atas daun hijau, seekor semut hitam berjalan dengan kaki kecilnya.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "atas",
+     "startMs": 260,
+     "endMs": 700
+    },
+    {
+     "token": "daun",
+     "startMs": 700,
+     "endMs": 1000
+    },
+    {
+     "token": "hijau,",
+     "startMs": 1000,
+     "endMs": 1640
+    },
+    {
+     "token": "seekor",
+     "startMs": 1920,
+     "endMs": 2460
+    },
+    {
+     "token": "semut",
+     "startMs": 2460,
+     "endMs": 2780
+    },
+    {
+     "token": "hitam",
+     "startMs": 2780,
+     "endMs": 3440
+    },
+    {
+     "token": "berjalan",
+     "startMs": 3440,
+     "endMs": 4120
+    },
+    {
+     "token": "dengan",
+     "startMs": 4120,
+     "endMs": 4480
+    },
+    {
+     "token": "kaki",
+     "startMs": 4480,
+     "endMs": 5040
+    },
+    {
+     "token": "kecilnya.",
+     "startMs": 5040,
+     "endMs": 5640
+    }
+   ]
+  },
+  {
+   "text": "Gajah jauh lebih besar daripada semut yang sangat kecil itu.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Gajah",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "jauh",
+     "startMs": 680,
+     "endMs": 1340
+    },
+    {
+     "token": "lebih",
+     "startMs": 1340,
+     "endMs": 1500
+    },
+    {
+     "token": "besar",
+     "startMs": 1500,
+     "endMs": 1840
+    },
+    {
+     "token": "daripada",
+     "startMs": 1840,
+     "endMs": 2500
+    },
+    {
+     "token": "semut",
+     "startMs": 2500,
+     "endMs": 3160
+    },
+    {
+     "token": "yang",
+     "startMs": 3160,
+     "endMs": 3300
+    },
+    {
+     "token": "sangat",
+     "startMs": 3300,
+     "endMs": 3720
+    },
+    {
+     "token": "kecil",
+     "startMs": 3720,
+     "endMs": 4140
+    },
+    {
+     "token": "itu.",
+     "startMs": 4140,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Bola besar dan bola kecil, bermain bersama tetap sama serunya!",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Bola",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "besar",
+     "startMs": 360,
+     "endMs": 720
+    },
+    {
+     "token": "dan",
+     "startMs": 720,
+     "endMs": 1100
+    },
+    {
+     "token": "bola",
+     "startMs": 1100,
+     "endMs": 1380
+    },
+    {
+     "token": "kecil,",
+     "startMs": 1380,
+     "endMs": 1860
+    },
+    {
+     "token": "bermain",
+     "startMs": 1860,
+     "endMs": 2560
+    },
+    {
+     "token": "bersama",
+     "startMs": 2560,
+     "endMs": 3020
+    },
+    {
+     "token": "tetap",
+     "startMs": 3020,
+     "endMs": 3660
+    },
+    {
+     "token": "sama",
+     "startMs": 3660,
+     "endMs": 4100
+    },
+    {
+     "token": "serunya!",
+     "startMs": 4100,
+     "endMs": 4580
+    }
+   ]
+  }
+ ]
+}
