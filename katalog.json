@@ -288,6 +288,18 @@
     "description": "Fikri membawa satu balon merah ke kelasnya pagi ini."
   },
   {
+    "code": "balon-udara-naik-ke-langit",
+    "id": "balon-udara-naik-ke-langit",
+    "title": "Balon Udara Naik ke Langit",
+    "category": "fakta",
+    "label": "Ensiklopedia dan Fakta",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2574684,
+    "durationMs": 63192,
+    "description": "Pagi cerah, Prita melihat balon udara besar di lapangan dekat sawah."
+  },
+  {
     "code": "balon-yang-terbang-jauh",
     "id": "balon-yang-terbang-jauh",
     "title": "Balon yang Terbang Jauh",

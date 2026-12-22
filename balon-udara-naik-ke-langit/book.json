@@ -1,0 +1,674 @@
+{
+ "version": 1,
+ "id": "balon-udara-naik-ke-langit",
+ "title": "Balon Udara Naik ke Langit",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi cerah, Prita melihat balon udara besar di lapangan dekat sawah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "cerah,",
+     "startMs": 260,
+     "endMs": 800
+    },
+    {
+     "token": "Prita",
+     "startMs": 1140,
+     "endMs": 1540
+    },
+    {
+     "token": "melihat",
+     "startMs": 1540,
+     "endMs": 2040
+    },
+    {
+     "token": "balon",
+     "startMs": 2040,
+     "endMs": 2620
+    },
+    {
+     "token": "udara",
+     "startMs": 2620,
+     "endMs": 2820
+    },
+    {
+     "token": "besar",
+     "startMs": 2820,
+     "endMs": 3480
+    },
+    {
+     "token": "di",
+     "startMs": 3480,
+     "endMs": 3720
+    },
+    {
+     "token": "lapangan",
+     "startMs": 3720,
+     "endMs": 4280
+    },
+    {
+     "token": "dekat",
+     "startMs": 4280,
+     "endMs": 4560
+    },
+    {
+     "token": "sawah.",
+     "startMs": 4560,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Balon itu belum terbang. Kainnya terkembang perlahan di atas keranjang anyaman.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Balon",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "itu",
+     "startMs": 480,
+     "endMs": 760
+    },
+    {
+     "token": "belum",
+     "startMs": 760,
+     "endMs": 1200
+    },
+    {
+     "token": "terbang.",
+     "startMs": 1200,
+     "endMs": 1680
+    },
+    {
+     "token": "Kainnya",
+     "startMs": 2200,
+     "endMs": 2820
+    },
+    {
+     "token": "terkembang",
+     "startMs": 2820,
+     "endMs": 3620
+    },
+    {
+     "token": "perlahan",
+     "startMs": 3620,
+     "endMs": 4480
+    },
+    {
+     "token": "di",
+     "startMs": 4480,
+     "endMs": 4740
+    },
+    {
+     "token": "atas",
+     "startMs": 4740,
+     "endMs": 5100
+    },
+    {
+     "token": "keranjang",
+     "startMs": 5100,
+     "endMs": 5620
+    },
+    {
+     "token": "anyaman.",
+     "startMs": 5620,
+     "endMs": 6180
+    }
+   ]
+  },
+  {
+   "text": "Pembakar memanaskan udara di dalam kain balon yang besar itu.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Pembakar",
+     "startMs": 0,
+     "endMs": 760
+    },
+    {
+     "token": "memanaskan",
+     "startMs": 760,
+     "endMs": 1540
+    },
+    {
+     "token": "udara",
+     "startMs": 1540,
+     "endMs": 2040
+    },
+    {
+     "token": "di",
+     "startMs": 2040,
+     "endMs": 2260
+    },
+    {
+     "token": "dalam",
+     "startMs": 2260,
+     "endMs": 2640
+    },
+    {
+     "token": "kain",
+     "startMs": 2640,
+     "endMs": 3180
+    },
+    {
+     "token": "balon",
+     "startMs": 3180,
+     "endMs": 3700
+    },
+    {
+     "token": "yang",
+     "startMs": 3700,
+     "endMs": 3860
+    },
+    {
+     "token": "besar",
+     "startMs": 3860,
+     "endMs": 4400
+    },
+    {
+     "token": "itu.",
+     "startMs": 4400,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Udara panas lebih ringan daripada udara dingin di sekitar balon.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Udara",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "panas",
+     "startMs": 400,
+     "endMs": 1000
+    },
+    {
+     "token": "lebih",
+     "startMs": 1000,
+     "endMs": 1260
+    },
+    {
+     "token": "ringan",
+     "startMs": 1260,
+     "endMs": 2020
+    },
+    {
+     "token": "daripada",
+     "startMs": 2020,
+     "endMs": 2560
+    },
+    {
+     "token": "udara",
+     "startMs": 2560,
+     "endMs": 3040
+    },
+    {
+     "token": "dingin",
+     "startMs": 3040,
+     "endMs": 3640
+    },
+    {
+     "token": "di",
+     "startMs": 3640,
+     "endMs": 3880
+    },
+    {
+     "token": "sekitar",
+     "startMs": 3880,
+     "endMs": 4340
+    },
+    {
+     "token": "balon.",
+     "startMs": 4340,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Karena lebih ringan, balon perlahan terangkat naik ke langit biru.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Karena",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "lebih",
+     "startMs": 420,
+     "endMs": 860
+    },
+    {
+     "token": "ringan,",
+     "startMs": 860,
+     "endMs": 1580
+    },
+    {
+     "token": "balon",
+     "startMs": 1900,
+     "endMs": 2320
+    },
+    {
+     "token": "perlahan",
+     "startMs": 2320,
+     "endMs": 3020
+    },
+    {
+     "token": "terangkat",
+     "startMs": 3020,
+     "endMs": 3660
+    },
+    {
+     "token": "naik",
+     "startMs": 3660,
+     "endMs": 4080
+    },
+    {
+     "token": "ke",
+     "startMs": 4080,
+     "endMs": 4240
+    },
+    {
+     "token": "langit",
+     "startMs": 4240,
+     "endMs": 4720
+    },
+    {
+     "token": "biru.",
+     "startMs": 4720,
+     "endMs": 5100
+    }
+   ]
+  },
+  {
+   "text": "Pilot dewasa mengendalikan pembakar dari dalam keranjang yang kuat.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Pilot",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "dewasa",
+     "startMs": 280,
+     "endMs": 980
+    },
+    {
+     "token": "mengendalikan",
+     "startMs": 980,
+     "endMs": 1620
+    },
+    {
+     "token": "pembakar",
+     "startMs": 1620,
+     "endMs": 2460
+    },
+    {
+     "token": "dari",
+     "startMs": 2460,
+     "endMs": 2720
+    },
+    {
+     "token": "dalam",
+     "startMs": 2720,
+     "endMs": 3180
+    },
+    {
+     "token": "keranjang",
+     "startMs": 3180,
+     "endMs": 3840
+    },
+    {
+     "token": "yang",
+     "startMs": 3840,
+     "endMs": 4060
+    },
+    {
+     "token": "kuat.",
+     "startMs": 4060,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Angin lembut mendorong balon melayang di atas sawah hijau.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Angin",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "lembut",
+     "startMs": 380,
+     "endMs": 940
+    },
+    {
+     "token": "mendorong",
+     "startMs": 1100,
+     "endMs": 1700
+    },
+    {
+     "token": "balon",
+     "startMs": 1700,
+     "endMs": 2220
+    },
+    {
+     "token": "melayang",
+     "startMs": 2220,
+     "endMs": 3060
+    },
+    {
+     "token": "di",
+     "startMs": 3060,
+     "endMs": 3200
+    },
+    {
+     "token": "atas",
+     "startMs": 3200,
+     "endMs": 3720
+    },
+    {
+     "token": "sawah",
+     "startMs": 3720,
+     "endMs": 4220
+    },
+    {
+     "token": "hijau.",
+     "startMs": 4220,
+     "endMs": 4800
+    }
+   ]
+  },
+  {
+   "text": "Dari atas, jalan desa tampak seperti pita panjang berkelok-kelok.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Dari",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "atas,",
+     "startMs": 300,
+     "endMs": 880
+    },
+    {
+     "token": "jalan",
+     "startMs": 1080,
+     "endMs": 1400
+    },
+    {
+     "token": "desa",
+     "startMs": 1400,
+     "endMs": 1860
+    },
+    {
+     "token": "tampak",
+     "startMs": 1860,
+     "endMs": 2340
+    },
+    {
+     "token": "seperti",
+     "startMs": 2340,
+     "endMs": 2680
+    },
+    {
+     "token": "pita",
+     "startMs": 2680,
+     "endMs": 3300
+    },
+    {
+     "token": "panjang",
+     "startMs": 3300,
+     "endMs": 3900
+    },
+    {
+     "token": "berkelok-kelok.",
+     "startMs": 3900,
+     "endMs": 5000
+    }
+   ]
+  },
+  {
+   "text": "Bila udara di dalam mendingin, balon turun kembali perlahan-lahan.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Bila",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "udara",
+     "startMs": 440,
+     "endMs": 1020
+    },
+    {
+     "token": "di",
+     "startMs": 1020,
+     "endMs": 1200
+    },
+    {
+     "token": "dalam",
+     "startMs": 1200,
+     "endMs": 1420
+    },
+    {
+     "token": "mendingin,",
+     "startMs": 1420,
+     "endMs": 2280
+    },
+    {
+     "token": "balon",
+     "startMs": 2800,
+     "endMs": 3060
+    },
+    {
+     "token": "turun",
+     "startMs": 3060,
+     "endMs": 3520
+    },
+    {
+     "token": "kembali",
+     "startMs": 3520,
+     "endMs": 3980
+    },
+    {
+     "token": "perlahan-lahan.",
+     "startMs": 3980,
+     "endMs": 5240
+    }
+   ]
+  },
+  {
+   "text": "Pilot memanaskan udara lagi agar balon melayang lebih tinggi.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Pilot",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "memanaskan",
+     "startMs": 340,
+     "endMs": 1300
+    },
+    {
+     "token": "udara",
+     "startMs": 1300,
+     "endMs": 1660
+    },
+    {
+     "token": "lagi",
+     "startMs": 1660,
+     "endMs": 2120
+    },
+    {
+     "token": "agar",
+     "startMs": 2120,
+     "endMs": 2840
+    },
+    {
+     "token": "balon",
+     "startMs": 2840,
+     "endMs": 3260
+    },
+    {
+     "token": "melayang",
+     "startMs": 3260,
+     "endMs": 3840
+    },
+    {
+     "token": "lebih",
+     "startMs": 3840,
+     "endMs": 4180
+    },
+    {
+     "token": "tinggi.",
+     "startMs": 4180,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Balon melayang tenang, lalu turun mendekati lapangan yang lapang.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Balon",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "melayang",
+     "startMs": 720,
+     "endMs": 1340
+    },
+    {
+     "token": "tenang,",
+     "startMs": 1340,
+     "endMs": 1900
+    },
+    {
+     "token": "lalu",
+     "startMs": 2220,
+     "endMs": 2420
+    },
+    {
+     "token": "turun",
+     "startMs": 2420,
+     "endMs": 3040
+    },
+    {
+     "token": "mendekati",
+     "startMs": 3040,
+     "endMs": 3640
+    },
+    {
+     "token": "lapangan",
+     "startMs": 3640,
+     "endMs": 4280
+    },
+    {
+     "token": "yang",
+     "startMs": 4280,
+     "endMs": 4440
+    },
+    {
+     "token": "lapang.",
+     "startMs": 4440,
+     "endMs": 5040
+    }
+   ]
+  },
+  {
+   "text": "Prita melambai gembira. Udara panas membuat balon naik ke langit!",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Prita",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "melambai",
+     "startMs": 460,
+     "endMs": 1200
+    },
+    {
+     "token": "gembira.",
+     "startMs": 1200,
+     "endMs": 1700
+    },
+    {
+     "token": "Udara",
+     "startMs": 2200,
+     "endMs": 2460
+    },
+    {
+     "token": "panas",
+     "startMs": 2460,
+     "endMs": 3080
+    },
+    {
+     "token": "membuat",
+     "startMs": 3080,
+     "endMs": 3460
+    },
+    {
+     "token": "balon",
+     "startMs": 3460,
+     "endMs": 3920
+    },
+    {
+     "token": "naik",
+     "startMs": 3920,
+     "endMs": 4400
+    },
+    {
+     "token": "ke",
+     "startMs": 4400,
+     "endMs": 4690
+    },
+    {
+     "token": "langit!",
+     "startMs": 4690,
+     "endMs": 4980
+    }
+   ]
+  }
+ ]
+}
