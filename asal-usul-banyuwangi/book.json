@@ -1,0 +1,557 @@
+{
+ "version": 1,
+ "id": "asal-usul-banyuwangi",
+ "title": "Asal Usul Banyuwangi",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di tepi sungai jernih, Sri Tanjung tinggal bersama Sidopekso.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "tepi",
+     "startMs": 340,
+     "endMs": 820
+    },
+    {
+     "token": "sungai",
+     "startMs": 820,
+     "endMs": 1080
+    },
+    {
+     "token": "jernih,",
+     "startMs": 1080,
+     "endMs": 1680
+    },
+    {
+     "token": "Sri",
+     "startMs": 1940,
+     "endMs": 2120
+    },
+    {
+     "token": "Tanjung",
+     "startMs": 2120,
+     "endMs": 2640
+    },
+    {
+     "token": "tinggal",
+     "startMs": 2640,
+     "endMs": 3200
+    },
+    {
+     "token": "bersama",
+     "startMs": 3200,
+     "endMs": 3840
+    },
+    {
+     "token": "Sidopekso.",
+     "startMs": 3840,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Setiap pagi, Sri Tanjung merawat bunga melati putihnya.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Setiap",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "pagi,",
+     "startMs": 540,
+     "endMs": 1140
+    },
+    {
+     "token": "Sri",
+     "startMs": 1140,
+     "endMs": 1560
+    },
+    {
+     "token": "Tanjung",
+     "startMs": 1560,
+     "endMs": 1980
+    },
+    {
+     "token": "merawat",
+     "startMs": 1980,
+     "endMs": 2640
+    },
+    {
+     "token": "bunga",
+     "startMs": 2640,
+     "endMs": 3200
+    },
+    {
+     "token": "melati",
+     "startMs": 3200,
+     "endMs": 3600
+    },
+    {
+     "token": "putihnya.",
+     "startMs": 3600,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Sidopekso pulang membawa kabar yang membuatnya ragu dan sedih.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Sidopekso",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "pulang",
+     "startMs": 660,
+     "endMs": 1320
+    },
+    {
+     "token": "membawa",
+     "startMs": 1320,
+     "endMs": 1720
+    },
+    {
+     "token": "kabar",
+     "startMs": 1720,
+     "endMs": 2320
+    },
+    {
+     "token": "yang",
+     "startMs": 2320,
+     "endMs": 2640
+    },
+    {
+     "token": "membuatnya",
+     "startMs": 2640,
+     "endMs": 3440
+    },
+    {
+     "token": "ragu",
+     "startMs": 3440,
+     "endMs": 3980
+    },
+    {
+     "token": "dan",
+     "startMs": 3980,
+     "endMs": 4240
+    },
+    {
+     "token": "sedih.",
+     "startMs": 4240,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "\"Aku selalu setia kepadamu,\" kata Sri Tanjung dengan lembut.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "\"Aku",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "selalu",
+     "startMs": 340,
+     "endMs": 980
+    },
+    {
+     "token": "setia",
+     "startMs": 980,
+     "endMs": 1420
+    },
+    {
+     "token": "kepadamu,\"",
+     "startMs": 1420,
+     "endMs": 2160
+    },
+    {
+     "token": "kata",
+     "startMs": 2360,
+     "endMs": 2680
+    },
+    {
+     "token": "Sri",
+     "startMs": 2680,
+     "endMs": 3080
+    },
+    {
+     "token": "Tanjung",
+     "startMs": 3080,
+     "endMs": 3560
+    },
+    {
+     "token": "dengan",
+     "startMs": 3560,
+     "endMs": 3880
+    },
+    {
+     "token": "lembut.",
+     "startMs": 3880,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Sri Tanjung berjalan perlahan menuju tepi sungai yang jernih.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Sri",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "Tanjung",
+     "startMs": 280,
+     "endMs": 760
+    },
+    {
+     "token": "berjalan",
+     "startMs": 760,
+     "endMs": 1340
+    },
+    {
+     "token": "perlahan",
+     "startMs": 1340,
+     "endMs": 2360
+    },
+    {
+     "token": "menuju",
+     "startMs": 2360,
+     "endMs": 2820
+    },
+    {
+     "token": "tepi",
+     "startMs": 2820,
+     "endMs": 3340
+    },
+    {
+     "token": "sungai",
+     "startMs": 3340,
+     "endMs": 3800
+    },
+    {
+     "token": "yang",
+     "startMs": 3800,
+     "endMs": 3960
+    },
+    {
+     "token": "jernih.",
+     "startMs": 3960,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Ia mencelupkan kakinya ke air sungai yang sejuk.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "mencelupkan",
+     "startMs": 320,
+     "endMs": 1200
+    },
+    {
+     "token": "kakinya",
+     "startMs": 1200,
+     "endMs": 1680
+    },
+    {
+     "token": "ke",
+     "startMs": 1680,
+     "endMs": 1920
+    },
+    {
+     "token": "air",
+     "startMs": 1920,
+     "endMs": 2180
+    },
+    {
+     "token": "sungai",
+     "startMs": 2180,
+     "endMs": 2680
+    },
+    {
+     "token": "yang",
+     "startMs": 2680,
+     "endMs": 2840
+    },
+    {
+     "token": "sejuk.",
+     "startMs": 2840,
+     "endMs": 3420
+    }
+   ]
+  },
+  {
+   "text": "Tiba-tiba, air sungai berbau harum seperti bunga melati.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Tiba-tiba,",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "air",
+     "startMs": 1100,
+     "endMs": 1240
+    },
+    {
+     "token": "sungai",
+     "startMs": 1240,
+     "endMs": 1680
+    },
+    {
+     "token": "berbau",
+     "startMs": 1680,
+     "endMs": 2080
+    },
+    {
+     "token": "harum",
+     "startMs": 2080,
+     "endMs": 2600
+    },
+    {
+     "token": "seperti",
+     "startMs": 2600,
+     "endMs": 3140
+    },
+    {
+     "token": "bunga",
+     "startMs": 3140,
+     "endMs": 3720
+    },
+    {
+     "token": "melati.",
+     "startMs": 3720,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Kelopak melati putih bermunculan dan mengalir mengikuti arus sungai.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Kelopak",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "melati",
+     "startMs": 560,
+     "endMs": 940
+    },
+    {
+     "token": "putih",
+     "startMs": 940,
+     "endMs": 1500
+    },
+    {
+     "token": "bermunculan",
+     "startMs": 1500,
+     "endMs": 2480
+    },
+    {
+     "token": "dan",
+     "startMs": 2480,
+     "endMs": 2760
+    },
+    {
+     "token": "mengalir",
+     "startMs": 2760,
+     "endMs": 3660
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 3660,
+     "endMs": 4220
+    },
+    {
+     "token": "arus",
+     "startMs": 4220,
+     "endMs": 4500
+    },
+    {
+     "token": "sungai.",
+     "startMs": 4500,
+     "endMs": 5100
+    }
+   ]
+  },
+  {
+   "text": "Sidopekso terkejut, lalu menunduk menyesali keraguannya yang keliru.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Sidopekso",
+     "startMs": 0,
+     "endMs": 800
+    },
+    {
+     "token": "terkejut,",
+     "startMs": 800,
+     "endMs": 1420
+    },
+    {
+     "token": "lalu",
+     "startMs": 1740,
+     "endMs": 2140
+    },
+    {
+     "token": "menunduk",
+     "startMs": 2140,
+     "endMs": 2920
+    },
+    {
+     "token": "menyesali",
+     "startMs": 2920,
+     "endMs": 3480
+    },
+    {
+     "token": "keraguannya",
+     "startMs": 3480,
+     "endMs": 4060
+    },
+    {
+     "token": "yang",
+     "startMs": 4060,
+     "endMs": 4340
+    },
+    {
+     "token": "keliru.",
+     "startMs": 4340,
+     "endMs": 5040
+    }
+   ]
+  },
+  {
+   "text": "\"Maafkan aku, Sri Tanjung,\" kata Sidopekso dengan tulus.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "\"Maafkan",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "aku,",
+     "startMs": 600,
+     "endMs": 1060
+    },
+    {
+     "token": "Sri",
+     "startMs": 1340,
+     "endMs": 1440
+    },
+    {
+     "token": "Tanjung,\"",
+     "startMs": 1440,
+     "endMs": 1980
+    },
+    {
+     "token": "kata",
+     "startMs": 2580,
+     "endMs": 2860
+    },
+    {
+     "token": "Sidopekso",
+     "startMs": 2860,
+     "endMs": 3430
+    },
+    {
+     "token": "dengan",
+     "startMs": 3430,
+     "endMs": 4000
+    },
+    {
+     "token": "tulus.",
+     "startMs": 4000,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "Sejak itu, tempat itu disebut Banyuwangi, air yang harum.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Sejak",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "itu,",
+     "startMs": 400,
+     "endMs": 860
+    },
+    {
+     "token": "tempat",
+     "startMs": 1220,
+     "endMs": 1480
+    },
+    {
+     "token": "itu",
+     "startMs": 1480,
+     "endMs": 1760
+    },
+    {
+     "token": "disebut",
+     "startMs": 1760,
+     "endMs": 2220
+    },
+    {
+     "token": "Banyuwangi,",
+     "startMs": 2220,
+     "endMs": 3160
+    },
+    {
+     "token": "air",
+     "startMs": 3160,
+     "endMs": 4020
+    },
+    {
+     "token": "yang",
+     "startMs": 4020,
+     "endMs": 4320
+    },
+    {
+     "token": "harum.",
+     "startMs": 4320,
+     "endMs": 4860
+    }
+   ]
+  }
+ ]
+}

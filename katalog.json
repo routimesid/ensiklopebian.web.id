@@ -216,6 +216,18 @@
     "description": "Sinta dan Ibu pergi ke toko roti pagi ini."
   },
   {
+    "code": "asal-usul-banyuwangi",
+    "id": "asal-usul-banyuwangi",
+    "title": "Asal Usul Banyuwangi",
+    "category": "dongeng",
+    "label": "Cerita Rakyat dan Dongeng",
+    "cover": "cover.webp",
+    "pages": 11,
+    "bytes": 2924626,
+    "durationMs": 53040,
+    "description": "Di tepi sungai jernih, Sri Tanjung tinggal bersama Sidopekso."
+  },
+  {
     "code": "assalamualaikum-salam-damai",
     "id": "assalamualaikum-salam-damai",
     "title": "Assalamualaikum, Salam Damai",
