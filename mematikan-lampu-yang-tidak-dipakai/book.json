@@ -1,0 +1,552 @@
+{
+ "version": 1,
+ "id": "mematikan-lampu-yang-tidak-dipakai",
+ "title": "Mematikan Lampu yang Tidak Dipakai",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Sore hari, Khansa membaca buku di kamar yang terang.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Sore",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "hari,",
+     "startMs": 440,
+     "endMs": 920
+    },
+    {
+     "token": "Khansa",
+     "startMs": 1240,
+     "endMs": 1760
+    },
+    {
+     "token": "membaca",
+     "startMs": 1760,
+     "endMs": 2280
+    },
+    {
+     "token": "buku",
+     "startMs": 2280,
+     "endMs": 2820
+    },
+    {
+     "token": "di",
+     "startMs": 2820,
+     "endMs": 3040
+    },
+    {
+     "token": "kamar",
+     "startMs": 3040,
+     "endMs": 3640
+    },
+    {
+     "token": "yang",
+     "startMs": 3640,
+     "endMs": 3780
+    },
+    {
+     "token": "terang.",
+     "startMs": 3780,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Cahaya matahari masuk lewat jendela kamarnya yang terbuka.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Cahaya",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "matahari",
+     "startMs": 420,
+     "endMs": 1020
+    },
+    {
+     "token": "masuk",
+     "startMs": 1020,
+     "endMs": 1540
+    },
+    {
+     "token": "lewat",
+     "startMs": 1540,
+     "endMs": 2040
+    },
+    {
+     "token": "jendela",
+     "startMs": 2040,
+     "endMs": 2600
+    },
+    {
+     "token": "kamarnya",
+     "startMs": 2600,
+     "endMs": 3120
+    },
+    {
+     "token": "yang",
+     "startMs": 3120,
+     "endMs": 3400
+    },
+    {
+     "token": "terbuka.",
+     "startMs": 3400,
+     "endMs": 4040
+    }
+   ]
+  },
+  {
+   "text": "Khansa selesai membaca lalu menutup buku bergambar bintangnya.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Khansa",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "selesai",
+     "startMs": 460,
+     "endMs": 1000
+    },
+    {
+     "token": "membaca",
+     "startMs": 1000,
+     "endMs": 1480
+    },
+    {
+     "token": "lalu",
+     "startMs": 1860,
+     "endMs": 2080
+    },
+    {
+     "token": "menutup",
+     "startMs": 2080,
+     "endMs": 2660
+    },
+    {
+     "token": "buku",
+     "startMs": 2660,
+     "endMs": 3000
+    },
+    {
+     "token": "bergambar",
+     "startMs": 3000,
+     "endMs": 3640
+    },
+    {
+     "token": "bintangnya.",
+     "startMs": 3640,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Ia berjalan ke pintu kamar untuk bermain di luar.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "berjalan",
+     "startMs": 400,
+     "endMs": 1020
+    },
+    {
+     "token": "ke",
+     "startMs": 1020,
+     "endMs": 1320
+    },
+    {
+     "token": "pintu",
+     "startMs": 1320,
+     "endMs": 1780
+    },
+    {
+     "token": "kamar",
+     "startMs": 1780,
+     "endMs": 2340
+    },
+    {
+     "token": "untuk",
+     "startMs": 2340,
+     "endMs": 2680
+    },
+    {
+     "token": "bermain",
+     "startMs": 2680,
+     "endMs": 3480
+    },
+    {
+     "token": "di",
+     "startMs": 3480,
+     "endMs": 3640
+    },
+    {
+     "token": "luar.",
+     "startMs": 3640,
+     "endMs": 4060
+    }
+   ]
+  },
+  {
+   "text": "Di dekat pintu, Khansa berhenti dan menoleh ke lampu.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "dekat",
+     "startMs": 340,
+     "endMs": 780
+    },
+    {
+     "token": "pintu,",
+     "startMs": 780,
+     "endMs": 1360
+    },
+    {
+     "token": "Khansa",
+     "startMs": 1640,
+     "endMs": 2040
+    },
+    {
+     "token": "berhenti",
+     "startMs": 2040,
+     "endMs": 2560
+    },
+    {
+     "token": "dan",
+     "startMs": 2560,
+     "endMs": 2900
+    },
+    {
+     "token": "menoleh",
+     "startMs": 2900,
+     "endMs": 3760
+    },
+    {
+     "token": "ke",
+     "startMs": 3760,
+     "endMs": 4040
+    },
+    {
+     "token": "lampu.",
+     "startMs": 4040,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "\"Lampu ini tidak dipakai lagi,\" kata Khansa pelan.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "\"Lampu",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "ini",
+     "startMs": 500,
+     "endMs": 740
+    },
+    {
+     "token": "tidak",
+     "startMs": 740,
+     "endMs": 1260
+    },
+    {
+     "token": "dipakai",
+     "startMs": 1260,
+     "endMs": 1720
+    },
+    {
+     "token": "lagi,\"",
+     "startMs": 1720,
+     "endMs": 2200
+    },
+    {
+     "token": "kata",
+     "startMs": 2720,
+     "endMs": 3080
+    },
+    {
+     "token": "Khansa",
+     "startMs": 3080,
+     "endMs": 3900
+    },
+    {
+     "token": "pelan.",
+     "startMs": 3900,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Klik! Khansa menekan saklar, lampu kamarnya pun padam.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Klik!",
+     "startMs": 0,
+     "endMs": 200
+    },
+    {
+     "token": "Khansa",
+     "startMs": 800,
+     "endMs": 1300
+    },
+    {
+     "token": "menekan",
+     "startMs": 1300,
+     "endMs": 1720
+    },
+    {
+     "token": "saklar,",
+     "startMs": 1720,
+     "endMs": 2220
+    },
+    {
+     "token": "lampu",
+     "startMs": 2680,
+     "endMs": 3020
+    },
+    {
+     "token": "kamarnya",
+     "startMs": 3020,
+     "endMs": 3460
+    },
+    {
+     "token": "pun",
+     "startMs": 3460,
+     "endMs": 3740
+    },
+    {
+     "token": "padam.",
+     "startMs": 3740,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Kamar tetap terang oleh cahaya sore dari jendela.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Kamar",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "tetap",
+     "startMs": 480,
+     "endMs": 880
+    },
+    {
+     "token": "terang",
+     "startMs": 880,
+     "endMs": 1340
+    },
+    {
+     "token": "oleh",
+     "startMs": 1340,
+     "endMs": 1600
+    },
+    {
+     "token": "cahaya",
+     "startMs": 1600,
+     "endMs": 2120
+    },
+    {
+     "token": "sore",
+     "startMs": 2120,
+     "endMs": 2520
+    },
+    {
+     "token": "dari",
+     "startMs": 2520,
+     "endMs": 2760
+    },
+    {
+     "token": "jendela.",
+     "startMs": 2760,
+     "endMs": 3340
+    }
+   ]
+  },
+  {
+   "text": "Ibu tersenyum di teras. \"Terima kasih sudah menghemat listrik, Khansa.\"",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 340,
+     "endMs": 940
+    },
+    {
+     "token": "di",
+     "startMs": 940,
+     "endMs": 1140
+    },
+    {
+     "token": "teras.",
+     "startMs": 1140,
+     "endMs": 1640
+    },
+    {
+     "token": "\"Terima",
+     "startMs": 2300,
+     "endMs": 2540
+    },
+    {
+     "token": "kasih",
+     "startMs": 2540,
+     "endMs": 2900
+    },
+    {
+     "token": "sudah",
+     "startMs": 2900,
+     "endMs": 3400
+    },
+    {
+     "token": "menghemat",
+     "startMs": 3400,
+     "endMs": 3840
+    },
+    {
+     "token": "listrik,",
+     "startMs": 3840,
+     "endMs": 4400
+    },
+    {
+     "token": "Khansa.\"",
+     "startMs": 4400,
+     "endMs": 5000
+    }
+   ]
+  },
+  {
+   "text": "Malam tiba, Khansa menyalakan lampu saat membaca lagi.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Malam",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "tiba,",
+     "startMs": 440,
+     "endMs": 740
+    },
+    {
+     "token": "Khansa",
+     "startMs": 1220,
+     "endMs": 1640
+    },
+    {
+     "token": "menyalakan",
+     "startMs": 1640,
+     "endMs": 2240
+    },
+    {
+     "token": "lampu",
+     "startMs": 2240,
+     "endMs": 2840
+    },
+    {
+     "token": "saat",
+     "startMs": 2840,
+     "endMs": 3180
+    },
+    {
+     "token": "membaca",
+     "startMs": 3180,
+     "endMs": 3780
+    },
+    {
+     "token": "lagi.",
+     "startMs": 3780,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Selesai membaca, Khansa mematikan lampu sebelum tidur nyenyak.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Selesai",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "membaca,",
+     "startMs": 500,
+     "endMs": 1020
+    },
+    {
+     "token": "Khansa",
+     "startMs": 1440,
+     "endMs": 1880
+    },
+    {
+     "token": "mematikan",
+     "startMs": 1880,
+     "endMs": 2480
+    },
+    {
+     "token": "lampu",
+     "startMs": 2480,
+     "endMs": 3120
+    },
+    {
+     "token": "sebelum",
+     "startMs": 3120,
+     "endMs": 3660
+    },
+    {
+     "token": "tidur",
+     "startMs": 3660,
+     "endMs": 4300
+    },
+    {
+     "token": "nyenyak.",
+     "startMs": 4300,
+     "endMs": 4700
+    }
+   ]
+  }
+ ]
+}

@@ -1188,6 +1188,18 @@
     "description": "Pagi ini, Bimo bersiap berangkat ke sekolah bersama Ibu."
   },
   {
+    "code": "mematikan-lampu-yang-tidak-dipakai",
+    "id": "mematikan-lampu-yang-tidak-dipakai",
+    "title": "Mematikan Lampu yang Tidak Dipakai",
+    "category": "akhlak",
+    "label": "Akhlak dan Kebiasaan Baik",
+    "cover": "cover.webp",
+    "pages": 11,
+    "bytes": 1869432,
+    "durationMs": 49704,
+    "description": "Sore hari, Khansa membaca buku di kamar yang terang."
+  },
+  {
     "code": "membantu-ibu-di-dapur",
     "id": "membantu-ibu-di-dapur",
     "title": "Membantu Ibu di Dapur",
