@@ -1,5 +1,5 @@
 const prefix='ensiklopebian-shell:'+new URL(self.registration.scope).pathname+':'
-const current=prefix+'ecd2ea466d16c1c'
+const current=prefix+'0e8fdd0aaeccf3f'
 const shell=['./','./tema.css','./manifest.webmanifest','./icon-192.png','./icon-512.png']
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(current)
