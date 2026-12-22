@@ -1,0 +1,532 @@
+{
+ "version": 1,
+ "id": "mencuci-buah-sebelum-makan",
+ "title": "Mencuci Buah Sebelum Makan",
+ "locale": "id-ID",
+ "category": "aktivitas",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Laras membawa semangkuk buah ke wastafel dapur pagi ini.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Laras",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "membawa",
+     "startMs": 600,
+     "endMs": 1100
+    },
+    {
+     "token": "semangkuk",
+     "startMs": 1100,
+     "endMs": 1820
+    },
+    {
+     "token": "buah",
+     "startMs": 1820,
+     "endMs": 2380
+    },
+    {
+     "token": "ke",
+     "startMs": 2380,
+     "endMs": 2600
+    },
+    {
+     "token": "wastafel",
+     "startMs": 2600,
+     "endMs": 3320
+    },
+    {
+     "token": "dapur",
+     "startMs": 3320,
+     "endMs": 3760
+    },
+    {
+     "token": "pagi",
+     "startMs": 3760,
+     "endMs": 4120
+    },
+    {
+     "token": "ini.",
+     "startMs": 4120,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Ia meletakkan mangkuk biru di samping keran air.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 360,
+     "endMs": 1380
+    },
+    {
+     "token": "mangkuk",
+     "startMs": 1380,
+     "endMs": 1920
+    },
+    {
+     "token": "biru",
+     "startMs": 1920,
+     "endMs": 2460
+    },
+    {
+     "token": "di",
+     "startMs": 2460,
+     "endMs": 2700
+    },
+    {
+     "token": "samping",
+     "startMs": 2700,
+     "endMs": 3460
+    },
+    {
+     "token": "keran",
+     "startMs": 3460,
+     "endMs": 3740
+    },
+    {
+     "token": "air.",
+     "startMs": 3740,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Tangan Laras dicuci bersih sebelum menyentuh buah-buahan itu.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Tangan",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "Laras",
+     "startMs": 360,
+     "endMs": 860
+    },
+    {
+     "token": "dicuci",
+     "startMs": 860,
+     "endMs": 1560
+    },
+    {
+     "token": "bersih",
+     "startMs": 1560,
+     "endMs": 2020
+    },
+    {
+     "token": "sebelum",
+     "startMs": 2020,
+     "endMs": 2740
+    },
+    {
+     "token": "menyentuh",
+     "startMs": 2740,
+     "endMs": 3260
+    },
+    {
+     "token": "buah-buahan",
+     "startMs": 3260,
+     "endMs": 3880
+    },
+    {
+     "token": "itu.",
+     "startMs": 3880,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Laras membuka keran, air mengalir pelan dan jernih.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Laras",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "membuka",
+     "startMs": 560,
+     "endMs": 980
+    },
+    {
+     "token": "keran,",
+     "startMs": 980,
+     "endMs": 1520
+    },
+    {
+     "token": "air",
+     "startMs": 1920,
+     "endMs": 2160
+    },
+    {
+     "token": "mengalir",
+     "startMs": 2160,
+     "endMs": 2620
+    },
+    {
+     "token": "pelan",
+     "startMs": 2620,
+     "endMs": 3320
+    },
+    {
+     "token": "dan",
+     "startMs": 3320,
+     "endMs": 3540
+    },
+    {
+     "token": "jernih.",
+     "startMs": 3540,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Ia membilas apel merah sambil menggosoknya dengan lembut.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "membilas",
+     "startMs": 580,
+     "endMs": 1120
+    },
+    {
+     "token": "apel",
+     "startMs": 1120,
+     "endMs": 1440
+    },
+    {
+     "token": "merah",
+     "startMs": 1440,
+     "endMs": 1840
+    },
+    {
+     "token": "sambil",
+     "startMs": 1840,
+     "endMs": 2600
+    },
+    {
+     "token": "menggosoknya",
+     "startMs": 2600,
+     "endMs": 3460
+    },
+    {
+     "token": "dengan",
+     "startMs": 3460,
+     "endMs": 3640
+    },
+    {
+     "token": "lembut.",
+     "startMs": 3640,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Lalu pir hijau dibersihkan di bawah air mengalir.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Lalu",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "pir",
+     "startMs": 760,
+     "endMs": 1170
+    },
+    {
+     "token": "hijau",
+     "startMs": 1170,
+     "endMs": 1580
+    },
+    {
+     "token": "dibersihkan",
+     "startMs": 1580,
+     "endMs": 2600
+    },
+    {
+     "token": "di",
+     "startMs": 2600,
+     "endMs": 2820
+    },
+    {
+     "token": "bawah",
+     "startMs": 2820,
+     "endMs": 3400
+    },
+    {
+     "token": "air",
+     "startMs": 3400,
+     "endMs": 3620
+    },
+    {
+     "token": "mengalir.",
+     "startMs": 3620,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Anggur ungu dibilas dengan hati-hati agar tetap utuh.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Anggur",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "ungu",
+     "startMs": 460,
+     "endMs": 920
+    },
+    {
+     "token": "dibilas",
+     "startMs": 920,
+     "endMs": 1740
+    },
+    {
+     "token": "dengan",
+     "startMs": 1740,
+     "endMs": 1980
+    },
+    {
+     "token": "hati-hati",
+     "startMs": 1980,
+     "endMs": 2960
+    },
+    {
+     "token": "agar",
+     "startMs": 2960,
+     "endMs": 3560
+    },
+    {
+     "token": "tetap",
+     "startMs": 3560,
+     "endMs": 4000
+    },
+    {
+     "token": "utuh.",
+     "startMs": 4000,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Laras mematikan keran setelah semua buah selesai dibilas.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Laras",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "mematikan",
+     "startMs": 600,
+     "endMs": 1180
+    },
+    {
+     "token": "keran",
+     "startMs": 1180,
+     "endMs": 1740
+    },
+    {
+     "token": "setelah",
+     "startMs": 1740,
+     "endMs": 2360
+    },
+    {
+     "token": "semua",
+     "startMs": 2360,
+     "endMs": 2800
+    },
+    {
+     "token": "buah",
+     "startMs": 2800,
+     "endMs": 3380
+    },
+    {
+     "token": "selesai",
+     "startMs": 3380,
+     "endMs": 4020
+    },
+    {
+     "token": "dibilas.",
+     "startMs": 4020,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Buah bersih ditiriskan di atas lap dapur bersih.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Buah",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "bersih",
+     "startMs": 420,
+     "endMs": 1000
+    },
+    {
+     "token": "ditiriskan",
+     "startMs": 1000,
+     "endMs": 2060
+    },
+    {
+     "token": "di",
+     "startMs": 2060,
+     "endMs": 2300
+    },
+    {
+     "token": "atas",
+     "startMs": 2300,
+     "endMs": 2880
+    },
+    {
+     "token": "lap",
+     "startMs": 2880,
+     "endMs": 3140
+    },
+    {
+     "token": "dapur",
+     "startMs": 3140,
+     "endMs": 3680
+    },
+    {
+     "token": "bersih.",
+     "startMs": 3680,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Laras menyusun buah bersih kembali ke mangkuk biru.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Laras",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "menyusun",
+     "startMs": 620,
+     "endMs": 1220
+    },
+    {
+     "token": "buah",
+     "startMs": 1220,
+     "endMs": 1600
+    },
+    {
+     "token": "bersih",
+     "startMs": 1600,
+     "endMs": 2200
+    },
+    {
+     "token": "kembali",
+     "startMs": 2200,
+     "endMs": 2880
+    },
+    {
+     "token": "ke",
+     "startMs": 2880,
+     "endMs": 3160
+    },
+    {
+     "token": "mangkuk",
+     "startMs": 3160,
+     "endMs": 3640
+    },
+    {
+     "token": "biru.",
+     "startMs": 3640,
+     "endMs": 4120
+    }
+   ]
+  },
+  {
+   "text": "Kini apel, pir, dan anggur siap dimakan segar.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Kini",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "apel,",
+     "startMs": 360,
+     "endMs": 1280
+    },
+    {
+     "token": "pir,",
+     "startMs": 1280,
+     "endMs": 1750
+    },
+    {
+     "token": "dan",
+     "startMs": 1750,
+     "endMs": 2220
+    },
+    {
+     "token": "anggur",
+     "startMs": 2220,
+     "endMs": 2780
+    },
+    {
+     "token": "siap",
+     "startMs": 2780,
+     "endMs": 3420
+    },
+    {
+     "token": "dimakan",
+     "startMs": 3420,
+     "endMs": 3760
+    },
+    {
+     "token": "segar.",
+     "startMs": 3760,
+     "endMs": 4260
+    }
+   ]
+  }
+ ]
+}

@@ -1404,6 +1404,18 @@
     "description": "Bian dan Zahra membawa satu bibit pohon kecil ke halaman sekolah."
   },
   {
+    "code": "mencuci-buah-sebelum-makan",
+    "id": "mencuci-buah-sebelum-makan",
+    "title": "Mencuci Buah Sebelum Makan",
+    "category": "aktivitas",
+    "label": "Aktivitas",
+    "cover": "cover.webp",
+    "pages": 11,
+    "bytes": 2385609,
+    "durationMs": 50040,
+    "description": "Laras membawa semangkuk buah ke wastafel dapur pagi ini."
+  },
+  {
     "code": "mendengarkan-saat-teman-bicara",
     "id": "mendengarkan-saat-teman-bicara",
     "title": "Mendengarkan Saat Teman Bicara",
