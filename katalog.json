@@ -1104,6 +1104,18 @@
     "description": "Dahulu, Nabi Nuh mengajak kaumnya menyembah Allah saja."
   },
   {
+    "code": "kleting-kuning",
+    "id": "kleting-kuning",
+    "title": "Kleting Kuning",
+    "category": "dongeng",
+    "label": "Cerita Rakyat dan Dongeng",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 3130077,
+    "durationMs": 60720,
+    "description": "Kleting Kuning tinggal bersama dua kakaknya di desa."
+  },
+  {
     "code": "komodo-naga-dari-indonesia",
     "id": "komodo-naga-dari-indonesia",
     "title": "Komodo, Naga dari Indonesia",

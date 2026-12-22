@@ -1,0 +1,609 @@
+{
+ "version": 1,
+ "id": "kleting-kuning",
+ "title": "Kleting Kuning",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Kleting Kuning tinggal bersama dua kakaknya di desa.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Kleting",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "Kuning",
+     "startMs": 420,
+     "endMs": 900
+    },
+    {
+     "token": "tinggal",
+     "startMs": 900,
+     "endMs": 1320
+    },
+    {
+     "token": "bersama",
+     "startMs": 1320,
+     "endMs": 1820
+    },
+    {
+     "token": "dua",
+     "startMs": 1820,
+     "endMs": 2220
+    },
+    {
+     "token": "kakaknya",
+     "startMs": 2220,
+     "endMs": 2780
+    },
+    {
+     "token": "di",
+     "startMs": 2780,
+     "endMs": 2940
+    },
+    {
+     "token": "desa.",
+     "startMs": 2940,
+     "endMs": 3400
+    }
+   ]
+  },
+  {
+   "text": "Setiap pagi, ia menyapu halaman dan memberi makan ayam.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Setiap",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "pagi,",
+     "startMs": 480,
+     "endMs": 830
+    },
+    {
+     "token": "ia",
+     "startMs": 830,
+     "endMs": 1180
+    },
+    {
+     "token": "menyapu",
+     "startMs": 1420,
+     "endMs": 2180
+    },
+    {
+     "token": "halaman",
+     "startMs": 2180,
+     "endMs": 2640
+    },
+    {
+     "token": "dan",
+     "startMs": 2640,
+     "endMs": 3120
+    },
+    {
+     "token": "memberi",
+     "startMs": 3120,
+     "endMs": 3760
+    },
+    {
+     "token": "makan",
+     "startMs": 3760,
+     "endMs": 4020
+    },
+    {
+     "token": "ayam.",
+     "startMs": 4020,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Kakak-kakaknya berdandan megah, Kleting Kuning tetap sederhana dan ramah.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Kakak-kakaknya",
+     "startMs": 0,
+     "endMs": 880
+    },
+    {
+     "token": "berdandan",
+     "startMs": 880,
+     "endMs": 1560
+    },
+    {
+     "token": "megah,",
+     "startMs": 1560,
+     "endMs": 2320
+    },
+    {
+     "token": "Kleting",
+     "startMs": 2680,
+     "endMs": 3040
+    },
+    {
+     "token": "Kuning",
+     "startMs": 3040,
+     "endMs": 3400
+    },
+    {
+     "token": "tetap",
+     "startMs": 3400,
+     "endMs": 3920
+    },
+    {
+     "token": "sederhana",
+     "startMs": 3920,
+     "endMs": 4580
+    },
+    {
+     "token": "dan",
+     "startMs": 4580,
+     "endMs": 5000
+    },
+    {
+     "token": "ramah.",
+     "startMs": 5000,
+     "endMs": 5560
+    }
+   ]
+  },
+  {
+   "text": "Kabar datang, Pangeran Ande-Ande Lumut mencari pendamping berhati tulus.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Kabar",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "datang,",
+     "startMs": 400,
+     "endMs": 900
+    },
+    {
+     "token": "Pangeran",
+     "startMs": 1280,
+     "endMs": 1820
+    },
+    {
+     "token": "Ande-Ande",
+     "startMs": 1820,
+     "endMs": 2200
+    },
+    {
+     "token": "Lumut",
+     "startMs": 2200,
+     "endMs": 2880
+    },
+    {
+     "token": "mencari",
+     "startMs": 2880,
+     "endMs": 3460
+    },
+    {
+     "token": "pendamping",
+     "startMs": 3460,
+     "endMs": 4220
+    },
+    {
+     "token": "berhati",
+     "startMs": 4220,
+     "endMs": 4620
+    },
+    {
+     "token": "tulus.",
+     "startMs": 4620,
+     "endMs": 5200
+    }
+   ]
+  },
+  {
+   "text": "Ketiga saudari berjalan menuju istana di seberang sungai.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ketiga",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "saudari",
+     "startMs": 440,
+     "endMs": 1080
+    },
+    {
+     "token": "berjalan",
+     "startMs": 1080,
+     "endMs": 1840
+    },
+    {
+     "token": "menuju",
+     "startMs": 1840,
+     "endMs": 2400
+    },
+    {
+     "token": "istana",
+     "startMs": 2400,
+     "endMs": 3100
+    },
+    {
+     "token": "di",
+     "startMs": 3100,
+     "endMs": 3540
+    },
+    {
+     "token": "seberang",
+     "startMs": 3540,
+     "endMs": 4080
+    },
+    {
+     "token": "sungai.",
+     "startMs": 4080,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Di tepi sungai, kepiting besar Yuyu Kangkang muncul perlahan.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "tepi",
+     "startMs": 340,
+     "endMs": 740
+    },
+    {
+     "token": "sungai,",
+     "startMs": 740,
+     "endMs": 1220
+    },
+    {
+     "token": "kepiting",
+     "startMs": 1640,
+     "endMs": 1920
+    },
+    {
+     "token": "besar",
+     "startMs": 1920,
+     "endMs": 2480
+    },
+    {
+     "token": "Yuyu",
+     "startMs": 2480,
+     "endMs": 2940
+    },
+    {
+     "token": "Kangkang",
+     "startMs": 2940,
+     "endMs": 3540
+    },
+    {
+     "token": "muncul",
+     "startMs": 3540,
+     "endMs": 4220
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 4220,
+     "endMs": 5000
+    }
+   ]
+  },
+  {
+   "text": "Kakak-kakaknya menertawakan kepiting itu, Yuyu Kangkang tampak sedih.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Kakak-kakaknya",
+     "startMs": 0,
+     "endMs": 900
+    },
+    {
+     "token": "menertawakan",
+     "startMs": 900,
+     "endMs": 2080
+    },
+    {
+     "token": "kepiting",
+     "startMs": 2080,
+     "endMs": 2500
+    },
+    {
+     "token": "itu,",
+     "startMs": 2500,
+     "endMs": 2940
+    },
+    {
+     "token": "Yuyu",
+     "startMs": 3480,
+     "endMs": 4140
+    },
+    {
+     "token": "Kangkang",
+     "startMs": 4140,
+     "endMs": 4300
+    },
+    {
+     "token": "tampak",
+     "startMs": 4300,
+     "endMs": 5040
+    },
+    {
+     "token": "sedih.",
+     "startMs": 5040,
+     "endMs": 5600
+    }
+   ]
+  },
+  {
+   "text": "Kleting Kuning menyapa dengan sopan dan menawarkan bunga melati.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Kleting",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "Kuning",
+     "startMs": 420,
+     "endMs": 860
+    },
+    {
+     "token": "menyapa",
+     "startMs": 860,
+     "endMs": 1460
+    },
+    {
+     "token": "dengan",
+     "startMs": 1460,
+     "endMs": 1700
+    },
+    {
+     "token": "sopan",
+     "startMs": 1700,
+     "endMs": 2440
+    },
+    {
+     "token": "dan",
+     "startMs": 2440,
+     "endMs": 2800
+    },
+    {
+     "token": "menawarkan",
+     "startMs": 2800,
+     "endMs": 3660
+    },
+    {
+     "token": "bunga",
+     "startMs": 3660,
+     "endMs": 4140
+    },
+    {
+     "token": "melati.",
+     "startMs": 4140,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Yuyu Kangkang menyeberangkan Kleting Kuning dengan perlahan dan aman.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Yuyu",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "Kangkang",
+     "startMs": 440,
+     "endMs": 1120
+    },
+    {
+     "token": "menyeberangkan",
+     "startMs": 1120,
+     "endMs": 2060
+    },
+    {
+     "token": "Kleting",
+     "startMs": 2060,
+     "endMs": 2520
+    },
+    {
+     "token": "Kuning",
+     "startMs": 2520,
+     "endMs": 2960
+    },
+    {
+     "token": "dengan",
+     "startMs": 2960,
+     "endMs": 3240
+    },
+    {
+     "token": "perlahan",
+     "startMs": 3240,
+     "endMs": 4220
+    },
+    {
+     "token": "dan",
+     "startMs": 4220,
+     "endMs": 4400
+    },
+    {
+     "token": "aman.",
+     "startMs": 4400,
+     "endMs": 4980
+    }
+   ]
+  },
+  {
+   "text": "Di seberang sungai, Pangeran menyambut Kleting Kuning dengan gembira.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "seberang",
+     "startMs": 320,
+     "endMs": 780
+    },
+    {
+     "token": "sungai,",
+     "startMs": 780,
+     "endMs": 1380
+    },
+    {
+     "token": "Pangeran",
+     "startMs": 1800,
+     "endMs": 2340
+    },
+    {
+     "token": "menyambut",
+     "startMs": 2340,
+     "endMs": 2980
+    },
+    {
+     "token": "Kleting",
+     "startMs": 2980,
+     "endMs": 3460
+    },
+    {
+     "token": "Kuning",
+     "startMs": 3460,
+     "endMs": 3860
+    },
+    {
+     "token": "dengan",
+     "startMs": 3860,
+     "endMs": 4180
+    },
+    {
+     "token": "gembira.",
+     "startMs": 4180,
+     "endMs": 5060
+    }
+   ]
+  },
+  {
+   "text": "Yuyu Kangkang juga menyeberangkan kedua kakaknya dengan aman.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Yuyu",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "Kangkang",
+     "startMs": 400,
+     "endMs": 1000
+    },
+    {
+     "token": "juga",
+     "startMs": 1000,
+     "endMs": 1380
+    },
+    {
+     "token": "menyeberangkan",
+     "startMs": 1380,
+     "endMs": 2420
+    },
+    {
+     "token": "kedua",
+     "startMs": 2420,
+     "endMs": 2920
+    },
+    {
+     "token": "kakaknya",
+     "startMs": 2920,
+     "endMs": 3520
+    },
+    {
+     "token": "dengan",
+     "startMs": 3520,
+     "endMs": 3800
+    },
+    {
+     "token": "aman.",
+     "startMs": 3800,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Kakak-kakaknya meminta maaf, semua tertawa rukun bersama lagi.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Kakak-kakaknya",
+     "startMs": 0,
+     "endMs": 900
+    },
+    {
+     "token": "meminta",
+     "startMs": 900,
+     "endMs": 1420
+    },
+    {
+     "token": "maaf,",
+     "startMs": 1420,
+     "endMs": 2220
+    },
+    {
+     "token": "semua",
+     "startMs": 2220,
+     "endMs": 2740
+    },
+    {
+     "token": "tertawa",
+     "startMs": 2740,
+     "endMs": 3480
+    },
+    {
+     "token": "rukun",
+     "startMs": 3480,
+     "endMs": 3940
+    },
+    {
+     "token": "bersama",
+     "startMs": 3940,
+     "endMs": 4380
+    },
+    {
+     "token": "lagi.",
+     "startMs": 4380,
+     "endMs": 4720
+    }
+   ]
+  }
+ ]
+}
