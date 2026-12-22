@@ -516,6 +516,18 @@
     "description": "Nadia dan Fajar datang ke taman membawa bola merah dan bola biru."
   },
   {
+    "code": "bintang-ada-di-siang-hari",
+    "id": "bintang-ada-di-siang-hari",
+    "title": "Bintang Ada di Siang Hari",
+    "category": "fakta",
+    "label": "Ensiklopedia dan Fakta",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2414989,
+    "durationMs": 50736,
+    "description": "Danu menatap langit biru siang, mencari bintang yang hilang."
+  },
+  {
     "code": "buang-sampah-pada-tempatnya",
     "id": "buang-sampah-pada-tempatnya",
     "title": "Buang Sampah pada Tempatnya",

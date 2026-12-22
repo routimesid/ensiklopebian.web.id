@@ -1,0 +1,574 @@
+{
+ "version": 1,
+ "id": "bintang-ada-di-siang-hari",
+ "title": "Bintang Ada di Siang Hari",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Danu menatap langit biru siang, mencari bintang yang hilang.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Danu",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "menatap",
+     "startMs": 560,
+     "endMs": 1120
+    },
+    {
+     "token": "langit",
+     "startMs": 1120,
+     "endMs": 1600
+    },
+    {
+     "token": "biru",
+     "startMs": 1600,
+     "endMs": 2040
+    },
+    {
+     "token": "siang,",
+     "startMs": 2040,
+     "endMs": 2320
+    },
+    {
+     "token": "mencari",
+     "startMs": 2320,
+     "endMs": 3280
+    },
+    {
+     "token": "bintang",
+     "startMs": 3280,
+     "endMs": 4060
+    },
+    {
+     "token": "yang",
+     "startMs": 4060,
+     "endMs": 4240
+    },
+    {
+     "token": "hilang.",
+     "startMs": 4240,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "\"Bintang pergi ke mana, ya?\" tanya Danu penasaran.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "\"Bintang",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "pergi",
+     "startMs": 480,
+     "endMs": 760
+    },
+    {
+     "token": "ke",
+     "startMs": 760,
+     "endMs": 940
+    },
+    {
+     "token": "mana,",
+     "startMs": 940,
+     "endMs": 1300
+    },
+    {
+     "token": "ya?\"",
+     "startMs": 1300,
+     "endMs": 1560
+    },
+    {
+     "token": "tanya",
+     "startMs": 2000,
+     "endMs": 2320
+    },
+    {
+     "token": "Danu",
+     "startMs": 2320,
+     "endMs": 2920
+    },
+    {
+     "token": "penasaran.",
+     "startMs": 2920,
+     "endMs": 3480
+    }
+   ]
+  },
+  {
+   "text": "Kakek tersenyum sambil membawa senter kecil berwarna merah.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Kakek",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 380,
+     "endMs": 1100
+    },
+    {
+     "token": "sambil",
+     "startMs": 1100,
+     "endMs": 1700
+    },
+    {
+     "token": "membawa",
+     "startMs": 1700,
+     "endMs": 2220
+    },
+    {
+     "token": "senter",
+     "startMs": 2220,
+     "endMs": 2640
+    },
+    {
+     "token": "kecil",
+     "startMs": 2640,
+     "endMs": 3140
+    },
+    {
+     "token": "berwarna",
+     "startMs": 3140,
+     "endMs": 3660
+    },
+    {
+     "token": "merah.",
+     "startMs": 3660,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Bintang tetap ada di langit, hanya kalah terang.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Bintang",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "tetap",
+     "startMs": 600,
+     "endMs": 1120
+    },
+    {
+     "token": "ada",
+     "startMs": 1120,
+     "endMs": 1280
+    },
+    {
+     "token": "di",
+     "startMs": 1280,
+     "endMs": 1440
+    },
+    {
+     "token": "langit,",
+     "startMs": 1440,
+     "endMs": 1980
+    },
+    {
+     "token": "hanya",
+     "startMs": 2220,
+     "endMs": 2460
+    },
+    {
+     "token": "kalah",
+     "startMs": 2460,
+     "endMs": 3080
+    },
+    {
+     "token": "terang.",
+     "startMs": 3080,
+     "endMs": 3500
+    }
+   ]
+  },
+  {
+   "text": "Cahaya Matahari sangat terang menyebar di langit biru.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Cahaya",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "Matahari",
+     "startMs": 520,
+     "endMs": 1160
+    },
+    {
+     "token": "sangat",
+     "startMs": 1160,
+     "endMs": 1740
+    },
+    {
+     "token": "terang",
+     "startMs": 1740,
+     "endMs": 2320
+    },
+    {
+     "token": "menyebar",
+     "startMs": 2320,
+     "endMs": 3040
+    },
+    {
+     "token": "di",
+     "startMs": 3040,
+     "endMs": 3360
+    },
+    {
+     "token": "langit",
+     "startMs": 3360,
+     "endMs": 3900
+    },
+    {
+     "token": "biru.",
+     "startMs": 3900,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Mata kita menangkap cahaya biru yang jauh lebih kuat.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Mata",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "kita",
+     "startMs": 300,
+     "endMs": 560
+    },
+    {
+     "token": "menangkap",
+     "startMs": 560,
+     "endMs": 1080
+    },
+    {
+     "token": "cahaya",
+     "startMs": 1080,
+     "endMs": 1560
+    },
+    {
+     "token": "biru",
+     "startMs": 1560,
+     "endMs": 2060
+    },
+    {
+     "token": "yang",
+     "startMs": 2060,
+     "endMs": 2280
+    },
+    {
+     "token": "jauh",
+     "startMs": 2280,
+     "endMs": 3000
+    },
+    {
+     "token": "lebih",
+     "startMs": 3000,
+     "endMs": 3180
+    },
+    {
+     "token": "kuat.",
+     "startMs": 3180,
+     "endMs": 3700
+    }
+   ]
+  },
+  {
+   "text": "Kakek menyalakan senter merah di tempat yang teduh.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Kakek",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "menyalakan",
+     "startMs": 400,
+     "endMs": 1220
+    },
+    {
+     "token": "senter",
+     "startMs": 1220,
+     "endMs": 1680
+    },
+    {
+     "token": "merah",
+     "startMs": 1680,
+     "endMs": 2280
+    },
+    {
+     "token": "di",
+     "startMs": 2280,
+     "endMs": 2560
+    },
+    {
+     "token": "tempat",
+     "startMs": 2560,
+     "endMs": 3240
+    },
+    {
+     "token": "yang",
+     "startMs": 3240,
+     "endMs": 3440
+    },
+    {
+     "token": "teduh.",
+     "startMs": 3440,
+     "endMs": 4120
+    }
+   ]
+  },
+  {
+   "text": "Lalu Kakek menyorot senter ke tempat yang terang.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Lalu",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "Kakek",
+     "startMs": 540,
+     "endMs": 1040
+    },
+    {
+     "token": "menyorot",
+     "startMs": 1040,
+     "endMs": 1480
+    },
+    {
+     "token": "senter",
+     "startMs": 1480,
+     "endMs": 1860
+    },
+    {
+     "token": "ke",
+     "startMs": 1860,
+     "endMs": 2180
+    },
+    {
+     "token": "tempat",
+     "startMs": 2180,
+     "endMs": 2680
+    },
+    {
+     "token": "yang",
+     "startMs": 2680,
+     "endMs": 2820
+    },
+    {
+     "token": "terang.",
+     "startMs": 2820,
+     "endMs": 3280
+    }
+   ]
+  },
+  {
+   "text": "Titik cahaya senter jadi sulit terlihat, bukan hilang.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Titik",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "cahaya",
+     "startMs": 420,
+     "endMs": 720
+    },
+    {
+     "token": "senter",
+     "startMs": 720,
+     "endMs": 1120
+    },
+    {
+     "token": "jadi",
+     "startMs": 1120,
+     "endMs": 1540
+    },
+    {
+     "token": "sulit",
+     "startMs": 1540,
+     "endMs": 2260
+    },
+    {
+     "token": "terlihat,",
+     "startMs": 2260,
+     "endMs": 2860
+    },
+    {
+     "token": "bukan",
+     "startMs": 3080,
+     "endMs": 3360
+    },
+    {
+     "token": "hilang.",
+     "startMs": 3360,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Begitu juga bintang, cahayanya kalah oleh siang.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Begitu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "juga",
+     "startMs": 380,
+     "endMs": 660
+    },
+    {
+     "token": "bintang,",
+     "startMs": 660,
+     "endMs": 1280
+    },
+    {
+     "token": "cahayanya",
+     "startMs": 1620,
+     "endMs": 2220
+    },
+    {
+     "token": "kalah",
+     "startMs": 2220,
+     "endMs": 2880
+    },
+    {
+     "token": "oleh",
+     "startMs": 2880,
+     "endMs": 3060
+    },
+    {
+     "token": "siang.",
+     "startMs": 3060,
+     "endMs": 3540
+    }
+   ]
+  },
+  {
+   "text": "Saat senja, langit meredup dan bintang mulai tampak.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "senja,",
+     "startMs": 300,
+     "endMs": 880
+    },
+    {
+     "token": "langit",
+     "startMs": 1340,
+     "endMs": 1680
+    },
+    {
+     "token": "meredup",
+     "startMs": 1680,
+     "endMs": 2380
+    },
+    {
+     "token": "dan",
+     "startMs": 2380,
+     "endMs": 2700
+    },
+    {
+     "token": "bintang",
+     "startMs": 2700,
+     "endMs": 3520
+    },
+    {
+     "token": "mulai",
+     "startMs": 3520,
+     "endMs": 3880
+    },
+    {
+     "token": "tampak.",
+     "startMs": 3880,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Malam tiba, Danu tersenyum melihat bintang berkelip.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Malam",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "tiba,",
+     "startMs": 540,
+     "endMs": 940
+    },
+    {
+     "token": "Danu",
+     "startMs": 1620,
+     "endMs": 1700
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 1700,
+     "endMs": 2560
+    },
+    {
+     "token": "melihat",
+     "startMs": 2560,
+     "endMs": 3000
+    },
+    {
+     "token": "bintang",
+     "startMs": 3000,
+     "endMs": 3740
+    },
+    {
+     "token": "berkelip.",
+     "startMs": 3740,
+     "endMs": 4420
+    }
+   ]
+  }
+ ]
+}
