@@ -276,6 +276,18 @@
     "description": "Hujan baru reda di halaman rumah Sinta sore."
   },
   {
+    "code": "balon-menempel-di-rambut",
+    "id": "balon-menempel-di-rambut",
+    "title": "Balon Menempel di Rambut",
+    "category": "fakta",
+    "label": "Ensiklopedia dan Fakta",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2301903,
+    "durationMs": 56136,
+    "description": "Fikri membawa satu balon merah ke kelasnya pagi ini."
+  },
+  {
     "code": "balon-yang-terbang-jauh",
     "id": "balon-yang-terbang-jauh",
     "title": "Balon yang Terbang Jauh",
@@ -504,6 +516,18 @@
     "description": "Aroma nasi hangat memenuhi ruang makan keluarga Maryam."
   },
   {
+    "code": "engklek-di-halaman",
+    "id": "engklek-di-halaman",
+    "title": "Engklek di Halaman",
+    "category": "aktivitas",
+    "label": "Aktivitas",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2785707,
+    "durationMs": 54864,
+    "description": "Pagi cerah, Dinda dan Galih menemukan pola engklek di halaman."
+  },
+  {
     "code": "hemat-air-di-keran",
     "id": "hemat-air-di-keran",
     "title": "Hemat Air di Keran",
@@ -648,6 +672,18 @@
     "description": "Sinta ingin membuat menara, tetapi balok warna-warni sedang dipakai Rani."
   },
   {
+    "code": "kata-benda-di-rumah",
+    "id": "kata-benda-di-rumah",
+    "title": "Kata Benda di Rumah",
+    "category": "calistung",
+    "label": "Baca Tulis dan Hitung",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2143362,
+    "durationMs": 67512,
+    "description": "Yasmin berkeliling rumah sambil mencari nama benda di sekitarnya."
+  },
+  {
     "code": "katak-kecil-ekor-panjang",
     "id": "katak-kecil-ekor-panjang",
     "title": "Katak Kecil Ekor Panjang",
@@ -778,6 +814,18 @@
     "bytes": 2965195,
     "durationMs": 50544,
     "description": "Bimo menatap langit biru cerah dari teras pesisir."
+  },
+  {
+    "code": "kenapa-pesawat-bisa-terbang",
+    "id": "kenapa-pesawat-bisa-terbang",
+    "title": "Kenapa Pesawat Bisa Terbang?",
+    "category": "fakta",
+    "label": "Ensiklopedia dan Fakta",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2422362,
+    "durationMs": 77640,
+    "description": "Nara menatap pesawat besar di bandara. “Kenapa pesawat berat bisa terbang?” tanyanya penasaran."
   },
   {
     "code": "keong-mas",
@@ -1092,6 +1140,30 @@
     "description": "Rani meminjam buku hijau besar di perpustakaan sekolah pagi ini."
   },
   {
+    "code": "mengembalikan-barang-pinjaman",
+    "id": "mengembalikan-barang-pinjaman",
+    "title": "Mengembalikan Barang Pinjaman",
+    "category": "akhlak",
+    "label": "Akhlak dan Kebiasaan Baik",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2407571,
+    "durationMs": 60744,
+    "description": "Dewi menggambar pohon besar di kertas putih kelasnya."
+  },
+  {
+    "code": "menghormati-guru",
+    "id": "menghormati-guru",
+    "title": "Menghormati Guru",
+    "category": "akhlak",
+    "label": "Akhlak dan Kebiasaan Baik",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2416775,
+    "durationMs": 60000,
+    "description": "Pagi ini Wulan tiba di gerbang sekolah dengan senyum cerah."
+  },
+  {
     "code": "mengikat-tali-sepatu",
     "id": "mengikat-tali-sepatu",
     "title": "Mengikat Tali Sepatu",
@@ -1186,6 +1258,42 @@
     "bytes": 2171400,
     "durationMs": 54480,
     "description": "Naila punya buku cerita kesayangan bersampul hijau bergambar pohon rindang."
+  },
+  {
+    "code": "monyet-dan-kura-kura",
+    "id": "monyet-dan-kura-kura",
+    "title": "Monyet dan Kura-Kura",
+    "category": "dongeng",
+    "label": "Cerita Rakyat dan Dongeng",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2727561,
+    "durationMs": 55560,
+    "description": "Di tepi sungai, Monyet dan Kura-kura menemukan bibit pisang kecil."
+  },
+  {
+    "code": "nabi-ibrahim-dan-kabah",
+    "id": "nabi-ibrahim-dan-kabah",
+    "title": "Nabi Ibrahim dan Ka'bah",
+    "category": "islam",
+    "label": "Anak Shaleh",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2714392,
+    "durationMs": 63216,
+    "description": "Naila menatap gambar Ka'bah yang besar pada buku cerita bergambarnya."
+  },
+  {
+    "code": "nabi-yusuf-dan-mimpi-bintang",
+    "id": "nabi-yusuf-dan-mimpi-bintang",
+    "title": "Nabi Yusuf dan Mimpi Bintang",
+    "category": "islam",
+    "label": "Anak Shaleh",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2472294,
+    "durationMs": 60768,
+    "description": "Amira membuka buku kisah nabi sebelum tidur malam ini."
   },
   {
     "code": "ombak-datang-dari-angin",
@@ -1570,6 +1678,18 @@
     "bytes": 2266376,
     "durationMs": 55776,
     "description": "Tiara menatap foto sahabatnya, Sari, yang kini tinggal jauh."
+  },
+  {
+    "code": "taman-kupu-kupu",
+    "id": "taman-kupu-kupu",
+    "title": "Taman Kupu-Kupu",
+    "category": "bergambar",
+    "label": "Cerita Bergambar",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2970864,
+    "durationMs": 59424,
+    "description": "Kayla membawa buku gambar kecil ke taman bunga pagi ini."
   },
   {
     "code": "tambah-tambahan-jari-tangan",

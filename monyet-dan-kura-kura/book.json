@@ -1,0 +1,594 @@
+{
+ "version": 1,
+ "id": "monyet-dan-kura-kura",
+ "title": "Monyet dan Kura-Kura",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di tepi sungai, Monyet dan Kura-kura menemukan bibit pisang kecil.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "tepi",
+     "startMs": 320,
+     "endMs": 700
+    },
+    {
+     "token": "sungai,",
+     "startMs": 700,
+     "endMs": 1200
+    },
+    {
+     "token": "Monyet",
+     "startMs": 1620,
+     "endMs": 2040
+    },
+    {
+     "token": "dan",
+     "startMs": 2040,
+     "endMs": 2340
+    },
+    {
+     "token": "Kura-kura",
+     "startMs": 2340,
+     "endMs": 3000
+    },
+    {
+     "token": "menemukan",
+     "startMs": 3000,
+     "endMs": 3700
+    },
+    {
+     "token": "bibit",
+     "startMs": 3700,
+     "endMs": 4320
+    },
+    {
+     "token": "pisang",
+     "startMs": 4320,
+     "endMs": 4700
+    },
+    {
+     "token": "kecil.",
+     "startMs": 4700,
+     "endMs": 5180
+    }
+   ]
+  },
+  {
+   "text": "“Kita bagi dua, ya,” kata Monyet sambil tersenyum lebar.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Kita",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "bagi",
+     "startMs": 400,
+     "endMs": 820
+    },
+    {
+     "token": "dua,",
+     "startMs": 820,
+     "endMs": 950
+    },
+    {
+     "token": "ya,”",
+     "startMs": 950,
+     "endMs": 1080
+    },
+    {
+     "token": "kata",
+     "startMs": 1420,
+     "endMs": 1930
+    },
+    {
+     "token": "Monyet",
+     "startMs": 1930,
+     "endMs": 2440
+    },
+    {
+     "token": "sambil",
+     "startMs": 2440,
+     "endMs": 3120
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 3120,
+     "endMs": 3800
+    },
+    {
+     "token": "lebar.",
+     "startMs": 3800,
+     "endMs": 4240
+    }
+   ]
+  },
+  {
+   "text": "Monyet mengambil bagian atas bibit yang berdaun hijau.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Monyet",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "mengambil",
+     "startMs": 440,
+     "endMs": 980
+    },
+    {
+     "token": "bagian",
+     "startMs": 980,
+     "endMs": 1400
+    },
+    {
+     "token": "atas",
+     "startMs": 1400,
+     "endMs": 1760
+    },
+    {
+     "token": "bibit",
+     "startMs": 1760,
+     "endMs": 2280
+    },
+    {
+     "token": "yang",
+     "startMs": 2280,
+     "endMs": 2500
+    },
+    {
+     "token": "berdaun",
+     "startMs": 2500,
+     "endMs": 3140
+    },
+    {
+     "token": "hijau.",
+     "startMs": 3140,
+     "endMs": 3540
+    }
+   ]
+  },
+  {
+   "text": "Kura-kura membawa bagian bawah berakar ke tepi sungai.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Kura-kura",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "membawa",
+     "startMs": 600,
+     "endMs": 1160
+    },
+    {
+     "token": "bagian",
+     "startMs": 1160,
+     "endMs": 1660
+    },
+    {
+     "token": "bawah",
+     "startMs": 1660,
+     "endMs": 2160
+    },
+    {
+     "token": "berakar",
+     "startMs": 2160,
+     "endMs": 2900
+    },
+    {
+     "token": "ke",
+     "startMs": 2900,
+     "endMs": 3160
+    },
+    {
+     "token": "tepi",
+     "startMs": 3160,
+     "endMs": 3580
+    },
+    {
+     "token": "sungai.",
+     "startMs": 3580,
+     "endMs": 4020
+    }
+   ]
+  },
+  {
+   "text": "Monyet menanam bagiannya di bukit kering yang panas.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Monyet",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "menanam",
+     "startMs": 500,
+     "endMs": 980
+    },
+    {
+     "token": "bagiannya",
+     "startMs": 980,
+     "endMs": 1660
+    },
+    {
+     "token": "di",
+     "startMs": 1660,
+     "endMs": 1900
+    },
+    {
+     "token": "bukit",
+     "startMs": 1900,
+     "endMs": 2400
+    },
+    {
+     "token": "kering",
+     "startMs": 2400,
+     "endMs": 2740
+    },
+    {
+     "token": "yang",
+     "startMs": 2740,
+     "endMs": 2880
+    },
+    {
+     "token": "panas.",
+     "startMs": 2880,
+     "endMs": 3560
+    }
+   ]
+  },
+  {
+   "text": "Kura-kura menanam bagiannya di tanah lembap dekat air.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Kura-kura",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "menanam",
+     "startMs": 620,
+     "endMs": 1420
+    },
+    {
+     "token": "bagiannya",
+     "startMs": 1420,
+     "endMs": 2120
+    },
+    {
+     "token": "di",
+     "startMs": 2120,
+     "endMs": 2340
+    },
+    {
+     "token": "tanah",
+     "startMs": 2340,
+     "endMs": 2880
+    },
+    {
+     "token": "lembap",
+     "startMs": 2880,
+     "endMs": 3400
+    },
+    {
+     "token": "dekat",
+     "startMs": 3400,
+     "endMs": 3720
+    },
+    {
+     "token": "air.",
+     "startMs": 3720,
+     "endMs": 4060
+    }
+   ]
+  },
+  {
+   "text": "Setiap pagi, Kura-kura menyiram tanamannya dengan sabar sekali.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Setiap",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "pagi,",
+     "startMs": 600,
+     "endMs": 1080
+    },
+    {
+     "token": "Kura-kura",
+     "startMs": 1420,
+     "endMs": 1920
+    },
+    {
+     "token": "menyiram",
+     "startMs": 1920,
+     "endMs": 2540
+    },
+    {
+     "token": "tanamannya",
+     "startMs": 2540,
+     "endMs": 3360
+    },
+    {
+     "token": "dengan",
+     "startMs": 3360,
+     "endMs": 3700
+    },
+    {
+     "token": "sabar",
+     "startMs": 3700,
+     "endMs": 4640
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4640,
+     "endMs": 5060
+    }
+   ]
+  },
+  {
+   "text": "Tanaman Monyet layu, tetapi pohon Kura-kura tumbuh tinggi.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Tanaman",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "Monyet",
+     "startMs": 540,
+     "endMs": 1200
+    },
+    {
+     "token": "layu,",
+     "startMs": 1200,
+     "endMs": 1820
+    },
+    {
+     "token": "tetapi",
+     "startMs": 2000,
+     "endMs": 2480
+    },
+    {
+     "token": "pohon",
+     "startMs": 2480,
+     "endMs": 3160
+    },
+    {
+     "token": "Kura-kura",
+     "startMs": 3160,
+     "endMs": 3740
+    },
+    {
+     "token": "tumbuh",
+     "startMs": 3740,
+     "endMs": 4340
+    },
+    {
+     "token": "tinggi.",
+     "startMs": 4340,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Setandan pisang kuning matang menggantung di pohon Kura-kura.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Setandan",
+     "startMs": 0,
+     "endMs": 780
+    },
+    {
+     "token": "pisang",
+     "startMs": 780,
+     "endMs": 1260
+    },
+    {
+     "token": "kuning",
+     "startMs": 1260,
+     "endMs": 1620
+    },
+    {
+     "token": "matang",
+     "startMs": 1620,
+     "endMs": 2240
+    },
+    {
+     "token": "menggantung",
+     "startMs": 2240,
+     "endMs": 3280
+    },
+    {
+     "token": "di",
+     "startMs": 3280,
+     "endMs": 3460
+    },
+    {
+     "token": "pohon",
+     "startMs": 3460,
+     "endMs": 4000
+    },
+    {
+     "token": "Kura-kura.",
+     "startMs": 4000,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "“Aku bisa memanjat!” seru Monyet, lalu naik ke atas.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "“Aku",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "bisa",
+     "startMs": 340,
+     "endMs": 660
+    },
+    {
+     "token": "memanjat!”",
+     "startMs": 660,
+     "endMs": 1480
+    },
+    {
+     "token": "seru",
+     "startMs": 1780,
+     "endMs": 2060
+    },
+    {
+     "token": "Monyet,",
+     "startMs": 2060,
+     "endMs": 2560
+    },
+    {
+     "token": "lalu",
+     "startMs": 2800,
+     "endMs": 3160
+    },
+    {
+     "token": "naik",
+     "startMs": 3160,
+     "endMs": 3760
+    },
+    {
+     "token": "ke",
+     "startMs": 3760,
+     "endMs": 4010
+    },
+    {
+     "token": "atas.",
+     "startMs": 4010,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Monyet makan sendiri, sementara Kura-kura menunggu di bawah.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Monyet",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "makan",
+     "startMs": 520,
+     "endMs": 940
+    },
+    {
+     "token": "sendiri,",
+     "startMs": 940,
+     "endMs": 1520
+    },
+    {
+     "token": "sementara",
+     "startMs": 1900,
+     "endMs": 2400
+    },
+    {
+     "token": "Kura-kura",
+     "startMs": 2400,
+     "endMs": 3080
+    },
+    {
+     "token": "menunggu",
+     "startMs": 3080,
+     "endMs": 3840
+    },
+    {
+     "token": "di",
+     "startMs": 3840,
+     "endMs": 3980
+    },
+    {
+     "token": "bawah.",
+     "startMs": 3980,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Monyet turun membawa pisang. “Maaf, ayo makan bersama!”",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Monyet",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "turun",
+     "startMs": 540,
+     "endMs": 880
+    },
+    {
+     "token": "membawa",
+     "startMs": 880,
+     "endMs": 1180
+    },
+    {
+     "token": "pisang.",
+     "startMs": 1180,
+     "endMs": 1760
+    },
+    {
+     "token": "“Maaf,",
+     "startMs": 2300,
+     "endMs": 2860
+    },
+    {
+     "token": "ayo",
+     "startMs": 3260,
+     "endMs": 3460
+    },
+    {
+     "token": "makan",
+     "startMs": 3660,
+     "endMs": 3820
+    },
+    {
+     "token": "bersama!”",
+     "startMs": 3820,
+     "endMs": 4260
+    }
+   ]
+  }
+ ]
+}

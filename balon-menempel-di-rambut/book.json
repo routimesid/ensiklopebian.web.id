@@ -1,0 +1,594 @@
+{
+ "version": 1,
+ "id": "balon-menempel-di-rambut",
+ "title": "Balon Menempel di Rambut",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Fikri membawa satu balon merah ke kelasnya pagi ini.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Fikri",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "membawa",
+     "startMs": 500,
+     "endMs": 1000
+    },
+    {
+     "token": "satu",
+     "startMs": 1000,
+     "endMs": 1540
+    },
+    {
+     "token": "balon",
+     "startMs": 1540,
+     "endMs": 1960
+    },
+    {
+     "token": "merah",
+     "startMs": 1960,
+     "endMs": 2460
+    },
+    {
+     "token": "ke",
+     "startMs": 2460,
+     "endMs": 2640
+    },
+    {
+     "token": "kelasnya",
+     "startMs": 2640,
+     "endMs": 3300
+    },
+    {
+     "token": "pagi",
+     "startMs": 3300,
+     "endMs": 3660
+    },
+    {
+     "token": "ini.",
+     "startMs": 3660,
+     "endMs": 3900
+    }
+   ]
+  },
+  {
+   "text": "Rara memegang balon itu, tetapi belum terjadi apa-apa.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Rara",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "memegang",
+     "startMs": 440,
+     "endMs": 1100
+    },
+    {
+     "token": "balon",
+     "startMs": 1100,
+     "endMs": 1500
+    },
+    {
+     "token": "itu,",
+     "startMs": 1500,
+     "endMs": 1860
+    },
+    {
+     "token": "tetapi",
+     "startMs": 2180,
+     "endMs": 2600
+    },
+    {
+     "token": "belum",
+     "startMs": 2600,
+     "endMs": 3180
+    },
+    {
+     "token": "terjadi",
+     "startMs": 3180,
+     "endMs": 3620
+    },
+    {
+     "token": "apa-apa.",
+     "startMs": 3620,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Fikri menggosok balon merah pada rambut keringnya berulang kali.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Fikri",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "menggosok",
+     "startMs": 480,
+     "endMs": 1200
+    },
+    {
+     "token": "balon",
+     "startMs": 1200,
+     "endMs": 1560
+    },
+    {
+     "token": "merah",
+     "startMs": 1560,
+     "endMs": 2040
+    },
+    {
+     "token": "pada",
+     "startMs": 2040,
+     "endMs": 2380
+    },
+    {
+     "token": "rambut",
+     "startMs": 2380,
+     "endMs": 2940
+    },
+    {
+     "token": "keringnya",
+     "startMs": 2940,
+     "endMs": 3500
+    },
+    {
+     "token": "berulang",
+     "startMs": 3500,
+     "endMs": 4340
+    },
+    {
+     "token": "kali.",
+     "startMs": 4340,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Gosokan membuat balon mendapat muatan listrik negatif kecil.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Gosokan",
+     "startMs": 0,
+     "endMs": 700
+    },
+    {
+     "token": "membuat",
+     "startMs": 700,
+     "endMs": 1060
+    },
+    {
+     "token": "balon",
+     "startMs": 1060,
+     "endMs": 1660
+    },
+    {
+     "token": "mendapat",
+     "startMs": 1660,
+     "endMs": 2160
+    },
+    {
+     "token": "muatan",
+     "startMs": 2160,
+     "endMs": 2760
+    },
+    {
+     "token": "listrik",
+     "startMs": 2760,
+     "endMs": 3240
+    },
+    {
+     "token": "negatif",
+     "startMs": 3240,
+     "endMs": 3760
+    },
+    {
+     "token": "kecil.",
+     "startMs": 3760,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Rambut Fikri kehilangan sebagian muatan, lalu menjadi bermuatan positif.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Rambut",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "Fikri",
+     "startMs": 460,
+     "endMs": 860
+    },
+    {
+     "token": "kehilangan",
+     "startMs": 860,
+     "endMs": 1460
+    },
+    {
+     "token": "sebagian",
+     "startMs": 1460,
+     "endMs": 2200
+    },
+    {
+     "token": "muatan,",
+     "startMs": 2200,
+     "endMs": 2680
+    },
+    {
+     "token": "lalu",
+     "startMs": 3100,
+     "endMs": 3400
+    },
+    {
+     "token": "menjadi",
+     "startMs": 3400,
+     "endMs": 3720
+    },
+    {
+     "token": "bermuatan",
+     "startMs": 3720,
+     "endMs": 4420
+    },
+    {
+     "token": "positif.",
+     "startMs": 4420,
+     "endMs": 5160
+    }
+   ]
+  },
+  {
+   "text": "Muatan listrik yang berlawanan saling menarik dengan lembut sekali.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Muatan",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "listrik",
+     "startMs": 440,
+     "endMs": 960
+    },
+    {
+     "token": "yang",
+     "startMs": 960,
+     "endMs": 1200
+    },
+    {
+     "token": "berlawanan",
+     "startMs": 1200,
+     "endMs": 2080
+    },
+    {
+     "token": "saling",
+     "startMs": 2340,
+     "endMs": 2820
+    },
+    {
+     "token": "menarik",
+     "startMs": 2820,
+     "endMs": 3320
+    },
+    {
+     "token": "dengan",
+     "startMs": 3320,
+     "endMs": 3540
+    },
+    {
+     "token": "lembut",
+     "startMs": 3540,
+     "endMs": 4240
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4240,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Saat balon merah didekatkan, rambut Fikri berdiri mengikutinya.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "balon",
+     "startMs": 560,
+     "endMs": 940
+    },
+    {
+     "token": "merah",
+     "startMs": 940,
+     "endMs": 1300
+    },
+    {
+     "token": "didekatkan,",
+     "startMs": 1300,
+     "endMs": 2100
+    },
+    {
+     "token": "rambut",
+     "startMs": 2700,
+     "endMs": 3000
+    },
+    {
+     "token": "Fikri",
+     "startMs": 3000,
+     "endMs": 3400
+    },
+    {
+     "token": "berdiri",
+     "startMs": 3400,
+     "endMs": 4160
+    },
+    {
+     "token": "mengikutinya.",
+     "startMs": 4160,
+     "endMs": 5040
+    }
+   ]
+  },
+  {
+   "text": "Balon merah pun menempel di rambut tanpa lem.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Balon",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "merah",
+     "startMs": 460,
+     "endMs": 740
+    },
+    {
+     "token": "pun",
+     "startMs": 740,
+     "endMs": 980
+    },
+    {
+     "token": "menempel",
+     "startMs": 980,
+     "endMs": 1820
+    },
+    {
+     "token": "di",
+     "startMs": 1820,
+     "endMs": 2180
+    },
+    {
+     "token": "rambut",
+     "startMs": 2180,
+     "endMs": 2540
+    },
+    {
+     "token": "tanpa",
+     "startMs": 2540,
+     "endMs": 3100
+    },
+    {
+     "token": "lem.",
+     "startMs": 3100,
+     "endMs": 3360
+    }
+   ]
+  },
+  {
+   "text": "Balon bermuatan juga dapat menarik potongan kertas kecil.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Balon",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "bermuatan",
+     "startMs": 480,
+     "endMs": 1080
+    },
+    {
+     "token": "juga",
+     "startMs": 1080,
+     "endMs": 1600
+    },
+    {
+     "token": "dapat",
+     "startMs": 1600,
+     "endMs": 2100
+    },
+    {
+     "token": "menarik",
+     "startMs": 2100,
+     "endMs": 2660
+    },
+    {
+     "token": "potongan",
+     "startMs": 2660,
+     "endMs": 3160
+    },
+    {
+     "token": "kertas",
+     "startMs": 3160,
+     "endMs": 3540
+    },
+    {
+     "token": "kecil.",
+     "startMs": 3540,
+     "endMs": 3960
+    }
+   ]
+  },
+  {
+   "text": "Potongan kertas meloncat menempel pada balon merah itu.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Potongan",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "kertas",
+     "startMs": 420,
+     "endMs": 840
+    },
+    {
+     "token": "meloncat",
+     "startMs": 840,
+     "endMs": 1840
+    },
+    {
+     "token": "menempel",
+     "startMs": 1840,
+     "endMs": 2700
+    },
+    {
+     "token": "pada",
+     "startMs": 2700,
+     "endMs": 3060
+    },
+    {
+     "token": "balon",
+     "startMs": 3060,
+     "endMs": 3680
+    },
+    {
+     "token": "merah",
+     "startMs": 3680,
+     "endMs": 4140
+    },
+    {
+     "token": "itu.",
+     "startMs": 4140,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Lama-lama muatan listrik hilang, lalu kertas jatuh kembali.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Lama-lama",
+     "startMs": 0,
+     "endMs": 780
+    },
+    {
+     "token": "muatan",
+     "startMs": 780,
+     "endMs": 1440
+    },
+    {
+     "token": "listrik",
+     "startMs": 1440,
+     "endMs": 1800
+    },
+    {
+     "token": "hilang,",
+     "startMs": 1800,
+     "endMs": 2360
+    },
+    {
+     "token": "lalu",
+     "startMs": 2620,
+     "endMs": 3080
+    },
+    {
+     "token": "kertas",
+     "startMs": 3080,
+     "endMs": 3700
+    },
+    {
+     "token": "jatuh",
+     "startMs": 3700,
+     "endMs": 4260
+    },
+    {
+     "token": "kembali.",
+     "startMs": 4260,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Listrik diam membuat balon menempel, bukan lem ajaib!",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Listrik",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "diam",
+     "startMs": 540,
+     "endMs": 840
+    },
+    {
+     "token": "membuat",
+     "startMs": 840,
+     "endMs": 1520
+    },
+    {
+     "token": "balon",
+     "startMs": 1520,
+     "endMs": 2020
+    },
+    {
+     "token": "menempel,",
+     "startMs": 2020,
+     "endMs": 2700
+    },
+    {
+     "token": "bukan",
+     "startMs": 2900,
+     "endMs": 3160
+    },
+    {
+     "token": "lem",
+     "startMs": 3160,
+     "endMs": 3720
+    },
+    {
+     "token": "ajaib!",
+     "startMs": 3720,
+     "endMs": 4300
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,659 @@
+{
+ "version": 1,
+ "id": "kata-benda-di-rumah",
+ "title": "Kata Benda di Rumah",
+ "locale": "id-ID",
+ "category": "calistung",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Yasmin berkeliling rumah sambil mencari nama benda di sekitarnya.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Yasmin",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "berkeliling",
+     "startMs": 420,
+     "endMs": 1200
+    },
+    {
+     "token": "rumah",
+     "startMs": 1200,
+     "endMs": 1580
+    },
+    {
+     "token": "sambil",
+     "startMs": 1980,
+     "endMs": 2440
+    },
+    {
+     "token": "mencari",
+     "startMs": 2440,
+     "endMs": 3100
+    },
+    {
+     "token": "nama",
+     "startMs": 3100,
+     "endMs": 3540
+    },
+    {
+     "token": "benda",
+     "startMs": 3540,
+     "endMs": 3980
+    },
+    {
+     "token": "di",
+     "startMs": 3980,
+     "endMs": 4240
+    },
+    {
+     "token": "sekitarnya.",
+     "startMs": 4240,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Ini meja. Yasmin meletakkan buku merah di atas meja.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ini",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "meja.",
+     "startMs": 300,
+     "endMs": 780
+    },
+    {
+     "token": "Yasmin",
+     "startMs": 1460,
+     "endMs": 1920
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 1920,
+     "endMs": 2840
+    },
+    {
+     "token": "buku",
+     "startMs": 2840,
+     "endMs": 3400
+    },
+    {
+     "token": "merah",
+     "startMs": 3400,
+     "endMs": 3920
+    },
+    {
+     "token": "di",
+     "startMs": 3920,
+     "endMs": 4180
+    },
+    {
+     "token": "atas",
+     "startMs": 4180,
+     "endMs": 4560
+    },
+    {
+     "token": "meja.",
+     "startMs": 4560,
+     "endMs": 4980
+    }
+   ]
+  },
+  {
+   "text": "M, E, J, A. Dibaca meja. Ucapkan perlahan bersama Yasmin.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "M,",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "E,",
+     "startMs": 400,
+     "endMs": 1100
+    },
+    {
+     "token": "J,",
+     "startMs": 1100,
+     "endMs": 1840
+    },
+    {
+     "token": "A.",
+     "startMs": 1840,
+     "endMs": 2600
+    },
+    {
+     "token": "Dibaca",
+     "startMs": 3000,
+     "endMs": 3580
+    },
+    {
+     "token": "meja.",
+     "startMs": 3580,
+     "endMs": 4500
+    },
+    {
+     "token": "Ucapkan",
+     "startMs": 5120,
+     "endMs": 5500
+    },
+    {
+     "token": "perlahan",
+     "startMs": 5500,
+     "endMs": 6000
+    },
+    {
+     "token": "bersama",
+     "startMs": 6000,
+     "endMs": 6400
+    },
+    {
+     "token": "Yasmin.",
+     "startMs": 6400,
+     "endMs": 6840
+    }
+   ]
+  },
+  {
+   "text": "Ini kursi. Yasmin duduk rapi di kursi dekat meja.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ini",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "kursi.",
+     "startMs": 320,
+     "endMs": 920
+    },
+    {
+     "token": "Yasmin",
+     "startMs": 1380,
+     "endMs": 1760
+    },
+    {
+     "token": "duduk",
+     "startMs": 1760,
+     "endMs": 2260
+    },
+    {
+     "token": "rapi",
+     "startMs": 2260,
+     "endMs": 2860
+    },
+    {
+     "token": "di",
+     "startMs": 2860,
+     "endMs": 3020
+    },
+    {
+     "token": "kursi",
+     "startMs": 3020,
+     "endMs": 3660
+    },
+    {
+     "token": "dekat",
+     "startMs": 3660,
+     "endMs": 3920
+    },
+    {
+     "token": "meja.",
+     "startMs": 3920,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "K, U, R, S, I. Dibaca kursi. Ucapkan perlahan bersama Yasmin.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "K,",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "U,",
+     "startMs": 280,
+     "endMs": 1100
+    },
+    {
+     "token": "R,",
+     "startMs": 1100,
+     "endMs": 1760
+    },
+    {
+     "token": "S,",
+     "startMs": 1760,
+     "endMs": 2420
+    },
+    {
+     "token": "I.",
+     "startMs": 2420,
+     "endMs": 2780
+    },
+    {
+     "token": "Dibaca",
+     "startMs": 3280,
+     "endMs": 3600
+    },
+    {
+     "token": "kursi.",
+     "startMs": 3600,
+     "endMs": 4520
+    },
+    {
+     "token": "Ucapkan",
+     "startMs": 5140,
+     "endMs": 5560
+    },
+    {
+     "token": "perlahan",
+     "startMs": 5560,
+     "endMs": 6120
+    },
+    {
+     "token": "bersama",
+     "startMs": 6120,
+     "endMs": 6480
+    },
+    {
+     "token": "Yasmin.",
+     "startMs": 6480,
+     "endMs": 6920
+    }
+   ]
+  },
+  {
+   "text": "Ini pintu. Yasmin membuka pintu biru dengan hati-hati sekali.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ini",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "pintu.",
+     "startMs": 260,
+     "endMs": 780
+    },
+    {
+     "token": "Yasmin",
+     "startMs": 1200,
+     "endMs": 1580
+    },
+    {
+     "token": "membuka",
+     "startMs": 1580,
+     "endMs": 2220
+    },
+    {
+     "token": "pintu",
+     "startMs": 2220,
+     "endMs": 2680
+    },
+    {
+     "token": "biru",
+     "startMs": 2680,
+     "endMs": 3020
+    },
+    {
+     "token": "dengan",
+     "startMs": 3020,
+     "endMs": 3260
+    },
+    {
+     "token": "hati-hati",
+     "startMs": 3260,
+     "endMs": 4300
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4300,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "P, I, N, T, U. Dibaca pintu. Ucapkan perlahan bersama Yasmin.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "P,",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "I,",
+     "startMs": 300,
+     "endMs": 1060
+    },
+    {
+     "token": "N,",
+     "startMs": 1060,
+     "endMs": 1820
+    },
+    {
+     "token": "T,",
+     "startMs": 1820,
+     "endMs": 2360
+    },
+    {
+     "token": "U.",
+     "startMs": 2360,
+     "endMs": 3040
+    },
+    {
+     "token": "Dibaca",
+     "startMs": 3040,
+     "endMs": 4020
+    },
+    {
+     "token": "pintu.",
+     "startMs": 4020,
+     "endMs": 4800
+    },
+    {
+     "token": "Ucapkan",
+     "startMs": 4800,
+     "endMs": 5820
+    },
+    {
+     "token": "perlahan",
+     "startMs": 5820,
+     "endMs": 6540
+    },
+    {
+     "token": "bersama",
+     "startMs": 6540,
+     "endMs": 6960
+    },
+    {
+     "token": "Yasmin.",
+     "startMs": 6960,
+     "endMs": 7380
+    }
+   ]
+  },
+  {
+   "text": "Ini jendela. Yasmin melihat pohon hijau dari balik jendela.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ini",
+     "startMs": 0,
+     "endMs": 240
+    },
+    {
+     "token": "jendela.",
+     "startMs": 240,
+     "endMs": 800
+    },
+    {
+     "token": "Yasmin",
+     "startMs": 1260,
+     "endMs": 1640
+    },
+    {
+     "token": "melihat",
+     "startMs": 1640,
+     "endMs": 2120
+    },
+    {
+     "token": "pohon",
+     "startMs": 2120,
+     "endMs": 2500
+    },
+    {
+     "token": "hijau",
+     "startMs": 2500,
+     "endMs": 3040
+    },
+    {
+     "token": "dari",
+     "startMs": 3040,
+     "endMs": 3400
+    },
+    {
+     "token": "balik",
+     "startMs": 3400,
+     "endMs": 3900
+    },
+    {
+     "token": "jendela.",
+     "startMs": 3900,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "J, E, N, D, E, L, A. Dibaca jendela.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "J,",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "E,",
+     "startMs": 340,
+     "endMs": 1080
+    },
+    {
+     "token": "N,",
+     "startMs": 1080,
+     "endMs": 1840
+    },
+    {
+     "token": "D,",
+     "startMs": 1840,
+     "endMs": 2300
+    },
+    {
+     "token": "E,",
+     "startMs": 2300,
+     "endMs": 2920
+    },
+    {
+     "token": "L,",
+     "startMs": 2920,
+     "endMs": 3400
+    },
+    {
+     "token": "A.",
+     "startMs": 3400,
+     "endMs": 3800
+    },
+    {
+     "token": "Dibaca",
+     "startMs": 4280,
+     "endMs": 4580
+    },
+    {
+     "token": "jendela.",
+     "startMs": 4580,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Benda apa yang dipakai untuk duduk? Ayo, tebak dulu!",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Benda",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "apa",
+     "startMs": 380,
+     "endMs": 640
+    },
+    {
+     "token": "yang",
+     "startMs": 640,
+     "endMs": 960
+    },
+    {
+     "token": "dipakai",
+     "startMs": 960,
+     "endMs": 1540
+    },
+    {
+     "token": "untuk",
+     "startMs": 1540,
+     "endMs": 1860
+    },
+    {
+     "token": "duduk?",
+     "startMs": 1860,
+     "endMs": 2600
+    },
+    {
+     "token": "Ayo,",
+     "startMs": 3280,
+     "endMs": 3480
+    },
+    {
+     "token": "tebak",
+     "startMs": 3720,
+     "endMs": 3920
+    },
+    {
+     "token": "dulu!",
+     "startMs": 3920,
+     "endMs": 4100
+    }
+   ]
+  },
+  {
+   "text": "Betul, kursi! Yasmin membaca semua kata itu sekali lagi.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Betul,",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "kursi!",
+     "startMs": 840,
+     "endMs": 1320
+    },
+    {
+     "token": "Yasmin",
+     "startMs": 1880,
+     "endMs": 2200
+    },
+    {
+     "token": "membaca",
+     "startMs": 2200,
+     "endMs": 2600
+    },
+    {
+     "token": "semua",
+     "startMs": 2600,
+     "endMs": 3100
+    },
+    {
+     "token": "kata",
+     "startMs": 3100,
+     "endMs": 3580
+    },
+    {
+     "token": "itu",
+     "startMs": 3580,
+     "endMs": 3820
+    },
+    {
+     "token": "sekali",
+     "startMs": 3820,
+     "endMs": 4500
+    },
+    {
+     "token": "lagi.",
+     "startMs": 4500,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Meja, kursi, pintu, jendela. Rumah Yasmin penuh kata baru!",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Meja,",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "kursi,",
+     "startMs": 980,
+     "endMs": 1440
+    },
+    {
+     "token": "pintu,",
+     "startMs": 1740,
+     "endMs": 2160
+    },
+    {
+     "token": "jendela.",
+     "startMs": 2320,
+     "endMs": 2720
+    },
+    {
+     "token": "Rumah",
+     "startMs": 3460,
+     "endMs": 3660
+    },
+    {
+     "token": "Yasmin",
+     "startMs": 3660,
+     "endMs": 4040
+    },
+    {
+     "token": "penuh",
+     "startMs": 4040,
+     "endMs": 4720
+    },
+    {
+     "token": "kata",
+     "startMs": 4720,
+     "endMs": 5000
+    },
+    {
+     "token": "baru!",
+     "startMs": 5000,
+     "endMs": 5320
+    }
+   ]
+  }
+ ]
+}

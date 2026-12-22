@@ -1,0 +1,639 @@
+{
+ "version": 1,
+ "id": "menghormati-guru",
+ "title": "Menghormati Guru",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi ini Wulan tiba di gerbang sekolah dengan senyum cerah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "ini",
+     "startMs": 320,
+     "endMs": 740
+    },
+    {
+     "token": "Wulan",
+     "startMs": 1020,
+     "endMs": 1360
+    },
+    {
+     "token": "tiba",
+     "startMs": 1360,
+     "endMs": 1840
+    },
+    {
+     "token": "di",
+     "startMs": 1840,
+     "endMs": 2100
+    },
+    {
+     "token": "gerbang",
+     "startMs": 2100,
+     "endMs": 2520
+    },
+    {
+     "token": "sekolah",
+     "startMs": 2520,
+     "endMs": 3120
+    },
+    {
+     "token": "dengan",
+     "startMs": 3120,
+     "endMs": 3380
+    },
+    {
+     "token": "senyum",
+     "startMs": 3380,
+     "endMs": 4120
+    },
+    {
+     "token": "cerah.",
+     "startMs": 4120,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Ia menyapa, \"Selamat pagi, Bu Ratna,\" sambil menunduk sopan.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "menyapa,",
+     "startMs": 320,
+     "endMs": 820
+    },
+    {
+     "token": "\"Selamat",
+     "startMs": 1480,
+     "endMs": 1760
+    },
+    {
+     "token": "pagi,",
+     "startMs": 1760,
+     "endMs": 2200
+    },
+    {
+     "token": "Bu",
+     "startMs": 2200,
+     "endMs": 2680
+    },
+    {
+     "token": "Ratna,\"",
+     "startMs": 2680,
+     "endMs": 2800
+    },
+    {
+     "token": "sambil",
+     "startMs": 3480,
+     "endMs": 3920
+    },
+    {
+     "token": "menunduk",
+     "startMs": 3920,
+     "endMs": 4540
+    },
+    {
+     "token": "sopan.",
+     "startMs": 4540,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Bu Ratna tersenyum dan membalas sapaan Wulan dengan hangat.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Bu",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "Ratna",
+     "startMs": 640,
+     "endMs": 760
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 760,
+     "endMs": 1540
+    },
+    {
+     "token": "dan",
+     "startMs": 1540,
+     "endMs": 1800
+    },
+    {
+     "token": "membalas",
+     "startMs": 1800,
+     "endMs": 2640
+    },
+    {
+     "token": "sapaan",
+     "startMs": 2640,
+     "endMs": 3100
+    },
+    {
+     "token": "Wulan",
+     "startMs": 3100,
+     "endMs": 3440
+    },
+    {
+     "token": "dengan",
+     "startMs": 3440,
+     "endMs": 3860
+    },
+    {
+     "token": "hangat.",
+     "startMs": 3860,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Di kelas, Wulan duduk rapi dan menyiapkan buku pelajarannya.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "kelas,",
+     "startMs": 320,
+     "endMs": 1020
+    },
+    {
+     "token": "Wulan",
+     "startMs": 1260,
+     "endMs": 1740
+    },
+    {
+     "token": "duduk",
+     "startMs": 1740,
+     "endMs": 2120
+    },
+    {
+     "token": "rapi",
+     "startMs": 2120,
+     "endMs": 2780
+    },
+    {
+     "token": "dan",
+     "startMs": 2780,
+     "endMs": 3060
+    },
+    {
+     "token": "menyiapkan",
+     "startMs": 3060,
+     "endMs": 3880
+    },
+    {
+     "token": "buku",
+     "startMs": 3880,
+     "endMs": 4260
+    },
+    {
+     "token": "pelajarannya.",
+     "startMs": 4260,
+     "endMs": 5100
+    }
+   ]
+  },
+  {
+   "text": "Ketika Bu Ratna berbicara, Wulan mendengarkan tanpa memotong pembicaraan.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ketika",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "Bu",
+     "startMs": 580,
+     "endMs": 1120
+    },
+    {
+     "token": "Ratna",
+     "startMs": 1120,
+     "endMs": 1320
+    },
+    {
+     "token": "berbicara,",
+     "startMs": 1320,
+     "endMs": 1960
+    },
+    {
+     "token": "Wulan",
+     "startMs": 2420,
+     "endMs": 2700
+    },
+    {
+     "token": "mendengarkan",
+     "startMs": 2700,
+     "endMs": 3440
+    },
+    {
+     "token": "tanpa",
+     "startMs": 3440,
+     "endMs": 4120
+    },
+    {
+     "token": "memotong",
+     "startMs": 4120,
+     "endMs": 4560
+    },
+    {
+     "token": "pembicaraan.",
+     "startMs": 4560,
+     "endMs": 5440
+    }
+   ]
+  },
+  {
+   "text": "Wulan ingin bertanya, jadi ia mengangkat tangan terlebih dahulu.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Wulan",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "ingin",
+     "startMs": 580,
+     "endMs": 880
+    },
+    {
+     "token": "bertanya,",
+     "startMs": 880,
+     "endMs": 1360
+    },
+    {
+     "token": "jadi",
+     "startMs": 1800,
+     "endMs": 2060
+    },
+    {
+     "token": "ia",
+     "startMs": 2060,
+     "endMs": 2620
+    },
+    {
+     "token": "mengangkat",
+     "startMs": 2620,
+     "endMs": 3160
+    },
+    {
+     "token": "tangan",
+     "startMs": 3160,
+     "endMs": 3640
+    },
+    {
+     "token": "terlebih",
+     "startMs": 3640,
+     "endMs": 4100
+    },
+    {
+     "token": "dahulu.",
+     "startMs": 4100,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "\"Silakan, Wulan,\" kata Bu Ratna sambil mengangguk ramah kepadanya.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "\"Silakan,",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "Wulan,\"",
+     "startMs": 600,
+     "endMs": 1060
+    },
+    {
+     "token": "kata",
+     "startMs": 1060,
+     "endMs": 1800
+    },
+    {
+     "token": "Bu",
+     "startMs": 1800,
+     "endMs": 2130
+    },
+    {
+     "token": "Ratna",
+     "startMs": 2130,
+     "endMs": 2460
+    },
+    {
+     "token": "sambil",
+     "startMs": 2460,
+     "endMs": 3060
+    },
+    {
+     "token": "mengangguk",
+     "startMs": 3060,
+     "endMs": 3640
+    },
+    {
+     "token": "ramah",
+     "startMs": 3640,
+     "endMs": 4180
+    },
+    {
+     "token": "kepadanya.",
+     "startMs": 4180,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Wulan bertanya dengan suara jelas dan kata yang sopan.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Wulan",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "bertanya",
+     "startMs": 460,
+     "endMs": 1040
+    },
+    {
+     "token": "dengan",
+     "startMs": 1040,
+     "endMs": 1340
+    },
+    {
+     "token": "suara",
+     "startMs": 1340,
+     "endMs": 1900
+    },
+    {
+     "token": "jelas",
+     "startMs": 1900,
+     "endMs": 2640
+    },
+    {
+     "token": "dan",
+     "startMs": 2640,
+     "endMs": 2940
+    },
+    {
+     "token": "kata",
+     "startMs": 2940,
+     "endMs": 3420
+    },
+    {
+     "token": "yang",
+     "startMs": 3420,
+     "endMs": 3580
+    },
+    {
+     "token": "sopan.",
+     "startMs": 3580,
+     "endMs": 4060
+    }
+   ]
+  },
+  {
+   "text": "Bu Ratna membawa banyak buku, Wulan menawarkan bantuan kepadanya.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Bu",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "Ratna",
+     "startMs": 340,
+     "endMs": 680
+    },
+    {
+     "token": "membawa",
+     "startMs": 680,
+     "endMs": 1140
+    },
+    {
+     "token": "banyak",
+     "startMs": 1140,
+     "endMs": 1640
+    },
+    {
+     "token": "buku,",
+     "startMs": 1640,
+     "endMs": 2200
+    },
+    {
+     "token": "Wulan",
+     "startMs": 2660,
+     "endMs": 3040
+    },
+    {
+     "token": "menawarkan",
+     "startMs": 3040,
+     "endMs": 3720
+    },
+    {
+     "token": "bantuan",
+     "startMs": 3720,
+     "endMs": 4280
+    },
+    {
+     "token": "kepadanya.",
+     "startMs": 4280,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Mereka membawa buku bersama menuju perpustakaan sekolah yang tenang.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Mereka",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "membawa",
+     "startMs": 460,
+     "endMs": 880
+    },
+    {
+     "token": "buku",
+     "startMs": 880,
+     "endMs": 1320
+    },
+    {
+     "token": "bersama",
+     "startMs": 1320,
+     "endMs": 1860
+    },
+    {
+     "token": "menuju",
+     "startMs": 1860,
+     "endMs": 2560
+    },
+    {
+     "token": "perpustakaan",
+     "startMs": 2560,
+     "endMs": 3440
+    },
+    {
+     "token": "sekolah",
+     "startMs": 3440,
+     "endMs": 3860
+    },
+    {
+     "token": "yang",
+     "startMs": 3860,
+     "endMs": 4040
+    },
+    {
+     "token": "tenang.",
+     "startMs": 4040,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "\"Terima kasih, Wulan,\" kata Bu Ratna dengan senyum bangga.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "\"Terima",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "kasih,",
+     "startMs": 300,
+     "endMs": 620
+    },
+    {
+     "token": "Wulan,\"",
+     "startMs": 620,
+     "endMs": 1080
+    },
+    {
+     "token": "kata",
+     "startMs": 1440,
+     "endMs": 1900
+    },
+    {
+     "token": "Bu",
+     "startMs": 1900,
+     "endMs": 2460
+    },
+    {
+     "token": "Ratna",
+     "startMs": 2460,
+     "endMs": 2580
+    },
+    {
+     "token": "dengan",
+     "startMs": 2580,
+     "endMs": 2940
+    },
+    {
+     "token": "senyum",
+     "startMs": 2940,
+     "endMs": 3620
+    },
+    {
+     "token": "bangga.",
+     "startMs": 3620,
+     "endMs": 4080
+    }
+   ]
+  },
+  {
+   "text": "Menghormati guru membuat belajar terasa nyaman dan menyenangkan sekali.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Menghormati",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "guru",
+     "startMs": 680,
+     "endMs": 1100
+    },
+    {
+     "token": "membuat",
+     "startMs": 1100,
+     "endMs": 1780
+    },
+    {
+     "token": "belajar",
+     "startMs": 1780,
+     "endMs": 2420
+    },
+    {
+     "token": "terasa",
+     "startMs": 2420,
+     "endMs": 2820
+    },
+    {
+     "token": "nyaman",
+     "startMs": 2820,
+     "endMs": 3380
+    },
+    {
+     "token": "dan",
+     "startMs": 3380,
+     "endMs": 3760
+    },
+    {
+     "token": "menyenangkan",
+     "startMs": 3760,
+     "endMs": 4640
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4640,
+     "endMs": 5120
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,624 @@
+{
+ "version": 1,
+ "id": "nabi-yusuf-dan-mimpi-bintang",
+ "title": "Nabi Yusuf dan Mimpi Bintang",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Amira membuka buku kisah nabi sebelum tidur malam ini.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Amira",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "membuka",
+     "startMs": 480,
+     "endMs": 1080
+    },
+    {
+     "token": "buku",
+     "startMs": 1080,
+     "endMs": 1560
+    },
+    {
+     "token": "kisah",
+     "startMs": 1560,
+     "endMs": 1900
+    },
+    {
+     "token": "nabi",
+     "startMs": 1900,
+     "endMs": 2320
+    },
+    {
+     "token": "sebelum",
+     "startMs": 2320,
+     "endMs": 3100
+    },
+    {
+     "token": "tidur",
+     "startMs": 3100,
+     "endMs": 3480
+    },
+    {
+     "token": "malam",
+     "startMs": 3480,
+     "endMs": 3820
+    },
+    {
+     "token": "ini.",
+     "startMs": 3820,
+     "endMs": 4020
+    }
+   ]
+  },
+  {
+   "text": "Dahulu, Yusuf kecil bermimpi pada suatu malam yang tenang.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Dahulu,",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 1040,
+     "endMs": 1380
+    },
+    {
+     "token": "kecil",
+     "startMs": 1380,
+     "endMs": 1680
+    },
+    {
+     "token": "bermimpi",
+     "startMs": 1680,
+     "endMs": 2560
+    },
+    {
+     "token": "pada",
+     "startMs": 2560,
+     "endMs": 2840
+    },
+    {
+     "token": "suatu",
+     "startMs": 2840,
+     "endMs": 3380
+    },
+    {
+     "token": "malam",
+     "startMs": 3380,
+     "endMs": 3880
+    },
+    {
+     "token": "yang",
+     "startMs": 3880,
+     "endMs": 4000
+    },
+    {
+     "token": "tenang.",
+     "startMs": 4000,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Dalam mimpinya, sebelas bintang bersinar terang di langit biru.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Dalam",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "mimpinya,",
+     "startMs": 440,
+     "endMs": 1020
+    },
+    {
+     "token": "sebelas",
+     "startMs": 1540,
+     "endMs": 2060
+    },
+    {
+     "token": "bintang",
+     "startMs": 2060,
+     "endMs": 2560
+    },
+    {
+     "token": "bersinar",
+     "startMs": 2560,
+     "endMs": 3140
+    },
+    {
+     "token": "terang",
+     "startMs": 3140,
+     "endMs": 3760
+    },
+    {
+     "token": "di",
+     "startMs": 3760,
+     "endMs": 4030
+    },
+    {
+     "token": "langit",
+     "startMs": 4030,
+     "endMs": 4300
+    },
+    {
+     "token": "biru.",
+     "startMs": 4300,
+     "endMs": 4640
+    }
+   ]
+  },
+  {
+   "text": "Matahari dan bulan tampak tunduk memberi hormat kepadanya.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Matahari",
+     "startMs": 0,
+     "endMs": 700
+    },
+    {
+     "token": "dan",
+     "startMs": 700,
+     "endMs": 900
+    },
+    {
+     "token": "bulan",
+     "startMs": 900,
+     "endMs": 1500
+    },
+    {
+     "token": "tampak",
+     "startMs": 1500,
+     "endMs": 2080
+    },
+    {
+     "token": "tunduk",
+     "startMs": 2080,
+     "endMs": 2660
+    },
+    {
+     "token": "memberi",
+     "startMs": 2660,
+     "endMs": 3080
+    },
+    {
+     "token": "hormat",
+     "startMs": 3080,
+     "endMs": 3660
+    },
+    {
+     "token": "kepadanya.",
+     "startMs": 3660,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Yusuf menceritakan mimpi itu kepada ayahnya, Nabi Ya'qub.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Yusuf",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "menceritakan",
+     "startMs": 620,
+     "endMs": 1440
+    },
+    {
+     "token": "mimpi",
+     "startMs": 1440,
+     "endMs": 2020
+    },
+    {
+     "token": "itu",
+     "startMs": 2020,
+     "endMs": 2320
+    },
+    {
+     "token": "kepada",
+     "startMs": 2320,
+     "endMs": 2620
+    },
+    {
+     "token": "ayahnya,",
+     "startMs": 2620,
+     "endMs": 3360
+    },
+    {
+     "token": "Nabi",
+     "startMs": 3660,
+     "endMs": 3980
+    },
+    {
+     "token": "Ya'qub.",
+     "startMs": 3980,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "Ayahnya berpesan agar mimpi itu tidak diceritakan kepada saudara-saudaranya.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ayahnya",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "berpesan",
+     "startMs": 480,
+     "endMs": 1120
+    },
+    {
+     "token": "agar",
+     "startMs": 1120,
+     "endMs": 1700
+    },
+    {
+     "token": "mimpi",
+     "startMs": 1700,
+     "endMs": 2180
+    },
+    {
+     "token": "itu",
+     "startMs": 2180,
+     "endMs": 2420
+    },
+    {
+     "token": "tidak",
+     "startMs": 2420,
+     "endMs": 2920
+    },
+    {
+     "token": "diceritakan",
+     "startMs": 2920,
+     "endMs": 3680
+    },
+    {
+     "token": "kepada",
+     "startMs": 3680,
+     "endMs": 4060
+    },
+    {
+     "token": "saudara-saudaranya.",
+     "startMs": 4060,
+     "endMs": 5360
+    }
+   ]
+  },
+  {
+   "text": "Perjalanan hidup Yusuf tidak selalu mudah, tetapi ia tetap sabar.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Perjalanan",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "hidup",
+     "startMs": 620,
+     "endMs": 900
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 900,
+     "endMs": 1400
+    },
+    {
+     "token": "tidak",
+     "startMs": 1400,
+     "endMs": 1740
+    },
+    {
+     "token": "selalu",
+     "startMs": 1740,
+     "endMs": 2200
+    },
+    {
+     "token": "mudah,",
+     "startMs": 2200,
+     "endMs": 2720
+    },
+    {
+     "token": "tetapi",
+     "startMs": 3000,
+     "endMs": 3460
+    },
+    {
+     "token": "ia",
+     "startMs": 3460,
+     "endMs": 3980
+    },
+    {
+     "token": "tetap",
+     "startMs": 3980,
+     "endMs": 4340
+    },
+    {
+     "token": "sabar.",
+     "startMs": 4340,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Allah mengajarkan Yusuf memahami mimpi, lalu ia membantu banyak orang.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Allah",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "mengajarkan",
+     "startMs": 360,
+     "endMs": 980
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 980,
+     "endMs": 1620
+    },
+    {
+     "token": "memahami",
+     "startMs": 1620,
+     "endMs": 2120
+    },
+    {
+     "token": "mimpi,",
+     "startMs": 2120,
+     "endMs": 2800
+    },
+    {
+     "token": "lalu",
+     "startMs": 2800,
+     "endMs": 3520
+    },
+    {
+     "token": "ia",
+     "startMs": 3520,
+     "endMs": 3880
+    },
+    {
+     "token": "membantu",
+     "startMs": 3880,
+     "endMs": 4400
+    },
+    {
+     "token": "banyak",
+     "startMs": 4400,
+     "endMs": 4920
+    },
+    {
+     "token": "orang.",
+     "startMs": 4920,
+     "endMs": 5300
+    }
+   ]
+  },
+  {
+   "text": "Saudara-saudaranya datang, lalu mengakui kesalahan mereka dahulu dengan jujur.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Saudara-saudaranya",
+     "startMs": 0,
+     "endMs": 1020
+    },
+    {
+     "token": "datang,",
+     "startMs": 1020,
+     "endMs": 1820
+    },
+    {
+     "token": "lalu",
+     "startMs": 1980,
+     "endMs": 2340
+    },
+    {
+     "token": "mengakui",
+     "startMs": 2340,
+     "endMs": 3060
+    },
+    {
+     "token": "kesalahan",
+     "startMs": 3060,
+     "endMs": 3660
+    },
+    {
+     "token": "mereka",
+     "startMs": 3660,
+     "endMs": 3880
+    },
+    {
+     "token": "dahulu",
+     "startMs": 3880,
+     "endMs": 4360
+    },
+    {
+     "token": "dengan",
+     "startMs": 4360,
+     "endMs": 4840
+    },
+    {
+     "token": "jujur.",
+     "startMs": 4840,
+     "endMs": 5660
+    }
+   ]
+  },
+  {
+   "text": "Yusuf memaafkan mereka dan tidak membalas dengan kemarahan.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Yusuf",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "memaafkan",
+     "startMs": 600,
+     "endMs": 1320
+    },
+    {
+     "token": "mereka",
+     "startMs": 1320,
+     "endMs": 1740
+    },
+    {
+     "token": "dan",
+     "startMs": 1740,
+     "endMs": 2340
+    },
+    {
+     "token": "tidak",
+     "startMs": 2340,
+     "endMs": 3020
+    },
+    {
+     "token": "membalas",
+     "startMs": 3020,
+     "endMs": 3800
+    },
+    {
+     "token": "dengan",
+     "startMs": 3800,
+     "endMs": 4080
+    },
+    {
+     "token": "kemarahan.",
+     "startMs": 4080,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Mimpi bintang itu menjadi kenyataan, dan keluarga berkumpul kembali.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Mimpi",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "bintang",
+     "startMs": 480,
+     "endMs": 880
+    },
+    {
+     "token": "itu",
+     "startMs": 880,
+     "endMs": 1140
+    },
+    {
+     "token": "menjadi",
+     "startMs": 1140,
+     "endMs": 1460
+    },
+    {
+     "token": "kenyataan,",
+     "startMs": 1460,
+     "endMs": 2480
+    },
+    {
+     "token": "dan",
+     "startMs": 2480,
+     "endMs": 2900
+    },
+    {
+     "token": "keluarga",
+     "startMs": 2900,
+     "endMs": 3720
+    },
+    {
+     "token": "berkumpul",
+     "startMs": 3720,
+     "endMs": 4460
+    },
+    {
+     "token": "kembali.",
+     "startMs": 4460,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Amira menutup buku, lalu berdoa agar hatinya sabar.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Amira",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "menutup",
+     "startMs": 480,
+     "endMs": 1080
+    },
+    {
+     "token": "buku,",
+     "startMs": 1080,
+     "endMs": 1640
+    },
+    {
+     "token": "lalu",
+     "startMs": 1640,
+     "endMs": 2160
+    },
+    {
+     "token": "berdoa",
+     "startMs": 2160,
+     "endMs": 2980
+    },
+    {
+     "token": "agar",
+     "startMs": 2980,
+     "endMs": 3480
+    },
+    {
+     "token": "hatinya",
+     "startMs": 3480,
+     "endMs": 3980
+    },
+    {
+     "token": "sabar.",
+     "startMs": 3980,
+     "endMs": 4580
+    }
+   ]
+  }
+ ]
+}

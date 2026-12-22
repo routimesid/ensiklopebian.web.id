@@ -1,0 +1,609 @@
+{
+ "version": 1,
+ "id": "taman-kupu-kupu",
+ "title": "Taman Kupu-Kupu",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Kayla membawa buku gambar kecil ke taman bunga pagi ini.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Kayla",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "membawa",
+     "startMs": 340,
+     "endMs": 1080
+    },
+    {
+     "token": "buku",
+     "startMs": 1080,
+     "endMs": 1560
+    },
+    {
+     "token": "gambar",
+     "startMs": 1560,
+     "endMs": 1960
+    },
+    {
+     "token": "kecil",
+     "startMs": 1960,
+     "endMs": 2420
+    },
+    {
+     "token": "ke",
+     "startMs": 2420,
+     "endMs": 2740
+    },
+    {
+     "token": "taman",
+     "startMs": 2740,
+     "endMs": 3240
+    },
+    {
+     "token": "bunga",
+     "startMs": 3240,
+     "endMs": 3720
+    },
+    {
+     "token": "pagi",
+     "startMs": 3720,
+     "endMs": 4100
+    },
+    {
+     "token": "ini.",
+     "startMs": 4100,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Seekor kupu-kupu oranye terbang pelan di atas bunga matahari.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Seekor",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "kupu-kupu",
+     "startMs": 600,
+     "endMs": 1260
+    },
+    {
+     "token": "oranye",
+     "startMs": 1260,
+     "endMs": 1860
+    },
+    {
+     "token": "terbang",
+     "startMs": 1860,
+     "endMs": 2400
+    },
+    {
+     "token": "pelan",
+     "startMs": 2400,
+     "endMs": 2940
+    },
+    {
+     "token": "di",
+     "startMs": 2940,
+     "endMs": 3300
+    },
+    {
+     "token": "atas",
+     "startMs": 3300,
+     "endMs": 3820
+    },
+    {
+     "token": "bunga",
+     "startMs": 3820,
+     "endMs": 4260
+    },
+    {
+     "token": "matahari.",
+     "startMs": 4260,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Kayla berlari kecil mengikuti kupu-kupu itu di jalan setapak.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Kayla",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "berlari",
+     "startMs": 660,
+     "endMs": 1240
+    },
+    {
+     "token": "kecil",
+     "startMs": 1240,
+     "endMs": 1720
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 1720,
+     "endMs": 2420
+    },
+    {
+     "token": "kupu-kupu",
+     "startMs": 2420,
+     "endMs": 3280
+    },
+    {
+     "token": "itu",
+     "startMs": 3280,
+     "endMs": 3540
+    },
+    {
+     "token": "di",
+     "startMs": 3540,
+     "endMs": 3780
+    },
+    {
+     "token": "jalan",
+     "startMs": 3780,
+     "endMs": 4220
+    },
+    {
+     "token": "setapak.",
+     "startMs": 4220,
+     "endMs": 5000
+    }
+   ]
+  },
+  {
+   "text": "Kupu-kupu menjauh, lalu Kayla berhenti dan bernapas pelan.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Kupu-kupu",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "menjauh,",
+     "startMs": 600,
+     "endMs": 1140
+    },
+    {
+     "token": "lalu",
+     "startMs": 1640,
+     "endMs": 1980
+    },
+    {
+     "token": "Kayla",
+     "startMs": 1980,
+     "endMs": 2540
+    },
+    {
+     "token": "berhenti",
+     "startMs": 2540,
+     "endMs": 3040
+    },
+    {
+     "token": "dan",
+     "startMs": 3040,
+     "endMs": 3420
+    },
+    {
+     "token": "bernapas",
+     "startMs": 3420,
+     "endMs": 4320
+    },
+    {
+     "token": "pelan.",
+     "startMs": 4320,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Ia duduk diam di bangku kayu dekat bunga matahari.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "duduk",
+     "startMs": 280,
+     "endMs": 600
+    },
+    {
+     "token": "diam",
+     "startMs": 600,
+     "endMs": 960
+    },
+    {
+     "token": "di",
+     "startMs": 960,
+     "endMs": 1160
+    },
+    {
+     "token": "bangku",
+     "startMs": 1160,
+     "endMs": 1540
+    },
+    {
+     "token": "kayu",
+     "startMs": 1540,
+     "endMs": 2100
+    },
+    {
+     "token": "dekat",
+     "startMs": 2340,
+     "endMs": 2700
+    },
+    {
+     "token": "bunga",
+     "startMs": 2700,
+     "endMs": 3080
+    },
+    {
+     "token": "matahari.",
+     "startMs": 3080,
+     "endMs": 3620
+    }
+   ]
+  },
+  {
+   "text": "Kupu-kupu oranye hinggap tenang pada bunga matahari yang besar.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Kupu-kupu",
+     "startMs": 0,
+     "endMs": 840
+    },
+    {
+     "token": "oranye",
+     "startMs": 840,
+     "endMs": 1340
+    },
+    {
+     "token": "hinggap",
+     "startMs": 1340,
+     "endMs": 2160
+    },
+    {
+     "token": "tenang",
+     "startMs": 2160,
+     "endMs": 2820
+    },
+    {
+     "token": "pada",
+     "startMs": 2820,
+     "endMs": 3140
+    },
+    {
+     "token": "bunga",
+     "startMs": 3140,
+     "endMs": 3680
+    },
+    {
+     "token": "matahari",
+     "startMs": 3680,
+     "endMs": 4220
+    },
+    {
+     "token": "yang",
+     "startMs": 4220,
+     "endMs": 4380
+    },
+    {
+     "token": "besar.",
+     "startMs": 4380,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Kayla membuka buku gambarnya dan memegang pensil ungu.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Kayla",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "membuka",
+     "startMs": 520,
+     "endMs": 1020
+    },
+    {
+     "token": "buku",
+     "startMs": 1020,
+     "endMs": 1440
+    },
+    {
+     "token": "gambarnya",
+     "startMs": 1440,
+     "endMs": 2040
+    },
+    {
+     "token": "dan",
+     "startMs": 2040,
+     "endMs": 2780
+    },
+    {
+     "token": "memegang",
+     "startMs": 2780,
+     "endMs": 3640
+    },
+    {
+     "token": "pensil",
+     "startMs": 3640,
+     "endMs": 4200
+    },
+    {
+     "token": "ungu.",
+     "startMs": 4200,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Ia menggambar sayap oranye berbintik hitam dengan hati-hati.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "menggambar",
+     "startMs": 640,
+     "endMs": 1300
+    },
+    {
+     "token": "sayap",
+     "startMs": 1300,
+     "endMs": 1800
+    },
+    {
+     "token": "oranye",
+     "startMs": 1800,
+     "endMs": 2320
+    },
+    {
+     "token": "berbintik",
+     "startMs": 2320,
+     "endMs": 3000
+    },
+    {
+     "token": "hitam",
+     "startMs": 3000,
+     "endMs": 3540
+    },
+    {
+     "token": "dengan",
+     "startMs": 3540,
+     "endMs": 3920
+    },
+    {
+     "token": "hati-hati.",
+     "startMs": 3920,
+     "endMs": 4940
+    }
+   ]
+  },
+  {
+   "text": "Angin lembut menggoyangkan bunga, tetapi kupu-kupu tetap hinggap.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Angin",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "lembut",
+     "startMs": 420,
+     "endMs": 920
+    },
+    {
+     "token": "menggoyangkan",
+     "startMs": 920,
+     "endMs": 1920
+    },
+    {
+     "token": "bunga,",
+     "startMs": 1920,
+     "endMs": 2600
+    },
+    {
+     "token": "tetapi",
+     "startMs": 2600,
+     "endMs": 3280
+    },
+    {
+     "token": "kupu-kupu",
+     "startMs": 3280,
+     "endMs": 4040
+    },
+    {
+     "token": "tetap",
+     "startMs": 4040,
+     "endMs": 4400
+    },
+    {
+     "token": "hinggap.",
+     "startMs": 4400,
+     "endMs": 4800
+    }
+   ]
+  },
+  {
+   "text": "Kupu-kupu terbang berputar meninggalkan bunga matahari yang besar.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Kupu-kupu",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "terbang",
+     "startMs": 720,
+     "endMs": 1300
+    },
+    {
+     "token": "berputar",
+     "startMs": 1300,
+     "endMs": 2220
+    },
+    {
+     "token": "meninggalkan",
+     "startMs": 2220,
+     "endMs": 3120
+    },
+    {
+     "token": "bunga",
+     "startMs": 3120,
+     "endMs": 3580
+    },
+    {
+     "token": "matahari",
+     "startMs": 3580,
+     "endMs": 4120
+    },
+    {
+     "token": "yang",
+     "startMs": 4120,
+     "endMs": 4260
+    },
+    {
+     "token": "besar.",
+     "startMs": 4260,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "Kayla melambaikan tangan dan membiarkannya pergi tanpa mengejar.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Kayla",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "melambaikan",
+     "startMs": 560,
+     "endMs": 1240
+    },
+    {
+     "token": "tangan",
+     "startMs": 1240,
+     "endMs": 1800
+    },
+    {
+     "token": "dan",
+     "startMs": 1800,
+     "endMs": 2200
+    },
+    {
+     "token": "membiarkannya",
+     "startMs": 2200,
+     "endMs": 3120
+    },
+    {
+     "token": "pergi",
+     "startMs": 3120,
+     "endMs": 3440
+    },
+    {
+     "token": "tanpa",
+     "startMs": 3440,
+     "endMs": 4180
+    },
+    {
+     "token": "mengejar.",
+     "startMs": 4180,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Di buku gambarnya, kupu-kupu oranye tetap terbang dalam warna.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "buku",
+     "startMs": 320,
+     "endMs": 680
+    },
+    {
+     "token": "gambarnya,",
+     "startMs": 680,
+     "endMs": 1280
+    },
+    {
+     "token": "kupu-kupu",
+     "startMs": 1820,
+     "endMs": 2340
+    },
+    {
+     "token": "oranye",
+     "startMs": 2340,
+     "endMs": 2860
+    },
+    {
+     "token": "tetap",
+     "startMs": 2860,
+     "endMs": 3620
+    },
+    {
+     "token": "terbang",
+     "startMs": 3620,
+     "endMs": 4020
+    },
+    {
+     "token": "dalam",
+     "startMs": 4020,
+     "endMs": 4320
+    },
+    {
+     "token": "warna.",
+     "startMs": 4320,
+     "endMs": 4840
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,579 @@
+{
+ "version": 1,
+ "id": "engklek-di-halaman",
+ "title": "Engklek di Halaman",
+ "locale": "id-ID",
+ "category": "aktivitas",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi cerah, Dinda dan Galih menemukan pola engklek di halaman.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "cerah,",
+     "startMs": 280,
+     "endMs": 840
+    },
+    {
+     "token": "Dinda",
+     "startMs": 1280,
+     "endMs": 1520
+    },
+    {
+     "token": "dan",
+     "startMs": 1520,
+     "endMs": 1840
+    },
+    {
+     "token": "Galih",
+     "startMs": 1840,
+     "endMs": 2240
+    },
+    {
+     "token": "menemukan",
+     "startMs": 2240,
+     "endMs": 2900
+    },
+    {
+     "token": "pola",
+     "startMs": 2900,
+     "endMs": 3540
+    },
+    {
+     "token": "engklek",
+     "startMs": 3540,
+     "endMs": 4020
+    },
+    {
+     "token": "di",
+     "startMs": 4020,
+     "endMs": 4200
+    },
+    {
+     "token": "halaman.",
+     "startMs": 4200,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Garis kapur putih membentuk kotak-kotak di atas paving abu-abu.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Garis",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "kapur",
+     "startMs": 560,
+     "endMs": 920
+    },
+    {
+     "token": "putih",
+     "startMs": 920,
+     "endMs": 1380
+    },
+    {
+     "token": "membentuk",
+     "startMs": 1380,
+     "endMs": 2020
+    },
+    {
+     "token": "kotak-kotak",
+     "startMs": 2020,
+     "endMs": 2980
+    },
+    {
+     "token": "di",
+     "startMs": 2980,
+     "endMs": 3180
+    },
+    {
+     "token": "atas",
+     "startMs": 3180,
+     "endMs": 3780
+    },
+    {
+     "token": "paving",
+     "startMs": 3780,
+     "endMs": 4140
+    },
+    {
+     "token": "abu-abu.",
+     "startMs": 4140,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Dinda memegang satu batu pipih kecil, namanya gacuk.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Dinda",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "memegang",
+     "startMs": 420,
+     "endMs": 1020
+    },
+    {
+     "token": "satu",
+     "startMs": 1020,
+     "endMs": 1500
+    },
+    {
+     "token": "batu",
+     "startMs": 1500,
+     "endMs": 1960
+    },
+    {
+     "token": "pipih",
+     "startMs": 1960,
+     "endMs": 2320
+    },
+    {
+     "token": "kecil,",
+     "startMs": 2320,
+     "endMs": 2760
+    },
+    {
+     "token": "namanya",
+     "startMs": 3200,
+     "endMs": 3600
+    },
+    {
+     "token": "gacuk.",
+     "startMs": 3600,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Ia melempar gacuk pelan masuk kotak pertama.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "melempar",
+     "startMs": 420,
+     "endMs": 880
+    },
+    {
+     "token": "gacuk",
+     "startMs": 880,
+     "endMs": 1300
+    },
+    {
+     "token": "pelan",
+     "startMs": 1300,
+     "endMs": 1820
+    },
+    {
+     "token": "masuk",
+     "startMs": 2060,
+     "endMs": 2420
+    },
+    {
+     "token": "kotak",
+     "startMs": 2420,
+     "endMs": 2820
+    },
+    {
+     "token": "pertama.",
+     "startMs": 2820,
+     "endMs": 3120
+    }
+   ]
+  },
+  {
+   "text": "Dinda melompat satu kaki, melewati kotak berisi gacuk.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Dinda",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "melompat",
+     "startMs": 420,
+     "endMs": 1020
+    },
+    {
+     "token": "satu",
+     "startMs": 1020,
+     "endMs": 1340
+    },
+    {
+     "token": "kaki,",
+     "startMs": 1340,
+     "endMs": 1800
+    },
+    {
+     "token": "melewati",
+     "startMs": 2100,
+     "endMs": 2580
+    },
+    {
+     "token": "kotak",
+     "startMs": 2580,
+     "endMs": 3220
+    },
+    {
+     "token": "berisi",
+     "startMs": 3220,
+     "endMs": 3620
+    },
+    {
+     "token": "gacuk.",
+     "startMs": 3620,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Hop! Ia mendarat seimbang dengan lengan terbuka lebar.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Hop!",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "Ia",
+     "startMs": 780,
+     "endMs": 960
+    },
+    {
+     "token": "mendarat",
+     "startMs": 1200,
+     "endMs": 1680
+    },
+    {
+     "token": "seimbang",
+     "startMs": 1680,
+     "endMs": 2220
+    },
+    {
+     "token": "dengan",
+     "startMs": 2220,
+     "endMs": 2560
+    },
+    {
+     "token": "lengan",
+     "startMs": 2560,
+     "endMs": 3320
+    },
+    {
+     "token": "terbuka",
+     "startMs": 3320,
+     "endMs": 4020
+    },
+    {
+     "token": "lebar.",
+     "startMs": 4020,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Di kotak kembar, kedua kakinya mendarat bersamaan.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "kotak",
+     "startMs": 380,
+     "endMs": 980
+    },
+    {
+     "token": "kembar,",
+     "startMs": 980,
+     "endMs": 1520
+    },
+    {
+     "token": "kedua",
+     "startMs": 1980,
+     "endMs": 2320
+    },
+    {
+     "token": "kakinya",
+     "startMs": 2320,
+     "endMs": 2840
+    },
+    {
+     "token": "mendarat",
+     "startMs": 2840,
+     "endMs": 3580
+    },
+    {
+     "token": "bersamaan.",
+     "startMs": 3580,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Dinda berputar hati-hati di kotak paling ujung pola.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Dinda",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "berputar",
+     "startMs": 500,
+     "endMs": 1260
+    },
+    {
+     "token": "hati-hati",
+     "startMs": 1260,
+     "endMs": 1900
+    },
+    {
+     "token": "di",
+     "startMs": 1900,
+     "endMs": 2220
+    },
+    {
+     "token": "kotak",
+     "startMs": 2220,
+     "endMs": 2880
+    },
+    {
+     "token": "paling",
+     "startMs": 2880,
+     "endMs": 3160
+    },
+    {
+     "token": "ujung",
+     "startMs": 3160,
+     "endMs": 3740
+    },
+    {
+     "token": "pola.",
+     "startMs": 3740,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Ia melompat kembali, tetap memakai satu kaki saja.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "melompat",
+     "startMs": 360,
+     "endMs": 980
+    },
+    {
+     "token": "kembali,",
+     "startMs": 980,
+     "endMs": 1480
+    },
+    {
+     "token": "tetap",
+     "startMs": 1800,
+     "endMs": 2220
+    },
+    {
+     "token": "memakai",
+     "startMs": 2220,
+     "endMs": 2720
+    },
+    {
+     "token": "satu",
+     "startMs": 2720,
+     "endMs": 3220
+    },
+    {
+     "token": "kaki",
+     "startMs": 3220,
+     "endMs": 3800
+    },
+    {
+     "token": "saja.",
+     "startMs": 3800,
+     "endMs": 4060
+    }
+   ]
+  },
+  {
+   "text": "Dinda membungkuk mengambil gacuk tanpa menginjak garis kapur.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Dinda",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "membungkuk",
+     "startMs": 400,
+     "endMs": 1340
+    },
+    {
+     "token": "mengambil",
+     "startMs": 1520,
+     "endMs": 1980
+    },
+    {
+     "token": "gacuk",
+     "startMs": 1980,
+     "endMs": 2560
+    },
+    {
+     "token": "tanpa",
+     "startMs": 2560,
+     "endMs": 3240
+    },
+    {
+     "token": "menginjak",
+     "startMs": 3240,
+     "endMs": 3780
+    },
+    {
+     "token": "garis",
+     "startMs": 3780,
+     "endMs": 4260
+    },
+    {
+     "token": "kapur.",
+     "startMs": 4260,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Hop terakhir! Ia keluar pola dengan senyum lebar.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Hop",
+     "startMs": 0,
+     "endMs": 220
+    },
+    {
+     "token": "terakhir!",
+     "startMs": 220,
+     "endMs": 860
+    },
+    {
+     "token": "Ia",
+     "startMs": 1180,
+     "endMs": 1400
+    },
+    {
+     "token": "keluar",
+     "startMs": 1400,
+     "endMs": 1620
+    },
+    {
+     "token": "pola",
+     "startMs": 1620,
+     "endMs": 2060
+    },
+    {
+     "token": "dengan",
+     "startMs": 2060,
+     "endMs": 2360
+    },
+    {
+     "token": "senyum",
+     "startMs": 2360,
+     "endMs": 3080
+    },
+    {
+     "token": "lebar.",
+     "startMs": 3080,
+     "endMs": 3580
+    }
+   ]
+  },
+  {
+   "text": "Sekarang giliran Galih melempar gacuk. “Semangat!” seru Dinda.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Sekarang",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "giliran",
+     "startMs": 680,
+     "endMs": 1240
+    },
+    {
+     "token": "Galih",
+     "startMs": 1240,
+     "endMs": 1680
+    },
+    {
+     "token": "melempar",
+     "startMs": 1680,
+     "endMs": 2200
+    },
+    {
+     "token": "gacuk.",
+     "startMs": 2200,
+     "endMs": 2720
+    },
+    {
+     "token": "“Semangat!”",
+     "startMs": 3100,
+     "endMs": 3740
+    },
+    {
+     "token": "seru",
+     "startMs": 3740,
+     "endMs": 4300
+    },
+    {
+     "token": "Dinda.",
+     "startMs": 4300,
+     "endMs": 4700
+    }
+   ]
+  }
+ ]
+}

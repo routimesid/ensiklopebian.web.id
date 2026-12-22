@@ -1,0 +1,679 @@
+{
+ "version": 1,
+ "id": "nabi-ibrahim-dan-kabah",
+ "title": "Nabi Ibrahim dan Ka'bah",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Naila menatap gambar Ka'bah yang besar pada buku cerita bergambarnya.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Naila",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "menatap",
+     "startMs": 520,
+     "endMs": 1360
+    },
+    {
+     "token": "gambar",
+     "startMs": 1360,
+     "endMs": 1900
+    },
+    {
+     "token": "Ka'bah",
+     "startMs": 1900,
+     "endMs": 2480
+    },
+    {
+     "token": "yang",
+     "startMs": 2480,
+     "endMs": 2620
+    },
+    {
+     "token": "besar",
+     "startMs": 2620,
+     "endMs": 3140
+    },
+    {
+     "token": "pada",
+     "startMs": 3140,
+     "endMs": 3540
+    },
+    {
+     "token": "buku",
+     "startMs": 3540,
+     "endMs": 4000
+    },
+    {
+     "token": "cerita",
+     "startMs": 4000,
+     "endMs": 4340
+    },
+    {
+     "token": "bergambarnya.",
+     "startMs": 4340,
+     "endMs": 5120
+    }
+   ]
+  },
+  {
+   "text": "Ka'bah berada di Makkah dan menjadi arah Sholat umat Islam.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ka'bah",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "berada",
+     "startMs": 540,
+     "endMs": 1040
+    },
+    {
+     "token": "di",
+     "startMs": 1040,
+     "endMs": 1320
+    },
+    {
+     "token": "Makkah",
+     "startMs": 1320,
+     "endMs": 1900
+    },
+    {
+     "token": "dan",
+     "startMs": 1900,
+     "endMs": 2420
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2420,
+     "endMs": 3040
+    },
+    {
+     "token": "arah",
+     "startMs": 3040,
+     "endMs": 3540
+    },
+    {
+     "token": "Sholat",
+     "startMs": 3540,
+     "endMs": 3980
+    },
+    {
+     "token": "umat",
+     "startMs": 3980,
+     "endMs": 4260
+    },
+    {
+     "token": "Islam.",
+     "startMs": 4260,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Dahulu, Nabi Ibrahim dan Nabi Ismail meninggikan fondasi Baitullah bersama.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Dahulu,",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "Nabi",
+     "startMs": 1000,
+     "endMs": 1240
+    },
+    {
+     "token": "Ibrahim",
+     "startMs": 1240,
+     "endMs": 1700
+    },
+    {
+     "token": "dan",
+     "startMs": 1700,
+     "endMs": 2040
+    },
+    {
+     "token": "Nabi",
+     "startMs": 2040,
+     "endMs": 2460
+    },
+    {
+     "token": "Ismail",
+     "startMs": 2460,
+     "endMs": 2860
+    },
+    {
+     "token": "meninggikan",
+     "startMs": 2860,
+     "endMs": 3900
+    },
+    {
+     "token": "fondasi",
+     "startMs": 3900,
+     "endMs": 4520
+    },
+    {
+     "token": "Baitullah",
+     "startMs": 4520,
+     "endMs": 5140
+    },
+    {
+     "token": "bersama.",
+     "startMs": 5140,
+     "endMs": 5680
+    }
+   ]
+  },
+  {
+   "text": "Ismail membawakan batu, lalu Ibrahim menyusunnya menjadi dinding yang tinggi.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ismail",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "membawakan",
+     "startMs": 460,
+     "endMs": 1120
+    },
+    {
+     "token": "batu,",
+     "startMs": 1120,
+     "endMs": 1800
+    },
+    {
+     "token": "lalu",
+     "startMs": 2040,
+     "endMs": 2300
+    },
+    {
+     "token": "Ibrahim",
+     "startMs": 2300,
+     "endMs": 2740
+    },
+    {
+     "token": "menyusunnya",
+     "startMs": 2740,
+     "endMs": 3440
+    },
+    {
+     "token": "menjadi",
+     "startMs": 3440,
+     "endMs": 3780
+    },
+    {
+     "token": "dinding",
+     "startMs": 3780,
+     "endMs": 4320
+    },
+    {
+     "token": "yang",
+     "startMs": 4320,
+     "endMs": 4520
+    },
+    {
+     "token": "tinggi.",
+     "startMs": 4520,
+     "endMs": 5040
+    }
+   ]
+  },
+  {
+   "text": "Saat dinding meninggi, Ibrahim berdiri di atas sebuah batu pijakan.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "dinding",
+     "startMs": 360,
+     "endMs": 740
+    },
+    {
+     "token": "meninggi,",
+     "startMs": 740,
+     "endMs": 1340
+    },
+    {
+     "token": "Ibrahim",
+     "startMs": 1760,
+     "endMs": 2120
+    },
+    {
+     "token": "berdiri",
+     "startMs": 2120,
+     "endMs": 2680
+    },
+    {
+     "token": "di",
+     "startMs": 2680,
+     "endMs": 2860
+    },
+    {
+     "token": "atas",
+     "startMs": 2860,
+     "endMs": 3200
+    },
+    {
+     "token": "sebuah",
+     "startMs": 3200,
+     "endMs": 3780
+    },
+    {
+     "token": "batu",
+     "startMs": 3780,
+     "endMs": 4240
+    },
+    {
+     "token": "pijakan.",
+     "startMs": 4240,
+     "endMs": 4800
+    }
+   ]
+  },
+  {
+   "text": "Batu pijakan itu kini dikenal sebagai Maqam Ibrahim yang terjaga.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Batu",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "pijakan",
+     "startMs": 460,
+     "endMs": 840
+    },
+    {
+     "token": "itu",
+     "startMs": 840,
+     "endMs": 1300
+    },
+    {
+     "token": "kini",
+     "startMs": 1540,
+     "endMs": 1740
+    },
+    {
+     "token": "dikenal",
+     "startMs": 1740,
+     "endMs": 2280
+    },
+    {
+     "token": "sebagai",
+     "startMs": 2280,
+     "endMs": 2740
+    },
+    {
+     "token": "Maqam",
+     "startMs": 2740,
+     "endMs": 3600
+    },
+    {
+     "token": "Ibrahim",
+     "startMs": 3600,
+     "endMs": 4100
+    },
+    {
+     "token": "yang",
+     "startMs": 4100,
+     "endMs": 4400
+    },
+    {
+     "token": "terjaga.",
+     "startMs": 4400,
+     "endMs": 5100
+    }
+   ]
+  },
+  {
+   "text": "Sambil bekerja, keduanya berdoa memohon agar amal mereka diterima Allah.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Sambil",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "bekerja,",
+     "startMs": 420,
+     "endMs": 1020
+    },
+    {
+     "token": "keduanya",
+     "startMs": 1320,
+     "endMs": 1760
+    },
+    {
+     "token": "berdoa",
+     "startMs": 1760,
+     "endMs": 2440
+    },
+    {
+     "token": "memohon",
+     "startMs": 2440,
+     "endMs": 3080
+    },
+    {
+     "token": "agar",
+     "startMs": 3080,
+     "endMs": 3580
+    },
+    {
+     "token": "amal",
+     "startMs": 3580,
+     "endMs": 4020
+    },
+    {
+     "token": "mereka",
+     "startMs": 4020,
+     "endMs": 4380
+    },
+    {
+     "token": "diterima",
+     "startMs": 4380,
+     "endMs": 5080
+    },
+    {
+     "token": "Allah.",
+     "startMs": 5080,
+     "endMs": 5480
+    }
+   ]
+  },
+  {
+   "text": "Doanya berbunyi, “Ya Tuhan kami, terimalah amal dari kami.”",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Doanya",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "berbunyi,",
+     "startMs": 520,
+     "endMs": 1360
+    },
+    {
+     "token": "“Ya",
+     "startMs": 1700,
+     "endMs": 1840
+    },
+    {
+     "token": "Tuhan",
+     "startMs": 1840,
+     "endMs": 2200
+    },
+    {
+     "token": "kami,",
+     "startMs": 2200,
+     "endMs": 2640
+    },
+    {
+     "token": "terimalah",
+     "startMs": 3080,
+     "endMs": 3560
+    },
+    {
+     "token": "amal",
+     "startMs": 3560,
+     "endMs": 4100
+    },
+    {
+     "token": "dari",
+     "startMs": 4100,
+     "endMs": 4400
+    },
+    {
+     "token": "kami.”",
+     "startMs": 4400,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Allah Maha Mendengar dan Maha Mengetahui setiap doa hamba-Nya.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Allah",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "Maha",
+     "startMs": 460,
+     "endMs": 1240
+    },
+    {
+     "token": "Mendengar",
+     "startMs": 1240,
+     "endMs": 1760
+    },
+    {
+     "token": "dan",
+     "startMs": 1760,
+     "endMs": 2100
+    },
+    {
+     "token": "Maha",
+     "startMs": 2100,
+     "endMs": 2720
+    },
+    {
+     "token": "Mengetahui",
+     "startMs": 2720,
+     "endMs": 3360
+    },
+    {
+     "token": "setiap",
+     "startMs": 3360,
+     "endMs": 4060
+    },
+    {
+     "token": "doa",
+     "startMs": 4060,
+     "endMs": 4360
+    },
+    {
+     "token": "hamba-Nya.",
+     "startMs": 4360,
+     "endMs": 4940
+    }
+   ]
+  },
+  {
+   "text": "Ka'bah menjadi rumah ibadah yang aman bagi orang yang datang.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ka'bah",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "menjadi",
+     "startMs": 480,
+     "endMs": 1020
+    },
+    {
+     "token": "rumah",
+     "startMs": 1020,
+     "endMs": 1860
+    },
+    {
+     "token": "ibadah",
+     "startMs": 1860,
+     "endMs": 2500
+    },
+    {
+     "token": "yang",
+     "startMs": 2500,
+     "endMs": 2620
+    },
+    {
+     "token": "aman",
+     "startMs": 2620,
+     "endMs": 3080
+    },
+    {
+     "token": "bagi",
+     "startMs": 3080,
+     "endMs": 3580
+    },
+    {
+     "token": "orang",
+     "startMs": 3580,
+     "endMs": 3720
+    },
+    {
+     "token": "yang",
+     "startMs": 3720,
+     "endMs": 3920
+    },
+    {
+     "token": "datang.",
+     "startMs": 3920,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Umat Islam datang beribadah dengan tertib dan saling menjaga ketenangan.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Umat",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "Islam",
+     "startMs": 380,
+     "endMs": 800
+    },
+    {
+     "token": "datang",
+     "startMs": 800,
+     "endMs": 1380
+    },
+    {
+     "token": "beribadah",
+     "startMs": 1380,
+     "endMs": 1980
+    },
+    {
+     "token": "dengan",
+     "startMs": 1980,
+     "endMs": 2260
+    },
+    {
+     "token": "tertib",
+     "startMs": 2260,
+     "endMs": 2940
+    },
+    {
+     "token": "dan",
+     "startMs": 2940,
+     "endMs": 3200
+    },
+    {
+     "token": "saling",
+     "startMs": 3200,
+     "endMs": 3960
+    },
+    {
+     "token": "menjaga",
+     "startMs": 3960,
+     "endMs": 4420
+    },
+    {
+     "token": "ketenangan.",
+     "startMs": 4420,
+     "endMs": 5040
+    }
+   ]
+  },
+  {
+   "text": "Naila menutup bukunya, lalu berdoa dengan hati yang tenang.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Naila",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "menutup",
+     "startMs": 560,
+     "endMs": 1020
+    },
+    {
+     "token": "bukunya,",
+     "startMs": 1020,
+     "endMs": 1600
+    },
+    {
+     "token": "lalu",
+     "startMs": 1600,
+     "endMs": 2360
+    },
+    {
+     "token": "berdoa",
+     "startMs": 2360,
+     "endMs": 3080
+    },
+    {
+     "token": "dengan",
+     "startMs": 3080,
+     "endMs": 3420
+    },
+    {
+     "token": "hati",
+     "startMs": 3420,
+     "endMs": 4140
+    },
+    {
+     "token": "yang",
+     "startMs": 4140,
+     "endMs": 4280
+    },
+    {
+     "token": "tenang.",
+     "startMs": 4280,
+     "endMs": 4840
+    }
+   ]
+  }
+ ]
+}

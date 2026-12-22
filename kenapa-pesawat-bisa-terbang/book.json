@@ -1,0 +1,824 @@
+{
+ "version": 1,
+ "id": "kenapa-pesawat-bisa-terbang",
+ "title": "Kenapa Pesawat Bisa Terbang?",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Nara menatap pesawat besar di bandara. “Kenapa pesawat berat bisa terbang?” tanyanya penasaran.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Nara",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "menatap",
+     "startMs": 420,
+     "endMs": 940
+    },
+    {
+     "token": "pesawat",
+     "startMs": 940,
+     "endMs": 1360
+    },
+    {
+     "token": "besar",
+     "startMs": 1360,
+     "endMs": 1720
+    },
+    {
+     "token": "di",
+     "startMs": 1720,
+     "endMs": 1940
+    },
+    {
+     "token": "bandara.",
+     "startMs": 1940,
+     "endMs": 2400
+    },
+    {
+     "token": "“Kenapa",
+     "startMs": 2980,
+     "endMs": 3520
+    },
+    {
+     "token": "pesawat",
+     "startMs": 3520,
+     "endMs": 4180
+    },
+    {
+     "token": "berat",
+     "startMs": 4180,
+     "endMs": 4620
+    },
+    {
+     "token": "bisa",
+     "startMs": 4620,
+     "endMs": 4840
+    },
+    {
+     "token": "terbang?”",
+     "startMs": 4840,
+     "endMs": 5320
+    },
+    {
+     "token": "tanyanya",
+     "startMs": 5320,
+     "endMs": 6280
+    },
+    {
+     "token": "penasaran.",
+     "startMs": 6280,
+     "endMs": 7000
+    }
+   ]
+  },
+  {
+   "text": "Kapten Raka tersenyum. “Rahasianya ada pada sayap dan udara yang bergerak cepat,” katanya.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Kapten",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "Raka",
+     "startMs": 300,
+     "endMs": 640
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 640,
+     "endMs": 1280
+    },
+    {
+     "token": "“Rahasianya",
+     "startMs": 1960,
+     "endMs": 2800
+    },
+    {
+     "token": "ada",
+     "startMs": 2800,
+     "endMs": 3180
+    },
+    {
+     "token": "pada",
+     "startMs": 3180,
+     "endMs": 3500
+    },
+    {
+     "token": "sayap",
+     "startMs": 3500,
+     "endMs": 4280
+    },
+    {
+     "token": "dan",
+     "startMs": 4280,
+     "endMs": 4500
+    },
+    {
+     "token": "udara",
+     "startMs": 4500,
+     "endMs": 5140
+    },
+    {
+     "token": "yang",
+     "startMs": 5140,
+     "endMs": 5340
+    },
+    {
+     "token": "bergerak",
+     "startMs": 5340,
+     "endMs": 5740
+    },
+    {
+     "token": "cepat,”",
+     "startMs": 5740,
+     "endMs": 6240
+    },
+    {
+     "token": "katanya.",
+     "startMs": 6240,
+     "endMs": 6800
+    }
+   ]
+  },
+  {
+   "text": "Mesin pesawat mendorong pesawat maju sangat cepat di landasan yang panjang dan lurus.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Mesin",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "pesawat",
+     "startMs": 440,
+     "endMs": 880
+    },
+    {
+     "token": "mendorong",
+     "startMs": 1020,
+     "endMs": 1520
+    },
+    {
+     "token": "pesawat",
+     "startMs": 1520,
+     "endMs": 2020
+    },
+    {
+     "token": "maju",
+     "startMs": 2020,
+     "endMs": 2420
+    },
+    {
+     "token": "sangat",
+     "startMs": 2420,
+     "endMs": 2980
+    },
+    {
+     "token": "cepat",
+     "startMs": 2980,
+     "endMs": 3560
+    },
+    {
+     "token": "di",
+     "startMs": 3560,
+     "endMs": 3800
+    },
+    {
+     "token": "landasan",
+     "startMs": 3800,
+     "endMs": 4380
+    },
+    {
+     "token": "yang",
+     "startMs": 4380,
+     "endMs": 4600
+    },
+    {
+     "token": "panjang",
+     "startMs": 4600,
+     "endMs": 5220
+    },
+    {
+     "token": "dan",
+     "startMs": 5220,
+     "endMs": 5500
+    },
+    {
+     "token": "lurus.",
+     "startMs": 5500,
+     "endMs": 6120
+    }
+   ]
+  },
+  {
+   "text": "Udara mengalir melewati sayap yang bentuknya melengkung halus di bagian atasnya.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Udara",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "mengalir",
+     "startMs": 560,
+     "endMs": 1400
+    },
+    {
+     "token": "melewati",
+     "startMs": 1400,
+     "endMs": 1980
+    },
+    {
+     "token": "sayap",
+     "startMs": 1980,
+     "endMs": 2580
+    },
+    {
+     "token": "yang",
+     "startMs": 2580,
+     "endMs": 2780
+    },
+    {
+     "token": "bentuknya",
+     "startMs": 2780,
+     "endMs": 3580
+    },
+    {
+     "token": "melengkung",
+     "startMs": 3580,
+     "endMs": 4260
+    },
+    {
+     "token": "halus",
+     "startMs": 4260,
+     "endMs": 4800
+    },
+    {
+     "token": "di",
+     "startMs": 4800,
+     "endMs": 4960
+    },
+    {
+     "token": "bagian",
+     "startMs": 4960,
+     "endMs": 5360
+    },
+    {
+     "token": "atasnya.",
+     "startMs": 5360,
+     "endMs": 6000
+    }
+   ]
+  },
+  {
+   "text": "Sayap membelokkan udara ke bawah. Udara pun mendorong sayap ke atas.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Sayap",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "membelokkan",
+     "startMs": 620,
+     "endMs": 1400
+    },
+    {
+     "token": "udara",
+     "startMs": 1400,
+     "endMs": 1760
+    },
+    {
+     "token": "ke",
+     "startMs": 1760,
+     "endMs": 1920
+    },
+    {
+     "token": "bawah.",
+     "startMs": 1920,
+     "endMs": 2480
+    },
+    {
+     "token": "Udara",
+     "startMs": 2920,
+     "endMs": 3260
+    },
+    {
+     "token": "pun",
+     "startMs": 3260,
+     "endMs": 3500
+    },
+    {
+     "token": "mendorong",
+     "startMs": 3500,
+     "endMs": 4060
+    },
+    {
+     "token": "sayap",
+     "startMs": 4060,
+     "endMs": 4480
+    },
+    {
+     "token": "ke",
+     "startMs": 4480,
+     "endMs": 4580
+    },
+    {
+     "token": "atas.",
+     "startMs": 4580,
+     "endMs": 5080
+    }
+   ]
+  },
+  {
+   "text": "Dorongan ke atas itu disebut gaya angkat. Gaya angkat menahan berat pesawat.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Dorongan",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "ke",
+     "startMs": 560,
+     "endMs": 700
+    },
+    {
+     "token": "atas",
+     "startMs": 700,
+     "endMs": 1080
+    },
+    {
+     "token": "itu",
+     "startMs": 1080,
+     "endMs": 1460
+    },
+    {
+     "token": "disebut",
+     "startMs": 1460,
+     "endMs": 2100
+    },
+    {
+     "token": "gaya",
+     "startMs": 2100,
+     "endMs": 2720
+    },
+    {
+     "token": "angkat.",
+     "startMs": 2720,
+     "endMs": 3120
+    },
+    {
+     "token": "Gaya",
+     "startMs": 3700,
+     "endMs": 4000
+    },
+    {
+     "token": "angkat",
+     "startMs": 4000,
+     "endMs": 4420
+    },
+    {
+     "token": "menahan",
+     "startMs": 4420,
+     "endMs": 5060
+    },
+    {
+     "token": "berat",
+     "startMs": 5060,
+     "endMs": 5580
+    },
+    {
+     "token": "pesawat.",
+     "startMs": 5580,
+     "endMs": 6000
+    }
+   ]
+  },
+  {
+   "text": "Saat gaya angkat cukup besar, roda pesawat perlahan terangkat dari landasan.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "gaya",
+     "startMs": 420,
+     "endMs": 960
+    },
+    {
+     "token": "angkat",
+     "startMs": 960,
+     "endMs": 1260
+    },
+    {
+     "token": "cukup",
+     "startMs": 1260,
+     "endMs": 1700
+    },
+    {
+     "token": "besar,",
+     "startMs": 1700,
+     "endMs": 2160
+    },
+    {
+     "token": "roda",
+     "startMs": 2800,
+     "endMs": 3000
+    },
+    {
+     "token": "pesawat",
+     "startMs": 3000,
+     "endMs": 3380
+    },
+    {
+     "token": "perlahan",
+     "startMs": 3380,
+     "endMs": 4060
+    },
+    {
+     "token": "terangkat",
+     "startMs": 4060,
+     "endMs": 4720
+    },
+    {
+     "token": "dari",
+     "startMs": 4720,
+     "endMs": 4960
+    },
+    {
+     "token": "landasan.",
+     "startMs": 4960,
+     "endMs": 5580
+    }
+   ]
+  },
+  {
+   "text": "Pesawat naik miring ke langit, melewati awan putih yang lembut seperti kapas.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Pesawat",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "naik",
+     "startMs": 480,
+     "endMs": 940
+    },
+    {
+     "token": "miring",
+     "startMs": 940,
+     "endMs": 1500
+    },
+    {
+     "token": "ke",
+     "startMs": 1500,
+     "endMs": 1830
+    },
+    {
+     "token": "langit,",
+     "startMs": 1830,
+     "endMs": 2160
+    },
+    {
+     "token": "melewati",
+     "startMs": 2160,
+     "endMs": 2960
+    },
+    {
+     "token": "awan",
+     "startMs": 2960,
+     "endMs": 3500
+    },
+    {
+     "token": "putih",
+     "startMs": 3500,
+     "endMs": 3940
+    },
+    {
+     "token": "yang",
+     "startMs": 3940,
+     "endMs": 4100
+    },
+    {
+     "token": "lembut",
+     "startMs": 4100,
+     "endMs": 4600
+    },
+    {
+     "token": "seperti",
+     "startMs": 4600,
+     "endMs": 4960
+    },
+    {
+     "token": "kapas.",
+     "startMs": 4960,
+     "endMs": 5700
+    }
+   ]
+  },
+  {
+   "text": "Di langit, sayap tetap membelokkan udara. Karena itu pesawat tetap melayang terbang.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "langit,",
+     "startMs": 380,
+     "endMs": 760
+    },
+    {
+     "token": "sayap",
+     "startMs": 1180,
+     "endMs": 1380
+    },
+    {
+     "token": "tetap",
+     "startMs": 1380,
+     "endMs": 1940
+    },
+    {
+     "token": "membelokkan",
+     "startMs": 1940,
+     "endMs": 2740
+    },
+    {
+     "token": "udara.",
+     "startMs": 2740,
+     "endMs": 3160
+    },
+    {
+     "token": "Karena",
+     "startMs": 3740,
+     "endMs": 3980
+    },
+    {
+     "token": "itu",
+     "startMs": 3980,
+     "endMs": 4380
+    },
+    {
+     "token": "pesawat",
+     "startMs": 4380,
+     "endMs": 5080
+    },
+    {
+     "token": "tetap",
+     "startMs": 5080,
+     "endMs": 5540
+    },
+    {
+     "token": "melayang",
+     "startMs": 5540,
+     "endMs": 5980
+    },
+    {
+     "token": "terbang.",
+     "startMs": 5980,
+     "endMs": 6320
+    }
+   ]
+  },
+  {
+   "text": "Nara menatap keluar dari jendela pesawat. Kota tampak kecil jauh di bawah sana.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Nara",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "menatap",
+     "startMs": 480,
+     "endMs": 1060
+    },
+    {
+     "token": "keluar",
+     "startMs": 1060,
+     "endMs": 1360
+    },
+    {
+     "token": "dari",
+     "startMs": 1360,
+     "endMs": 1760
+    },
+    {
+     "token": "jendela",
+     "startMs": 1760,
+     "endMs": 2300
+    },
+    {
+     "token": "pesawat.",
+     "startMs": 2300,
+     "endMs": 2860
+    },
+    {
+     "token": "Kota",
+     "startMs": 3460,
+     "endMs": 3780
+    },
+    {
+     "token": "tampak",
+     "startMs": 3780,
+     "endMs": 4320
+    },
+    {
+     "token": "kecil",
+     "startMs": 4320,
+     "endMs": 4880
+    },
+    {
+     "token": "jauh",
+     "startMs": 4880,
+     "endMs": 5500
+    },
+    {
+     "token": "di",
+     "startMs": 5500,
+     "endMs": 5600
+    },
+    {
+     "token": "bawah",
+     "startMs": 5600,
+     "endMs": 5920
+    },
+    {
+     "token": "sana.",
+     "startMs": 5920,
+     "endMs": 6240
+    }
+   ]
+  },
+  {
+   "text": "Ketika mendarat, pesawat melambat. Gaya angkat mengecil, lalu roda menyentuh landasan lagi.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Ketika",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "mendarat,",
+     "startMs": 460,
+     "endMs": 1300
+    },
+    {
+     "token": "pesawat",
+     "startMs": 1540,
+     "endMs": 1900
+    },
+    {
+     "token": "melambat.",
+     "startMs": 1900,
+     "endMs": 2740
+    },
+    {
+     "token": "Gaya",
+     "startMs": 3220,
+     "endMs": 3560
+    },
+    {
+     "token": "angkat",
+     "startMs": 3560,
+     "endMs": 3880
+    },
+    {
+     "token": "mengecil,",
+     "startMs": 3880,
+     "endMs": 4580
+    },
+    {
+     "token": "lalu",
+     "startMs": 4940,
+     "endMs": 5220
+    },
+    {
+     "token": "roda",
+     "startMs": 5220,
+     "endMs": 5760
+    },
+    {
+     "token": "menyentuh",
+     "startMs": 5760,
+     "endMs": 6260
+    },
+    {
+     "token": "landasan",
+     "startMs": 6260,
+     "endMs": 6720
+    },
+    {
+     "token": "lagi.",
+     "startMs": 6720,
+     "endMs": 7120
+    }
+   ]
+  },
+  {
+   "text": "“Jadi sayap dan udara bekerja sama!” seru Nara. Pesawat pun berhenti dengan selamat.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "“Jadi",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "sayap",
+     "startMs": 400,
+     "endMs": 1020
+    },
+    {
+     "token": "dan",
+     "startMs": 1020,
+     "endMs": 1180
+    },
+    {
+     "token": "udara",
+     "startMs": 1180,
+     "endMs": 1620
+    },
+    {
+     "token": "bekerja",
+     "startMs": 1620,
+     "endMs": 2080
+    },
+    {
+     "token": "sama!”",
+     "startMs": 2080,
+     "endMs": 2500
+    },
+    {
+     "token": "seru",
+     "startMs": 2500,
+     "endMs": 2920
+    },
+    {
+     "token": "Nara.",
+     "startMs": 2920,
+     "endMs": 3340
+    },
+    {
+     "token": "Pesawat",
+     "startMs": 3340,
+     "endMs": 4160
+    },
+    {
+     "token": "pun",
+     "startMs": 4160,
+     "endMs": 4440
+    },
+    {
+     "token": "berhenti",
+     "startMs": 4440,
+     "endMs": 4940
+    },
+    {
+     "token": "dengan",
+     "startMs": 4940,
+     "endMs": 5360
+    },
+    {
+     "token": "selamat.",
+     "startMs": 5360,
+     "endMs": 6180
+    }
+   ]
+  }
+ ]
+}

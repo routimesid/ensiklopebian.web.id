@@ -1,0 +1,634 @@
+{
+ "version": 1,
+ "id": "mengembalikan-barang-pinjaman",
+ "title": "Mengembalikan Barang Pinjaman",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Dewi menggambar pohon besar di kertas putih kelasnya.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Dewi",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "menggambar",
+     "startMs": 580,
+     "endMs": 1300
+    },
+    {
+     "token": "pohon",
+     "startMs": 1300,
+     "endMs": 1780
+    },
+    {
+     "token": "besar",
+     "startMs": 1780,
+     "endMs": 2280
+    },
+    {
+     "token": "di",
+     "startMs": 2280,
+     "endMs": 2720
+    },
+    {
+     "token": "kertas",
+     "startMs": 2720,
+     "endMs": 3240
+    },
+    {
+     "token": "putih",
+     "startMs": 3240,
+     "endMs": 3800
+    },
+    {
+     "token": "kelasnya.",
+     "startMs": 3800,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Daun pohonnya masih putih karena pensil hijau Dewi tertinggal.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Daun",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "pohonnya",
+     "startMs": 480,
+     "endMs": 960
+    },
+    {
+     "token": "masih",
+     "startMs": 960,
+     "endMs": 1360
+    },
+    {
+     "token": "putih",
+     "startMs": 1360,
+     "endMs": 2120
+    },
+    {
+     "token": "karena",
+     "startMs": 2300,
+     "endMs": 2620
+    },
+    {
+     "token": "pensil",
+     "startMs": 2620,
+     "endMs": 3320
+    },
+    {
+     "token": "hijau",
+     "startMs": 3320,
+     "endMs": 3780
+    },
+    {
+     "token": "Dewi",
+     "startMs": 3780,
+     "endMs": 4020
+    },
+    {
+     "token": "tertinggal.",
+     "startMs": 4020,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Tio tersenyum, lalu meminjamkan pensil warna hijau miliknya kepada Dewi.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Tio",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 440,
+     "endMs": 1020
+    },
+    {
+     "token": "lalu",
+     "startMs": 1240,
+     "endMs": 1660
+    },
+    {
+     "token": "meminjamkan",
+     "startMs": 1660,
+     "endMs": 2740
+    },
+    {
+     "token": "pensil",
+     "startMs": 2740,
+     "endMs": 3320
+    },
+    {
+     "token": "warna",
+     "startMs": 3320,
+     "endMs": 3620
+    },
+    {
+     "token": "hijau",
+     "startMs": 3620,
+     "endMs": 4040
+    },
+    {
+     "token": "miliknya",
+     "startMs": 4040,
+     "endMs": 4560
+    },
+    {
+     "token": "kepada",
+     "startMs": 4560,
+     "endMs": 4940
+    },
+    {
+     "token": "Dewi.",
+     "startMs": 4940,
+     "endMs": 5420
+    }
+   ]
+  },
+  {
+   "text": "“Pakai saja, Dewi. Kembalikan besok, ya,” kata Tio.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "“Pakai",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "saja,",
+     "startMs": 400,
+     "endMs": 780
+    },
+    {
+     "token": "Dewi.",
+     "startMs": 780,
+     "endMs": 1260
+    },
+    {
+     "token": "Kembalikan",
+     "startMs": 1800,
+     "endMs": 2200
+    },
+    {
+     "token": "besok,",
+     "startMs": 2200,
+     "endMs": 2660
+    },
+    {
+     "token": "ya,”",
+     "startMs": 2660,
+     "endMs": 2840
+    },
+    {
+     "token": "kata",
+     "startMs": 3540,
+     "endMs": 3840
+    },
+    {
+     "token": "Tio.",
+     "startMs": 3840,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Dewi mewarnai daun perlahan agar ujung pensil tidak patah.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Dewi",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "mewarnai",
+     "startMs": 560,
+     "endMs": 1240
+    },
+    {
+     "token": "daun",
+     "startMs": 1240,
+     "endMs": 1560
+    },
+    {
+     "token": "perlahan",
+     "startMs": 1560,
+     "endMs": 2420
+    },
+    {
+     "token": "agar",
+     "startMs": 2540,
+     "endMs": 3120
+    },
+    {
+     "token": "ujung",
+     "startMs": 3120,
+     "endMs": 3500
+    },
+    {
+     "token": "pensil",
+     "startMs": 3500,
+     "endMs": 3940
+    },
+    {
+     "token": "tidak",
+     "startMs": 3940,
+     "endMs": 4420
+    },
+    {
+     "token": "patah.",
+     "startMs": 4420,
+     "endMs": 5100
+    }
+   ]
+  },
+  {
+   "text": "Setelah selesai, Dewi memeriksa pensil hijau itu tetap utuh.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Setelah",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "selesai,",
+     "startMs": 460,
+     "endMs": 1140
+    },
+    {
+     "token": "Dewi",
+     "startMs": 1460,
+     "endMs": 1780
+    },
+    {
+     "token": "memeriksa",
+     "startMs": 1780,
+     "endMs": 2340
+    },
+    {
+     "token": "pensil",
+     "startMs": 2340,
+     "endMs": 2760
+    },
+    {
+     "token": "hijau",
+     "startMs": 2760,
+     "endMs": 3240
+    },
+    {
+     "token": "itu",
+     "startMs": 3240,
+     "endMs": 3500
+    },
+    {
+     "token": "tetap",
+     "startMs": 3500,
+     "endMs": 4140
+    },
+    {
+     "token": "utuh.",
+     "startMs": 4140,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Ia memasukkan pensil Tio ke kantong depan ransel kuningnya.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 320,
+     "endMs": 1080
+    },
+    {
+     "token": "pensil",
+     "startMs": 1080,
+     "endMs": 1640
+    },
+    {
+     "token": "Tio",
+     "startMs": 1640,
+     "endMs": 2220
+    },
+    {
+     "token": "ke",
+     "startMs": 2220,
+     "endMs": 2560
+    },
+    {
+     "token": "kantong",
+     "startMs": 2560,
+     "endMs": 3220
+    },
+    {
+     "token": "depan",
+     "startMs": 3220,
+     "endMs": 3660
+    },
+    {
+     "token": "ransel",
+     "startMs": 3660,
+     "endMs": 4180
+    },
+    {
+     "token": "kuningnya.",
+     "startMs": 4180,
+     "endMs": 4800
+    }
+   ]
+  },
+  {
+   "text": "Di rumah, Dewi meletakkan ransel kuning dekat pintu.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "rumah,",
+     "startMs": 300,
+     "endMs": 680
+    },
+    {
+     "token": "Dewi",
+     "startMs": 1280,
+     "endMs": 1780
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 1780,
+     "endMs": 2620
+    },
+    {
+     "token": "ransel",
+     "startMs": 2620,
+     "endMs": 3100
+    },
+    {
+     "token": "kuning",
+     "startMs": 3100,
+     "endMs": 3620
+    },
+    {
+     "token": "dekat",
+     "startMs": 3620,
+     "endMs": 4060
+    },
+    {
+     "token": "pintu.",
+     "startMs": 4060,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Pagi berikutnya, Dewi membawa pensil hijau itu kembali ke sekolah.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "berikutnya,",
+     "startMs": 320,
+     "endMs": 1000
+    },
+    {
+     "token": "Dewi",
+     "startMs": 1400,
+     "endMs": 1760
+    },
+    {
+     "token": "membawa",
+     "startMs": 1760,
+     "endMs": 2220
+    },
+    {
+     "token": "pensil",
+     "startMs": 2220,
+     "endMs": 2700
+    },
+    {
+     "token": "hijau",
+     "startMs": 2700,
+     "endMs": 3200
+    },
+    {
+     "token": "itu",
+     "startMs": 3200,
+     "endMs": 3520
+    },
+    {
+     "token": "kembali",
+     "startMs": 3520,
+     "endMs": 4220
+    },
+    {
+     "token": "ke",
+     "startMs": 4220,
+     "endMs": 4420
+    },
+    {
+     "token": "sekolah.",
+     "startMs": 4420,
+     "endMs": 4940
+    }
+   ]
+  },
+  {
+   "text": "Dewi menyerahkan pensil hijau kepada Tio dengan kedua tangannya.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Dewi",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "menyerahkan",
+     "startMs": 520,
+     "endMs": 1360
+    },
+    {
+     "token": "pensil",
+     "startMs": 1360,
+     "endMs": 1840
+    },
+    {
+     "token": "hijau",
+     "startMs": 1840,
+     "endMs": 2400
+    },
+    {
+     "token": "kepada",
+     "startMs": 2400,
+     "endMs": 2720
+    },
+    {
+     "token": "Tio",
+     "startMs": 2720,
+     "endMs": 3240
+    },
+    {
+     "token": "dengan",
+     "startMs": 3240,
+     "endMs": 3740
+    },
+    {
+     "token": "kedua",
+     "startMs": 3740,
+     "endMs": 4460
+    },
+    {
+     "token": "tangannya.",
+     "startMs": 4460,
+     "endMs": 5080
+    }
+   ]
+  },
+  {
+   "text": "“Terima kasih, Tio. Pensilmu kembali utuh,” kata Dewi gembira.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "“Terima",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "kasih,",
+     "startMs": 300,
+     "endMs": 660
+    },
+    {
+     "token": "Tio.",
+     "startMs": 980,
+     "endMs": 1160
+    },
+    {
+     "token": "Pensilmu",
+     "startMs": 1740,
+     "endMs": 2060
+    },
+    {
+     "token": "kembali",
+     "startMs": 2060,
+     "endMs": 2620
+    },
+    {
+     "token": "utuh,”",
+     "startMs": 2620,
+     "endMs": 3240
+    },
+    {
+     "token": "kata",
+     "startMs": 3240,
+     "endMs": 3760
+    },
+    {
+     "token": "Dewi",
+     "startMs": 3760,
+     "endMs": 4280
+    },
+    {
+     "token": "gembira.",
+     "startMs": 4280,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "Tio tersenyum, lalu mereka menggambar taman bersama dengan pensil masing-masing.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Tio",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 500,
+     "endMs": 1040
+    },
+    {
+     "token": "lalu",
+     "startMs": 1340,
+     "endMs": 1700
+    },
+    {
+     "token": "mereka",
+     "startMs": 1700,
+     "endMs": 2100
+    },
+    {
+     "token": "menggambar",
+     "startMs": 2100,
+     "endMs": 2760
+    },
+    {
+     "token": "taman",
+     "startMs": 2760,
+     "endMs": 3180
+    },
+    {
+     "token": "bersama",
+     "startMs": 3180,
+     "endMs": 3660
+    },
+    {
+     "token": "dengan",
+     "startMs": 3660,
+     "endMs": 3980
+    },
+    {
+     "token": "pensil",
+     "startMs": 3980,
+     "endMs": 4540
+    },
+    {
+     "token": "masing-masing.",
+     "startMs": 4540,
+     "endMs": 5120
+    }
+   ]
+  }
+ ]
+}
