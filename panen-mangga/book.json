@@ -1,0 +1,530 @@
+{
+ "version": 1,
+ "id": "panen-mangga",
+ "title": "Panen Mangga",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi cerah, Tuti melihat mangga kuning bergelantungan di pohon halaman.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "cerah,",
+     "startMs": 300,
+     "endMs": 880
+    },
+    {
+     "token": "Tuti",
+     "startMs": 1140,
+     "endMs": 1520
+    },
+    {
+     "token": "melihat",
+     "startMs": 1520,
+     "endMs": 1840
+    },
+    {
+     "token": "mangga",
+     "startMs": 1840,
+     "endMs": 2140
+    },
+    {
+     "token": "kuning",
+     "startMs": 2140,
+     "endMs": 2700
+    },
+    {
+     "token": "bergelantungan",
+     "startMs": 2700,
+     "endMs": 3580
+    },
+    {
+     "token": "di",
+     "startMs": 3580,
+     "endMs": 3780
+    },
+    {
+     "token": "pohon",
+     "startMs": 3780,
+     "endMs": 4260
+    },
+    {
+     "token": "halaman.",
+     "startMs": 4260,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Ibu membawa keranjang rotan kosong ke bawah pohon mangga besar.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "membawa",
+     "startMs": 420,
+     "endMs": 980
+    },
+    {
+     "token": "keranjang",
+     "startMs": 980,
+     "endMs": 1660
+    },
+    {
+     "token": "rotan",
+     "startMs": 1660,
+     "endMs": 2080
+    },
+    {
+     "token": "kosong",
+     "startMs": 2080,
+     "endMs": 2720
+    },
+    {
+     "token": "ke",
+     "startMs": 2720,
+     "endMs": 2980
+    },
+    {
+     "token": "bawah",
+     "startMs": 2980,
+     "endMs": 3620
+    },
+    {
+     "token": "pohon",
+     "startMs": 3620,
+     "endMs": 3960
+    },
+    {
+     "token": "mangga",
+     "startMs": 3960,
+     "endMs": 4300
+    },
+    {
+     "token": "besar.",
+     "startMs": 4300,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Ayah menaiki tangga kayu perlahan sambil memegang batangnya erat.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ayah",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "menaiki",
+     "startMs": 540,
+     "endMs": 1160
+    },
+    {
+     "token": "tangga",
+     "startMs": 1160,
+     "endMs": 1660
+    },
+    {
+     "token": "kayu",
+     "startMs": 1660,
+     "endMs": 2160
+    },
+    {
+     "token": "perlahan",
+     "startMs": 2160,
+     "endMs": 2920
+    },
+    {
+     "token": "sambil",
+     "startMs": 3040,
+     "endMs": 3660
+    },
+    {
+     "token": "memegang",
+     "startMs": 3660,
+     "endMs": 4420
+    },
+    {
+     "token": "batangnya",
+     "startMs": 4420,
+     "endMs": 5080
+    },
+    {
+     "token": "erat.",
+     "startMs": 5080,
+     "endMs": 5560
+    }
+   ]
+  },
+  {
+   "text": "Ibu memegang tangga supaya tetap stabil dan aman.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "memegang",
+     "startMs": 460,
+     "endMs": 1080
+    },
+    {
+     "token": "tangga",
+     "startMs": 1080,
+     "endMs": 1560
+    },
+    {
+     "token": "supaya",
+     "startMs": 1560,
+     "endMs": 2260
+    },
+    {
+     "token": "tetap",
+     "startMs": 2260,
+     "endMs": 2740
+    },
+    {
+     "token": "stabil",
+     "startMs": 2740,
+     "endMs": 3200
+    },
+    {
+     "token": "dan",
+     "startMs": 3200,
+     "endMs": 3500
+    },
+    {
+     "token": "aman.",
+     "startMs": 3500,
+     "endMs": 3900
+    }
+   ]
+  },
+  {
+   "text": "Ayah memetik satu mangga kuning lalu menyerahkannya kepada Ibu.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ayah",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "memetik",
+     "startMs": 440,
+     "endMs": 960
+    },
+    {
+     "token": "satu",
+     "startMs": 960,
+     "endMs": 1400
+    },
+    {
+     "token": "mangga",
+     "startMs": 1400,
+     "endMs": 1700
+    },
+    {
+     "token": "kuning",
+     "startMs": 1700,
+     "endMs": 2340
+    },
+    {
+     "token": "lalu",
+     "startMs": 2680,
+     "endMs": 2960
+    },
+    {
+     "token": "menyerahkannya",
+     "startMs": 2960,
+     "endMs": 3920
+    },
+    {
+     "token": "kepada",
+     "startMs": 3920,
+     "endMs": 4220
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 4220,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Tuti meletakkan mangga itu perlahan ke dalam keranjang rotan.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Tuti",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 500,
+     "endMs": 1280
+    },
+    {
+     "token": "mangga",
+     "startMs": 1280,
+     "endMs": 1580
+    },
+    {
+     "token": "itu",
+     "startMs": 1580,
+     "endMs": 1860
+    },
+    {
+     "token": "perlahan",
+     "startMs": 1860,
+     "endMs": 2900
+    },
+    {
+     "token": "ke",
+     "startMs": 2900,
+     "endMs": 3120
+    },
+    {
+     "token": "dalam",
+     "startMs": 3120,
+     "endMs": 3540
+    },
+    {
+     "token": "keranjang",
+     "startMs": 3540,
+     "endMs": 4220
+    },
+    {
+     "token": "rotan.",
+     "startMs": 4220,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Satu demi satu, keranjang rotan mulai penuh mangga kuning.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Satu",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "demi",
+     "startMs": 620,
+     "endMs": 820
+    },
+    {
+     "token": "satu,",
+     "startMs": 820,
+     "endMs": 1260
+    },
+    {
+     "token": "keranjang",
+     "startMs": 1720,
+     "endMs": 2120
+    },
+    {
+     "token": "rotan",
+     "startMs": 2120,
+     "endMs": 2680
+    },
+    {
+     "token": "mulai",
+     "startMs": 2680,
+     "endMs": 3100
+    },
+    {
+     "token": "penuh",
+     "startMs": 3100,
+     "endMs": 3720
+    },
+    {
+     "token": "mangga",
+     "startMs": 3720,
+     "endMs": 4120
+    },
+    {
+     "token": "kuning.",
+     "startMs": 4120,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Tuti memilih beberapa mangga untuk dibagikan kepada tetangga sebelah.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Tuti",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "memilih",
+     "startMs": 480,
+     "endMs": 1220
+    },
+    {
+     "token": "beberapa",
+     "startMs": 1220,
+     "endMs": 1520
+    },
+    {
+     "token": "mangga",
+     "startMs": 1520,
+     "endMs": 2060
+    },
+    {
+     "token": "untuk",
+     "startMs": 2060,
+     "endMs": 2640
+    },
+    {
+     "token": "dibagikan",
+     "startMs": 2640,
+     "endMs": 3660
+    },
+    {
+     "token": "kepada",
+     "startMs": 3660,
+     "endMs": 4040
+    },
+    {
+     "token": "tetangga",
+     "startMs": 4040,
+     "endMs": 4660
+    },
+    {
+     "token": "sebelah.",
+     "startMs": 4660,
+     "endMs": 5180
+    }
+   ]
+  },
+  {
+   "text": "Bu Sari tersenyum menerima mangga dari tangan Tuti.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Bu",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "Sari",
+     "startMs": 360,
+     "endMs": 720
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 720,
+     "endMs": 1600
+    },
+    {
+     "token": "menerima",
+     "startMs": 1760,
+     "endMs": 2100
+    },
+    {
+     "token": "mangga",
+     "startMs": 2100,
+     "endMs": 2740
+    },
+    {
+     "token": "dari",
+     "startMs": 2740,
+     "endMs": 3080
+    },
+    {
+     "token": "tangan",
+     "startMs": 3080,
+     "endMs": 3680
+    },
+    {
+     "token": "Tuti.",
+     "startMs": 3680,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Keluarga Tuti makan mangga manis bersama di teras rumah.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Keluarga",
+     "startMs": 0,
+     "endMs": 700
+    },
+    {
+     "token": "Tuti",
+     "startMs": 700,
+     "endMs": 1520
+    },
+    {
+     "token": "makan",
+     "startMs": 1740,
+     "endMs": 2020
+    },
+    {
+     "token": "mangga",
+     "startMs": 2020,
+     "endMs": 2500
+    },
+    {
+     "token": "manis",
+     "startMs": 2500,
+     "endMs": 2980
+    },
+    {
+     "token": "bersama",
+     "startMs": 2980,
+     "endMs": 3540
+    },
+    {
+     "token": "di",
+     "startMs": 3540,
+     "endMs": 3900
+    },
+    {
+     "token": "teras",
+     "startMs": 3900,
+     "endMs": 4500
+    },
+    {
+     "token": "rumah.",
+     "startMs": 4500,
+     "endMs": 4940
+    }
+   ]
+  }
+ ]
+}

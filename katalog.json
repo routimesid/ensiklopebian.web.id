@@ -1512,6 +1512,18 @@
     "description": "Di desa hijau, Pak Belalang merawat sawah kecilnya setiap pagi."
   },
   {
+    "code": "panen-mangga",
+    "id": "panen-mangga",
+    "title": "Panen Mangga",
+    "category": "bergambar",
+    "label": "Cerita Bergambar",
+    "cover": "cover.webp",
+    "pages": 10,
+    "bytes": 2320212,
+    "durationMs": 49920,
+    "description": "Pagi cerah, Tuti melihat mangga kuning bergelantungan di pohon halaman."
+  },
+  {
     "code": "pasang-dan-surut-air-laut",
     "id": "pasang-dan-surut-air-laut",
     "title": "Pasang dan Surut Air Laut",
