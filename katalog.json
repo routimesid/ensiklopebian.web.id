@@ -876,6 +876,18 @@
     "description": "Di padang rumput hijau, Kelinci melompat sangat cepat sekali."
   },
   {
+    "code": "kenapa-ada-musim-hujan",
+    "id": "kenapa-ada-musim-hujan",
+    "title": "Kenapa Ada Musim Hujan?",
+    "category": "fakta",
+    "label": "Ensiklopedia dan Fakta",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2838057,
+    "durationMs": 50280,
+    "description": "Bayu memandang hujan turun di sawah hijau desanya."
+  },
+  {
     "code": "kenapa-ada-petir-dan-guntur",
     "id": "kenapa-ada-petir-dan-guntur",
     "title": "Kenapa Ada Petir dan Guntur?",

@@ -1,0 +1,564 @@
+{
+ "version": 1,
+ "id": "kenapa-ada-musim-hujan",
+ "title": "Kenapa Ada Musim Hujan?",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Bayu memandang hujan turun di sawah hijau desanya.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Bayu",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "memandang",
+     "startMs": 520,
+     "endMs": 1100
+    },
+    {
+     "token": "hujan",
+     "startMs": 1100,
+     "endMs": 1400
+    },
+    {
+     "token": "turun",
+     "startMs": 1400,
+     "endMs": 1960
+    },
+    {
+     "token": "di",
+     "startMs": 1960,
+     "endMs": 2180
+    },
+    {
+     "token": "sawah",
+     "startMs": 2180,
+     "endMs": 2640
+    },
+    {
+     "token": "hijau",
+     "startMs": 2640,
+     "endMs": 3140
+    },
+    {
+     "token": "desanya.",
+     "startMs": 3140,
+     "endMs": 3700
+    }
+   ]
+  },
+  {
+   "text": "“Kenapa hujan turun terus, Bu?” tanya Bayu penasaran.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Kenapa",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "hujan",
+     "startMs": 500,
+     "endMs": 900
+    },
+    {
+     "token": "turun",
+     "startMs": 900,
+     "endMs": 1340
+    },
+    {
+     "token": "terus,",
+     "startMs": 1340,
+     "endMs": 1670
+    },
+    {
+     "token": "Bu?”",
+     "startMs": 1670,
+     "endMs": 2000
+    },
+    {
+     "token": "tanya",
+     "startMs": 2000,
+     "endMs": 2860
+    },
+    {
+     "token": "Bayu",
+     "startMs": 2860,
+     "endMs": 3540
+    },
+    {
+     "token": "penasaran.",
+     "startMs": 3540,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Ibu menunjuk angin menggerakkan daun pohon mangga.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "menunjuk",
+     "startMs": 380,
+     "endMs": 860
+    },
+    {
+     "token": "angin",
+     "startMs": 860,
+     "endMs": 1440
+    },
+    {
+     "token": "menggerakkan",
+     "startMs": 1440,
+     "endMs": 2200
+    },
+    {
+     "token": "daun",
+     "startMs": 2200,
+     "endMs": 2620
+    },
+    {
+     "token": "pohon",
+     "startMs": 2620,
+     "endMs": 2920
+    },
+    {
+     "token": "mangga.",
+     "startMs": 2920,
+     "endMs": 3240
+    }
+   ]
+  },
+  {
+   "text": "Angin besar yang berganti arah disebut angin muson.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Angin",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "besar",
+     "startMs": 300,
+     "endMs": 660
+    },
+    {
+     "token": "yang",
+     "startMs": 660,
+     "endMs": 1040
+    },
+    {
+     "token": "berganti",
+     "startMs": 1040,
+     "endMs": 1620
+    },
+    {
+     "token": "arah",
+     "startMs": 1620,
+     "endMs": 2280
+    },
+    {
+     "token": "disebut",
+     "startMs": 2340,
+     "endMs": 2740
+    },
+    {
+     "token": "angin",
+     "startMs": 2740,
+     "endMs": 3520
+    },
+    {
+     "token": "muson.",
+     "startMs": 3520,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Di atas laut, air menguap menjadi uap tak terlihat.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 240
+    },
+    {
+     "token": "atas",
+     "startMs": 240,
+     "endMs": 540
+    },
+    {
+     "token": "laut,",
+     "startMs": 540,
+     "endMs": 860
+    },
+    {
+     "token": "air",
+     "startMs": 1420,
+     "endMs": 1680
+    },
+    {
+     "token": "menguap",
+     "startMs": 1680,
+     "endMs": 2320
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2320,
+     "endMs": 2740
+    },
+    {
+     "token": "uap",
+     "startMs": 2740,
+     "endMs": 3320
+    },
+    {
+     "token": "tak",
+     "startMs": 3320,
+     "endMs": 3540
+    },
+    {
+     "token": "terlihat.",
+     "startMs": 3540,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Angin muson barat membawa uap itu ke daratan.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Angin",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "muson",
+     "startMs": 380,
+     "endMs": 760
+    },
+    {
+     "token": "barat",
+     "startMs": 760,
+     "endMs": 1220
+    },
+    {
+     "token": "membawa",
+     "startMs": 1220,
+     "endMs": 1700
+    },
+    {
+     "token": "uap",
+     "startMs": 1700,
+     "endMs": 2040
+    },
+    {
+     "token": "itu",
+     "startMs": 2040,
+     "endMs": 2400
+    },
+    {
+     "token": "ke",
+     "startMs": 2400,
+     "endMs": 2600
+    },
+    {
+     "token": "daratan.",
+     "startMs": 2600,
+     "endMs": 3120
+    }
+   ]
+  },
+  {
+   "text": "Uap mendingin dan berkumpul menjadi awan tebal.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Uap",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "mendingin",
+     "startMs": 460,
+     "endMs": 1420
+    },
+    {
+     "token": "dan",
+     "startMs": 1420,
+     "endMs": 1740
+    },
+    {
+     "token": "berkumpul",
+     "startMs": 1740,
+     "endMs": 2600
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2600,
+     "endMs": 2960
+    },
+    {
+     "token": "awan",
+     "startMs": 2960,
+     "endMs": 3760
+    },
+    {
+     "token": "tebal.",
+     "startMs": 3760,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Awan tebal menurunkan hujan ke sawah dan rumah.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Awan",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "tebal",
+     "startMs": 440,
+     "endMs": 960
+    },
+    {
+     "token": "menurunkan",
+     "startMs": 960,
+     "endMs": 1780
+    },
+    {
+     "token": "hujan",
+     "startMs": 1780,
+     "endMs": 2220
+    },
+    {
+     "token": "ke",
+     "startMs": 2220,
+     "endMs": 2520
+    },
+    {
+     "token": "sawah",
+     "startMs": 2520,
+     "endMs": 3100
+    },
+    {
+     "token": "dan",
+     "startMs": 3100,
+     "endMs": 3500
+    },
+    {
+     "token": "rumah.",
+     "startMs": 3500,
+     "endMs": 4060
+    }
+   ]
+  },
+  {
+   "text": "Beberapa bulan kemudian, arah angin berganti lagi.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Beberapa",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "bulan",
+     "startMs": 500,
+     "endMs": 860
+    },
+    {
+     "token": "kemudian,",
+     "startMs": 860,
+     "endMs": 1520
+    },
+    {
+     "token": "arah",
+     "startMs": 1860,
+     "endMs": 2200
+    },
+    {
+     "token": "angin",
+     "startMs": 2200,
+     "endMs": 2500
+    },
+    {
+     "token": "berganti",
+     "startMs": 2500,
+     "endMs": 3260
+    },
+    {
+     "token": "lagi.",
+     "startMs": 3260,
+     "endMs": 3540
+    }
+   ]
+  },
+  {
+   "text": "Angin muson timur membawa udara yang lebih kering.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Angin",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "muson",
+     "startMs": 360,
+     "endMs": 720
+    },
+    {
+     "token": "timur",
+     "startMs": 720,
+     "endMs": 1200
+    },
+    {
+     "token": "membawa",
+     "startMs": 1200,
+     "endMs": 1700
+    },
+    {
+     "token": "udara",
+     "startMs": 1700,
+     "endMs": 2340
+    },
+    {
+     "token": "yang",
+     "startMs": 2340,
+     "endMs": 2540
+    },
+    {
+     "token": "lebih",
+     "startMs": 2540,
+     "endMs": 3000
+    },
+    {
+     "token": "kering.",
+     "startMs": 3000,
+     "endMs": 3460
+    }
+   ]
+  },
+  {
+   "text": "Langit cerah, Ibu dan Bayu menjemur padi bersama.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Langit",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "cerah,",
+     "startMs": 460,
+     "endMs": 1120
+    },
+    {
+     "token": "Ibu",
+     "startMs": 1240,
+     "endMs": 1720
+    },
+    {
+     "token": "dan",
+     "startMs": 1720,
+     "endMs": 1980
+    },
+    {
+     "token": "Bayu",
+     "startMs": 1980,
+     "endMs": 2680
+    },
+    {
+     "token": "menjemur",
+     "startMs": 2680,
+     "endMs": 3200
+    },
+    {
+     "token": "padi",
+     "startMs": 3200,
+     "endMs": 3560
+    },
+    {
+     "token": "bersama.",
+     "startMs": 3560,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Bayu tersenyum, musim berganti karena angin berganti arah.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Bayu",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 480,
+     "endMs": 1100
+    },
+    {
+     "token": "musim",
+     "startMs": 1500,
+     "endMs": 1880
+    },
+    {
+     "token": "berganti",
+     "startMs": 1880,
+     "endMs": 2440
+    },
+    {
+     "token": "karena",
+     "startMs": 2440,
+     "endMs": 2900
+    },
+    {
+     "token": "angin",
+     "startMs": 2900,
+     "endMs": 3640
+    },
+    {
+     "token": "berganti",
+     "startMs": 3640,
+     "endMs": 4160
+    },
+    {
+     "token": "arah.",
+     "startMs": 4160,
+     "endMs": 4640
+    }
+   ]
+  }
+ ]
+}
