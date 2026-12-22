@@ -1,0 +1,647 @@
+{
+ "version": 1,
+ "id": "menyapa-tetangga",
+ "title": "Menyapa Tetangga",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi cerah, Larisa berjalan santai melewati gang rumahnya yang rindang.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "cerah,",
+     "startMs": 300,
+     "endMs": 880
+    },
+    {
+     "token": "Larisa",
+     "startMs": 1160,
+     "endMs": 1640
+    },
+    {
+     "token": "berjalan",
+     "startMs": 1640,
+     "endMs": 2220
+    },
+    {
+     "token": "santai",
+     "startMs": 2220,
+     "endMs": 2920
+    },
+    {
+     "token": "melewati",
+     "startMs": 2920,
+     "endMs": 3440
+    },
+    {
+     "token": "gang",
+     "startMs": 3440,
+     "endMs": 3760
+    },
+    {
+     "token": "rumahnya",
+     "startMs": 3760,
+     "endMs": 4340
+    },
+    {
+     "token": "yang",
+     "startMs": 4340,
+     "endMs": 4540
+    },
+    {
+     "token": "rindang.",
+     "startMs": 4540,
+     "endMs": 5100
+    }
+   ]
+  },
+  {
+   "text": "Di teras rumah bercat kuning, Mbah Warti menyiram pot bunga matahari.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "teras",
+     "startMs": 360,
+     "endMs": 880
+    },
+    {
+     "token": "rumah",
+     "startMs": 880,
+     "endMs": 1100
+    },
+    {
+     "token": "bercat",
+     "startMs": 1100,
+     "endMs": 1600
+    },
+    {
+     "token": "kuning,",
+     "startMs": 1600,
+     "endMs": 2140
+    },
+    {
+     "token": "Mbah",
+     "startMs": 2480,
+     "endMs": 3380
+    },
+    {
+     "token": "Warti",
+     "startMs": 3380,
+     "endMs": 3640
+    },
+    {
+     "token": "menyiram",
+     "startMs": 3640,
+     "endMs": 3900
+    },
+    {
+     "token": "pot",
+     "startMs": 3900,
+     "endMs": 4230
+    },
+    {
+     "token": "bunga",
+     "startMs": 4230,
+     "endMs": 4560
+    },
+    {
+     "token": "matahari.",
+     "startMs": 4560,
+     "endMs": 5120
+    }
+   ]
+  },
+  {
+   "text": "Larisa berhenti di depan pagar hijau, tersenyum, lalu melambaikan tangan.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Larisa",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "berhenti",
+     "startMs": 460,
+     "endMs": 980
+    },
+    {
+     "token": "di",
+     "startMs": 980,
+     "endMs": 1300
+    },
+    {
+     "token": "depan",
+     "startMs": 1300,
+     "endMs": 1680
+    },
+    {
+     "token": "pagar",
+     "startMs": 1680,
+     "endMs": 2060
+    },
+    {
+     "token": "hijau,",
+     "startMs": 2060,
+     "endMs": 2680
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 2980,
+     "endMs": 3660
+    },
+    {
+     "token": "lalu",
+     "startMs": 3960,
+     "endMs": 4260
+    },
+    {
+     "token": "melambaikan",
+     "startMs": 4260,
+     "endMs": 5080
+    },
+    {
+     "token": "tangan.",
+     "startMs": 5080,
+     "endMs": 5520
+    }
+   ]
+  },
+  {
+   "text": "\"Selamat pagi, Mbah Warti!\" sapa Larisa dengan suara yang ramah.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "\"Selamat",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "pagi,",
+     "startMs": 400,
+     "endMs": 1220
+    },
+    {
+     "token": "Mbah",
+     "startMs": 1220,
+     "endMs": 1660
+    },
+    {
+     "token": "Warti!\"",
+     "startMs": 1660,
+     "endMs": 2240
+    },
+    {
+     "token": "sapa",
+     "startMs": 2240,
+     "endMs": 2880
+    },
+    {
+     "token": "Larisa",
+     "startMs": 2880,
+     "endMs": 3520
+    },
+    {
+     "token": "dengan",
+     "startMs": 3520,
+     "endMs": 3840
+    },
+    {
+     "token": "suara",
+     "startMs": 3840,
+     "endMs": 4300
+    },
+    {
+     "token": "yang",
+     "startMs": 4300,
+     "endMs": 4520
+    },
+    {
+     "token": "ramah.",
+     "startMs": 4520,
+     "endMs": 5020
+    }
+   ]
+  },
+  {
+   "text": "Mbah Warti tersenyum lebar. \"Selamat pagi, Larisa yang manis!\"",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Mbah",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "Warti",
+     "startMs": 440,
+     "endMs": 900
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 900,
+     "endMs": 1420
+    },
+    {
+     "token": "lebar.",
+     "startMs": 1420,
+     "endMs": 1800
+    },
+    {
+     "token": "\"Selamat",
+     "startMs": 2580,
+     "endMs": 2880
+    },
+    {
+     "token": "pagi,",
+     "startMs": 2880,
+     "endMs": 3480
+    },
+    {
+     "token": "Larisa",
+     "startMs": 3680,
+     "endMs": 3920
+    },
+    {
+     "token": "yang",
+     "startMs": 3920,
+     "endMs": 4300
+    },
+    {
+     "token": "manis!\"",
+     "startMs": 4300,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Tas belanja anyaman kuning Mbah Warti tampak berat dekat pagar.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Tas",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "belanja",
+     "startMs": 260,
+     "endMs": 740
+    },
+    {
+     "token": "anyaman",
+     "startMs": 740,
+     "endMs": 1280
+    },
+    {
+     "token": "kuning",
+     "startMs": 1280,
+     "endMs": 1880
+    },
+    {
+     "token": "Mbah",
+     "startMs": 1880,
+     "endMs": 2420
+    },
+    {
+     "token": "Warti",
+     "startMs": 2420,
+     "endMs": 3020
+    },
+    {
+     "token": "tampak",
+     "startMs": 3020,
+     "endMs": 3600
+    },
+    {
+     "token": "berat",
+     "startMs": 3600,
+     "endMs": 4160
+    },
+    {
+     "token": "dekat",
+     "startMs": 4160,
+     "endMs": 4460
+    },
+    {
+     "token": "pagar.",
+     "startMs": 4460,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "\"Boleh Larisa bantu membawakan tas belanja ini, Mbah?\" tanya Larisa sopan.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "\"Boleh",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "Larisa",
+     "startMs": 600,
+     "endMs": 980
+    },
+    {
+     "token": "bantu",
+     "startMs": 980,
+     "endMs": 1460
+    },
+    {
+     "token": "membawakan",
+     "startMs": 1460,
+     "endMs": 2080
+    },
+    {
+     "token": "tas",
+     "startMs": 2080,
+     "endMs": 2440
+    },
+    {
+     "token": "belanja",
+     "startMs": 2440,
+     "endMs": 2860
+    },
+    {
+     "token": "ini,",
+     "startMs": 2860,
+     "endMs": 3160
+    },
+    {
+     "token": "Mbah?\"",
+     "startMs": 3160,
+     "endMs": 3360
+    },
+    {
+     "token": "tanya",
+     "startMs": 3960,
+     "endMs": 4360
+    },
+    {
+     "token": "Larisa",
+     "startMs": 4360,
+     "endMs": 5000
+    },
+    {
+     "token": "sopan.",
+     "startMs": 5000,
+     "endMs": 5440
+    }
+   ]
+  },
+  {
+   "text": "Mbah Warti mengangguk gembira. Larisa membawa tas ke teras hati-hati.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Mbah",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "Warti",
+     "startMs": 460,
+     "endMs": 820
+    },
+    {
+     "token": "mengangguk",
+     "startMs": 820,
+     "endMs": 1460
+    },
+    {
+     "token": "gembira.",
+     "startMs": 1460,
+     "endMs": 2000
+    },
+    {
+     "token": "Larisa",
+     "startMs": 2700,
+     "endMs": 3100
+    },
+    {
+     "token": "membawa",
+     "startMs": 3100,
+     "endMs": 3560
+    },
+    {
+     "token": "tas",
+     "startMs": 3560,
+     "endMs": 3880
+    },
+    {
+     "token": "ke",
+     "startMs": 3880,
+     "endMs": 4160
+    },
+    {
+     "token": "teras",
+     "startMs": 4160,
+     "endMs": 4440
+    },
+    {
+     "token": "hati-hati.",
+     "startMs": 4440,
+     "endMs": 5200
+    }
+   ]
+  },
+  {
+   "text": "Di dalam tas ada pisang kuning dan sayur hijau segar.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "dalam",
+     "startMs": 320,
+     "endMs": 680
+    },
+    {
+     "token": "tas",
+     "startMs": 680,
+     "endMs": 1040
+    },
+    {
+     "token": "ada",
+     "startMs": 1440,
+     "endMs": 1680
+    },
+    {
+     "token": "pisang",
+     "startMs": 1680,
+     "endMs": 2260
+    },
+    {
+     "token": "kuning",
+     "startMs": 2260,
+     "endMs": 2780
+    },
+    {
+     "token": "dan",
+     "startMs": 2780,
+     "endMs": 3040
+    },
+    {
+     "token": "sayur",
+     "startMs": 3040,
+     "endMs": 3740
+    },
+    {
+     "token": "hijau",
+     "startMs": 3740,
+     "endMs": 4080
+    },
+    {
+     "token": "segar.",
+     "startMs": 4080,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "\"Terima kasih, Larisa. Sapaanmu membuat pagi Mbah terasa ceria.\" kata Mbah.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "\"Terima",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "kasih,",
+     "startMs": 280,
+     "endMs": 620
+    },
+    {
+     "token": "Larisa.",
+     "startMs": 900,
+     "endMs": 1220
+    },
+    {
+     "token": "Sapaanmu",
+     "startMs": 2100,
+     "endMs": 2560
+    },
+    {
+     "token": "membuat",
+     "startMs": 2560,
+     "endMs": 2940
+    },
+    {
+     "token": "pagi",
+     "startMs": 2940,
+     "endMs": 3400
+    },
+    {
+     "token": "Mbah",
+     "startMs": 3400,
+     "endMs": 3740
+    },
+    {
+     "token": "terasa",
+     "startMs": 3740,
+     "endMs": 4100
+    },
+    {
+     "token": "ceria.\"",
+     "startMs": 4100,
+     "endMs": 4720
+    },
+    {
+     "token": "kata",
+     "startMs": 5100,
+     "endMs": 5340
+    },
+    {
+     "token": "Mbah.",
+     "startMs": 5340,
+     "endMs": 5660
+    }
+   ]
+  },
+  {
+   "text": "Larisa melambai lagi sambil tersenyum. Menyapa tetangga membuat hati gembira.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Larisa",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "melambai",
+     "startMs": 520,
+     "endMs": 1160
+    },
+    {
+     "token": "lagi",
+     "startMs": 1160,
+     "endMs": 1520
+    },
+    {
+     "token": "sambil",
+     "startMs": 1520,
+     "endMs": 2020
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 2020,
+     "endMs": 2680
+    },
+    {
+     "token": "Menyapa",
+     "startMs": 3260,
+     "endMs": 3600
+    },
+    {
+     "token": "tetangga",
+     "startMs": 3600,
+     "endMs": 4280
+    },
+    {
+     "token": "membuat",
+     "startMs": 4280,
+     "endMs": 4840
+    },
+    {
+     "token": "hati",
+     "startMs": 4840,
+     "endMs": 5320
+    },
+    {
+     "token": "gembira.",
+     "startMs": 5320,
+     "endMs": 6000
+    }
+   ]
+  }
+ ]
+}

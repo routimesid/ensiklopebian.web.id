@@ -1224,6 +1224,18 @@
     "description": "Sinta berlari kecil menuju taman sekolah yang cerah."
   },
   {
+    "code": "menyapa-tetangga",
+    "id": "menyapa-tetangga",
+    "title": "Menyapa Tetangga",
+    "category": "akhlak",
+    "label": "Akhlak dan Kebiasaan Baik",
+    "cover": "cover.webp",
+    "pages": 11,
+    "bytes": 2605632,
+    "durationMs": 60216,
+    "description": "Pagi cerah, Larisa berjalan santai melewati gang rumahnya yang rindang."
+  },
+  {
     "code": "menyapu-halaman",
     "id": "menyapu-halaman",
     "title": "Menyapu Halaman",
