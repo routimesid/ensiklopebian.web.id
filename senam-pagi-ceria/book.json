@@ -1,0 +1,699 @@
+{
+ "version": 1,
+ "id": "senam-pagi-ceria",
+ "title": "Senam Pagi Ceria",
+ "locale": "id-ID",
+ "category": "aktivitas",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi cerah, Keyla dan Faris berkumpul di lapangan sekolah yang hijau.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "cerah,",
+     "startMs": 340,
+     "endMs": 900
+    },
+    {
+     "token": "Keyla",
+     "startMs": 1220,
+     "endMs": 1460
+    },
+    {
+     "token": "dan",
+     "startMs": 1460,
+     "endMs": 1740
+    },
+    {
+     "token": "Faris",
+     "startMs": 1740,
+     "endMs": 2120
+    },
+    {
+     "token": "berkumpul",
+     "startMs": 2120,
+     "endMs": 2880
+    },
+    {
+     "token": "di",
+     "startMs": 2880,
+     "endMs": 3080
+    },
+    {
+     "token": "lapangan",
+     "startMs": 3080,
+     "endMs": 3580
+    },
+    {
+     "token": "sekolah",
+     "startMs": 3580,
+     "endMs": 4020
+    },
+    {
+     "token": "yang",
+     "startMs": 4020,
+     "endMs": 4180
+    },
+    {
+     "token": "hijau.",
+     "startMs": 4180,
+     "endMs": 4800
+    }
+   ]
+  },
+  {
+   "text": "Pak Dimas menyalakan speaker biru, lalu musik senam mulai terdengar ceria.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Pak",
+     "startMs": 0,
+     "endMs": 200
+    },
+    {
+     "token": "Dimas",
+     "startMs": 200,
+     "endMs": 680
+    },
+    {
+     "token": "menyalakan",
+     "startMs": 680,
+     "endMs": 1280
+    },
+    {
+     "token": "speaker",
+     "startMs": 1280,
+     "endMs": 1740
+    },
+    {
+     "token": "biru,",
+     "startMs": 1740,
+     "endMs": 2280
+    },
+    {
+     "token": "lalu",
+     "startMs": 2680,
+     "endMs": 3000
+    },
+    {
+     "token": "musik",
+     "startMs": 3000,
+     "endMs": 3560
+    },
+    {
+     "token": "senam",
+     "startMs": 3560,
+     "endMs": 3840
+    },
+    {
+     "token": "mulai",
+     "startMs": 3840,
+     "endMs": 4400
+    },
+    {
+     "token": "terdengar",
+     "startMs": 4400,
+     "endMs": 5040
+    },
+    {
+     "token": "ceria.",
+     "startMs": 5040,
+     "endMs": 5620
+    }
+   ]
+  },
+  {
+   "text": "Semua berdiri rapi, kaki dibuka selebar bahu, tangan di pinggang.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Semua",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "berdiri",
+     "startMs": 480,
+     "endMs": 930
+    },
+    {
+     "token": "rapi,",
+     "startMs": 930,
+     "endMs": 1380
+    },
+    {
+     "token": "kaki",
+     "startMs": 1380,
+     "endMs": 2100
+    },
+    {
+     "token": "dibuka",
+     "startMs": 2100,
+     "endMs": 2540
+    },
+    {
+     "token": "selebar",
+     "startMs": 2540,
+     "endMs": 3060
+    },
+    {
+     "token": "bahu,",
+     "startMs": 3060,
+     "endMs": 3520
+    },
+    {
+     "token": "tangan",
+     "startMs": 3520,
+     "endMs": 4140
+    },
+    {
+     "token": "di",
+     "startMs": 4140,
+     "endMs": 4280
+    },
+    {
+     "token": "pinggang.",
+     "startMs": 4280,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "Tarik napas pelan, lalu angkat kedua tangan tinggi ke langit.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Tarik",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "napas",
+     "startMs": 420,
+     "endMs": 800
+    },
+    {
+     "token": "pelan,",
+     "startMs": 800,
+     "endMs": 1460
+    },
+    {
+     "token": "lalu",
+     "startMs": 1700,
+     "endMs": 2140
+    },
+    {
+     "token": "angkat",
+     "startMs": 2140,
+     "endMs": 2760
+    },
+    {
+     "token": "kedua",
+     "startMs": 2760,
+     "endMs": 3120
+    },
+    {
+     "token": "tangan",
+     "startMs": 3120,
+     "endMs": 3660
+    },
+    {
+     "token": "tinggi",
+     "startMs": 3660,
+     "endMs": 4180
+    },
+    {
+     "token": "ke",
+     "startMs": 4180,
+     "endMs": 4340
+    },
+    {
+     "token": "langit.",
+     "startMs": 4340,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Putar bahu perlahan ke depan, lalu putar lagi ke belakang.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Putar",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "bahu",
+     "startMs": 640,
+     "endMs": 1180
+    },
+    {
+     "token": "perlahan",
+     "startMs": 1180,
+     "endMs": 1940
+    },
+    {
+     "token": "ke",
+     "startMs": 1940,
+     "endMs": 2040
+    },
+    {
+     "token": "depan,",
+     "startMs": 2040,
+     "endMs": 2620
+    },
+    {
+     "token": "lalu",
+     "startMs": 2800,
+     "endMs": 3320
+    },
+    {
+     "token": "putar",
+     "startMs": 3320,
+     "endMs": 3980
+    },
+    {
+     "token": "lagi",
+     "startMs": 3980,
+     "endMs": 4260
+    },
+    {
+     "token": "ke",
+     "startMs": 4260,
+     "endMs": 4420
+    },
+    {
+     "token": "belakang.",
+     "startMs": 4420,
+     "endMs": 5020
+    }
+   ]
+  },
+  {
+   "text": "Miringkan badan ke kanan, lalu miringkan perlahan ke kiri.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Miringkan",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "badan",
+     "startMs": 720,
+     "endMs": 1200
+    },
+    {
+     "token": "ke",
+     "startMs": 1200,
+     "endMs": 1360
+    },
+    {
+     "token": "kanan,",
+     "startMs": 1360,
+     "endMs": 1940
+    },
+    {
+     "token": "lalu",
+     "startMs": 2340,
+     "endMs": 2760
+    },
+    {
+     "token": "miringkan",
+     "startMs": 2760,
+     "endMs": 3720
+    },
+    {
+     "token": "perlahan",
+     "startMs": 3720,
+     "endMs": 4380
+    },
+    {
+     "token": "ke",
+     "startMs": 4380,
+     "endMs": 4630
+    },
+    {
+     "token": "kiri.",
+     "startMs": 4630,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Ayunkan tangan seperti baling-baling sambil melangkah di tempat dengan ringan.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ayunkan",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "tangan",
+     "startMs": 500,
+     "endMs": 960
+    },
+    {
+     "token": "seperti",
+     "startMs": 960,
+     "endMs": 1340
+    },
+    {
+     "token": "baling-baling",
+     "startMs": 1340,
+     "endMs": 2380
+    },
+    {
+     "token": "sambil",
+     "startMs": 2540,
+     "endMs": 2980
+    },
+    {
+     "token": "melangkah",
+     "startMs": 2980,
+     "endMs": 3480
+    },
+    {
+     "token": "di",
+     "startMs": 3480,
+     "endMs": 3640
+    },
+    {
+     "token": "tempat",
+     "startMs": 3640,
+     "endMs": 4000
+    },
+    {
+     "token": "dengan",
+     "startMs": 4000,
+     "endMs": 4280
+    },
+    {
+     "token": "ringan.",
+     "startMs": 4280,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Lompat kecil dua kali, lalu tepuk tangan di atas kepala.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Lompat",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "kecil",
+     "startMs": 440,
+     "endMs": 740
+    },
+    {
+     "token": "dua",
+     "startMs": 740,
+     "endMs": 1040
+    },
+    {
+     "token": "kali,",
+     "startMs": 1040,
+     "endMs": 1480
+    },
+    {
+     "token": "lalu",
+     "startMs": 1840,
+     "endMs": 2220
+    },
+    {
+     "token": "tepuk",
+     "startMs": 2220,
+     "endMs": 2740
+    },
+    {
+     "token": "tangan",
+     "startMs": 2740,
+     "endMs": 3140
+    },
+    {
+     "token": "di",
+     "startMs": 3140,
+     "endMs": 3300
+    },
+    {
+     "token": "atas",
+     "startMs": 3300,
+     "endMs": 3720
+    },
+    {
+     "token": "kepala.",
+     "startMs": 3720,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Sentuh lutut kanan, lalu sentuh lutut kiri bergantian dengan semangat.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Sentuh",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "lutut",
+     "startMs": 540,
+     "endMs": 920
+    },
+    {
+     "token": "kanan,",
+     "startMs": 920,
+     "endMs": 1460
+    },
+    {
+     "token": "lalu",
+     "startMs": 1760,
+     "endMs": 2140
+    },
+    {
+     "token": "sentuh",
+     "startMs": 2140,
+     "endMs": 2780
+    },
+    {
+     "token": "lutut",
+     "startMs": 2780,
+     "endMs": 3160
+    },
+    {
+     "token": "kiri",
+     "startMs": 3160,
+     "endMs": 3420
+    },
+    {
+     "token": "bergantian",
+     "startMs": 3420,
+     "endMs": 4100
+    },
+    {
+     "token": "dengan",
+     "startMs": 4100,
+     "endMs": 4460
+    },
+    {
+     "token": "semangat.",
+     "startMs": 4460,
+     "endMs": 5400
+    }
+   ]
+  },
+  {
+   "text": "Berjalan melingkar mengikuti irama, jangan berdesakan dengan teman di sampingmu.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Berjalan",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "melingkar",
+     "startMs": 540,
+     "endMs": 1220
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 1220,
+     "endMs": 1820
+    },
+    {
+     "token": "irama,",
+     "startMs": 1820,
+     "endMs": 2400
+    },
+    {
+     "token": "jangan",
+     "startMs": 2400,
+     "endMs": 3320
+    },
+    {
+     "token": "berdesakan",
+     "startMs": 3320,
+     "endMs": 4400
+    },
+    {
+     "token": "dengan",
+     "startMs": 4400,
+     "endMs": 4720
+    },
+    {
+     "token": "teman",
+     "startMs": 4720,
+     "endMs": 5100
+    },
+    {
+     "token": "di",
+     "startMs": 5100,
+     "endMs": 5240
+    },
+    {
+     "token": "sampingmu.",
+     "startMs": 5240,
+     "endMs": 5820
+    }
+   ]
+  },
+  {
+   "text": "Musik melambat, tarik napas dalam, lalu hembuskan perlahan sambil tersenyum.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Musik",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "melambat,",
+     "startMs": 520,
+     "endMs": 1520
+    },
+    {
+     "token": "tarik",
+     "startMs": 1920,
+     "endMs": 2180
+    },
+    {
+     "token": "napas",
+     "startMs": 2180,
+     "endMs": 2540
+    },
+    {
+     "token": "dalam,",
+     "startMs": 2540,
+     "endMs": 2960
+    },
+    {
+     "token": "lalu",
+     "startMs": 3640,
+     "endMs": 3920
+    },
+    {
+     "token": "hembuskan",
+     "startMs": 3920,
+     "endMs": 4560
+    },
+    {
+     "token": "perlahan",
+     "startMs": 4560,
+     "endMs": 5280
+    },
+    {
+     "token": "sambil",
+     "startMs": 5280,
+     "endMs": 5660
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 5660,
+     "endMs": 6300
+    }
+   ]
+  },
+  {
+   "text": "Badan terasa hangat dan segar. Senam pagi membuat kita ceria!",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Badan",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "terasa",
+     "startMs": 520,
+     "endMs": 900
+    },
+    {
+     "token": "hangat",
+     "startMs": 900,
+     "endMs": 1500
+    },
+    {
+     "token": "dan",
+     "startMs": 1500,
+     "endMs": 1720
+    },
+    {
+     "token": "segar.",
+     "startMs": 1720,
+     "endMs": 2180
+    },
+    {
+     "token": "Senam",
+     "startMs": 2700,
+     "endMs": 3060
+    },
+    {
+     "token": "pagi",
+     "startMs": 3060,
+     "endMs": 3420
+    },
+    {
+     "token": "membuat",
+     "startMs": 3420,
+     "endMs": 3840
+    },
+    {
+     "token": "kita",
+     "startMs": 3840,
+     "endMs": 4260
+    },
+    {
+     "token": "ceria!",
+     "startMs": 4260,
+     "endMs": 4940
+    }
+   ]
+  }
+ ]
+}

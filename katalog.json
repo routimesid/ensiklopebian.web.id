@@ -1596,6 +1596,18 @@
     "description": "Di ladang hijau, Semut membawa jagung kuning yang besar."
   },
   {
+    "code": "senam-pagi-ceria",
+    "id": "senam-pagi-ceria",
+    "title": "Senam Pagi Ceria",
+    "category": "aktivitas",
+    "label": "Aktivitas",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2772159,
+    "durationMs": 64440,
+    "description": "Pagi cerah, Keyla dan Faris berkumpul di lapangan sekolah yang hijau."
+  },
+  {
     "code": "sepeda-merah-baru",
     "id": "sepeda-merah-baru",
     "title": "Sepeda Merah Baru",
