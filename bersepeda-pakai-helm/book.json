@@ -1,0 +1,505 @@
+{
+ "version": 1,
+ "id": "bersepeda-pakai-helm",
+ "title": "Bersepeda Pakai Helm",
+ "locale": "id-ID",
+ "category": "aktivitas",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Gilang mengambil helm biru dari rak dekat pintu rumah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Gilang",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "mengambil",
+     "startMs": 520,
+     "endMs": 1240
+    },
+    {
+     "token": "helm",
+     "startMs": 1240,
+     "endMs": 1500
+    },
+    {
+     "token": "biru",
+     "startMs": 1500,
+     "endMs": 2120
+    },
+    {
+     "token": "dari",
+     "startMs": 2120,
+     "endMs": 2380
+    },
+    {
+     "token": "rak",
+     "startMs": 2380,
+     "endMs": 2880
+    },
+    {
+     "token": "dekat",
+     "startMs": 2880,
+     "endMs": 3380
+    },
+    {
+     "token": "pintu",
+     "startMs": 3380,
+     "endMs": 3780
+    },
+    {
+     "token": "rumah.",
+     "startMs": 3780,
+     "endMs": 4040
+    }
+   ]
+  },
+  {
+   "text": "Ayah membantu Gilang memasang helm di atas kepalanya perlahan.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ayah",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "membantu",
+     "startMs": 500,
+     "endMs": 1020
+    },
+    {
+     "token": "Gilang",
+     "startMs": 1020,
+     "endMs": 1560
+    },
+    {
+     "token": "memasang",
+     "startMs": 1560,
+     "endMs": 2060
+    },
+    {
+     "token": "helm",
+     "startMs": 2060,
+     "endMs": 2380
+    },
+    {
+     "token": "di",
+     "startMs": 2380,
+     "endMs": 2620
+    },
+    {
+     "token": "atas",
+     "startMs": 2620,
+     "endMs": 2880
+    },
+    {
+     "token": "kepalanya",
+     "startMs": 2880,
+     "endMs": 3460
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 3460,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Klik! Tali helm terpasang pas di bawah dagu Gilang.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Klik!",
+     "startMs": 0,
+     "endMs": 220
+    },
+    {
+     "token": "Tali",
+     "startMs": 820,
+     "endMs": 1260
+    },
+    {
+     "token": "helm",
+     "startMs": 1260,
+     "endMs": 1540
+    },
+    {
+     "token": "terpasang",
+     "startMs": 1540,
+     "endMs": 2260
+    },
+    {
+     "token": "pas",
+     "startMs": 2260,
+     "endMs": 2720
+    },
+    {
+     "token": "di",
+     "startMs": 2720,
+     "endMs": 2920
+    },
+    {
+     "token": "bawah",
+     "startMs": 2920,
+     "endMs": 3220
+    },
+    {
+     "token": "dagu",
+     "startMs": 3220,
+     "endMs": 3620
+    },
+    {
+     "token": "Gilang.",
+     "startMs": 3620,
+     "endMs": 4100
+    }
+   ]
+  },
+  {
+   "text": "Gilang menaiki sepeda hijaunya di halaman yang datar.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Gilang",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "menaiki",
+     "startMs": 660,
+     "endMs": 1200
+    },
+    {
+     "token": "sepeda",
+     "startMs": 1200,
+     "endMs": 1740
+    },
+    {
+     "token": "hijaunya",
+     "startMs": 1740,
+     "endMs": 2160
+    },
+    {
+     "token": "di",
+     "startMs": 2160,
+     "endMs": 2600
+    },
+    {
+     "token": "halaman",
+     "startMs": 2600,
+     "endMs": 3320
+    },
+    {
+     "token": "yang",
+     "startMs": 3320,
+     "endMs": 3500
+    },
+    {
+     "token": "datar.",
+     "startMs": 3500,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Ayah berjalan di samping sambil memperhatikan Gilang bersepeda.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ayah",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "berjalan",
+     "startMs": 640,
+     "endMs": 1100
+    },
+    {
+     "token": "di",
+     "startMs": 1100,
+     "endMs": 1300
+    },
+    {
+     "token": "samping",
+     "startMs": 1300,
+     "endMs": 1960
+    },
+    {
+     "token": "sambil",
+     "startMs": 2140,
+     "endMs": 2740
+    },
+    {
+     "token": "memperhatikan",
+     "startMs": 2740,
+     "endMs": 3600
+    },
+    {
+     "token": "Gilang",
+     "startMs": 3600,
+     "endMs": 4240
+    },
+    {
+     "token": "bersepeda.",
+     "startMs": 4240,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Gilang mengayuh pelan-pelan mengikuti jalan kecil di taman.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Gilang",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "mengayuh",
+     "startMs": 560,
+     "endMs": 1040
+    },
+    {
+     "token": "pelan-pelan",
+     "startMs": 1040,
+     "endMs": 2020
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 2020,
+     "endMs": 2700
+    },
+    {
+     "token": "jalan",
+     "startMs": 2700,
+     "endMs": 3240
+    },
+    {
+     "token": "kecil",
+     "startMs": 3240,
+     "endMs": 3680
+    },
+    {
+     "token": "di",
+     "startMs": 3680,
+     "endMs": 3960
+    },
+    {
+     "token": "taman.",
+     "startMs": 3960,
+     "endMs": 4240
+    }
+   ]
+  },
+  {
+   "text": "Ia berhenti sebelum belokan lalu melihat ke kanan kiri.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "berhenti",
+     "startMs": 260,
+     "endMs": 820
+    },
+    {
+     "token": "sebelum",
+     "startMs": 820,
+     "endMs": 1240
+    },
+    {
+     "token": "belokan",
+     "startMs": 1240,
+     "endMs": 1960
+    },
+    {
+     "token": "lalu",
+     "startMs": 2220,
+     "endMs": 2520
+    },
+    {
+     "token": "melihat",
+     "startMs": 2520,
+     "endMs": 2980
+    },
+    {
+     "token": "ke",
+     "startMs": 2980,
+     "endMs": 3300
+    },
+    {
+     "token": "kanan",
+     "startMs": 3300,
+     "endMs": 4000
+    },
+    {
+     "token": "kiri.",
+     "startMs": 4000,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Jalan aman, Gilang mengayuh lagi dengan hati gembira.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Jalan",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "aman,",
+     "startMs": 460,
+     "endMs": 840
+    },
+    {
+     "token": "Gilang",
+     "startMs": 1420,
+     "endMs": 1780
+    },
+    {
+     "token": "mengayuh",
+     "startMs": 1780,
+     "endMs": 2340
+    },
+    {
+     "token": "lagi",
+     "startMs": 2340,
+     "endMs": 2660
+    },
+    {
+     "token": "dengan",
+     "startMs": 2660,
+     "endMs": 3040
+    },
+    {
+     "token": "hati",
+     "startMs": 3040,
+     "endMs": 3760
+    },
+    {
+     "token": "gembira.",
+     "startMs": 3760,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Gilang berhenti perlahan dan menurunkan kakinya ke tanah.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Gilang",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "berhenti",
+     "startMs": 560,
+     "endMs": 980
+    },
+    {
+     "token": "perlahan",
+     "startMs": 980,
+     "endMs": 1740
+    },
+    {
+     "token": "dan",
+     "startMs": 1740,
+     "endMs": 2220
+    },
+    {
+     "token": "menurunkan",
+     "startMs": 2220,
+     "endMs": 3220
+    },
+    {
+     "token": "kakinya",
+     "startMs": 3220,
+     "endMs": 3660
+    },
+    {
+     "token": "ke",
+     "startMs": 3660,
+     "endMs": 3930
+    },
+    {
+     "token": "tanah.",
+     "startMs": 3930,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Helm biru melindungi kepala Gilang selama bersepeda dengan aman.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Helm",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "biru",
+     "startMs": 440,
+     "endMs": 780
+    },
+    {
+     "token": "melindungi",
+     "startMs": 780,
+     "endMs": 1520
+    },
+    {
+     "token": "kepala",
+     "startMs": 1520,
+     "endMs": 1900
+    },
+    {
+     "token": "Gilang",
+     "startMs": 1900,
+     "endMs": 2500
+    },
+    {
+     "token": "selama",
+     "startMs": 2500,
+     "endMs": 2960
+    },
+    {
+     "token": "bersepeda",
+     "startMs": 2960,
+     "endMs": 3640
+    },
+    {
+     "token": "dengan",
+     "startMs": 3640,
+     "endMs": 3880
+    },
+    {
+     "token": "aman.",
+     "startMs": 3880,
+     "endMs": 4220
+    }
+   ]
+  }
+ ]
+}

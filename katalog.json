@@ -480,6 +480,18 @@
     "description": "Fandi membawa papan congklak kayu ke beranda rumah Nadia."
   },
   {
+    "code": "bersepeda-pakai-helm",
+    "id": "bersepeda-pakai-helm",
+    "title": "Bersepeda Pakai Helm",
+    "category": "aktivitas",
+    "label": "Aktivitas",
+    "cover": "cover.webp",
+    "pages": 10,
+    "bytes": 2180119,
+    "durationMs": 45816,
+    "description": "Gilang mengambil helm biru dari rak dekat pintu rumah."
+  },
+  {
     "code": "besar-dan-kecil",
     "id": "besar-dan-kecil",
     "title": "Besar dan Kecil",
