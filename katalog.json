@@ -1440,6 +1440,18 @@
     "description": "Di bangku taman, tali sepatu biru Laras terlepas dan menjuntai."
   },
   {
+    "code": "menjaga-sungai-tetap-bersih",
+    "id": "menjaga-sungai-tetap-bersih",
+    "title": "Menjaga Sungai Tetap Bersih",
+    "category": "akhlak",
+    "label": "Akhlak dan Kebiasaan Baik",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 3037221,
+    "durationMs": 52728,
+    "description": "Pagi cerah, Kania dan Dimas piknik di tepi sungai."
+  },
+  {
     "code": "menolong-teman-yang-jatuh",
     "id": "menolong-teman-yang-jatuh",
     "title": "Menolong Teman yang Jatuh",

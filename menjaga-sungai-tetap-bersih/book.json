@@ -1,0 +1,614 @@
+{
+ "version": 1,
+ "id": "menjaga-sungai-tetap-bersih",
+ "title": "Menjaga Sungai Tetap Bersih",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi cerah, Kania dan Dimas piknik di tepi sungai.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "cerah,",
+     "startMs": 300,
+     "endMs": 860
+    },
+    {
+     "token": "Kania",
+     "startMs": 1260,
+     "endMs": 1600
+    },
+    {
+     "token": "dan",
+     "startMs": 1600,
+     "endMs": 1920
+    },
+    {
+     "token": "Dimas",
+     "startMs": 1920,
+     "endMs": 2480
+    },
+    {
+     "token": "piknik",
+     "startMs": 2480,
+     "endMs": 2920
+    },
+    {
+     "token": "di",
+     "startMs": 2920,
+     "endMs": 3240
+    },
+    {
+     "token": "tepi",
+     "startMs": 3240,
+     "endMs": 3620
+    },
+    {
+     "token": "sungai.",
+     "startMs": 3620,
+     "endMs": 4060
+    }
+   ]
+  },
+  {
+   "text": "Air sungai mengalir jernih di antara batu dan pohon rindang.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Air",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "sungai",
+     "startMs": 320,
+     "endMs": 900
+    },
+    {
+     "token": "mengalir",
+     "startMs": 900,
+     "endMs": 1500
+    },
+    {
+     "token": "jernih",
+     "startMs": 1500,
+     "endMs": 2240
+    },
+    {
+     "token": "di",
+     "startMs": 2240,
+     "endMs": 2440
+    },
+    {
+     "token": "antara",
+     "startMs": 2440,
+     "endMs": 2860
+    },
+    {
+     "token": "batu",
+     "startMs": 2860,
+     "endMs": 3600
+    },
+    {
+     "token": "dan",
+     "startMs": 3600,
+     "endMs": 3800
+    },
+    {
+     "token": "pohon",
+     "startMs": 3800,
+     "endMs": 4400
+    },
+    {
+     "token": "rindang.",
+     "startMs": 4400,
+     "endMs": 5020
+    }
+   ]
+  },
+  {
+   "text": "Angin meniup bungkus roti ke dekat air sungai.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Angin",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "meniup",
+     "startMs": 540,
+     "endMs": 1080
+    },
+    {
+     "token": "bungkus",
+     "startMs": 1080,
+     "endMs": 1540
+    },
+    {
+     "token": "roti",
+     "startMs": 1540,
+     "endMs": 2040
+    },
+    {
+     "token": "ke",
+     "startMs": 2040,
+     "endMs": 2200
+    },
+    {
+     "token": "dekat",
+     "startMs": 2200,
+     "endMs": 2680
+    },
+    {
+     "token": "air",
+     "startMs": 2680,
+     "endMs": 2860
+    },
+    {
+     "token": "sungai.",
+     "startMs": 2860,
+     "endMs": 3380
+    }
+   ]
+  },
+  {
+   "text": "Kania menangkap bungkus itu sebelum jatuh ke sungai.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Kania",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "menangkap",
+     "startMs": 460,
+     "endMs": 1060
+    },
+    {
+     "token": "bungkus",
+     "startMs": 1060,
+     "endMs": 1540
+    },
+    {
+     "token": "itu",
+     "startMs": 1540,
+     "endMs": 1900
+    },
+    {
+     "token": "sebelum",
+     "startMs": 1900,
+     "endMs": 2660
+    },
+    {
+     "token": "jatuh",
+     "startMs": 2660,
+     "endMs": 3080
+    },
+    {
+     "token": "ke",
+     "startMs": 3080,
+     "endMs": 3180
+    },
+    {
+     "token": "sungai.",
+     "startMs": 3180,
+     "endMs": 3620
+    }
+   ]
+  },
+  {
+   "text": "“Sampah harus masuk kantong, bukan ke sungai,” kata Kania.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "“Sampah",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "harus",
+     "startMs": 660,
+     "endMs": 920
+    },
+    {
+     "token": "masuk",
+     "startMs": 920,
+     "endMs": 1320
+    },
+    {
+     "token": "kantong,",
+     "startMs": 1320,
+     "endMs": 2120
+    },
+    {
+     "token": "bukan",
+     "startMs": 2300,
+     "endMs": 2600
+    },
+    {
+     "token": "ke",
+     "startMs": 2600,
+     "endMs": 3030
+    },
+    {
+     "token": "sungai,”",
+     "startMs": 3030,
+     "endMs": 3460
+    },
+    {
+     "token": "kata",
+     "startMs": 3460,
+     "endMs": 3940
+    },
+    {
+     "token": "Kania.",
+     "startMs": 3940,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Dimas membuka kantong sampah hijau di samping tikar.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Dimas",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "membuka",
+     "startMs": 480,
+     "endMs": 940
+    },
+    {
+     "token": "kantong",
+     "startMs": 940,
+     "endMs": 1440
+    },
+    {
+     "token": "sampah",
+     "startMs": 1440,
+     "endMs": 1700
+    },
+    {
+     "token": "hijau",
+     "startMs": 1700,
+     "endMs": 2260
+    },
+    {
+     "token": "di",
+     "startMs": 2260,
+     "endMs": 2520
+    },
+    {
+     "token": "samping",
+     "startMs": 2520,
+     "endMs": 3060
+    },
+    {
+     "token": "tikar.",
+     "startMs": 3060,
+     "endMs": 3540
+    }
+   ]
+  },
+  {
+   "text": "Kania memasukkan bungkus roti ke dalam kantong sampah.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Kania",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 520,
+     "endMs": 1360
+    },
+    {
+     "token": "bungkus",
+     "startMs": 1360,
+     "endMs": 1860
+    },
+    {
+     "token": "roti",
+     "startMs": 1860,
+     "endMs": 2480
+    },
+    {
+     "token": "ke",
+     "startMs": 2480,
+     "endMs": 2620
+    },
+    {
+     "token": "dalam",
+     "startMs": 2620,
+     "endMs": 3020
+    },
+    {
+     "token": "kantong",
+     "startMs": 3020,
+     "endMs": 3640
+    },
+    {
+     "token": "sampah.",
+     "startMs": 3640,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Mereka melihat botol plastik lama tersangkut di batu sungai.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Mereka",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "melihat",
+     "startMs": 420,
+     "endMs": 820
+    },
+    {
+     "token": "botol",
+     "startMs": 820,
+     "endMs": 1600
+    },
+    {
+     "token": "plastik",
+     "startMs": 1600,
+     "endMs": 2080
+    },
+    {
+     "token": "lama",
+     "startMs": 2080,
+     "endMs": 2460
+    },
+    {
+     "token": "tersangkut",
+     "startMs": 2460,
+     "endMs": 3420
+    },
+    {
+     "token": "di",
+     "startMs": 3420,
+     "endMs": 3620
+    },
+    {
+     "token": "batu",
+     "startMs": 3620,
+     "endMs": 4140
+    },
+    {
+     "token": "sungai.",
+     "startMs": 4140,
+     "endMs": 4640
+    }
+   ]
+  },
+  {
+   "text": "Dengan penjepit kayu, Dimas mengambil botol itu perlahan-lahan.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Dengan",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "penjepit",
+     "startMs": 480,
+     "endMs": 1080
+    },
+    {
+     "token": "kayu,",
+     "startMs": 1080,
+     "endMs": 1620
+    },
+    {
+     "token": "Dimas",
+     "startMs": 2000,
+     "endMs": 2300
+    },
+    {
+     "token": "mengambil",
+     "startMs": 2300,
+     "endMs": 2820
+    },
+    {
+     "token": "botol",
+     "startMs": 2820,
+     "endMs": 3240
+    },
+    {
+     "token": "itu",
+     "startMs": 3240,
+     "endMs": 3540
+    },
+    {
+     "token": "perlahan-lahan.",
+     "startMs": 3540,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Botol plastik pun masuk ke kantong sampah hijau mereka.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Botol",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "plastik",
+     "startMs": 420,
+     "endMs": 900
+    },
+    {
+     "token": "pun",
+     "startMs": 900,
+     "endMs": 1080
+    },
+    {
+     "token": "masuk",
+     "startMs": 1080,
+     "endMs": 1540
+    },
+    {
+     "token": "ke",
+     "startMs": 1540,
+     "endMs": 1880
+    },
+    {
+     "token": "kantong",
+     "startMs": 1880,
+     "endMs": 2440
+    },
+    {
+     "token": "sampah",
+     "startMs": 2440,
+     "endMs": 2820
+    },
+    {
+     "token": "hijau",
+     "startMs": 2820,
+     "endMs": 3160
+    },
+    {
+     "token": "mereka.",
+     "startMs": 3160,
+     "endMs": 3380
+    }
+   ]
+  },
+  {
+   "text": "Sungai tetap jernih, dua ikan oranye berenang dengan gembira.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Sungai",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "tetap",
+     "startMs": 540,
+     "endMs": 920
+    },
+    {
+     "token": "jernih,",
+     "startMs": 920,
+     "endMs": 1520
+    },
+    {
+     "token": "dua",
+     "startMs": 1920,
+     "endMs": 2100
+    },
+    {
+     "token": "ikan",
+     "startMs": 2100,
+     "endMs": 2420
+    },
+    {
+     "token": "oranye",
+     "startMs": 2420,
+     "endMs": 2860
+    },
+    {
+     "token": "berenang",
+     "startMs": 2860,
+     "endMs": 3640
+    },
+    {
+     "token": "dengan",
+     "startMs": 3640,
+     "endMs": 3920
+    },
+    {
+     "token": "gembira.",
+     "startMs": 3920,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Ayo jaga sungai tetap bersih untuk ikan dan kita!",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Ayo",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "jaga",
+     "startMs": 760,
+     "endMs": 1100
+    },
+    {
+     "token": "sungai",
+     "startMs": 1100,
+     "endMs": 1460
+    },
+    {
+     "token": "tetap",
+     "startMs": 1460,
+     "endMs": 1780
+    },
+    {
+     "token": "bersih",
+     "startMs": 1780,
+     "endMs": 2360
+    },
+    {
+     "token": "untuk",
+     "startMs": 2360,
+     "endMs": 2600
+    },
+    {
+     "token": "ikan",
+     "startMs": 2600,
+     "endMs": 3320
+    },
+    {
+     "token": "dan",
+     "startMs": 3320,
+     "endMs": 3580
+    },
+    {
+     "token": "kita!",
+     "startMs": 3580,
+     "endMs": 4060
+    }
+   ]
+  }
+ ]
+}
