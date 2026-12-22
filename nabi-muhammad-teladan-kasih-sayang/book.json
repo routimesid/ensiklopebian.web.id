@@ -1,0 +1,589 @@
+{
+ "version": 1,
+ "id": "nabi-muhammad-teladan-kasih-sayang",
+ "title": "Nabi Muhammad Teladan Kasih Sayang",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Qania mendengar Ibu bercerita tentang Nabi Muhammad, teladan kasih sayang.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Qania",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "mendengar",
+     "startMs": 420,
+     "endMs": 1060
+    },
+    {
+     "token": "Ibu",
+     "startMs": 1060,
+     "endMs": 1400
+    },
+    {
+     "token": "bercerita",
+     "startMs": 1400,
+     "endMs": 1980
+    },
+    {
+     "token": "tentang",
+     "startMs": 1980,
+     "endMs": 2380
+    },
+    {
+     "token": "Nabi",
+     "startMs": 2380,
+     "endMs": 2840
+    },
+    {
+     "token": "Muhammad,",
+     "startMs": 2840,
+     "endMs": 3340
+    },
+    {
+     "token": "teladan",
+     "startMs": 3760,
+     "endMs": 4080
+    },
+    {
+     "token": "kasih",
+     "startMs": 4080,
+     "endMs": 4400
+    },
+    {
+     "token": "sayang.",
+     "startMs": 4400,
+     "endMs": 5080
+    }
+   ]
+  },
+  {
+   "text": "Allah mengutus beliau sebagai rahmat bagi seluruh alam.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Allah",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "mengutus",
+     "startMs": 340,
+     "endMs": 860
+    },
+    {
+     "token": "beliau",
+     "startMs": 860,
+     "endMs": 1320
+    },
+    {
+     "token": "sebagai",
+     "startMs": 1320,
+     "endMs": 1760
+    },
+    {
+     "token": "rahmat",
+     "startMs": 1760,
+     "endMs": 2580
+    },
+    {
+     "token": "bagi",
+     "startMs": 2580,
+     "endMs": 3060
+    },
+    {
+     "token": "seluruh",
+     "startMs": 3060,
+     "endMs": 3700
+    },
+    {
+     "token": "alam.",
+     "startMs": 3700,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Beliau menyapa anak-anak yang bermain dengan salam hangat.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Beliau",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "menyapa",
+     "startMs": 420,
+     "endMs": 840
+    },
+    {
+     "token": "anak-anak",
+     "startMs": 840,
+     "endMs": 1420
+    },
+    {
+     "token": "yang",
+     "startMs": 1420,
+     "endMs": 1540
+    },
+    {
+     "token": "bermain",
+     "startMs": 1540,
+     "endMs": 2040
+    },
+    {
+     "token": "dengan",
+     "startMs": 2040,
+     "endMs": 2420
+    },
+    {
+     "token": "salam",
+     "startMs": 2420,
+     "endMs": 2960
+    },
+    {
+     "token": "hangat.",
+     "startMs": 2960,
+     "endMs": 3440
+    }
+   ]
+  },
+  {
+   "text": "Beliau mengajarkan, siapa menyayangi sesama akan disayangi Allah.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Beliau",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "mengajarkan,",
+     "startMs": 380,
+     "endMs": 1020
+    },
+    {
+     "token": "siapa",
+     "startMs": 1020,
+     "endMs": 2180
+    },
+    {
+     "token": "menyayangi",
+     "startMs": 2180,
+     "endMs": 2700
+    },
+    {
+     "token": "sesama",
+     "startMs": 2700,
+     "endMs": 3240
+    },
+    {
+     "token": "akan",
+     "startMs": 3240,
+     "endMs": 3840
+    },
+    {
+     "token": "disayangi",
+     "startMs": 3840,
+     "endMs": 4460
+    },
+    {
+     "token": "Allah.",
+     "startMs": 4460,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Di rumah, beliau membantu pekerjaan dan melayani keluarganya.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 200
+    },
+    {
+     "token": "rumah,",
+     "startMs": 200,
+     "endMs": 520
+    },
+    {
+     "token": "beliau",
+     "startMs": 820,
+     "endMs": 1200
+    },
+    {
+     "token": "membantu",
+     "startMs": 1200,
+     "endMs": 1720
+    },
+    {
+     "token": "pekerjaan",
+     "startMs": 1720,
+     "endMs": 2600
+    },
+    {
+     "token": "dan",
+     "startMs": 2600,
+     "endMs": 2820
+    },
+    {
+     "token": "melayani",
+     "startMs": 2820,
+     "endMs": 3600
+    },
+    {
+     "token": "keluarganya.",
+     "startMs": 3600,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Beliau berlaku lemah lembut dan suka memaafkan kesalahan.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Beliau",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "berlaku",
+     "startMs": 420,
+     "endMs": 980
+    },
+    {
+     "token": "lemah",
+     "startMs": 980,
+     "endMs": 1460
+    },
+    {
+     "token": "lembut",
+     "startMs": 1460,
+     "endMs": 2000
+    },
+    {
+     "token": "dan",
+     "startMs": 2000,
+     "endMs": 2280
+    },
+    {
+     "token": "suka",
+     "startMs": 2280,
+     "endMs": 2820
+    },
+    {
+     "token": "memaafkan",
+     "startMs": 2820,
+     "endMs": 3440
+    },
+    {
+     "token": "kesalahan.",
+     "startMs": 3440,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Dua anak burung dikembalikan kepada induknya yang gelisah.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Dua",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "anak",
+     "startMs": 300,
+     "endMs": 540
+    },
+    {
+     "token": "burung",
+     "startMs": 540,
+     "endMs": 1040
+    },
+    {
+     "token": "dikembalikan",
+     "startMs": 1040,
+     "endMs": 1700
+    },
+    {
+     "token": "kepada",
+     "startMs": 1700,
+     "endMs": 2060
+    },
+    {
+     "token": "induknya",
+     "startMs": 2060,
+     "endMs": 2840
+    },
+    {
+     "token": "yang",
+     "startMs": 2840,
+     "endMs": 3040
+    },
+    {
+     "token": "gelisah.",
+     "startMs": 3040,
+     "endMs": 3740
+    }
+   ]
+  },
+  {
+   "text": "Beliau melarang menyakiti hewan dan menyuruh berbuat baik.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Beliau",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "melarang",
+     "startMs": 420,
+     "endMs": 1060
+    },
+    {
+     "token": "menyakiti",
+     "startMs": 1060,
+     "endMs": 1520
+    },
+    {
+     "token": "hewan",
+     "startMs": 1520,
+     "endMs": 2000
+    },
+    {
+     "token": "dan",
+     "startMs": 2000,
+     "endMs": 2360
+    },
+    {
+     "token": "menyuruh",
+     "startMs": 2360,
+     "endMs": 3100
+    },
+    {
+     "token": "berbuat",
+     "startMs": 3100,
+     "endMs": 3460
+    },
+    {
+     "token": "baik.",
+     "startMs": 3460,
+     "endMs": 3800
+    }
+   ]
+  },
+  {
+   "text": "Beliau berakhlak agung dan tutur katanya selalu lembut.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Beliau",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "berakhlak",
+     "startMs": 540,
+     "endMs": 1100
+    },
+    {
+     "token": "agung",
+     "startMs": 1100,
+     "endMs": 1840
+    },
+    {
+     "token": "dan",
+     "startMs": 1840,
+     "endMs": 2100
+    },
+    {
+     "token": "tutur",
+     "startMs": 2100,
+     "endMs": 2780
+    },
+    {
+     "token": "katanya",
+     "startMs": 2780,
+     "endMs": 3280
+    },
+    {
+     "token": "selalu",
+     "startMs": 3280,
+     "endMs": 4140
+    },
+    {
+     "token": "lembut.",
+     "startMs": 4140,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Qania mendengarkan sambil memeluk erat bantal kuning kesayangannya.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Qania",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "mendengarkan",
+     "startMs": 420,
+     "endMs": 1180
+    },
+    {
+     "token": "sambil",
+     "startMs": 1180,
+     "endMs": 1940
+    },
+    {
+     "token": "memeluk",
+     "startMs": 1940,
+     "endMs": 2620
+    },
+    {
+     "token": "erat",
+     "startMs": 2620,
+     "endMs": 2900
+    },
+    {
+     "token": "bantal",
+     "startMs": 2900,
+     "endMs": 3520
+    },
+    {
+     "token": "kuning",
+     "startMs": 3520,
+     "endMs": 3880
+    },
+    {
+     "token": "kesayangannya.",
+     "startMs": 3880,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Pagi harinya Qania menyapa tetangga dan memberi makan kucing.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "harinya",
+     "startMs": 260,
+     "endMs": 780
+    },
+    {
+     "token": "Qania",
+     "startMs": 1020,
+     "endMs": 1400
+    },
+    {
+     "token": "menyapa",
+     "startMs": 1400,
+     "endMs": 1940
+    },
+    {
+     "token": "tetangga",
+     "startMs": 1940,
+     "endMs": 2540
+    },
+    {
+     "token": "dan",
+     "startMs": 2540,
+     "endMs": 2940
+    },
+    {
+     "token": "memberi",
+     "startMs": 2940,
+     "endMs": 3480
+    },
+    {
+     "token": "makan",
+     "startMs": 3480,
+     "endMs": 3720
+    },
+    {
+     "token": "kucing.",
+     "startMs": 3720,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Ya Allah, jadikan kami penyayang seperti teladan Rasulullah.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Ya",
+     "startMs": 0,
+     "endMs": 200
+    },
+    {
+     "token": "Allah,",
+     "startMs": 200,
+     "endMs": 480
+    },
+    {
+     "token": "jadikan",
+     "startMs": 840,
+     "endMs": 1220
+    },
+    {
+     "token": "kami",
+     "startMs": 1220,
+     "endMs": 1620
+    },
+    {
+     "token": "penyayang",
+     "startMs": 1620,
+     "endMs": 2540
+    },
+    {
+     "token": "seperti",
+     "startMs": 2540,
+     "endMs": 2960
+    },
+    {
+     "token": "teladan",
+     "startMs": 2960,
+     "endMs": 3680
+    },
+    {
+     "token": "Rasulullah.",
+     "startMs": 3680,
+     "endMs": 4320
+    }
+   ]
+  }
+ ]
+}

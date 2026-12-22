@@ -1392,6 +1392,18 @@
     "description": "Naila menatap gambar Ka'bah yang besar pada buku cerita bergambarnya."
   },
   {
+    "code": "nabi-muhammad-teladan-kasih-sayang",
+    "id": "nabi-muhammad-teladan-kasih-sayang",
+    "title": "Nabi Muhammad Teladan Kasih Sayang",
+    "category": "islam",
+    "label": "Anak Shaleh",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2421047,
+    "durationMs": 55176,
+    "description": "Qania mendengar Ibu bercerita tentang Nabi Muhammad, teladan kasih sayang."
+  },
+  {
     "code": "nabi-musa-dan-laut-terbelah",
     "id": "nabi-musa-dan-laut-terbelah",
     "title": "Nabi Musa dan Laut Terbelah",
