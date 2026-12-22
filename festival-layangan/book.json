@@ -1,0 +1,634 @@
+{
+ "version": 1,
+ "id": "festival-layangan",
+ "title": "Festival Layangan",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Sakina dan Naufal membawa layangan tosca-kuning ke lapangan festival.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Sakina",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "dan",
+     "startMs": 580,
+     "endMs": 840
+    },
+    {
+     "token": "Naufal",
+     "startMs": 840,
+     "endMs": 1660
+    },
+    {
+     "token": "membawa",
+     "startMs": 1660,
+     "endMs": 2380
+    },
+    {
+     "token": "layangan",
+     "startMs": 2380,
+     "endMs": 2940
+    },
+    {
+     "token": "tosca-kuning",
+     "startMs": 2940,
+     "endMs": 3880
+    },
+    {
+     "token": "ke",
+     "startMs": 3880,
+     "endMs": 4060
+    },
+    {
+     "token": "lapangan",
+     "startMs": 4060,
+     "endMs": 4540
+    },
+    {
+     "token": "festival.",
+     "startMs": 4540,
+     "endMs": 5000
+    }
+   ]
+  },
+  {
+   "text": "Angin sore menggerakkan bendera kecil di gerbang lapangan yang ramai.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Angin",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "sore",
+     "startMs": 340,
+     "endMs": 740
+    },
+    {
+     "token": "menggerakkan",
+     "startMs": 740,
+     "endMs": 1600
+    },
+    {
+     "token": "bendera",
+     "startMs": 1600,
+     "endMs": 2220
+    },
+    {
+     "token": "kecil",
+     "startMs": 2220,
+     "endMs": 2780
+    },
+    {
+     "token": "di",
+     "startMs": 2780,
+     "endMs": 3060
+    },
+    {
+     "token": "gerbang",
+     "startMs": 3060,
+     "endMs": 3540
+    },
+    {
+     "token": "lapangan",
+     "startMs": 3540,
+     "endMs": 4040
+    },
+    {
+     "token": "yang",
+     "startMs": 4040,
+     "endMs": 4260
+    },
+    {
+     "token": "ramai.",
+     "startMs": 4260,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Naufal memegang layangan, sedangkan Sakina memegang gulungan benang kayu.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Naufal",
+     "startMs": 0,
+     "endMs": 740
+    },
+    {
+     "token": "memegang",
+     "startMs": 740,
+     "endMs": 1360
+    },
+    {
+     "token": "layangan,",
+     "startMs": 1360,
+     "endMs": 2060
+    },
+    {
+     "token": "sedangkan",
+     "startMs": 2340,
+     "endMs": 2960
+    },
+    {
+     "token": "Sakina",
+     "startMs": 2960,
+     "endMs": 3700
+    },
+    {
+     "token": "memegang",
+     "startMs": 4040,
+     "endMs": 4620
+    },
+    {
+     "token": "gulungan",
+     "startMs": 4620,
+     "endMs": 5280
+    },
+    {
+     "token": "benang",
+     "startMs": 5280,
+     "endMs": 5700
+    },
+    {
+     "token": "kayu.",
+     "startMs": 5700,
+     "endMs": 6180
+    }
+   ]
+  },
+  {
+   "text": "“Siap?” tanya Sakina sambil mundur perlahan menjauhi pohon besar.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "“Siap?”",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "tanya",
+     "startMs": 880,
+     "endMs": 1240
+    },
+    {
+     "token": "Sakina",
+     "startMs": 1240,
+     "endMs": 1800
+    },
+    {
+     "token": "sambil",
+     "startMs": 1800,
+     "endMs": 2420
+    },
+    {
+     "token": "mundur",
+     "startMs": 2420,
+     "endMs": 2880
+    },
+    {
+     "token": "perlahan",
+     "startMs": 2880,
+     "endMs": 3600
+    },
+    {
+     "token": "menjauhi",
+     "startMs": 3600,
+     "endMs": 4200
+    },
+    {
+     "token": "pohon",
+     "startMs": 4200,
+     "endMs": 4580
+    },
+    {
+     "token": "besar.",
+     "startMs": 4580,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Naufal melepaskan layangan saat angin mendorongnya ke atas.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Naufal",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "melepaskan",
+     "startMs": 720,
+     "endMs": 1460
+    },
+    {
+     "token": "layangan",
+     "startMs": 1460,
+     "endMs": 2100
+    },
+    {
+     "token": "saat",
+     "startMs": 2100,
+     "endMs": 2460
+    },
+    {
+     "token": "angin",
+     "startMs": 2460,
+     "endMs": 3180
+    },
+    {
+     "token": "mendorongnya",
+     "startMs": 3180,
+     "endMs": 3960
+    },
+    {
+     "token": "ke",
+     "startMs": 3960,
+     "endMs": 4100
+    },
+    {
+     "token": "atas.",
+     "startMs": 4100,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Layangan tosca-kuning naik, ekor merahnya meliuk mengikuti angin.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Layangan",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "tosca-kuning",
+     "startMs": 620,
+     "endMs": 1580
+    },
+    {
+     "token": "naik,",
+     "startMs": 1580,
+     "endMs": 2180
+    },
+    {
+     "token": "ekor",
+     "startMs": 2520,
+     "endMs": 2800
+    },
+    {
+     "token": "merahnya",
+     "startMs": 2800,
+     "endMs": 3360
+    },
+    {
+     "token": "meliuk",
+     "startMs": 3360,
+     "endMs": 4300
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 4300,
+     "endMs": 4900
+    },
+    {
+     "token": "angin.",
+     "startMs": 4900,
+     "endMs": 5340
+    }
+   ]
+  },
+  {
+   "text": "Sakina mengulur benang sedikit demi sedikit agar layangan makin tinggi.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Sakina",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "mengulur",
+     "startMs": 600,
+     "endMs": 1420
+    },
+    {
+     "token": "benang",
+     "startMs": 1420,
+     "endMs": 1880
+    },
+    {
+     "token": "sedikit",
+     "startMs": 1880,
+     "endMs": 2540
+    },
+    {
+     "token": "demi",
+     "startMs": 2540,
+     "endMs": 2900
+    },
+    {
+     "token": "sedikit",
+     "startMs": 2900,
+     "endMs": 3420
+    },
+    {
+     "token": "agar",
+     "startMs": 3420,
+     "endMs": 4220
+    },
+    {
+     "token": "layangan",
+     "startMs": 4220,
+     "endMs": 4720
+    },
+    {
+     "token": "makin",
+     "startMs": 4720,
+     "endMs": 5360
+    },
+    {
+     "token": "tinggi.",
+     "startMs": 5360,
+     "endMs": 5780
+    }
+   ]
+  },
+  {
+   "text": "Di langit, layangan warna-warni lain ikut menari bersama.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 390
+    },
+    {
+     "token": "langit,",
+     "startMs": 390,
+     "endMs": 780
+    },
+    {
+     "token": "layangan",
+     "startMs": 780,
+     "endMs": 1600
+    },
+    {
+     "token": "warna-warni",
+     "startMs": 1600,
+     "endMs": 2380
+    },
+    {
+     "token": "lain",
+     "startMs": 2380,
+     "endMs": 2700
+    },
+    {
+     "token": "ikut",
+     "startMs": 2700,
+     "endMs": 3320
+    },
+    {
+     "token": "menari",
+     "startMs": 3320,
+     "endMs": 3720
+    },
+    {
+     "token": "bersama.",
+     "startMs": 3720,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Tiba-tiba angin berhenti, benang mengendur, dan layangan mulai turun.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Tiba-tiba",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "angin",
+     "startMs": 900,
+     "endMs": 1180
+    },
+    {
+     "token": "berhenti,",
+     "startMs": 1180,
+     "endMs": 1720
+    },
+    {
+     "token": "benang",
+     "startMs": 2120,
+     "endMs": 2420
+    },
+    {
+     "token": "mengendur,",
+     "startMs": 2420,
+     "endMs": 3140
+    },
+    {
+     "token": "dan",
+     "startMs": 3140,
+     "endMs": 3420
+    },
+    {
+     "token": "layangan",
+     "startMs": 3420,
+     "endMs": 4140
+    },
+    {
+     "token": "mulai",
+     "startMs": 4140,
+     "endMs": 4460
+    },
+    {
+     "token": "turun.",
+     "startMs": 4460,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Naufal menangkap layangan yang turun perlahan ke atas rumput.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Naufal",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "menangkap",
+     "startMs": 620,
+     "endMs": 1120
+    },
+    {
+     "token": "layangan",
+     "startMs": 1120,
+     "endMs": 1780
+    },
+    {
+     "token": "yang",
+     "startMs": 1780,
+     "endMs": 1880
+    },
+    {
+     "token": "turun",
+     "startMs": 1880,
+     "endMs": 2440
+    },
+    {
+     "token": "perlahan",
+     "startMs": 2440,
+     "endMs": 3100
+    },
+    {
+     "token": "ke",
+     "startMs": 3100,
+     "endMs": 3240
+    },
+    {
+     "token": "atas",
+     "startMs": 3240,
+     "endMs": 3560
+    },
+    {
+     "token": "rumput.",
+     "startMs": 3560,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Angin sore kembali, bendera kecil di gerbang berkibar lagi.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Angin",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "sore",
+     "startMs": 400,
+     "endMs": 780
+    },
+    {
+     "token": "kembali,",
+     "startMs": 780,
+     "endMs": 1340
+    },
+    {
+     "token": "bendera",
+     "startMs": 1840,
+     "endMs": 2180
+    },
+    {
+     "token": "kecil",
+     "startMs": 2180,
+     "endMs": 2700
+    },
+    {
+     "token": "di",
+     "startMs": 2700,
+     "endMs": 2880
+    },
+    {
+     "token": "gerbang",
+     "startMs": 2880,
+     "endMs": 3360
+    },
+    {
+     "token": "berkibar",
+     "startMs": 3360,
+     "endMs": 4180
+    },
+    {
+     "token": "lagi.",
+     "startMs": 4180,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Layangan tosca-kuning naik lagi di atas lapangan festival yang ceria.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Layangan",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "tosca-kuning",
+     "startMs": 660,
+     "endMs": 1760
+    },
+    {
+     "token": "naik",
+     "startMs": 1760,
+     "endMs": 2280
+    },
+    {
+     "token": "lagi",
+     "startMs": 2280,
+     "endMs": 2580
+    },
+    {
+     "token": "di",
+     "startMs": 2580,
+     "endMs": 2820
+    },
+    {
+     "token": "atas",
+     "startMs": 2820,
+     "endMs": 3140
+    },
+    {
+     "token": "lapangan",
+     "startMs": 3140,
+     "endMs": 3600
+    },
+    {
+     "token": "festival",
+     "startMs": 3600,
+     "endMs": 3960
+    },
+    {
+     "token": "yang",
+     "startMs": 3960,
+     "endMs": 4340
+    },
+    {
+     "token": "ceria.",
+     "startMs": 4340,
+     "endMs": 4940
+    }
+   ]
+  }
+ ]
+}

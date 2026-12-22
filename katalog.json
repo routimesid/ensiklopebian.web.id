@@ -564,6 +564,18 @@
     "description": "Pagi cerah, Dinda dan Galih menemukan pola engklek di halaman."
   },
   {
+    "code": "festival-layangan",
+    "id": "festival-layangan",
+    "title": "Festival Layangan",
+    "category": "bergambar",
+    "label": "Cerita Bergambar",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2869641,
+    "durationMs": 62640,
+    "description": "Sakina dan Naufal membawa layangan tosca-kuning ke lapangan festival."
+  },
+  {
     "code": "hemat-air-di-keran",
     "id": "hemat-air-di-keran",
     "title": "Hemat Air di Keran",
