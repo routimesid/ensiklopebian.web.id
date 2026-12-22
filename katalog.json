@@ -564,6 +564,18 @@
     "description": "Pagi cerah, Dinda dan Galih menemukan pola engklek di halaman."
   },
   {
+    "code": "es-batu-mencair",
+    "id": "es-batu-mencair",
+    "title": "Es Batu Mencair",
+    "category": "fakta",
+    "label": "Ensiklopedia dan Fakta",
+    "cover": "cover.webp",
+    "pages": 8,
+    "bytes": 1662814,
+    "durationMs": 43656,
+    "description": "Pagi yang cerah, Laras menuang teh cokelat muda ke gelas kaca bening."
+  },
+  {
     "code": "festival-layangan",
     "id": "festival-layangan",
     "title": "Festival Layangan",

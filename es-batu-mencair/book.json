@@ -1,0 +1,511 @@
+{
+ "version": 1,
+ "id": "es-batu-mencair",
+ "title": "Es Batu Mencair",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi yang cerah, Laras menuang teh cokelat muda ke gelas kaca bening.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "yang",
+     "startMs": 380,
+     "endMs": 560
+    },
+    {
+     "token": "cerah,",
+     "startMs": 560,
+     "endMs": 1080
+    },
+    {
+     "token": "Laras",
+     "startMs": 1440,
+     "endMs": 1820
+    },
+    {
+     "token": "menuang",
+     "startMs": 1820,
+     "endMs": 2360
+    },
+    {
+     "token": "teh",
+     "startMs": 2360,
+     "endMs": 2600
+    },
+    {
+     "token": "cokelat",
+     "startMs": 2600,
+     "endMs": 3040
+    },
+    {
+     "token": "muda",
+     "startMs": 3040,
+     "endMs": 3580
+    },
+    {
+     "token": "ke",
+     "startMs": 3580,
+     "endMs": 3840
+    },
+    {
+     "token": "gelas",
+     "startMs": 3840,
+     "endMs": 4280
+    },
+    {
+     "token": "kaca",
+     "startMs": 4280,
+     "endMs": 4580
+    },
+    {
+     "token": "bening.",
+     "startMs": 4580,
+     "endMs": 4980
+    }
+   ]
+  },
+  {
+   "text": "Lalu ia memasukkan tiga es batu bening ke dalam teh hangat itu.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Lalu",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "ia",
+     "startMs": 620,
+     "endMs": 740
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 740,
+     "endMs": 1400
+    },
+    {
+     "token": "tiga",
+     "startMs": 1400,
+     "endMs": 1880
+    },
+    {
+     "token": "es",
+     "startMs": 1880,
+     "endMs": 2200
+    },
+    {
+     "token": "batu",
+     "startMs": 2200,
+     "endMs": 2560
+    },
+    {
+     "token": "bening",
+     "startMs": 2560,
+     "endMs": 2940
+    },
+    {
+     "token": "ke",
+     "startMs": 2940,
+     "endMs": 3160
+    },
+    {
+     "token": "dalam",
+     "startMs": 3160,
+     "endMs": 3440
+    },
+    {
+     "token": "teh",
+     "startMs": 3440,
+     "endMs": 3820
+    },
+    {
+     "token": "hangat",
+     "startMs": 3820,
+     "endMs": 4260
+    },
+    {
+     "token": "itu.",
+     "startMs": 4260,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Es batu terapung, dan gelas terasa dingin sekali di tangan Laras.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Es",
+     "startMs": 0,
+     "endMs": 240
+    },
+    {
+     "token": "batu",
+     "startMs": 240,
+     "endMs": 640
+    },
+    {
+     "token": "terapung,",
+     "startMs": 640,
+     "endMs": 1440
+    },
+    {
+     "token": "dan",
+     "startMs": 1440,
+     "endMs": 2000
+    },
+    {
+     "token": "gelas",
+     "startMs": 2000,
+     "endMs": 2510
+    },
+    {
+     "token": "terasa",
+     "startMs": 2510,
+     "endMs": 3020
+    },
+    {
+     "token": "dingin",
+     "startMs": 3020,
+     "endMs": 3680
+    },
+    {
+     "token": "sekali",
+     "startMs": 3680,
+     "endMs": 4080
+    },
+    {
+     "token": "di",
+     "startMs": 4080,
+     "endMs": 4260
+    },
+    {
+     "token": "tangan",
+     "startMs": 4260,
+     "endMs": 4540
+    },
+    {
+     "token": "Laras.",
+     "startMs": 4540,
+     "endMs": 5080
+    }
+   ]
+  },
+  {
+   "text": "Permukaan es mulai basah karena terkena udara dapur yang hangat.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Permukaan",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "es",
+     "startMs": 420,
+     "endMs": 800
+    },
+    {
+     "token": "mulai",
+     "startMs": 800,
+     "endMs": 1300
+    },
+    {
+     "token": "basah",
+     "startMs": 1300,
+     "endMs": 1960
+    },
+    {
+     "token": "karena",
+     "startMs": 2200,
+     "endMs": 2480
+    },
+    {
+     "token": "terkena",
+     "startMs": 2480,
+     "endMs": 3120
+    },
+    {
+     "token": "udara",
+     "startMs": 3120,
+     "endMs": 3480
+    },
+    {
+     "token": "dapur",
+     "startMs": 3480,
+     "endMs": 4000
+    },
+    {
+     "token": "yang",
+     "startMs": 4000,
+     "endMs": 4180
+    },
+    {
+     "token": "hangat.",
+     "startMs": 4180,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Laras mengaduk teh perlahan; es mengecil dan airnya bertambah sedikit.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Laras",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "mengaduk",
+     "startMs": 580,
+     "endMs": 1100
+    },
+    {
+     "token": "teh",
+     "startMs": 1100,
+     "endMs": 1300
+    },
+    {
+     "token": "perlahan;",
+     "startMs": 1300,
+     "endMs": 2100
+    },
+    {
+     "token": "es",
+     "startMs": 2460,
+     "endMs": 2620
+    },
+    {
+     "token": "mengecil",
+     "startMs": 2620,
+     "endMs": 3340
+    },
+    {
+     "token": "dan",
+     "startMs": 3340,
+     "endMs": 3720
+    },
+    {
+     "token": "airnya",
+     "startMs": 3720,
+     "endMs": 4500
+    },
+    {
+     "token": "bertambah",
+     "startMs": 4500,
+     "endMs": 5220
+    },
+    {
+     "token": "sedikit.",
+     "startMs": 5220,
+     "endMs": 5640
+    }
+   ]
+  },
+  {
+   "text": "Kini hanya potongan es yang sangat kecil tersisa di dalam gelas.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Kini",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "hanya",
+     "startMs": 340,
+     "endMs": 840
+    },
+    {
+     "token": "potongan",
+     "startMs": 840,
+     "endMs": 1440
+    },
+    {
+     "token": "es",
+     "startMs": 1440,
+     "endMs": 1580
+    },
+    {
+     "token": "yang",
+     "startMs": 1580,
+     "endMs": 1840
+    },
+    {
+     "token": "sangat",
+     "startMs": 1840,
+     "endMs": 2520
+    },
+    {
+     "token": "kecil",
+     "startMs": 2520,
+     "endMs": 3040
+    },
+    {
+     "token": "tersisa",
+     "startMs": 3040,
+     "endMs": 3640
+    },
+    {
+     "token": "di",
+     "startMs": 3640,
+     "endMs": 3820
+    },
+    {
+     "token": "dalam",
+     "startMs": 3820,
+     "endMs": 4040
+    },
+    {
+     "token": "gelas.",
+     "startMs": 4040,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Laras mengisi cetakan biru muda dengan air, lalu memasukkannya ke kulkas putih.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Laras",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "mengisi",
+     "startMs": 560,
+     "endMs": 1020
+    },
+    {
+     "token": "cetakan",
+     "startMs": 1020,
+     "endMs": 1600
+    },
+    {
+     "token": "biru",
+     "startMs": 1600,
+     "endMs": 1920
+    },
+    {
+     "token": "muda",
+     "startMs": 1920,
+     "endMs": 2380
+    },
+    {
+     "token": "dengan",
+     "startMs": 2380,
+     "endMs": 2620
+    },
+    {
+     "token": "air,",
+     "startMs": 2620,
+     "endMs": 3160
+    },
+    {
+     "token": "lalu",
+     "startMs": 3560,
+     "endMs": 3980
+    },
+    {
+     "token": "memasukkannya",
+     "startMs": 3980,
+     "endMs": 4900
+    },
+    {
+     "token": "ke",
+     "startMs": 4900,
+     "endMs": 5180
+    },
+    {
+     "token": "kulkas",
+     "startMs": 5180,
+     "endMs": 5700
+    },
+    {
+     "token": "putih.",
+     "startMs": 5700,
+     "endMs": 6320
+    }
+   ]
+  },
+  {
+   "text": "Es mencair saat hangat, lalu membeku lagi saat udara sangat dingin.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Es",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "mencair",
+     "startMs": 340,
+     "endMs": 1000
+    },
+    {
+     "token": "saat",
+     "startMs": 1000,
+     "endMs": 1240
+    },
+    {
+     "token": "hangat,",
+     "startMs": 1240,
+     "endMs": 1920
+    },
+    {
+     "token": "lalu",
+     "startMs": 2240,
+     "endMs": 2580
+    },
+    {
+     "token": "membeku",
+     "startMs": 2580,
+     "endMs": 3360
+    },
+    {
+     "token": "lagi",
+     "startMs": 3360,
+     "endMs": 3740
+    },
+    {
+     "token": "saat",
+     "startMs": 3740,
+     "endMs": 4180
+    },
+    {
+     "token": "udara",
+     "startMs": 4180,
+     "endMs": 4640
+    },
+    {
+     "token": "sangat",
+     "startMs": 4640,
+     "endMs": 5100
+    },
+    {
+     "token": "dingin.",
+     "startMs": 5100,
+     "endMs": 5660
+    }
+   ]
+  }
+ ]
+}
