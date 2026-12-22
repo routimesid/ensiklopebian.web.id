@@ -1128,6 +1128,18 @@
     "description": "Di lembah hijau Sumatra Utara, hiduplah petani bernama Toba."
   },
   {
+    "code": "legenda-gunung-bromo",
+    "id": "legenda-gunung-bromo",
+    "title": "Legenda Gunung Bromo",
+    "category": "dongeng",
+    "label": "Cerita Rakyat dan Dongeng",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 3123269,
+    "durationMs": 58176,
+    "description": "Sekar memandang Gunung Bromo dari lautan pasir yang luas."
+  },
+  {
     "code": "lumba-lumba-mendengar-dengan-gema",
     "id": "lumba-lumba-mendengar-dengan-gema",
     "title": "Lumba-Lumba Mendengar dengan Gema",

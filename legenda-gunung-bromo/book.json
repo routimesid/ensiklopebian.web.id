@@ -1,0 +1,594 @@
+{
+ "version": 1,
+ "id": "legenda-gunung-bromo",
+ "title": "Legenda Gunung Bromo",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Sekar memandang Gunung Bromo dari lautan pasir yang luas.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Sekar",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "memandang",
+     "startMs": 620,
+     "endMs": 1480
+    },
+    {
+     "token": "Gunung",
+     "startMs": 1480,
+     "endMs": 1840
+    },
+    {
+     "token": "Bromo",
+     "startMs": 1840,
+     "endMs": 2280
+    },
+    {
+     "token": "dari",
+     "startMs": 2280,
+     "endMs": 2780
+    },
+    {
+     "token": "lautan",
+     "startMs": 2780,
+     "endMs": 3440
+    },
+    {
+     "token": "pasir",
+     "startMs": 3440,
+     "endMs": 4080
+    },
+    {
+     "token": "yang",
+     "startMs": 4080,
+     "endMs": 4260
+    },
+    {
+     "token": "luas.",
+     "startMs": 4260,
+     "endMs": 4980
+    }
+   ]
+  },
+  {
+   "text": "Mbah Wulan bercerita tentang Roro Anteng dan Joko Seger.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Mbah",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "Wulan",
+     "startMs": 400,
+     "endMs": 800
+    },
+    {
+     "token": "bercerita",
+     "startMs": 1000,
+     "endMs": 1560
+    },
+    {
+     "token": "tentang",
+     "startMs": 1560,
+     "endMs": 2000
+    },
+    {
+     "token": "Roro",
+     "startMs": 2000,
+     "endMs": 2660
+    },
+    {
+     "token": "Anteng",
+     "startMs": 2660,
+     "endMs": 3300
+    },
+    {
+     "token": "dan",
+     "startMs": 3300,
+     "endMs": 3600
+    },
+    {
+     "token": "Joko",
+     "startMs": 3600,
+     "endMs": 4080
+    },
+    {
+     "token": "Seger.",
+     "startMs": 4080,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Konon, mereka tinggal di lereng gunung yang subur.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Konon,",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "mereka",
+     "startMs": 740,
+     "endMs": 980
+    },
+    {
+     "token": "tinggal",
+     "startMs": 980,
+     "endMs": 1480
+    },
+    {
+     "token": "di",
+     "startMs": 1480,
+     "endMs": 1740
+    },
+    {
+     "token": "lereng",
+     "startMs": 1740,
+     "endMs": 2160
+    },
+    {
+     "token": "gunung",
+     "startMs": 2160,
+     "endMs": 2620
+    },
+    {
+     "token": "yang",
+     "startMs": 2620,
+     "endMs": 2760
+    },
+    {
+     "token": "subur.",
+     "startMs": 2760,
+     "endMs": 3320
+    }
+   ]
+  },
+  {
+   "text": "Mereka berjanji selalu bersyukur atas hasil bumi melimpah.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Mereka",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "berjanji",
+     "startMs": 500,
+     "endMs": 1220
+    },
+    {
+     "token": "selalu",
+     "startMs": 1220,
+     "endMs": 1980
+    },
+    {
+     "token": "bersyukur",
+     "startMs": 1980,
+     "endMs": 2720
+    },
+    {
+     "token": "atas",
+     "startMs": 2720,
+     "endMs": 3280
+    },
+    {
+     "token": "hasil",
+     "startMs": 3280,
+     "endMs": 3660
+    },
+    {
+     "token": "bumi",
+     "startMs": 3660,
+     "endMs": 3980
+    },
+    {
+     "token": "melimpah.",
+     "startMs": 3980,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Kebun mereka hijau, ternak sehat, anak-anak tumbuh gembira.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Kebun",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "mereka",
+     "startMs": 380,
+     "endMs": 600
+    },
+    {
+     "token": "hijau,",
+     "startMs": 600,
+     "endMs": 1460
+    },
+    {
+     "token": "ternak",
+     "startMs": 1680,
+     "endMs": 2020
+    },
+    {
+     "token": "sehat,",
+     "startMs": 2020,
+     "endMs": 2680
+    },
+    {
+     "token": "anak-anak",
+     "startMs": 3020,
+     "endMs": 3520
+    },
+    {
+     "token": "tumbuh",
+     "startMs": 3520,
+     "endMs": 4060
+    },
+    {
+     "token": "gembira.",
+     "startMs": 4060,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Suatu hari, gunung bergemuruh dan langit menjadi gelap.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Suatu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "hari,",
+     "startMs": 380,
+     "endMs": 800
+    },
+    {
+     "token": "gunung",
+     "startMs": 1180,
+     "endMs": 1660
+    },
+    {
+     "token": "bergemuruh",
+     "startMs": 1660,
+     "endMs": 2580
+    },
+    {
+     "token": "dan",
+     "startMs": 2580,
+     "endMs": 2800
+    },
+    {
+     "token": "langit",
+     "startMs": 2800,
+     "endMs": 3640
+    },
+    {
+     "token": "menjadi",
+     "startMs": 3640,
+     "endMs": 3880
+    },
+    {
+     "token": "gelap.",
+     "startMs": 3880,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Warga berkumpul, saling menjaga, dan berdoa dengan tenang.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Warga",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "berkumpul,",
+     "startMs": 480,
+     "endMs": 1420
+    },
+    {
+     "token": "saling",
+     "startMs": 1600,
+     "endMs": 1940
+    },
+    {
+     "token": "menjaga,",
+     "startMs": 1940,
+     "endMs": 2600
+    },
+    {
+     "token": "dan",
+     "startMs": 2600,
+     "endMs": 2960
+    },
+    {
+     "token": "berdoa",
+     "startMs": 2960,
+     "endMs": 3800
+    },
+    {
+     "token": "dengan",
+     "startMs": 3800,
+     "endMs": 4080
+    },
+    {
+     "token": "tenang.",
+     "startMs": 4080,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Kesuma, anak bungsu, mengingatkan janji syukur keluarganya tercinta.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Kesuma,",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "anak",
+     "startMs": 520,
+     "endMs": 1140
+    },
+    {
+     "token": "bungsu,",
+     "startMs": 1140,
+     "endMs": 1740
+    },
+    {
+     "token": "mengingatkan",
+     "startMs": 1740,
+     "endMs": 2920
+    },
+    {
+     "token": "janji",
+     "startMs": 2920,
+     "endMs": 3480
+    },
+    {
+     "token": "syukur",
+     "startMs": 3480,
+     "endMs": 3960
+    },
+    {
+     "token": "keluarganya",
+     "startMs": 3960,
+     "endMs": 4680
+    },
+    {
+     "token": "tercinta.",
+     "startMs": 4680,
+     "endMs": 5220
+    }
+   ]
+  },
+  {
+   "text": "Mereka menyiapkan bunga warna-warni dan hasil bumi terbaik.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Mereka",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "menyiapkan",
+     "startMs": 460,
+     "endMs": 1140
+    },
+    {
+     "token": "bunga",
+     "startMs": 1140,
+     "endMs": 1540
+    },
+    {
+     "token": "warna-warni",
+     "startMs": 1540,
+     "endMs": 2480
+    },
+    {
+     "token": "dan",
+     "startMs": 2480,
+     "endMs": 2720
+    },
+    {
+     "token": "hasil",
+     "startMs": 2720,
+     "endMs": 3340
+    },
+    {
+     "token": "bumi",
+     "startMs": 3340,
+     "endMs": 3680
+    },
+    {
+     "token": "terbaik.",
+     "startMs": 3680,
+     "endMs": 4240
+    }
+   ]
+  },
+  {
+   "text": "Ongkek berisi sesaji dibawa mendekati kawah dengan hati-hati.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ongkek",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "berisi",
+     "startMs": 660,
+     "endMs": 1220
+    },
+    {
+     "token": "sesaji",
+     "startMs": 1220,
+     "endMs": 1940
+    },
+    {
+     "token": "dibawa",
+     "startMs": 1940,
+     "endMs": 2900
+    },
+    {
+     "token": "mendekati",
+     "startMs": 2900,
+     "endMs": 3380
+    },
+    {
+     "token": "kawah",
+     "startMs": 3380,
+     "endMs": 3820
+    },
+    {
+     "token": "dengan",
+     "startMs": 3820,
+     "endMs": 4260
+    },
+    {
+     "token": "hati-hati.",
+     "startMs": 4260,
+     "endMs": 5200
+    }
+   ]
+  },
+  {
+   "text": "Bunga dan hasil bumi dilemparkan sebagai tanda terima kasih.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Bunga",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "dan",
+     "startMs": 600,
+     "endMs": 800
+    },
+    {
+     "token": "hasil",
+     "startMs": 800,
+     "endMs": 1300
+    },
+    {
+     "token": "bumi",
+     "startMs": 1300,
+     "endMs": 1760
+    },
+    {
+     "token": "dilemparkan",
+     "startMs": 1760,
+     "endMs": 2520
+    },
+    {
+     "token": "sebagai",
+     "startMs": 2520,
+     "endMs": 2980
+    },
+    {
+     "token": "tanda",
+     "startMs": 2980,
+     "endMs": 3560
+    },
+    {
+     "token": "terima",
+     "startMs": 3560,
+     "endMs": 3860
+    },
+    {
+     "token": "kasih.",
+     "startMs": 3860,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Sekar tersenyum, alam yang dijaga memberi kehidupan bagi semua.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Sekar",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 580,
+     "endMs": 1420
+    },
+    {
+     "token": "alam",
+     "startMs": 1800,
+     "endMs": 2120
+    },
+    {
+     "token": "yang",
+     "startMs": 2120,
+     "endMs": 2260
+    },
+    {
+     "token": "dijaga",
+     "startMs": 2260,
+     "endMs": 2840
+    },
+    {
+     "token": "memberi",
+     "startMs": 2840,
+     "endMs": 3500
+    },
+    {
+     "token": "kehidupan",
+     "startMs": 3500,
+     "endMs": 4140
+    },
+    {
+     "token": "bagi",
+     "startMs": 4140,
+     "endMs": 4520
+    },
+    {
+     "token": "semua.",
+     "startMs": 4520,
+     "endMs": 4780
+    }
+   ]
+  }
+ ]
+}
