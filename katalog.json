@@ -732,6 +732,18 @@
     "description": "Di tepi sungai hutan, Kancil melihat kebun mentimun hijau."
   },
   {
+    "code": "kancil-dan-siput",
+    "id": "kancil-dan-siput",
+    "title": "Kancil dan Siput",
+    "category": "dongeng",
+    "label": "Cerita Rakyat dan Dongeng",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 3034459,
+    "durationMs": 57552,
+    "description": "Tiga siput bersaudara menerima tantangan lomba lari dari Kancil."
+  },
+  {
     "code": "kata-ajaib-sinta",
     "id": "kata-ajaib-sinta",
     "title": "Kata Ajaib Sinta",

@@ -1,0 +1,624 @@
+{
+ "version": 1,
+ "id": "kancil-dan-siput",
+ "title": "Kancil dan Siput",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Tiga siput bersaudara menerima tantangan lomba lari dari Kancil.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Tiga",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "siput",
+     "startMs": 440,
+     "endMs": 980
+    },
+    {
+     "token": "bersaudara",
+     "startMs": 980,
+     "endMs": 1800
+    },
+    {
+     "token": "menerima",
+     "startMs": 1800,
+     "endMs": 2620
+    },
+    {
+     "token": "tantangan",
+     "startMs": 2620,
+     "endMs": 3320
+    },
+    {
+     "token": "lomba",
+     "startMs": 3320,
+     "endMs": 3700
+    },
+    {
+     "token": "lari",
+     "startMs": 3700,
+     "endMs": 4080
+    },
+    {
+     "token": "dari",
+     "startMs": 4080,
+     "endMs": 4300
+    },
+    {
+     "token": "Kancil.",
+     "startMs": 4300,
+     "endMs": 4980
+    }
+   ]
+  },
+  {
+   "text": "\"Kami akan berlari bergantian sebagai satu tim,\" kata Siput.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "\"Kami",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "akan",
+     "startMs": 360,
+     "endMs": 660
+    },
+    {
+     "token": "berlari",
+     "startMs": 660,
+     "endMs": 1420
+    },
+    {
+     "token": "bergantian",
+     "startMs": 1420,
+     "endMs": 2060
+    },
+    {
+     "token": "sebagai",
+     "startMs": 2060,
+     "endMs": 2480
+    },
+    {
+     "token": "satu",
+     "startMs": 2480,
+     "endMs": 3000
+    },
+    {
+     "token": "tim,\"",
+     "startMs": 3000,
+     "endMs": 3400
+    },
+    {
+     "token": "kata",
+     "startMs": 3400,
+     "endMs": 3860
+    },
+    {
+     "token": "Siput.",
+     "startMs": 3860,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Kancil melompat cepat, meninggalkan tiga siput jauh di belakang.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Kancil",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "melompat",
+     "startMs": 520,
+     "endMs": 1180
+    },
+    {
+     "token": "cepat,",
+     "startMs": 1180,
+     "endMs": 1700
+    },
+    {
+     "token": "meninggalkan",
+     "startMs": 1940,
+     "endMs": 2560
+    },
+    {
+     "token": "tiga",
+     "startMs": 2560,
+     "endMs": 2980
+    },
+    {
+     "token": "siput",
+     "startMs": 2980,
+     "endMs": 3580
+    },
+    {
+     "token": "jauh",
+     "startMs": 3580,
+     "endMs": 4220
+    },
+    {
+     "token": "di",
+     "startMs": 4220,
+     "endMs": 4340
+    },
+    {
+     "token": "belakang.",
+     "startMs": 4340,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Siput bersyal merah merayap pelan menuju pohon mangga besar.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Siput",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "bersyal",
+     "startMs": 540,
+     "endMs": 1100
+    },
+    {
+     "token": "merah",
+     "startMs": 1100,
+     "endMs": 1720
+    },
+    {
+     "token": "merayap",
+     "startMs": 1880,
+     "endMs": 2580
+    },
+    {
+     "token": "pelan",
+     "startMs": 2580,
+     "endMs": 2940
+    },
+    {
+     "token": "menuju",
+     "startMs": 2940,
+     "endMs": 3520
+    },
+    {
+     "token": "pohon",
+     "startMs": 3520,
+     "endMs": 4000
+    },
+    {
+     "token": "mangga",
+     "startMs": 4000,
+     "endMs": 4320
+    },
+    {
+     "token": "besar.",
+     "startMs": 4320,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Di bawah pohon mangga, Siput bersyal biru melanjutkan lomba.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 240
+    },
+    {
+     "token": "bawah",
+     "startMs": 240,
+     "endMs": 620
+    },
+    {
+     "token": "pohon",
+     "startMs": 620,
+     "endMs": 900
+    },
+    {
+     "token": "mangga,",
+     "startMs": 900,
+     "endMs": 1300
+    },
+    {
+     "token": "Siput",
+     "startMs": 1780,
+     "endMs": 2220
+    },
+    {
+     "token": "bersyal",
+     "startMs": 2220,
+     "endMs": 2780
+    },
+    {
+     "token": "biru",
+     "startMs": 2780,
+     "endMs": 3300
+    },
+    {
+     "token": "melanjutkan",
+     "startMs": 3300,
+     "endMs": 4320
+    },
+    {
+     "token": "lomba.",
+     "startMs": 4320,
+     "endMs": 4980
+    }
+   ]
+  },
+  {
+   "text": "Kancil berlari kencang, lalu berhenti minum di tepi danau.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Kancil",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "berlari",
+     "startMs": 560,
+     "endMs": 1120
+    },
+    {
+     "token": "kencang,",
+     "startMs": 1120,
+     "endMs": 1720
+    },
+    {
+     "token": "lalu",
+     "startMs": 1900,
+     "endMs": 2340
+    },
+    {
+     "token": "berhenti",
+     "startMs": 2340,
+     "endMs": 2900
+    },
+    {
+     "token": "minum",
+     "startMs": 2900,
+     "endMs": 3340
+    },
+    {
+     "token": "di",
+     "startMs": 3340,
+     "endMs": 3680
+    },
+    {
+     "token": "tepi",
+     "startMs": 3680,
+     "endMs": 4060
+    },
+    {
+     "token": "danau.",
+     "startMs": 4060,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Siput bersyal biru merayap melewati batu abu-abu yang besar.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Siput",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "bersyal",
+     "startMs": 580,
+     "endMs": 1090
+    },
+    {
+     "token": "biru",
+     "startMs": 1090,
+     "endMs": 1600
+    },
+    {
+     "token": "merayap",
+     "startMs": 1600,
+     "endMs": 2460
+    },
+    {
+     "token": "melewati",
+     "startMs": 2460,
+     "endMs": 3120
+    },
+    {
+     "token": "batu",
+     "startMs": 3120,
+     "endMs": 3760
+    },
+    {
+     "token": "abu-abu",
+     "startMs": 3760,
+     "endMs": 4340
+    },
+    {
+     "token": "yang",
+     "startMs": 4340,
+     "endMs": 4440
+    },
+    {
+     "token": "besar.",
+     "startMs": 4440,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Di dekat batu besar, Siput bersyal kuning melanjutkan lomba.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "dekat",
+     "startMs": 340,
+     "endMs": 760
+    },
+    {
+     "token": "batu",
+     "startMs": 760,
+     "endMs": 1120
+    },
+    {
+     "token": "besar,",
+     "startMs": 1120,
+     "endMs": 1700
+    },
+    {
+     "token": "Siput",
+     "startMs": 2040,
+     "endMs": 2400
+    },
+    {
+     "token": "bersyal",
+     "startMs": 2400,
+     "endMs": 2840
+    },
+    {
+     "token": "kuning",
+     "startMs": 2840,
+     "endMs": 3440
+    },
+    {
+     "token": "melanjutkan",
+     "startMs": 3440,
+     "endMs": 4100
+    },
+    {
+     "token": "lomba.",
+     "startMs": 4100,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Kancil melihat garis akhir dan berlari secepat angin.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Kancil",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "melihat",
+     "startMs": 440,
+     "endMs": 880
+    },
+    {
+     "token": "garis",
+     "startMs": 880,
+     "endMs": 1340
+    },
+    {
+     "token": "akhir",
+     "startMs": 1340,
+     "endMs": 1820
+    },
+    {
+     "token": "dan",
+     "startMs": 1820,
+     "endMs": 2200
+    },
+    {
+     "token": "berlari",
+     "startMs": 2200,
+     "endMs": 3140
+    },
+    {
+     "token": "secepat",
+     "startMs": 3140,
+     "endMs": 3700
+    },
+    {
+     "token": "angin.",
+     "startMs": 3700,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Siput bersyal kuning menyentuh garis akhir lebih dulu!",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Siput",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "bersyal",
+     "startMs": 420,
+     "endMs": 790
+    },
+    {
+     "token": "kuning",
+     "startMs": 790,
+     "endMs": 1160
+    },
+    {
+     "token": "menyentuh",
+     "startMs": 1160,
+     "endMs": 1700
+    },
+    {
+     "token": "garis",
+     "startMs": 1700,
+     "endMs": 2100
+    },
+    {
+     "token": "akhir",
+     "startMs": 2100,
+     "endMs": 2420
+    },
+    {
+     "token": "lebih",
+     "startMs": 2420,
+     "endMs": 2860
+    },
+    {
+     "token": "dulu!",
+     "startMs": 2860,
+     "endMs": 3260
+    }
+   ]
+  },
+  {
+   "text": "Kancil tersenyum dan meminta maaf karena meremehkan para siput.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Kancil",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 600,
+     "endMs": 1260
+    },
+    {
+     "token": "dan",
+     "startMs": 1260,
+     "endMs": 1500
+    },
+    {
+     "token": "meminta",
+     "startMs": 1500,
+     "endMs": 1830
+    },
+    {
+     "token": "maaf",
+     "startMs": 1830,
+     "endMs": 2160
+    },
+    {
+     "token": "karena",
+     "startMs": 2160,
+     "endMs": 3080
+    },
+    {
+     "token": "meremehkan",
+     "startMs": 3080,
+     "endMs": 3780
+    },
+    {
+     "token": "para",
+     "startMs": 3780,
+     "endMs": 4200
+    },
+    {
+     "token": "siput.",
+     "startMs": 4200,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Mereka merayakan kemenangan tim siput dengan mangga manis bersama.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Mereka",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "merayakan",
+     "startMs": 480,
+     "endMs": 1060
+    },
+    {
+     "token": "kemenangan",
+     "startMs": 1060,
+     "endMs": 1660
+    },
+    {
+     "token": "tim",
+     "startMs": 1660,
+     "endMs": 1960
+    },
+    {
+     "token": "siput",
+     "startMs": 1960,
+     "endMs": 2360
+    },
+    {
+     "token": "dengan",
+     "startMs": 2360,
+     "endMs": 2800
+    },
+    {
+     "token": "mangga",
+     "startMs": 2800,
+     "endMs": 3300
+    },
+    {
+     "token": "manis",
+     "startMs": 3300,
+     "endMs": 3800
+    },
+    {
+     "token": "bersama.",
+     "startMs": 3800,
+     "endMs": 4300
+    }
+   ]
+  }
+ ]
+}
