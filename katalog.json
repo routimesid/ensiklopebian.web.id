@@ -1176,6 +1176,18 @@
     "description": "Laras menemukan biji kacang hijau di dapur Ibu."
   },
   {
+    "code": "menanam-pohon-kecil",
+    "id": "menanam-pohon-kecil",
+    "title": "Menanam Pohon Kecil",
+    "category": "akhlak",
+    "label": "Akhlak dan Kebiasaan Baik",
+    "cover": "cover.webp",
+    "pages": 10,
+    "bytes": 2294701,
+    "durationMs": 50592,
+    "description": "Bian dan Zahra membawa satu bibit pohon kecil ke halaman sekolah."
+  },
+  {
     "code": "mendengarkan-saat-teman-bicara",
     "id": "mendengarkan-saat-teman-bicara",
     "title": "Mendengarkan Saat Teman Bicara",

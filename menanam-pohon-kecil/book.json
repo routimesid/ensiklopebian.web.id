@@ -1,0 +1,575 @@
+{
+ "version": 1,
+ "id": "menanam-pohon-kecil",
+ "title": "Menanam Pohon Kecil",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Bian dan Zahra membawa satu bibit pohon kecil ke halaman sekolah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Bian",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "dan",
+     "startMs": 480,
+     "endMs": 780
+    },
+    {
+     "token": "Zahra",
+     "startMs": 780,
+     "endMs": 1500
+    },
+    {
+     "token": "membawa",
+     "startMs": 1500,
+     "endMs": 2080
+    },
+    {
+     "token": "satu",
+     "startMs": 2080,
+     "endMs": 2580
+    },
+    {
+     "token": "bibit",
+     "startMs": 2580,
+     "endMs": 3020
+    },
+    {
+     "token": "pohon",
+     "startMs": 3020,
+     "endMs": 3300
+    },
+    {
+     "token": "kecil",
+     "startMs": 3300,
+     "endMs": 3740
+    },
+    {
+     "token": "ke",
+     "startMs": 3740,
+     "endMs": 3980
+    },
+    {
+     "token": "halaman",
+     "startMs": 3980,
+     "endMs": 4420
+    },
+    {
+     "token": "sekolah.",
+     "startMs": 4420,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Bu Sari menunjukkan lubang kecil yang siap dekat pagar biru.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Bu",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "Sari",
+     "startMs": 300,
+     "endMs": 840
+    },
+    {
+     "token": "menunjukkan",
+     "startMs": 840,
+     "endMs": 1620
+    },
+    {
+     "token": "lubang",
+     "startMs": 1620,
+     "endMs": 2040
+    },
+    {
+     "token": "kecil",
+     "startMs": 2040,
+     "endMs": 2460
+    },
+    {
+     "token": "yang",
+     "startMs": 2460,
+     "endMs": 2760
+    },
+    {
+     "token": "siap",
+     "startMs": 2760,
+     "endMs": 3380
+    },
+    {
+     "token": "dekat",
+     "startMs": 3380,
+     "endMs": 3680
+    },
+    {
+     "token": "pagar",
+     "startMs": 3680,
+     "endMs": 3940
+    },
+    {
+     "token": "biru.",
+     "startMs": 3940,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Bian memperdalam lubang itu dengan sekop oranye secara perlahan.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Bian",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "memperdalam",
+     "startMs": 460,
+     "endMs": 1340
+    },
+    {
+     "token": "lubang",
+     "startMs": 1340,
+     "endMs": 1660
+    },
+    {
+     "token": "itu",
+     "startMs": 1660,
+     "endMs": 1980
+    },
+    {
+     "token": "dengan",
+     "startMs": 1980,
+     "endMs": 2380
+    },
+    {
+     "token": "sekop",
+     "startMs": 2380,
+     "endMs": 2980
+    },
+    {
+     "token": "oranye",
+     "startMs": 2980,
+     "endMs": 3620
+    },
+    {
+     "token": "secara",
+     "startMs": 3620,
+     "endMs": 4360
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 4360,
+     "endMs": 5220
+    }
+   ]
+  },
+  {
+   "text": "Zahra memegang bibit itu tegak di tengah lubang yang siap.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Zahra",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "memegang",
+     "startMs": 640,
+     "endMs": 1300
+    },
+    {
+     "token": "bibit",
+     "startMs": 1300,
+     "endMs": 1780
+    },
+    {
+     "token": "itu",
+     "startMs": 1780,
+     "endMs": 2000
+    },
+    {
+     "token": "tegak",
+     "startMs": 2000,
+     "endMs": 2760
+    },
+    {
+     "token": "di",
+     "startMs": 2760,
+     "endMs": 3040
+    },
+    {
+     "token": "tengah",
+     "startMs": 3040,
+     "endMs": 3560
+    },
+    {
+     "token": "lubang",
+     "startMs": 3560,
+     "endMs": 3980
+    },
+    {
+     "token": "yang",
+     "startMs": 3980,
+     "endMs": 4160
+    },
+    {
+     "token": "siap.",
+     "startMs": 4160,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Bersama-sama, mereka menutup akar bibit dengan tanah yang gembur.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Bersama-sama,",
+     "startMs": 0,
+     "endMs": 940
+    },
+    {
+     "token": "mereka",
+     "startMs": 940,
+     "endMs": 1520
+    },
+    {
+     "token": "menutup",
+     "startMs": 1520,
+     "endMs": 2440
+    },
+    {
+     "token": "akar",
+     "startMs": 2440,
+     "endMs": 2800
+    },
+    {
+     "token": "bibit",
+     "startMs": 2800,
+     "endMs": 3240
+    },
+    {
+     "token": "dengan",
+     "startMs": 3240,
+     "endMs": 3440
+    },
+    {
+     "token": "tanah",
+     "startMs": 3440,
+     "endMs": 4100
+    },
+    {
+     "token": "yang",
+     "startMs": 4100,
+     "endMs": 4240
+    },
+    {
+     "token": "gembur.",
+     "startMs": 4240,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Bian menyiram tanahnya memakai ember biru sampai terasa cukup lembap.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Bian",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "menyiram",
+     "startMs": 420,
+     "endMs": 1000
+    },
+    {
+     "token": "tanahnya",
+     "startMs": 1000,
+     "endMs": 1580
+    },
+    {
+     "token": "memakai",
+     "startMs": 1580,
+     "endMs": 2280
+    },
+    {
+     "token": "ember",
+     "startMs": 2280,
+     "endMs": 2660
+    },
+    {
+     "token": "biru",
+     "startMs": 2660,
+     "endMs": 3100
+    },
+    {
+     "token": "sampai",
+     "startMs": 3100,
+     "endMs": 3580
+    },
+    {
+     "token": "terasa",
+     "startMs": 3580,
+     "endMs": 4160
+    },
+    {
+     "token": "cukup",
+     "startMs": 4160,
+     "endMs": 4540
+    },
+    {
+     "token": "lembap.",
+     "startMs": 4540,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Zahra memasang papan nama kayu kecil di dekat batang pohonnya.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Zahra",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "memasang",
+     "startMs": 500,
+     "endMs": 1180
+    },
+    {
+     "token": "papan",
+     "startMs": 1180,
+     "endMs": 1700
+    },
+    {
+     "token": "nama",
+     "startMs": 1700,
+     "endMs": 1900
+    },
+    {
+     "token": "kayu",
+     "startMs": 1900,
+     "endMs": 2320
+    },
+    {
+     "token": "kecil",
+     "startMs": 2320,
+     "endMs": 2740
+    },
+    {
+     "token": "di",
+     "startMs": 2740,
+     "endMs": 3080
+    },
+    {
+     "token": "dekat",
+     "startMs": 3080,
+     "endMs": 3620
+    },
+    {
+     "token": "batang",
+     "startMs": 3620,
+     "endMs": 4080
+    },
+    {
+     "token": "pohonnya.",
+     "startMs": 4080,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Setiap pagi, mereka memeriksa daun dan menyiram bila tanah kering.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Setiap",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "pagi,",
+     "startMs": 520,
+     "endMs": 1000
+    },
+    {
+     "token": "mereka",
+     "startMs": 1000,
+     "endMs": 1440
+    },
+    {
+     "token": "memeriksa",
+     "startMs": 1440,
+     "endMs": 2180
+    },
+    {
+     "token": "daun",
+     "startMs": 2180,
+     "endMs": 2740
+    },
+    {
+     "token": "dan",
+     "startMs": 2740,
+     "endMs": 3180
+    },
+    {
+     "token": "menyiram",
+     "startMs": 3180,
+     "endMs": 3820
+    },
+    {
+     "token": "bila",
+     "startMs": 3820,
+     "endMs": 4260
+    },
+    {
+     "token": "tanah",
+     "startMs": 4260,
+     "endMs": 4680
+    },
+    {
+     "token": "kering.",
+     "startMs": 4680,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Beberapa minggu kemudian, tunas hijau baru muncul di ujung ranting.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Beberapa",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "minggu",
+     "startMs": 520,
+     "endMs": 860
+    },
+    {
+     "token": "kemudian,",
+     "startMs": 860,
+     "endMs": 1540
+    },
+    {
+     "token": "tunas",
+     "startMs": 1920,
+     "endMs": 2340
+    },
+    {
+     "token": "hijau",
+     "startMs": 2340,
+     "endMs": 2660
+    },
+    {
+     "token": "baru",
+     "startMs": 2660,
+     "endMs": 2980
+    },
+    {
+     "token": "muncul",
+     "startMs": 2980,
+     "endMs": 3500
+    },
+    {
+     "token": "di",
+     "startMs": 3500,
+     "endMs": 3780
+    },
+    {
+     "token": "ujung",
+     "startMs": 3780,
+     "endMs": 4220
+    },
+    {
+     "token": "ranting.",
+     "startMs": 4220,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "Bian dan Zahra tersenyum; pohon kecil mereka tumbuh dengan sehat.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Bian",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "dan",
+     "startMs": 400,
+     "endMs": 800
+    },
+    {
+     "token": "Zahra",
+     "startMs": 800,
+     "endMs": 1240
+    },
+    {
+     "token": "tersenyum;",
+     "startMs": 1240,
+     "endMs": 2020
+    },
+    {
+     "token": "pohon",
+     "startMs": 2500,
+     "endMs": 2720
+    },
+    {
+     "token": "kecil",
+     "startMs": 2720,
+     "endMs": 3000
+    },
+    {
+     "token": "mereka",
+     "startMs": 3000,
+     "endMs": 3260
+    },
+    {
+     "token": "tumbuh",
+     "startMs": 3260,
+     "endMs": 4000
+    },
+    {
+     "token": "dengan",
+     "startMs": 4000,
+     "endMs": 4240
+    },
+    {
+     "token": "sehat.",
+     "startMs": 4240,
+     "endMs": 4700
+    }
+   ]
+  }
+ ]
+}
