@@ -1656,6 +1656,18 @@
     "description": "Hujan reda, air mengalir jernih di selokan depan rumah."
   },
   {
+    "code": "perahu-nelayan-pulang",
+    "id": "perahu-nelayan-pulang",
+    "title": "Perahu Nelayan Pulang",
+    "category": "bergambar",
+    "label": "Cerita Bergambar",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2676332,
+    "durationMs": 58800,
+    "description": "Langit masih gelap, Kania menunggu Ayah di dermaga kayu."
+  },
+  {
     "code": "perpustakaan-keliling",
     "id": "perpustakaan-keliling",
     "title": "Perpustakaan Keliling",
