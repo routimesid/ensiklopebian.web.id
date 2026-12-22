@@ -144,6 +144,18 @@
     "description": "Rania melihat Ibu mengisi panci merah dengan air bersih."
   },
   {
+    "code": "al-quran-buku-kesayanganku",
+    "id": "al-quran-buku-kesayanganku",
+    "title": "Al-Qur'an, Buku Kesayanganku",
+    "category": "islam",
+    "label": "Anak Shaleh",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2433953,
+    "durationMs": 56832,
+    "description": "Sore ini, Rara ingin membaca Al-Qur'an bersama Ibu."
+  },
+  {
     "code": "alhamdulillah-terima-kasih-allah",
     "id": "alhamdulillah-terima-kasih-allah",
     "title": "Alhamdulillah, Terima Kasih Allah",

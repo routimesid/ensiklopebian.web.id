@@ -1,0 +1,594 @@
+{
+ "version": 1,
+ "id": "al-quran-buku-kesayanganku",
+ "title": "Al-Qur'an, Buku Kesayanganku",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Sore ini, Rara ingin membaca Al-Qur'an bersama Ibu.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Sore",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "ini,",
+     "startMs": 420,
+     "endMs": 880
+    },
+    {
+     "token": "Rara",
+     "startMs": 1280,
+     "endMs": 1680
+    },
+    {
+     "token": "ingin",
+     "startMs": 1680,
+     "endMs": 2260
+    },
+    {
+     "token": "membaca",
+     "startMs": 2260,
+     "endMs": 2700
+    },
+    {
+     "token": "Al-Qur'an",
+     "startMs": 2700,
+     "endMs": 3460
+    },
+    {
+     "token": "bersama",
+     "startMs": 3460,
+     "endMs": 4120
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 4120,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "“Sebelum memegang mushaf, kita berwudhu dulu,” kata Ibu.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Sebelum",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "memegang",
+     "startMs": 720,
+     "endMs": 1220
+    },
+    {
+     "token": "mushaf,",
+     "startMs": 1220,
+     "endMs": 1800
+    },
+    {
+     "token": "kita",
+     "startMs": 1980,
+     "endMs": 2220
+    },
+    {
+     "token": "berwudhu",
+     "startMs": 2220,
+     "endMs": 3020
+    },
+    {
+     "token": "dulu,”",
+     "startMs": 3020,
+     "endMs": 3320
+    },
+    {
+     "token": "kata",
+     "startMs": 3600,
+     "endMs": 3820
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 3820,
+     "endMs": 4120
+    }
+   ]
+  },
+  {
+   "text": "Rara berwudhu dengan tenang sampai selesai, lalu mengeringkan tangannya.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Rara",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "berwudhu",
+     "startMs": 460,
+     "endMs": 1200
+    },
+    {
+     "token": "dengan",
+     "startMs": 1200,
+     "endMs": 1460
+    },
+    {
+     "token": "tenang",
+     "startMs": 1460,
+     "endMs": 2000
+    },
+    {
+     "token": "sampai",
+     "startMs": 2000,
+     "endMs": 2340
+    },
+    {
+     "token": "selesai,",
+     "startMs": 2340,
+     "endMs": 3100
+    },
+    {
+     "token": "lalu",
+     "startMs": 3560,
+     "endMs": 3840
+    },
+    {
+     "token": "mengeringkan",
+     "startMs": 3840,
+     "endMs": 4460
+    },
+    {
+     "token": "tangannya.",
+     "startMs": 4460,
+     "endMs": 5040
+    }
+   ]
+  },
+  {
+   "text": "Tangan Rara bersih dan kering, siap memegang mushaf.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Tangan",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "Rara",
+     "startMs": 400,
+     "endMs": 720
+    },
+    {
+     "token": "bersih",
+     "startMs": 720,
+     "endMs": 1240
+    },
+    {
+     "token": "dan",
+     "startMs": 1240,
+     "endMs": 1420
+    },
+    {
+     "token": "kering,",
+     "startMs": 1420,
+     "endMs": 1860
+    },
+    {
+     "token": "siap",
+     "startMs": 1860,
+     "endMs": 2580
+    },
+    {
+     "token": "memegang",
+     "startMs": 2580,
+     "endMs": 3020
+    },
+    {
+     "token": "mushaf.",
+     "startMs": 3020,
+     "endMs": 3600
+    }
+   ]
+  },
+  {
+   "text": "Rara mengambil mushaf dengan hati-hati, dibantu oleh Ibu.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Rara",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "mengambil",
+     "startMs": 420,
+     "endMs": 1020
+    },
+    {
+     "token": "mushaf",
+     "startMs": 1020,
+     "endMs": 1400
+    },
+    {
+     "token": "dengan",
+     "startMs": 1400,
+     "endMs": 1780
+    },
+    {
+     "token": "hati-hati,",
+     "startMs": 1780,
+     "endMs": 2600
+    },
+    {
+     "token": "dibantu",
+     "startMs": 2600,
+     "endMs": 3540
+    },
+    {
+     "token": "oleh",
+     "startMs": 3540,
+     "endMs": 3780
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 3780,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Ia meletakkan mushaf perlahan di atas rehal kayu cokelat.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 520,
+     "endMs": 1120
+    },
+    {
+     "token": "mushaf",
+     "startMs": 1120,
+     "endMs": 1660
+    },
+    {
+     "token": "perlahan",
+     "startMs": 1660,
+     "endMs": 2500
+    },
+    {
+     "token": "di",
+     "startMs": 2500,
+     "endMs": 2720
+    },
+    {
+     "token": "atas",
+     "startMs": 2720,
+     "endMs": 3340
+    },
+    {
+     "token": "rehal",
+     "startMs": 3340,
+     "endMs": 3700
+    },
+    {
+     "token": "kayu",
+     "startMs": 3700,
+     "endMs": 4060
+    },
+    {
+     "token": "cokelat.",
+     "startMs": 4060,
+     "endMs": 4640
+    }
+   ]
+  },
+  {
+   "text": "Rara duduk dengan tenang menghadap kiblat bersama Ibu.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Rara",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "duduk",
+     "startMs": 560,
+     "endMs": 1120
+    },
+    {
+     "token": "dengan",
+     "startMs": 1120,
+     "endMs": 1320
+    },
+    {
+     "token": "tenang",
+     "startMs": 1320,
+     "endMs": 2060
+    },
+    {
+     "token": "menghadap",
+     "startMs": 2060,
+     "endMs": 2760
+    },
+    {
+     "token": "kiblat",
+     "startMs": 2760,
+     "endMs": 3180
+    },
+    {
+     "token": "bersama",
+     "startMs": 3180,
+     "endMs": 3740
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 3740,
+     "endMs": 4120
+    }
+   ]
+  },
+  {
+   "text": "Rara membaca ta'awudz dengan pelan sebelum mulai membaca.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Rara",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "membaca",
+     "startMs": 480,
+     "endMs": 1080
+    },
+    {
+     "token": "ta'awudz",
+     "startMs": 1080,
+     "endMs": 1820
+    },
+    {
+     "token": "dengan",
+     "startMs": 1820,
+     "endMs": 2260
+    },
+    {
+     "token": "pelan",
+     "startMs": 2260,
+     "endMs": 2940
+    },
+    {
+     "token": "sebelum",
+     "startMs": 2940,
+     "endMs": 3540
+    },
+    {
+     "token": "mulai",
+     "startMs": 3540,
+     "endMs": 3840
+    },
+    {
+     "token": "membaca.",
+     "startMs": 3840,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Ia membaca ayat demi ayat dengan tartil, tidak terburu-buru.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "membaca",
+     "startMs": 280,
+     "endMs": 800
+    },
+    {
+     "token": "ayat",
+     "startMs": 800,
+     "endMs": 1540
+    },
+    {
+     "token": "demi",
+     "startMs": 1540,
+     "endMs": 1720
+    },
+    {
+     "token": "ayat",
+     "startMs": 1720,
+     "endMs": 2180
+    },
+    {
+     "token": "dengan",
+     "startMs": 2180,
+     "endMs": 2420
+    },
+    {
+     "token": "tartil,",
+     "startMs": 2420,
+     "endMs": 3280
+    },
+    {
+     "token": "tidak",
+     "startMs": 3620,
+     "endMs": 4040
+    },
+    {
+     "token": "terburu-buru.",
+     "startMs": 4040,
+     "endMs": 4800
+    }
+   ]
+  },
+  {
+   "text": "Ibu mendengarkan dan membetulkan bacaan Rara dengan lembut.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "mendengarkan",
+     "startMs": 420,
+     "endMs": 1260
+    },
+    {
+     "token": "dan",
+     "startMs": 1260,
+     "endMs": 1760
+    },
+    {
+     "token": "membetulkan",
+     "startMs": 1760,
+     "endMs": 2880
+    },
+    {
+     "token": "bacaan",
+     "startMs": 2880,
+     "endMs": 3380
+    },
+    {
+     "token": "Rara",
+     "startMs": 3380,
+     "endMs": 3740
+    },
+    {
+     "token": "dengan",
+     "startMs": 3740,
+     "endMs": 4100
+    },
+    {
+     "token": "lembut.",
+     "startMs": 4100,
+     "endMs": 4800
+    }
+   ]
+  },
+  {
+   "text": "Selesai membaca, Rara menutup mushaf perlahan-lahan dan hati-hati.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Selesai",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "membaca,",
+     "startMs": 480,
+     "endMs": 980
+    },
+    {
+     "token": "Rara",
+     "startMs": 1480,
+     "endMs": 1720
+    },
+    {
+     "token": "menutup",
+     "startMs": 1720,
+     "endMs": 2300
+    },
+    {
+     "token": "mushaf",
+     "startMs": 2300,
+     "endMs": 2720
+    },
+    {
+     "token": "perlahan-lahan",
+     "startMs": 2720,
+     "endMs": 3960
+    },
+    {
+     "token": "dan",
+     "startMs": 3960,
+     "endMs": 4260
+    },
+    {
+     "token": "hati-hati.",
+     "startMs": 4260,
+     "endMs": 5100
+    }
+   ]
+  },
+  {
+   "text": "Mushaf kembali ke rak tinggi yang bersih dan aman.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Mushaf",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "kembali",
+     "startMs": 640,
+     "endMs": 1220
+    },
+    {
+     "token": "ke",
+     "startMs": 1220,
+     "endMs": 1520
+    },
+    {
+     "token": "rak",
+     "startMs": 1520,
+     "endMs": 1970
+    },
+    {
+     "token": "tinggi",
+     "startMs": 1970,
+     "endMs": 2420
+    },
+    {
+     "token": "yang",
+     "startMs": 2420,
+     "endMs": 2620
+    },
+    {
+     "token": "bersih",
+     "startMs": 2620,
+     "endMs": 3300
+    },
+    {
+     "token": "dan",
+     "startMs": 3300,
+     "endMs": 3560
+    },
+    {
+     "token": "aman.",
+     "startMs": 3560,
+     "endMs": 4140
+    }
+   ]
+  }
+ ]
+}
