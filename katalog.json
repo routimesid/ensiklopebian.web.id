@@ -1344,6 +1344,18 @@
     "description": "Lubna membuka buku kisah berwarna biru laut di dekat jendela kamarnya."
   },
   {
+    "code": "nabi-yunus-dan-ikan-besar",
+    "id": "nabi-yunus-dan-ikan-besar",
+    "title": "Nabi Yunus dan Ikan Besar",
+    "category": "islam",
+    "label": "Anak Shaleh",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2508989,
+    "durationMs": 61824,
+    "description": "Di tepi pantai, Naila mendengar kisah Nabi Yunus dari Ibu."
+  },
+  {
     "code": "nabi-yusuf-dan-mimpi-bintang",
     "id": "nabi-yusuf-dan-mimpi-bintang",
     "title": "Nabi Yusuf dan Mimpi Bintang",

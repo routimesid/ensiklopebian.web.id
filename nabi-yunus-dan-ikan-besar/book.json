@@ -1,0 +1,659 @@
+{
+ "version": 1,
+ "id": "nabi-yunus-dan-ikan-besar",
+ "title": "Nabi Yunus dan Ikan Besar",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di tepi pantai, Naila mendengar kisah Nabi Yunus dari Ibu.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "tepi",
+     "startMs": 300,
+     "endMs": 660
+    },
+    {
+     "token": "pantai,",
+     "startMs": 660,
+     "endMs": 1280
+    },
+    {
+     "token": "Naila",
+     "startMs": 1700,
+     "endMs": 1980
+    },
+    {
+     "token": "mendengar",
+     "startMs": 1980,
+     "endMs": 2660
+    },
+    {
+     "token": "kisah",
+     "startMs": 2660,
+     "endMs": 3160
+    },
+    {
+     "token": "Nabi",
+     "startMs": 3160,
+     "endMs": 3560
+    },
+    {
+     "token": "Yunus",
+     "startMs": 3560,
+     "endMs": 4060
+    },
+    {
+     "token": "dari",
+     "startMs": 4060,
+     "endMs": 4380
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 4380,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Nabi Yunus mengajak kaumnya menyembah Allah, tetapi mereka menolak dan beliau pergi.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Nabi",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "Yunus",
+     "startMs": 400,
+     "endMs": 840
+    },
+    {
+     "token": "mengajak",
+     "startMs": 840,
+     "endMs": 1440
+    },
+    {
+     "token": "kaumnya",
+     "startMs": 1440,
+     "endMs": 1980
+    },
+    {
+     "token": "menyembah",
+     "startMs": 1980,
+     "endMs": 2520
+    },
+    {
+     "token": "Allah,",
+     "startMs": 2520,
+     "endMs": 3000
+    },
+    {
+     "token": "tetapi",
+     "startMs": 3480,
+     "endMs": 3940
+    },
+    {
+     "token": "mereka",
+     "startMs": 3940,
+     "endMs": 4160
+    },
+    {
+     "token": "menolak",
+     "startMs": 4160,
+     "endMs": 4820
+    },
+    {
+     "token": "dan",
+     "startMs": 4820,
+     "endMs": 5280
+    },
+    {
+     "token": "beliau",
+     "startMs": 5280,
+     "endMs": 5740
+    },
+    {
+     "token": "pergi.",
+     "startMs": 5740,
+     "endMs": 6080
+    }
+   ]
+  },
+  {
+   "text": "Beliau naik kapal yang penuh muatan bersama para penumpang.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Beliau",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "naik",
+     "startMs": 480,
+     "endMs": 820
+    },
+    {
+     "token": "kapal",
+     "startMs": 820,
+     "endMs": 1240
+    },
+    {
+     "token": "yang",
+     "startMs": 1240,
+     "endMs": 1420
+    },
+    {
+     "token": "penuh",
+     "startMs": 1420,
+     "endMs": 1900
+    },
+    {
+     "token": "muatan",
+     "startMs": 1900,
+     "endMs": 2380
+    },
+    {
+     "token": "bersama",
+     "startMs": 2380,
+     "endMs": 3000
+    },
+    {
+     "token": "para",
+     "startMs": 3000,
+     "endMs": 3340
+    },
+    {
+     "token": "penumpang.",
+     "startMs": 3340,
+     "endMs": 3920
+    }
+   ]
+  },
+  {
+   "text": "Di tengah laut, kapal bergoyang hebat diterjang ombak besar.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "tengah",
+     "startMs": 300,
+     "endMs": 720
+    },
+    {
+     "token": "laut,",
+     "startMs": 720,
+     "endMs": 1160
+    },
+    {
+     "token": "kapal",
+     "startMs": 1420,
+     "endMs": 1920
+    },
+    {
+     "token": "bergoyang",
+     "startMs": 1920,
+     "endMs": 2600
+    },
+    {
+     "token": "hebat",
+     "startMs": 2600,
+     "endMs": 3180
+    },
+    {
+     "token": "diterjang",
+     "startMs": 3180,
+     "endMs": 3800
+    },
+    {
+     "token": "ombak",
+     "startMs": 3800,
+     "endMs": 4220
+    },
+    {
+     "token": "besar.",
+     "startMs": 4220,
+     "endMs": 4640
+    }
+   ]
+  },
+  {
+   "text": "Para penumpang mengundi, dan undian jatuh kepada Nabi Yunus.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Para",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "penumpang",
+     "startMs": 300,
+     "endMs": 880
+    },
+    {
+     "token": "mengundi,",
+     "startMs": 880,
+     "endMs": 1700
+    },
+    {
+     "token": "dan",
+     "startMs": 1700,
+     "endMs": 2060
+    },
+    {
+     "token": "undian",
+     "startMs": 2060,
+     "endMs": 2720
+    },
+    {
+     "token": "jatuh",
+     "startMs": 2720,
+     "endMs": 3320
+    },
+    {
+     "token": "kepada",
+     "startMs": 3320,
+     "endMs": 3560
+    },
+    {
+     "token": "Nabi",
+     "startMs": 3560,
+     "endMs": 4180
+    },
+    {
+     "token": "Yunus.",
+     "startMs": 4180,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "Beliau masuk ke laut, lalu ikan besar menelannya.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Beliau",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "masuk",
+     "startMs": 420,
+     "endMs": 740
+    },
+    {
+     "token": "ke",
+     "startMs": 740,
+     "endMs": 960
+    },
+    {
+     "token": "laut,",
+     "startMs": 960,
+     "endMs": 1360
+    },
+    {
+     "token": "lalu",
+     "startMs": 1620,
+     "endMs": 1960
+    },
+    {
+     "token": "ikan",
+     "startMs": 1960,
+     "endMs": 2460
+    },
+    {
+     "token": "besar",
+     "startMs": 2460,
+     "endMs": 2760
+    },
+    {
+     "token": "menelannya.",
+     "startMs": 2760,
+     "endMs": 3460
+    }
+   ]
+  },
+  {
+   "text": "Di dalam perut ikan, semuanya gelap dan sunyi.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 200
+    },
+    {
+     "token": "dalam",
+     "startMs": 200,
+     "endMs": 500
+    },
+    {
+     "token": "perut",
+     "startMs": 500,
+     "endMs": 1100
+    },
+    {
+     "token": "ikan,",
+     "startMs": 1100,
+     "endMs": 1740
+    },
+    {
+     "token": "semuanya",
+     "startMs": 1740,
+     "endMs": 2660
+    },
+    {
+     "token": "gelap",
+     "startMs": 2660,
+     "endMs": 3340
+    },
+    {
+     "token": "dan",
+     "startMs": 3340,
+     "endMs": 3500
+    },
+    {
+     "token": "sunyi.",
+     "startMs": 3500,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Nabi Yunus berdoa, “Laa ilaaha illaa anta, subhaanaka, innii kuntu minazh-zhaalimiin.”",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Nabi",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "Yunus",
+     "startMs": 360,
+     "endMs": 720
+    },
+    {
+     "token": "berdoa,",
+     "startMs": 720,
+     "endMs": 1360
+    },
+    {
+     "token": "“Laa",
+     "startMs": 1720,
+     "endMs": 2080
+    },
+    {
+     "token": "ilaaha",
+     "startMs": 2080,
+     "endMs": 2860
+    },
+    {
+     "token": "illaa",
+     "startMs": 2860,
+     "endMs": 3480
+    },
+    {
+     "token": "anta,",
+     "startMs": 3480,
+     "endMs": 4040
+    },
+    {
+     "token": "subhaanaka,",
+     "startMs": 4340,
+     "endMs": 5080
+    },
+    {
+     "token": "innii",
+     "startMs": 5640,
+     "endMs": 6120
+    },
+    {
+     "token": "kuntu",
+     "startMs": 6120,
+     "endMs": 6900
+    },
+    {
+     "token": "minazh-zhaalimiin.”",
+     "startMs": 6900,
+     "endMs": 7940
+    }
+   ]
+  },
+  {
+   "text": "Allah mengabulkan doa itu dan menyelamatkan Nabi Yunus.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Allah",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "mengabulkan",
+     "startMs": 380,
+     "endMs": 1260
+    },
+    {
+     "token": "doa",
+     "startMs": 1260,
+     "endMs": 1640
+    },
+    {
+     "token": "itu",
+     "startMs": 1640,
+     "endMs": 2040
+    },
+    {
+     "token": "dan",
+     "startMs": 2040,
+     "endMs": 2540
+    },
+    {
+     "token": "menyelamatkan",
+     "startMs": 2540,
+     "endMs": 3580
+    },
+    {
+     "token": "Nabi",
+     "startMs": 3580,
+     "endMs": 4030
+    },
+    {
+     "token": "Yunus.",
+     "startMs": 4030,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Ikan besar mengeluarkan beliau di pantai, lalu tumbuh tanaman labu menaunginya.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ikan",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "besar",
+     "startMs": 320,
+     "endMs": 660
+    },
+    {
+     "token": "mengeluarkan",
+     "startMs": 660,
+     "endMs": 1260
+    },
+    {
+     "token": "beliau",
+     "startMs": 1260,
+     "endMs": 1640
+    },
+    {
+     "token": "di",
+     "startMs": 1640,
+     "endMs": 1760
+    },
+    {
+     "token": "pantai,",
+     "startMs": 1760,
+     "endMs": 2400
+    },
+    {
+     "token": "lalu",
+     "startMs": 2640,
+     "endMs": 3020
+    },
+    {
+     "token": "tumbuh",
+     "startMs": 3020,
+     "endMs": 3660
+    },
+    {
+     "token": "tanaman",
+     "startMs": 3660,
+     "endMs": 4040
+    },
+    {
+     "token": "labu",
+     "startMs": 4040,
+     "endMs": 4480
+    },
+    {
+     "token": "menaunginya.",
+     "startMs": 4480,
+     "endMs": 5180
+    }
+   ]
+  },
+  {
+   "text": "Setelah sehat, Nabi Yunus kembali, dan kaumnya pun beriman.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Setelah",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "sehat,",
+     "startMs": 460,
+     "endMs": 960
+    },
+    {
+     "token": "Nabi",
+     "startMs": 1260,
+     "endMs": 1420
+    },
+    {
+     "token": "Yunus",
+     "startMs": 1420,
+     "endMs": 1740
+    },
+    {
+     "token": "kembali,",
+     "startMs": 1740,
+     "endMs": 2200
+    },
+    {
+     "token": "dan",
+     "startMs": 2640,
+     "endMs": 3000
+    },
+    {
+     "token": "kaumnya",
+     "startMs": 3000,
+     "endMs": 3600
+    },
+    {
+     "token": "pun",
+     "startMs": 3600,
+     "endMs": 3820
+    },
+    {
+     "token": "beriman.",
+     "startMs": 3820,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Naila berdoa dengan khusyuk. Allah selalu mendengar doa hamba-Nya.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Naila",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "berdoa",
+     "startMs": 520,
+     "endMs": 960
+    },
+    {
+     "token": "dengan",
+     "startMs": 960,
+     "endMs": 1220
+    },
+    {
+     "token": "khusyuk.",
+     "startMs": 1220,
+     "endMs": 2060
+    },
+    {
+     "token": "Allah",
+     "startMs": 2520,
+     "endMs": 2800
+    },
+    {
+     "token": "selalu",
+     "startMs": 2800,
+     "endMs": 3520
+    },
+    {
+     "token": "mendengar",
+     "startMs": 3520,
+     "endMs": 4040
+    },
+    {
+     "token": "doa",
+     "startMs": 4040,
+     "endMs": 4380
+    },
+    {
+     "token": "hamba-Nya.",
+     "startMs": 4380,
+     "endMs": 4940
+    }
+   ]
+  }
+ ]
+}
