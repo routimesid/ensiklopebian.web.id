@@ -1,0 +1,495 @@
+{
+ "version": 1,
+ "id": "perahu-kertas-di-selokan",
+ "title": "Perahu Kertas di Selokan",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Hujan reda, air mengalir jernih di selokan depan rumah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Hujan",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "reda,",
+     "startMs": 360,
+     "endMs": 960
+    },
+    {
+     "token": "air",
+     "startMs": 1320,
+     "endMs": 1500
+    },
+    {
+     "token": "mengalir",
+     "startMs": 1500,
+     "endMs": 2040
+    },
+    {
+     "token": "jernih",
+     "startMs": 2040,
+     "endMs": 2480
+    },
+    {
+     "token": "di",
+     "startMs": 2480,
+     "endMs": 2900
+    },
+    {
+     "token": "selokan",
+     "startMs": 2900,
+     "endMs": 3600
+    },
+    {
+     "token": "depan",
+     "startMs": 3600,
+     "endMs": 3900
+    },
+    {
+     "token": "rumah.",
+     "startMs": 3900,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Sinta melipat kertas putih menjadi perahu kecil yang rapi.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "melipat",
+     "startMs": 540,
+     "endMs": 1400
+    },
+    {
+     "token": "kertas",
+     "startMs": 1400,
+     "endMs": 1720
+    },
+    {
+     "token": "putih",
+     "startMs": 1720,
+     "endMs": 2300
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2300,
+     "endMs": 2620
+    },
+    {
+     "token": "perahu",
+     "startMs": 2620,
+     "endMs": 3420
+    },
+    {
+     "token": "kecil",
+     "startMs": 3420,
+     "endMs": 3780
+    },
+    {
+     "token": "yang",
+     "startMs": 3780,
+     "endMs": 4020
+    },
+    {
+     "token": "rapi.",
+     "startMs": 4020,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "Ia menggambar bintang merah kecil di perahu kertasnya.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "menggambar",
+     "startMs": 320,
+     "endMs": 1120
+    },
+    {
+     "token": "bintang",
+     "startMs": 1120,
+     "endMs": 1640
+    },
+    {
+     "token": "merah",
+     "startMs": 1640,
+     "endMs": 2000
+    },
+    {
+     "token": "kecil",
+     "startMs": 2000,
+     "endMs": 2360
+    },
+    {
+     "token": "di",
+     "startMs": 2360,
+     "endMs": 2640
+    },
+    {
+     "token": "perahu",
+     "startMs": 2640,
+     "endMs": 3220
+    },
+    {
+     "token": "kertasnya.",
+     "startMs": 3220,
+     "endMs": 3860
+    }
+   ]
+  },
+  {
+   "text": "Sinta meletakkan perahu kertas perlahan di atas air.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 480,
+     "endMs": 1260
+    },
+    {
+     "token": "perahu",
+     "startMs": 1260,
+     "endMs": 1900
+    },
+    {
+     "token": "kertas",
+     "startMs": 1900,
+     "endMs": 2380
+    },
+    {
+     "token": "perlahan",
+     "startMs": 2380,
+     "endMs": 3300
+    },
+    {
+     "token": "di",
+     "startMs": 3300,
+     "endMs": 3460
+    },
+    {
+     "token": "atas",
+     "startMs": 3460,
+     "endMs": 3820
+    },
+    {
+     "token": "air.",
+     "startMs": 3820,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Perahu kertas berlayar mengikuti arus selokan yang tenang.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Perahu",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "kertas",
+     "startMs": 460,
+     "endMs": 920
+    },
+    {
+     "token": "berlayar",
+     "startMs": 920,
+     "endMs": 1840
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 1840,
+     "endMs": 2500
+    },
+    {
+     "token": "arus",
+     "startMs": 2500,
+     "endMs": 2980
+    },
+    {
+     "token": "selokan",
+     "startMs": 2980,
+     "endMs": 3720
+    },
+    {
+     "token": "yang",
+     "startMs": 3720,
+     "endMs": 3820
+    },
+    {
+     "token": "tenang.",
+     "startMs": 3820,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Daun hijau besar menghalangi jalan perahu kertas Sinta.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Daun",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "hijau",
+     "startMs": 500,
+     "endMs": 860
+    },
+    {
+     "token": "besar",
+     "startMs": 860,
+     "endMs": 1240
+    },
+    {
+     "token": "menghalangi",
+     "startMs": 1240,
+     "endMs": 2340
+    },
+    {
+     "token": "jalan",
+     "startMs": 2340,
+     "endMs": 2840
+    },
+    {
+     "token": "perahu",
+     "startMs": 2840,
+     "endMs": 3420
+    },
+    {
+     "token": "kertas",
+     "startMs": 3420,
+     "endMs": 3820
+    },
+    {
+     "token": "Sinta.",
+     "startMs": 3820,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Air mendorong daun, perahu kertas lolos akhirnya perlahan.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Air",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "mendorong",
+     "startMs": 380,
+     "endMs": 960
+    },
+    {
+     "token": "daun,",
+     "startMs": 960,
+     "endMs": 1480
+    },
+    {
+     "token": "perahu",
+     "startMs": 1820,
+     "endMs": 2120
+    },
+    {
+     "token": "kertas",
+     "startMs": 2120,
+     "endMs": 2640
+    },
+    {
+     "token": "lolos",
+     "startMs": 2640,
+     "endMs": 3440
+    },
+    {
+     "token": "akhirnya",
+     "startMs": 3440,
+     "endMs": 3940
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 3940,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Perahu melewati jembatan kecil di depan rumah tetangga.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Perahu",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "melewati",
+     "startMs": 580,
+     "endMs": 1300
+    },
+    {
+     "token": "jembatan",
+     "startMs": 1300,
+     "endMs": 1920
+    },
+    {
+     "token": "kecil",
+     "startMs": 1920,
+     "endMs": 2480
+    },
+    {
+     "token": "di",
+     "startMs": 2480,
+     "endMs": 2780
+    },
+    {
+     "token": "depan",
+     "startMs": 2780,
+     "endMs": 3280
+    },
+    {
+     "token": "rumah",
+     "startMs": 3280,
+     "endMs": 3500
+    },
+    {
+     "token": "tetangga.",
+     "startMs": 3500,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Sinta berjalan di trotoar sambil mengikuti perahu kertasnya.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "berjalan",
+     "startMs": 520,
+     "endMs": 1180
+    },
+    {
+     "token": "di",
+     "startMs": 1180,
+     "endMs": 1480
+    },
+    {
+     "token": "trotoar",
+     "startMs": 1480,
+     "endMs": 2300
+    },
+    {
+     "token": "sambil",
+     "startMs": 2300,
+     "endMs": 3020
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 3020,
+     "endMs": 3740
+    },
+    {
+     "token": "perahu",
+     "startMs": 3740,
+     "endMs": 4280
+    },
+    {
+     "token": "kertasnya.",
+     "startMs": 4280,
+     "endMs": 4940
+    }
+   ]
+  },
+  {
+   "text": "Perahu kertas tiba di ujung selokan, Sinta bersorak gembira.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Perahu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "kertas",
+     "startMs": 380,
+     "endMs": 860
+    },
+    {
+     "token": "tiba",
+     "startMs": 860,
+     "endMs": 1260
+    },
+    {
+     "token": "di",
+     "startMs": 1260,
+     "endMs": 1460
+    },
+    {
+     "token": "ujung",
+     "startMs": 1460,
+     "endMs": 1740
+    },
+    {
+     "token": "selokan,",
+     "startMs": 1740,
+     "endMs": 2600
+    },
+    {
+     "token": "Sinta",
+     "startMs": 2960,
+     "endMs": 3280
+    },
+    {
+     "token": "bersorak",
+     "startMs": 3280,
+     "endMs": 4120
+    },
+    {
+     "token": "gembira.",
+     "startMs": 4120,
+     "endMs": 4600
+    }
+   ]
+  }
+ ]
+}

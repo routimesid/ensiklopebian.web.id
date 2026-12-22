@@ -1,0 +1,547 @@
+{
+ "version": 1,
+ "id": "tukang-roti-keliling",
+ "title": "Tukang Roti Keliling",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi masih sejuk, Kinan menunggu di depan pagar rumah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "masih",
+     "startMs": 400,
+     "endMs": 840
+    },
+    {
+     "token": "sejuk,",
+     "startMs": 840,
+     "endMs": 1520
+    },
+    {
+     "token": "Kinan",
+     "startMs": 2080,
+     "endMs": 2420
+    },
+    {
+     "token": "menunggu",
+     "startMs": 2420,
+     "endMs": 2920
+    },
+    {
+     "token": "di",
+     "startMs": 2920,
+     "endMs": 3200
+    },
+    {
+     "token": "depan",
+     "startMs": 3200,
+     "endMs": 3700
+    },
+    {
+     "token": "pagar",
+     "startMs": 3700,
+     "endMs": 4040
+    },
+    {
+     "token": "rumah.",
+     "startMs": 4040,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Terdengar bunyi lonceng kecil dari ujung gang perumahan.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Terdengar",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "bunyi",
+     "startMs": 580,
+     "endMs": 1020
+    },
+    {
+     "token": "lonceng",
+     "startMs": 1020,
+     "endMs": 1400
+    },
+    {
+     "token": "kecil",
+     "startMs": 1400,
+     "endMs": 1780
+    },
+    {
+     "token": "dari",
+     "startMs": 1780,
+     "endMs": 2100
+    },
+    {
+     "token": "ujung",
+     "startMs": 2100,
+     "endMs": 2600
+    },
+    {
+     "token": "gang",
+     "startMs": 2600,
+     "endMs": 2920
+    },
+    {
+     "token": "perumahan.",
+     "startMs": 2920,
+     "endMs": 3560
+    }
+   ]
+  },
+  {
+   "text": "Pak Darto datang mengayuh sepeda hijau membawa kotak roti.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Pak",
+     "startMs": 0,
+     "endMs": 220
+    },
+    {
+     "token": "Darto",
+     "startMs": 220,
+     "endMs": 720
+    },
+    {
+     "token": "datang",
+     "startMs": 720,
+     "endMs": 1320
+    },
+    {
+     "token": "mengayuh",
+     "startMs": 1320,
+     "endMs": 1900
+    },
+    {
+     "token": "sepeda",
+     "startMs": 1900,
+     "endMs": 2340
+    },
+    {
+     "token": "hijau",
+     "startMs": 2340,
+     "endMs": 2900
+    },
+    {
+     "token": "membawa",
+     "startMs": 2900,
+     "endMs": 3540
+    },
+    {
+     "token": "kotak",
+     "startMs": 3540,
+     "endMs": 4060
+    },
+    {
+     "token": "roti.",
+     "startMs": 4060,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Kotak kayu dibuka, roti hangat harum sekali baunya.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Kotak",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "kayu",
+     "startMs": 300,
+     "endMs": 720
+    },
+    {
+     "token": "dibuka,",
+     "startMs": 720,
+     "endMs": 1180
+    },
+    {
+     "token": "roti",
+     "startMs": 1700,
+     "endMs": 2100
+    },
+    {
+     "token": "hangat",
+     "startMs": 2100,
+     "endMs": 2540
+    },
+    {
+     "token": "harum",
+     "startMs": 2540,
+     "endMs": 3240
+    },
+    {
+     "token": "sekali",
+     "startMs": 3240,
+     "endMs": 3640
+    },
+    {
+     "token": "baunya.",
+     "startMs": 3640,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Kinan memilih roti cokelat untuk sarapan bersama Ibu.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Kinan",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "memilih",
+     "startMs": 560,
+     "endMs": 1180
+    },
+    {
+     "token": "roti",
+     "startMs": 1180,
+     "endMs": 1520
+    },
+    {
+     "token": "cokelat",
+     "startMs": 1520,
+     "endMs": 1860
+    },
+    {
+     "token": "untuk",
+     "startMs": 1860,
+     "endMs": 2300
+    },
+    {
+     "token": "sarapan",
+     "startMs": 2300,
+     "endMs": 2940
+    },
+    {
+     "token": "bersama",
+     "startMs": 2940,
+     "endMs": 3420
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 3420,
+     "endMs": 3800
+    }
+   ]
+  },
+  {
+   "text": "Pak Darto memasukkan roti ke kantong kertas cokelat.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Pak",
+     "startMs": 0,
+     "endMs": 180
+    },
+    {
+     "token": "Darto",
+     "startMs": 180,
+     "endMs": 820
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 820,
+     "endMs": 1460
+    },
+    {
+     "token": "roti",
+     "startMs": 1460,
+     "endMs": 2140
+    },
+    {
+     "token": "ke",
+     "startMs": 2140,
+     "endMs": 2320
+    },
+    {
+     "token": "kantong",
+     "startMs": 2320,
+     "endMs": 3080
+    },
+    {
+     "token": "kertas",
+     "startMs": 3080,
+     "endMs": 3420
+    },
+    {
+     "token": "cokelat.",
+     "startMs": 3420,
+     "endMs": 3880
+    }
+   ]
+  },
+  {
+   "text": "Kinan menyerahkan uang pas pemberian Ibu kepada Pak Darto.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Kinan",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "menyerahkan",
+     "startMs": 500,
+     "endMs": 1260
+    },
+    {
+     "token": "uang",
+     "startMs": 1260,
+     "endMs": 1660
+    },
+    {
+     "token": "pas",
+     "startMs": 1660,
+     "endMs": 1960
+    },
+    {
+     "token": "pemberian",
+     "startMs": 1960,
+     "endMs": 2560
+    },
+    {
+     "token": "Ibu",
+     "startMs": 2560,
+     "endMs": 3020
+    },
+    {
+     "token": "kepada",
+     "startMs": 3020,
+     "endMs": 3420
+    },
+    {
+     "token": "Pak",
+     "startMs": 3420,
+     "endMs": 3940
+    },
+    {
+     "token": "Darto.",
+     "startMs": 3940,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "“Terima kasih, Pak,” kata Kinan sambil tersenyum lebar.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "“Terima",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "kasih,",
+     "startMs": 300,
+     "endMs": 620
+    },
+    {
+     "token": "Pak,”",
+     "startMs": 860,
+     "endMs": 940
+    },
+    {
+     "token": "kata",
+     "startMs": 1260,
+     "endMs": 1760
+    },
+    {
+     "token": "Kinan",
+     "startMs": 1760,
+     "endMs": 2500
+    },
+    {
+     "token": "sambil",
+     "startMs": 2500,
+     "endMs": 3060
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 3060,
+     "endMs": 3780
+    },
+    {
+     "token": "lebar.",
+     "startMs": 3780,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Pak Darto menutup kotak dan mengayuh ke rumah berikutnya.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Pak",
+     "startMs": 0,
+     "endMs": 240
+    },
+    {
+     "token": "Darto",
+     "startMs": 240,
+     "endMs": 680
+    },
+    {
+     "token": "menutup",
+     "startMs": 680,
+     "endMs": 1260
+    },
+    {
+     "token": "kotak",
+     "startMs": 1260,
+     "endMs": 1860
+    },
+    {
+     "token": "dan",
+     "startMs": 1860,
+     "endMs": 2260
+    },
+    {
+     "token": "mengayuh",
+     "startMs": 2260,
+     "endMs": 3100
+    },
+    {
+     "token": "ke",
+     "startMs": 3100,
+     "endMs": 3340
+    },
+    {
+     "token": "rumah",
+     "startMs": 3340,
+     "endMs": 3660
+    },
+    {
+     "token": "berikutnya.",
+     "startMs": 3660,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Di meja makan, Kinan membagi roti dengan Ibu.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "meja",
+     "startMs": 260,
+     "endMs": 600
+    },
+    {
+     "token": "makan,",
+     "startMs": 600,
+     "endMs": 980
+    },
+    {
+     "token": "Kinan",
+     "startMs": 1740,
+     "endMs": 2240
+    },
+    {
+     "token": "membagi",
+     "startMs": 2240,
+     "endMs": 2820
+    },
+    {
+     "token": "roti",
+     "startMs": 2820,
+     "endMs": 3260
+    },
+    {
+     "token": "dengan",
+     "startMs": 3260,
+     "endMs": 3520
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 3520,
+     "endMs": 3900
+    }
+   ]
+  },
+  {
+   "text": "Roti hangat terasa lebih nikmat dimakan bersama keluarga.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Roti",
+     "startMs": 0,
+     "endMs": 430
+    },
+    {
+     "token": "hangat",
+     "startMs": 430,
+     "endMs": 860
+    },
+    {
+     "token": "terasa",
+     "startMs": 860,
+     "endMs": 1240
+    },
+    {
+     "token": "lebih",
+     "startMs": 1240,
+     "endMs": 1760
+    },
+    {
+     "token": "nikmat",
+     "startMs": 1760,
+     "endMs": 2460
+    },
+    {
+     "token": "dimakan",
+     "startMs": 2460,
+     "endMs": 2980
+    },
+    {
+     "token": "bersama",
+     "startMs": 2980,
+     "endMs": 3460
+    },
+    {
+     "token": "keluarga.",
+     "startMs": 3460,
+     "endMs": 4060
+    }
+   ]
+  }
+ ]
+}

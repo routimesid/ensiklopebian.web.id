@@ -1,0 +1,624 @@
+{
+ "version": 1,
+ "id": "magnet-menarik-benda",
+ "title": "Magnet Menarik Benda",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di kelas, Maira menemukan magnet tapal kuda berwarna merah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "kelas,",
+     "startMs": 260,
+     "endMs": 780
+    },
+    {
+     "token": "Maira",
+     "startMs": 1120,
+     "endMs": 1540
+    },
+    {
+     "token": "menemukan",
+     "startMs": 1540,
+     "endMs": 2040
+    },
+    {
+     "token": "magnet",
+     "startMs": 2040,
+     "endMs": 2740
+    },
+    {
+     "token": "tapal",
+     "startMs": 2740,
+     "endMs": 3260
+    },
+    {
+     "token": "kuda",
+     "startMs": 3260,
+     "endMs": 3600
+    },
+    {
+     "token": "berwarna",
+     "startMs": 3600,
+     "endMs": 4140
+    },
+    {
+     "token": "merah.",
+     "startMs": 4140,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Ia mendekatkan magnet itu perlahan ke klip kertas besi.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "mendekatkan",
+     "startMs": 320,
+     "endMs": 1080
+    },
+    {
+     "token": "magnet",
+     "startMs": 1080,
+     "endMs": 1520
+    },
+    {
+     "token": "itu",
+     "startMs": 1520,
+     "endMs": 1940
+    },
+    {
+     "token": "perlahan",
+     "startMs": 1940,
+     "endMs": 2980
+    },
+    {
+     "token": "ke",
+     "startMs": 2980,
+     "endMs": 3220
+    },
+    {
+     "token": "klip",
+     "startMs": 3220,
+     "endMs": 3740
+    },
+    {
+     "token": "kertas",
+     "startMs": 3740,
+     "endMs": 4060
+    },
+    {
+     "token": "besi.",
+     "startMs": 4060,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Klip kertas bergerak, lalu menempel kuat pada ujung magnet.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Klip",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "kertas",
+     "startMs": 320,
+     "endMs": 720
+    },
+    {
+     "token": "bergerak,",
+     "startMs": 720,
+     "endMs": 1480
+    },
+    {
+     "token": "lalu",
+     "startMs": 1480,
+     "endMs": 2200
+    },
+    {
+     "token": "menempel",
+     "startMs": 2200,
+     "endMs": 2900
+    },
+    {
+     "token": "kuat",
+     "startMs": 2900,
+     "endMs": 3380
+    },
+    {
+     "token": "pada",
+     "startMs": 3380,
+     "endMs": 3640
+    },
+    {
+     "token": "ujung",
+     "startMs": 3640,
+     "endMs": 4080
+    },
+    {
+     "token": "magnet.",
+     "startMs": 4080,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Wah, magnet menarik klip itu tanpa Maira menyentuh klipnya!",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Wah,",
+     "startMs": 0,
+     "endMs": 240
+    },
+    {
+     "token": "magnet",
+     "startMs": 560,
+     "endMs": 980
+    },
+    {
+     "token": "menarik",
+     "startMs": 980,
+     "endMs": 1560
+    },
+    {
+     "token": "klip",
+     "startMs": 1560,
+     "endMs": 1880
+    },
+    {
+     "token": "itu",
+     "startMs": 1880,
+     "endMs": 2180
+    },
+    {
+     "token": "tanpa",
+     "startMs": 2180,
+     "endMs": 2800
+    },
+    {
+     "token": "Maira",
+     "startMs": 2800,
+     "endMs": 3180
+    },
+    {
+     "token": "menyentuh",
+     "startMs": 3180,
+     "endMs": 3780
+    },
+    {
+     "token": "klipnya!",
+     "startMs": 3780,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Lalu Maira mendekatkan magnet ke sebuah kunci besi kecil.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Lalu",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "Maira",
+     "startMs": 820,
+     "endMs": 1140
+    },
+    {
+     "token": "mendekatkan",
+     "startMs": 1140,
+     "endMs": 1900
+    },
+    {
+     "token": "magnet",
+     "startMs": 1900,
+     "endMs": 2360
+    },
+    {
+     "token": "ke",
+     "startMs": 2360,
+     "endMs": 2760
+    },
+    {
+     "token": "sebuah",
+     "startMs": 2760,
+     "endMs": 3500
+    },
+    {
+     "token": "kunci",
+     "startMs": 3500,
+     "endMs": 3900
+    },
+    {
+     "token": "besi",
+     "startMs": 3900,
+     "endMs": 4260
+    },
+    {
+     "token": "kecil.",
+     "startMs": 4260,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Kunci besi itu ikut terangkat dan menempel pada magnet.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Kunci",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "besi",
+     "startMs": 360,
+     "endMs": 660
+    },
+    {
+     "token": "itu",
+     "startMs": 660,
+     "endMs": 1060
+    },
+    {
+     "token": "ikut",
+     "startMs": 1060,
+     "endMs": 1580
+    },
+    {
+     "token": "terangkat",
+     "startMs": 1580,
+     "endMs": 2220
+    },
+    {
+     "token": "dan",
+     "startMs": 2220,
+     "endMs": 2560
+    },
+    {
+     "token": "menempel",
+     "startMs": 2560,
+     "endMs": 3380
+    },
+    {
+     "token": "pada",
+     "startMs": 3380,
+     "endMs": 3620
+    },
+    {
+     "token": "magnet.",
+     "startMs": 3620,
+     "endMs": 4060
+    }
+   ]
+  },
+  {
+   "text": "Sekarang Maira mendekatkan magnet ke penggaris kayu cokelat.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Sekarang",
+     "startMs": 0,
+     "endMs": 740
+    },
+    {
+     "token": "Maira",
+     "startMs": 860,
+     "endMs": 1320
+    },
+    {
+     "token": "mendekatkan",
+     "startMs": 1320,
+     "endMs": 2020
+    },
+    {
+     "token": "magnet",
+     "startMs": 2020,
+     "endMs": 2640
+    },
+    {
+     "token": "ke",
+     "startMs": 2640,
+     "endMs": 2900
+    },
+    {
+     "token": "penggaris",
+     "startMs": 2900,
+     "endMs": 3960
+    },
+    {
+     "token": "kayu",
+     "startMs": 3960,
+     "endMs": 4180
+    },
+    {
+     "token": "cokelat.",
+     "startMs": 4180,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Penggaris kayu tetap diam dan tidak menempel pada magnet.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Penggaris",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "kayu",
+     "startMs": 500,
+     "endMs": 900
+    },
+    {
+     "token": "tetap",
+     "startMs": 900,
+     "endMs": 1480
+    },
+    {
+     "token": "diam",
+     "startMs": 1480,
+     "endMs": 2020
+    },
+    {
+     "token": "dan",
+     "startMs": 2180,
+     "endMs": 2340
+    },
+    {
+     "token": "tidak",
+     "startMs": 2340,
+     "endMs": 3000
+    },
+    {
+     "token": "menempel",
+     "startMs": 3000,
+     "endMs": 3760
+    },
+    {
+     "token": "pada",
+     "startMs": 3760,
+     "endMs": 4000
+    },
+    {
+     "token": "magnet.",
+     "startMs": 4000,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Maira juga mencoba magnet pada penghapus karet merah muda.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Maira",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "juga",
+     "startMs": 500,
+     "endMs": 740
+    },
+    {
+     "token": "mencoba",
+     "startMs": 740,
+     "endMs": 1340
+    },
+    {
+     "token": "magnet",
+     "startMs": 1340,
+     "endMs": 1820
+    },
+    {
+     "token": "pada",
+     "startMs": 1820,
+     "endMs": 2180
+    },
+    {
+     "token": "penghapus",
+     "startMs": 2180,
+     "endMs": 2900
+    },
+    {
+     "token": "karet",
+     "startMs": 2900,
+     "endMs": 3320
+    },
+    {
+     "token": "merah",
+     "startMs": 3320,
+     "endMs": 3620
+    },
+    {
+     "token": "muda.",
+     "startMs": 3620,
+     "endMs": 4020
+    }
+   ]
+  },
+  {
+   "text": "Penghapus karet tidak bergerak karena bukan terbuat dari besi.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Penghapus",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "karet",
+     "startMs": 480,
+     "endMs": 820
+    },
+    {
+     "token": "tidak",
+     "startMs": 820,
+     "endMs": 1260
+    },
+    {
+     "token": "bergerak",
+     "startMs": 1260,
+     "endMs": 2020
+    },
+    {
+     "token": "karena",
+     "startMs": 2020,
+     "endMs": 2460
+    },
+    {
+     "token": "bukan",
+     "startMs": 2460,
+     "endMs": 3160
+    },
+    {
+     "token": "terbuat",
+     "startMs": 3160,
+     "endMs": 3700
+    },
+    {
+     "token": "dari",
+     "startMs": 3700,
+     "endMs": 4000
+    },
+    {
+     "token": "besi.",
+     "startMs": 4000,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Magnet hanya menarik benda dari bahan tertentu, seperti besi.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Magnet",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "hanya",
+     "startMs": 660,
+     "endMs": 1000
+    },
+    {
+     "token": "menarik",
+     "startMs": 1000,
+     "endMs": 1680
+    },
+    {
+     "token": "benda",
+     "startMs": 1680,
+     "endMs": 2000
+    },
+    {
+     "token": "dari",
+     "startMs": 2000,
+     "endMs": 2360
+    },
+    {
+     "token": "bahan",
+     "startMs": 2360,
+     "endMs": 2800
+    },
+    {
+     "token": "tertentu,",
+     "startMs": 2800,
+     "endMs": 3380
+    },
+    {
+     "token": "seperti",
+     "startMs": 3380,
+     "endMs": 3800
+    },
+    {
+     "token": "besi.",
+     "startMs": 3800,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Maira tersenyum sambil mengangkat klip kertas dengan magnetnya.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Maira",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 560,
+     "endMs": 1200
+    },
+    {
+     "token": "sambil",
+     "startMs": 1200,
+     "endMs": 1800
+    },
+    {
+     "token": "mengangkat",
+     "startMs": 1800,
+     "endMs": 2440
+    },
+    {
+     "token": "klip",
+     "startMs": 2440,
+     "endMs": 2780
+    },
+    {
+     "token": "kertas",
+     "startMs": 2780,
+     "endMs": 3180
+    },
+    {
+     "token": "dengan",
+     "startMs": 3180,
+     "endMs": 3500
+    },
+    {
+     "token": "magnetnya.",
+     "startMs": 3500,
+     "endMs": 4360
+    }
+   ]
+  }
+ ]
+}

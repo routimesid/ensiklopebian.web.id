@@ -1,0 +1,562 @@
+{
+ "version": 1,
+ "id": "lutung-kasarung",
+ "title": "Lutung Kasarung",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di kerajaan Pasir Batang, hiduplah Putri Purbasari yang baik hati.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "kerajaan",
+     "startMs": 280,
+     "endMs": 1000
+    },
+    {
+     "token": "Pasir",
+     "startMs": 1000,
+     "endMs": 1480
+    },
+    {
+     "token": "Batang,",
+     "startMs": 1480,
+     "endMs": 2100
+    },
+    {
+     "token": "hiduplah",
+     "startMs": 2100,
+     "endMs": 2920
+    },
+    {
+     "token": "Putri",
+     "startMs": 2920,
+     "endMs": 3520
+    },
+    {
+     "token": "Purbasari",
+     "startMs": 3520,
+     "endMs": 4480
+    },
+    {
+     "token": "yang",
+     "startMs": 4480,
+     "endMs": 4740
+    },
+    {
+     "token": "baik",
+     "startMs": 4740,
+     "endMs": 5220
+    },
+    {
+     "token": "hati.",
+     "startMs": 5220,
+     "endMs": 5840
+    }
+   ]
+  },
+  {
+   "text": "Kakaknya, Purbararang, iri melihat Purbasari disayangi semua orang.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Kakaknya,",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "Purbararang,",
+     "startMs": 920,
+     "endMs": 1560
+    },
+    {
+     "token": "iri",
+     "startMs": 2140,
+     "endMs": 2620
+    },
+    {
+     "token": "melihat",
+     "startMs": 2620,
+     "endMs": 3120
+    },
+    {
+     "token": "Purbasari",
+     "startMs": 3120,
+     "endMs": 3920
+    },
+    {
+     "token": "disayangi",
+     "startMs": 3920,
+     "endMs": 4660
+    },
+    {
+     "token": "semua",
+     "startMs": 4660,
+     "endMs": 5140
+    },
+    {
+     "token": "orang.",
+     "startMs": 5140,
+     "endMs": 5700
+    }
+   ]
+  },
+  {
+   "text": "Purbararang menyuruh Purbasari tinggal di hutan yang jauh.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Purbararang",
+     "startMs": 0,
+     "endMs": 820
+    },
+    {
+     "token": "menyuruh",
+     "startMs": 820,
+     "endMs": 1500
+    },
+    {
+     "token": "Purbasari",
+     "startMs": 1500,
+     "endMs": 2180
+    },
+    {
+     "token": "tinggal",
+     "startMs": 2180,
+     "endMs": 2760
+    },
+    {
+     "token": "di",
+     "startMs": 2760,
+     "endMs": 2960
+    },
+    {
+     "token": "hutan",
+     "startMs": 2960,
+     "endMs": 3460
+    },
+    {
+     "token": "yang",
+     "startMs": 3460,
+     "endMs": 3580
+    },
+    {
+     "token": "jauh.",
+     "startMs": 3580,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Di hutan, seekor lutung hitam berbulu lebat menghampirinya perlahan.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 240
+    },
+    {
+     "token": "hutan,",
+     "startMs": 240,
+     "endMs": 680
+    },
+    {
+     "token": "seekor",
+     "startMs": 1020,
+     "endMs": 1560
+    },
+    {
+     "token": "lutung",
+     "startMs": 1560,
+     "endMs": 2080
+    },
+    {
+     "token": "hitam",
+     "startMs": 2080,
+     "endMs": 2640
+    },
+    {
+     "token": "berbulu",
+     "startMs": 2640,
+     "endMs": 3120
+    },
+    {
+     "token": "lebat",
+     "startMs": 3120,
+     "endMs": 3640
+    },
+    {
+     "token": "menghampirinya",
+     "startMs": 3640,
+     "endMs": 4800
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 4800,
+     "endMs": 5560
+    }
+   ]
+  },
+  {
+   "text": "Lutung itu ternyata bisa bicara dan sangat baik hati.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Lutung",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "itu",
+     "startMs": 460,
+     "endMs": 800
+    },
+    {
+     "token": "ternyata",
+     "startMs": 800,
+     "endMs": 1480
+    },
+    {
+     "token": "bisa",
+     "startMs": 1480,
+     "endMs": 1940
+    },
+    {
+     "token": "bicara",
+     "startMs": 1940,
+     "endMs": 2580
+    },
+    {
+     "token": "dan",
+     "startMs": 2580,
+     "endMs": 2920
+    },
+    {
+     "token": "sangat",
+     "startMs": 2920,
+     "endMs": 3700
+    },
+    {
+     "token": "baik",
+     "startMs": 3700,
+     "endMs": 4000
+    },
+    {
+     "token": "hati.",
+     "startMs": 4000,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Setiap pagi, Lutung membawa buah-buahan segar untuk Purbasari.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Setiap",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "pagi,",
+     "startMs": 580,
+     "endMs": 1120
+    },
+    {
+     "token": "Lutung",
+     "startMs": 1300,
+     "endMs": 1740
+    },
+    {
+     "token": "membawa",
+     "startMs": 1740,
+     "endMs": 2280
+    },
+    {
+     "token": "buah-buahan",
+     "startMs": 2280,
+     "endMs": 3100
+    },
+    {
+     "token": "segar",
+     "startMs": 3100,
+     "endMs": 3540
+    },
+    {
+     "token": "untuk",
+     "startMs": 3540,
+     "endMs": 3980
+    },
+    {
+     "token": "Purbasari.",
+     "startMs": 3980,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Ia juga membuatkan gubuk kecil yang hangat dan rapi.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 220
+    },
+    {
+     "token": "juga",
+     "startMs": 220,
+     "endMs": 500
+    },
+    {
+     "token": "membuatkan",
+     "startMs": 500,
+     "endMs": 1440
+    },
+    {
+     "token": "gubuk",
+     "startMs": 1440,
+     "endMs": 1960
+    },
+    {
+     "token": "kecil",
+     "startMs": 1960,
+     "endMs": 2320
+    },
+    {
+     "token": "yang",
+     "startMs": 2320,
+     "endMs": 2520
+    },
+    {
+     "token": "hangat",
+     "startMs": 2520,
+     "endMs": 3280
+    },
+    {
+     "token": "dan",
+     "startMs": 3280,
+     "endMs": 3460
+    },
+    {
+     "token": "rapi.",
+     "startMs": 3460,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Purbasari rajin menanam bunga dan menyiramnya setiap hari.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Purbasari",
+     "startMs": 0,
+     "endMs": 780
+    },
+    {
+     "token": "rajin",
+     "startMs": 780,
+     "endMs": 1480
+    },
+    {
+     "token": "menanam",
+     "startMs": 1480,
+     "endMs": 1960
+    },
+    {
+     "token": "bunga",
+     "startMs": 1960,
+     "endMs": 2440
+    },
+    {
+     "token": "dan",
+     "startMs": 2440,
+     "endMs": 2760
+    },
+    {
+     "token": "menyiramnya",
+     "startMs": 2760,
+     "endMs": 3640
+    },
+    {
+     "token": "setiap",
+     "startMs": 3640,
+     "endMs": 4300
+    },
+    {
+     "token": "hari.",
+     "startMs": 4300,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Suatu hari, Purbararang datang dan melihat taman yang indah.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Suatu",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "hari,",
+     "startMs": 400,
+     "endMs": 760
+    },
+    {
+     "token": "Purbararang",
+     "startMs": 1180,
+     "endMs": 1940
+    },
+    {
+     "token": "datang",
+     "startMs": 1940,
+     "endMs": 2580
+    },
+    {
+     "token": "dan",
+     "startMs": 2580,
+     "endMs": 2900
+    },
+    {
+     "token": "melihat",
+     "startMs": 2900,
+     "endMs": 3520
+    },
+    {
+     "token": "taman",
+     "startMs": 3520,
+     "endMs": 3980
+    },
+    {
+     "token": "yang",
+     "startMs": 3980,
+     "endMs": 4180
+    },
+    {
+     "token": "indah.",
+     "startMs": 4180,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Lutung berubah menjadi pangeran tampan yang bijaksana dan ramah.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Lutung",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "berubah",
+     "startMs": 620,
+     "endMs": 1180
+    },
+    {
+     "token": "menjadi",
+     "startMs": 1180,
+     "endMs": 1460
+    },
+    {
+     "token": "pangeran",
+     "startMs": 1460,
+     "endMs": 2140
+    },
+    {
+     "token": "tampan",
+     "startMs": 2140,
+     "endMs": 2960
+    },
+    {
+     "token": "yang",
+     "startMs": 2960,
+     "endMs": 3120
+    },
+    {
+     "token": "bijaksana",
+     "startMs": 3120,
+     "endMs": 4020
+    },
+    {
+     "token": "dan",
+     "startMs": 4020,
+     "endMs": 4340
+    },
+    {
+     "token": "ramah.",
+     "startMs": 4340,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Purbasari memaafkan kakaknya, mereka pun hidup rukun kembali.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Purbasari",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "memaafkan",
+     "startMs": 720,
+     "endMs": 1560
+    },
+    {
+     "token": "kakaknya,",
+     "startMs": 1560,
+     "endMs": 2220
+    },
+    {
+     "token": "mereka",
+     "startMs": 2720,
+     "endMs": 2980
+    },
+    {
+     "token": "pun",
+     "startMs": 2980,
+     "endMs": 3380
+    },
+    {
+     "token": "hidup",
+     "startMs": 3380,
+     "endMs": 3900
+    },
+    {
+     "token": "rukun",
+     "startMs": 3900,
+     "endMs": 4300
+    },
+    {
+     "token": "kembali.",
+     "startMs": 4300,
+     "endMs": 4760
+    }
+   ]
+  }
+ ]
+}

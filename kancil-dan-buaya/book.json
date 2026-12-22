@@ -1,0 +1,537 @@
+{
+ "version": 1,
+ "id": "kancil-dan-buaya",
+ "title": "Kancil dan Buaya",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di tepi sungai hutan, Kancil melihat kebun mentimun hijau.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "tepi",
+     "startMs": 340,
+     "endMs": 720
+    },
+    {
+     "token": "sungai",
+     "startMs": 720,
+     "endMs": 1100
+    },
+    {
+     "token": "hutan,",
+     "startMs": 1100,
+     "endMs": 1500
+    },
+    {
+     "token": "Kancil",
+     "startMs": 2100,
+     "endMs": 2460
+    },
+    {
+     "token": "melihat",
+     "startMs": 2460,
+     "endMs": 2900
+    },
+    {
+     "token": "kebun",
+     "startMs": 2900,
+     "endMs": 3460
+    },
+    {
+     "token": "mentimun",
+     "startMs": 3460,
+     "endMs": 3920
+    },
+    {
+     "token": "hijau.",
+     "startMs": 3920,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Mentimun segar tumbuh di seberang sungai yang lebar.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Mentimun",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "segar",
+     "startMs": 720,
+     "endMs": 1200
+    },
+    {
+     "token": "tumbuh",
+     "startMs": 1200,
+     "endMs": 1900
+    },
+    {
+     "token": "di",
+     "startMs": 1900,
+     "endMs": 2140
+    },
+    {
+     "token": "seberang",
+     "startMs": 2140,
+     "endMs": 2940
+    },
+    {
+     "token": "sungai",
+     "startMs": 2940,
+     "endMs": 3440
+    },
+    {
+     "token": "yang",
+     "startMs": 3440,
+     "endMs": 3640
+    },
+    {
+     "token": "lebar.",
+     "startMs": 3640,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Kancil ingin menyeberang, tetapi air sungai sangat dalam.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Kancil",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "ingin",
+     "startMs": 460,
+     "endMs": 920
+    },
+    {
+     "token": "menyeberang,",
+     "startMs": 920,
+     "endMs": 1620
+    },
+    {
+     "token": "tetapi",
+     "startMs": 1820,
+     "endMs": 2380
+    },
+    {
+     "token": "air",
+     "startMs": 2380,
+     "endMs": 3040
+    },
+    {
+     "token": "sungai",
+     "startMs": 3040,
+     "endMs": 3460
+    },
+    {
+     "token": "sangat",
+     "startMs": 3460,
+     "endMs": 3980
+    },
+    {
+     "token": "dalam.",
+     "startMs": 3980,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Tiba-tiba, seekor buaya besar muncul dari air tenang.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Tiba-tiba,",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "seekor",
+     "startMs": 1040,
+     "endMs": 1580
+    },
+    {
+     "token": "buaya",
+     "startMs": 1580,
+     "endMs": 2080
+    },
+    {
+     "token": "besar",
+     "startMs": 2080,
+     "endMs": 2700
+    },
+    {
+     "token": "muncul",
+     "startMs": 2700,
+     "endMs": 3380
+    },
+    {
+     "token": "dari",
+     "startMs": 3380,
+     "endMs": 3660
+    },
+    {
+     "token": "air",
+     "startMs": 3660,
+     "endMs": 3920
+    },
+    {
+     "token": "tenang.",
+     "startMs": 3920,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "“Aku ingin menghitung teman-temanmu,” kata Kancil dengan sopan.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "“Aku",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "ingin",
+     "startMs": 440,
+     "endMs": 880
+    },
+    {
+     "token": "menghitung",
+     "startMs": 880,
+     "endMs": 1360
+    },
+    {
+     "token": "teman-temanmu,”",
+     "startMs": 1360,
+     "endMs": 2500
+    },
+    {
+     "token": "kata",
+     "startMs": 2500,
+     "endMs": 3120
+    },
+    {
+     "token": "Kancil",
+     "startMs": 3120,
+     "endMs": 3740
+    },
+    {
+     "token": "dengan",
+     "startMs": 3740,
+     "endMs": 4000
+    },
+    {
+     "token": "sopan.",
+     "startMs": 4000,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Buaya tersenyum lalu memanggil lima temannya ke sungai.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Buaya",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 520,
+     "endMs": 1360
+    },
+    {
+     "token": "lalu",
+     "startMs": 1520,
+     "endMs": 1860
+    },
+    {
+     "token": "memanggil",
+     "startMs": 1860,
+     "endMs": 2520
+    },
+    {
+     "token": "lima",
+     "startMs": 2520,
+     "endMs": 3020
+    },
+    {
+     "token": "temannya",
+     "startMs": 3020,
+     "endMs": 3700
+    },
+    {
+     "token": "ke",
+     "startMs": 3700,
+     "endMs": 4010
+    },
+    {
+     "token": "sungai.",
+     "startMs": 4010,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Enam buaya berbaris rapi dari tepi ke tepi.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Enam",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "buaya",
+     "startMs": 480,
+     "endMs": 960
+    },
+    {
+     "token": "berbaris",
+     "startMs": 960,
+     "endMs": 1680
+    },
+    {
+     "token": "rapi",
+     "startMs": 1680,
+     "endMs": 2380
+    },
+    {
+     "token": "dari",
+     "startMs": 2380,
+     "endMs": 2740
+    },
+    {
+     "token": "tepi",
+     "startMs": 2740,
+     "endMs": 3400
+    },
+    {
+     "token": "ke",
+     "startMs": 3400,
+     "endMs": 3680
+    },
+    {
+     "token": "tepi.",
+     "startMs": 3680,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Kancil melompat pelan sambil menghitung satu sampai enam.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Kancil",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "melompat",
+     "startMs": 640,
+     "endMs": 1260
+    },
+    {
+     "token": "pelan",
+     "startMs": 1260,
+     "endMs": 1860
+    },
+    {
+     "token": "sambil",
+     "startMs": 1860,
+     "endMs": 2520
+    },
+    {
+     "token": "menghitung",
+     "startMs": 2520,
+     "endMs": 3060
+    },
+    {
+     "token": "satu",
+     "startMs": 3060,
+     "endMs": 3740
+    },
+    {
+     "token": "sampai",
+     "startMs": 3740,
+     "endMs": 4180
+    },
+    {
+     "token": "enam.",
+     "startMs": 4180,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Satu, dua, tiga, empat, lima, enam, Kancil sampai seberang!",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Satu,",
+     "startMs": 0,
+     "endMs": 980
+    },
+    {
+     "token": "dua,",
+     "startMs": 1440,
+     "endMs": 1550
+    },
+    {
+     "token": "tiga,",
+     "startMs": 1550,
+     "endMs": 1660
+    },
+    {
+     "token": "empat,",
+     "startMs": 2080,
+     "endMs": 2210
+    },
+    {
+     "token": "lima,",
+     "startMs": 2210,
+     "endMs": 2340
+    },
+    {
+     "token": "enam,",
+     "startMs": 2620,
+     "endMs": 3380
+    },
+    {
+     "token": "Kancil",
+     "startMs": 3800,
+     "endMs": 4100
+    },
+    {
+     "token": "sampai",
+     "startMs": 4100,
+     "endMs": 4420
+    },
+    {
+     "token": "seberang!",
+     "startMs": 4420,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Kancil memakan mentimun segar dengan hati yang gembira.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Kancil",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "memakan",
+     "startMs": 540,
+     "endMs": 1120
+    },
+    {
+     "token": "mentimun",
+     "startMs": 1120,
+     "endMs": 1960
+    },
+    {
+     "token": "segar",
+     "startMs": 1960,
+     "endMs": 2400
+    },
+    {
+     "token": "dengan",
+     "startMs": 2400,
+     "endMs": 2960
+    },
+    {
+     "token": "hati",
+     "startMs": 2960,
+     "endMs": 3780
+    },
+    {
+     "token": "yang",
+     "startMs": 3780,
+     "endMs": 3900
+    },
+    {
+     "token": "gembira.",
+     "startMs": 3900,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "“Terima kasih, Buaya!” seru Kancil dari tepi seberang.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "“Terima",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "kasih,",
+     "startMs": 280,
+     "endMs": 640
+    },
+    {
+     "token": "Buaya!”",
+     "startMs": 1000,
+     "endMs": 1420
+    },
+    {
+     "token": "seru",
+     "startMs": 1420,
+     "endMs": 2480
+    },
+    {
+     "token": "Kancil",
+     "startMs": 2480,
+     "endMs": 2960
+    },
+    {
+     "token": "dari",
+     "startMs": 2960,
+     "endMs": 3340
+    },
+    {
+     "token": "tepi",
+     "startMs": 3340,
+     "endMs": 3860
+    },
+    {
+     "token": "seberang.",
+     "startMs": 3860,
+     "endMs": 4360
+    }
+   ]
+  }
+ ]
+}

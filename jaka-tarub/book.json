@@ -1,0 +1,527 @@
+{
+ "version": 1,
+ "id": "jaka-tarub",
+ "title": "Jaka Tarub",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Jaka Tarub petani muda tinggal dekat hutan bambu.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Jaka",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "Tarub",
+     "startMs": 380,
+     "endMs": 900
+    },
+    {
+     "token": "petani",
+     "startMs": 1200,
+     "endMs": 1440
+    },
+    {
+     "token": "muda",
+     "startMs": 1440,
+     "endMs": 2020
+    },
+    {
+     "token": "tinggal",
+     "startMs": 2020,
+     "endMs": 2500
+    },
+    {
+     "token": "dekat",
+     "startMs": 2500,
+     "endMs": 2820
+    },
+    {
+     "token": "hutan",
+     "startMs": 2820,
+     "endMs": 3160
+    },
+    {
+     "token": "bambu.",
+     "startMs": 3160,
+     "endMs": 3600
+    }
+   ]
+  },
+  {
+   "text": "Pagi itu, ia mendengar nyanyian merdu dari telaga.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "itu,",
+     "startMs": 340,
+     "endMs": 800
+    },
+    {
+     "token": "ia",
+     "startMs": 1160,
+     "endMs": 1300
+    },
+    {
+     "token": "mendengar",
+     "startMs": 1300,
+     "endMs": 1980
+    },
+    {
+     "token": "nyanyian",
+     "startMs": 1980,
+     "endMs": 2620
+    },
+    {
+     "token": "merdu",
+     "startMs": 2620,
+     "endMs": 3060
+    },
+    {
+     "token": "dari",
+     "startMs": 3060,
+     "endMs": 3440
+    },
+    {
+     "token": "telaga.",
+     "startMs": 3440,
+     "endMs": 4060
+    }
+   ]
+  },
+  {
+   "text": "Di ranting rendah, tersangkut selendang pelangi yang berkilau.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "ranting",
+     "startMs": 280,
+     "endMs": 800
+    },
+    {
+     "token": "rendah,",
+     "startMs": 800,
+     "endMs": 1460
+    },
+    {
+     "token": "tersangkut",
+     "startMs": 1820,
+     "endMs": 2440
+    },
+    {
+     "token": "selendang",
+     "startMs": 2440,
+     "endMs": 3100
+    },
+    {
+     "token": "pelangi",
+     "startMs": 3100,
+     "endMs": 3620
+    },
+    {
+     "token": "yang",
+     "startMs": 3620,
+     "endMs": 3820
+    },
+    {
+     "token": "berkilau.",
+     "startMs": 3820,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Jaka mengambilnya, lalu hatinya ingin menyembunyikan selendang itu.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Jaka",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "mengambilnya,",
+     "startMs": 400,
+     "endMs": 1220
+    },
+    {
+     "token": "lalu",
+     "startMs": 1560,
+     "endMs": 1900
+    },
+    {
+     "token": "hatinya",
+     "startMs": 1900,
+     "endMs": 2480
+    },
+    {
+     "token": "ingin",
+     "startMs": 2480,
+     "endMs": 3000
+    },
+    {
+     "token": "menyembunyikan",
+     "startMs": 3000,
+     "endMs": 3860
+    },
+    {
+     "token": "selendang",
+     "startMs": 3860,
+     "endMs": 4480
+    },
+    {
+     "token": "itu.",
+     "startMs": 4480,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Namun ia berkata pelan, “Bukan milikku, harus kukembalikan.”",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Namun",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "ia",
+     "startMs": 780,
+     "endMs": 880
+    },
+    {
+     "token": "berkata",
+     "startMs": 880,
+     "endMs": 1260
+    },
+    {
+     "token": "pelan,",
+     "startMs": 1260,
+     "endMs": 1720
+    },
+    {
+     "token": "“Bukan",
+     "startMs": 2280,
+     "endMs": 2640
+    },
+    {
+     "token": "milikku,",
+     "startMs": 2640,
+     "endMs": 3160
+    },
+    {
+     "token": "harus",
+     "startMs": 3160,
+     "endMs": 3920
+    },
+    {
+     "token": "kukembalikan.”",
+     "startMs": 3920,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Nawang Wulan datang mencari selendang sambil tampak cemas.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Nawang",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "Wulan",
+     "startMs": 440,
+     "endMs": 960
+    },
+    {
+     "token": "datang",
+     "startMs": 960,
+     "endMs": 1520
+    },
+    {
+     "token": "mencari",
+     "startMs": 1520,
+     "endMs": 1900
+    },
+    {
+     "token": "selendang",
+     "startMs": 1900,
+     "endMs": 2700
+    },
+    {
+     "token": "sambil",
+     "startMs": 2700,
+     "endMs": 3320
+    },
+    {
+     "token": "tampak",
+     "startMs": 3320,
+     "endMs": 3880
+    },
+    {
+     "token": "cemas.",
+     "startMs": 3880,
+     "endMs": 4240
+    }
+   ]
+  },
+  {
+   "text": "“Maaf, aku sempat ingin menyimpannya,” kata Jaka jujur.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "“Maaf,",
+     "startMs": 0,
+     "endMs": 760
+    },
+    {
+     "token": "aku",
+     "startMs": 900,
+     "endMs": 1180
+    },
+    {
+     "token": "sempat",
+     "startMs": 1180,
+     "endMs": 1920
+    },
+    {
+     "token": "ingin",
+     "startMs": 1920,
+     "endMs": 2180
+    },
+    {
+     "token": "menyimpannya,”",
+     "startMs": 2180,
+     "endMs": 2920
+    },
+    {
+     "token": "kata",
+     "startMs": 3160,
+     "endMs": 3520
+    },
+    {
+     "token": "Jaka",
+     "startMs": 3520,
+     "endMs": 4060
+    },
+    {
+     "token": "jujur.",
+     "startMs": 4060,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Nawang Wulan tersenyum dan menerima selendang pelanginya kembali.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Nawang",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "Wulan",
+     "startMs": 460,
+     "endMs": 860
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 1000,
+     "endMs": 1500
+    },
+    {
+     "token": "dan",
+     "startMs": 1760,
+     "endMs": 1840
+    },
+    {
+     "token": "menerima",
+     "startMs": 1840,
+     "endMs": 2580
+    },
+    {
+     "token": "selendang",
+     "startMs": 2580,
+     "endMs": 3260
+    },
+    {
+     "token": "pelanginya",
+     "startMs": 3260,
+     "endMs": 3860
+    },
+    {
+     "token": "kembali.",
+     "startMs": 3860,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Ia menari sebentar, lalu terbang menuju langit senja.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "menari",
+     "startMs": 540,
+     "endMs": 1020
+    },
+    {
+     "token": "sebentar,",
+     "startMs": 1020,
+     "endMs": 1620
+    },
+    {
+     "token": "lalu",
+     "startMs": 1860,
+     "endMs": 2260
+    },
+    {
+     "token": "terbang",
+     "startMs": 2260,
+     "endMs": 2860
+    },
+    {
+     "token": "menuju",
+     "startMs": 2860,
+     "endMs": 3400
+    },
+    {
+     "token": "langit",
+     "startMs": 3400,
+     "endMs": 3960
+    },
+    {
+     "token": "senja.",
+     "startMs": 3960,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Jaka melambai sambil tersenyum bangga karena berani jujur.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Jaka",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "melambai",
+     "startMs": 440,
+     "endMs": 1220
+    },
+    {
+     "token": "sambil",
+     "startMs": 1220,
+     "endMs": 1780
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 1780,
+     "endMs": 2440
+    },
+    {
+     "token": "bangga",
+     "startMs": 2440,
+     "endMs": 2960
+    },
+    {
+     "token": "karena",
+     "startMs": 3140,
+     "endMs": 3440
+    },
+    {
+     "token": "berani",
+     "startMs": 3440,
+     "endMs": 4160
+    },
+    {
+     "token": "jujur.",
+     "startMs": 4160,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Sejak itu, Jaka selalu mengembalikan barang bukan miliknya.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Sejak",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "itu,",
+     "startMs": 400,
+     "endMs": 900
+    },
+    {
+     "token": "Jaka",
+     "startMs": 1220,
+     "endMs": 1660
+    },
+    {
+     "token": "selalu",
+     "startMs": 1660,
+     "endMs": 2420
+    },
+    {
+     "token": "mengembalikan",
+     "startMs": 2420,
+     "endMs": 3100
+    },
+    {
+     "token": "barang",
+     "startMs": 3100,
+     "endMs": 3600
+    },
+    {
+     "token": "bukan",
+     "startMs": 3600,
+     "endMs": 4040
+    },
+    {
+     "token": "miliknya.",
+     "startMs": 4040,
+     "endMs": 4720
+    }
+   ]
+  }
+ ]
+}

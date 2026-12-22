@@ -1,0 +1,562 @@
+{
+ "version": 1,
+ "id": "menepati-janji",
+ "title": "Menepati Janji",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Rani meminjam buku hijau besar di perpustakaan sekolah pagi ini.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Rani",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "meminjam",
+     "startMs": 440,
+     "endMs": 1040
+    },
+    {
+     "token": "buku",
+     "startMs": 1040,
+     "endMs": 1500
+    },
+    {
+     "token": "hijau",
+     "startMs": 1500,
+     "endMs": 1880
+    },
+    {
+     "token": "besar",
+     "startMs": 1880,
+     "endMs": 2300
+    },
+    {
+     "token": "di",
+     "startMs": 2300,
+     "endMs": 2780
+    },
+    {
+     "token": "perpustakaan",
+     "startMs": 2780,
+     "endMs": 3560
+    },
+    {
+     "token": "sekolah",
+     "startMs": 3560,
+     "endMs": 4160
+    },
+    {
+     "token": "pagi",
+     "startMs": 4160,
+     "endMs": 4500
+    },
+    {
+     "token": "ini.",
+     "startMs": 4500,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "“Kembalikan hari Jumat ya, Rani,” kata Bu Tini ramah.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Kembalikan",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "hari",
+     "startMs": 600,
+     "endMs": 920
+    },
+    {
+     "token": "Jumat",
+     "startMs": 920,
+     "endMs": 1480
+    },
+    {
+     "token": "ya,",
+     "startMs": 1480,
+     "endMs": 1640
+    },
+    {
+     "token": "Rani,”",
+     "startMs": 1940,
+     "endMs": 2200
+    },
+    {
+     "token": "kata",
+     "startMs": 2700,
+     "endMs": 2940
+    },
+    {
+     "token": "Bu",
+     "startMs": 2940,
+     "endMs": 3230
+    },
+    {
+     "token": "Tini",
+     "startMs": 3230,
+     "endMs": 3520
+    },
+    {
+     "token": "ramah.",
+     "startMs": 3520,
+     "endMs": 4000
+    }
+   ]
+  },
+  {
+   "text": "Rani berjanji akan mengembalikan buku itu tepat waktu.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Rani",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "berjanji",
+     "startMs": 440,
+     "endMs": 1160
+    },
+    {
+     "token": "akan",
+     "startMs": 1160,
+     "endMs": 1540
+    },
+    {
+     "token": "mengembalikan",
+     "startMs": 1540,
+     "endMs": 2520
+    },
+    {
+     "token": "buku",
+     "startMs": 2520,
+     "endMs": 2860
+    },
+    {
+     "token": "itu",
+     "startMs": 2860,
+     "endMs": 3120
+    },
+    {
+     "token": "tepat",
+     "startMs": 3120,
+     "endMs": 3620
+    },
+    {
+     "token": "waktu.",
+     "startMs": 3620,
+     "endMs": 4020
+    }
+   ]
+  },
+  {
+   "text": "Di rumah, Rani membaca buku hijau bersama Ibu.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "rumah,",
+     "startMs": 280,
+     "endMs": 700
+    },
+    {
+     "token": "Rani",
+     "startMs": 1260,
+     "endMs": 1560
+    },
+    {
+     "token": "membaca",
+     "startMs": 1560,
+     "endMs": 2120
+    },
+    {
+     "token": "buku",
+     "startMs": 2120,
+     "endMs": 2540
+    },
+    {
+     "token": "hijau",
+     "startMs": 2540,
+     "endMs": 3080
+    },
+    {
+     "token": "bersama",
+     "startMs": 3080,
+     "endMs": 3580
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 3580,
+     "endMs": 3940
+    }
+   ]
+  },
+  {
+   "text": "Ceritanya seru, Rani ingin membacanya lagi besok pagi.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ceritanya",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "seru,",
+     "startMs": 480,
+     "endMs": 1040
+    },
+    {
+     "token": "Rani",
+     "startMs": 1040,
+     "endMs": 1720
+    },
+    {
+     "token": "ingin",
+     "startMs": 1720,
+     "endMs": 2460
+    },
+    {
+     "token": "membacanya",
+     "startMs": 2460,
+     "endMs": 3040
+    },
+    {
+     "token": "lagi",
+     "startMs": 3040,
+     "endMs": 3380
+    },
+    {
+     "token": "besok",
+     "startMs": 3380,
+     "endMs": 3780
+    },
+    {
+     "token": "pagi.",
+     "startMs": 3780,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Malam Kamis, Rani memasukkan buku ke tas dekat pintu.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Malam",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "Kamis,",
+     "startMs": 420,
+     "endMs": 940
+    },
+    {
+     "token": "Rani",
+     "startMs": 1360,
+     "endMs": 1680
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 1680,
+     "endMs": 2280
+    },
+    {
+     "token": "buku",
+     "startMs": 2280,
+     "endMs": 2880
+    },
+    {
+     "token": "ke",
+     "startMs": 2880,
+     "endMs": 3160
+    },
+    {
+     "token": "tas",
+     "startMs": 3160,
+     "endMs": 3520
+    },
+    {
+     "token": "dekat",
+     "startMs": 3520,
+     "endMs": 3940
+    },
+    {
+     "token": "pintu.",
+     "startMs": 3940,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Jumat pagi hujan turun, jalanan basah dan licin.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Jumat",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "pagi",
+     "startMs": 440,
+     "endMs": 1020
+    },
+    {
+     "token": "hujan",
+     "startMs": 1020,
+     "endMs": 1360
+    },
+    {
+     "token": "turun,",
+     "startMs": 1360,
+     "endMs": 1940
+    },
+    {
+     "token": "jalanan",
+     "startMs": 2380,
+     "endMs": 2820
+    },
+    {
+     "token": "basah",
+     "startMs": 2820,
+     "endMs": 3460
+    },
+    {
+     "token": "dan",
+     "startMs": 3460,
+     "endMs": 3820
+    },
+    {
+     "token": "licin.",
+     "startMs": 3820,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Rani memakai jas hujan kuning dan membawa payung merah.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Rani",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "memakai",
+     "startMs": 500,
+     "endMs": 1200
+    },
+    {
+     "token": "jas",
+     "startMs": 1200,
+     "endMs": 1640
+    },
+    {
+     "token": "hujan",
+     "startMs": 1640,
+     "endMs": 1920
+    },
+    {
+     "token": "kuning",
+     "startMs": 1920,
+     "endMs": 2520
+    },
+    {
+     "token": "dan",
+     "startMs": 2520,
+     "endMs": 2920
+    },
+    {
+     "token": "membawa",
+     "startMs": 2920,
+     "endMs": 3760
+    },
+    {
+     "token": "payung",
+     "startMs": 3760,
+     "endMs": 4280
+    },
+    {
+     "token": "merah.",
+     "startMs": 4280,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Ia berjalan hati-hati menuju perpustakaan sekolah yang hangat.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "berjalan",
+     "startMs": 320,
+     "endMs": 1000
+    },
+    {
+     "token": "hati-hati",
+     "startMs": 1000,
+     "endMs": 1840
+    },
+    {
+     "token": "menuju",
+     "startMs": 1840,
+     "endMs": 2420
+    },
+    {
+     "token": "perpustakaan",
+     "startMs": 2420,
+     "endMs": 3300
+    },
+    {
+     "token": "sekolah",
+     "startMs": 3300,
+     "endMs": 3740
+    },
+    {
+     "token": "yang",
+     "startMs": 3740,
+     "endMs": 3960
+    },
+    {
+     "token": "hangat.",
+     "startMs": 3960,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Di perpustakaan, Rani menyerahkan buku hijau kepada Bu Tini.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "perpustakaan,",
+     "startMs": 340,
+     "endMs": 1400
+    },
+    {
+     "token": "Rani",
+     "startMs": 1800,
+     "endMs": 2100
+    },
+    {
+     "token": "menyerahkan",
+     "startMs": 2100,
+     "endMs": 2820
+    },
+    {
+     "token": "buku",
+     "startMs": 2820,
+     "endMs": 3120
+    },
+    {
+     "token": "hijau",
+     "startMs": 3120,
+     "endMs": 3640
+    },
+    {
+     "token": "kepada",
+     "startMs": 3640,
+     "endMs": 3960
+    },
+    {
+     "token": "Bu",
+     "startMs": 3960,
+     "endMs": 4720
+    },
+    {
+     "token": "Tini.",
+     "startMs": 4720,
+     "endMs": 4940
+    }
+   ]
+  },
+  {
+   "text": "“Terima kasih, kamu menepati janji,” kata Bu Tini tersenyum.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "“Terima",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "kasih,",
+     "startMs": 300,
+     "endMs": 680
+    },
+    {
+     "token": "kamu",
+     "startMs": 1240,
+     "endMs": 1480
+    },
+    {
+     "token": "menepati",
+     "startMs": 1480,
+     "endMs": 2200
+    },
+    {
+     "token": "janji,”",
+     "startMs": 2200,
+     "endMs": 2760
+    },
+    {
+     "token": "kata",
+     "startMs": 3140,
+     "endMs": 3440
+    },
+    {
+     "token": "Bu",
+     "startMs": 3440,
+     "endMs": 4020
+    },
+    {
+     "token": "Tini",
+     "startMs": 4020,
+     "endMs": 4200
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 4200,
+     "endMs": 4800
+    }
+   ]
+  }
+ ]
+}

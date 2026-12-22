@@ -1,0 +1,609 @@
+{
+ "version": 1,
+ "id": "makan-sayur-warna-warni",
+ "title": "Makan Sayur Warna-Warni",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Ibu meletakkan piring sayur warna-warni di meja makan.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 420,
+     "endMs": 1320
+    },
+    {
+     "token": "piring",
+     "startMs": 1320,
+     "endMs": 1760
+    },
+    {
+     "token": "sayur",
+     "startMs": 1760,
+     "endMs": 2300
+    },
+    {
+     "token": "warna-warni",
+     "startMs": 2300,
+     "endMs": 3300
+    },
+    {
+     "token": "di",
+     "startMs": 3300,
+     "endMs": 3500
+    },
+    {
+     "token": "meja",
+     "startMs": 3500,
+     "endMs": 3910
+    },
+    {
+     "token": "makan.",
+     "startMs": 3910,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Syakira melihat wortel oranye, bayam hijau, dan jagung kuning.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Syakira",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "melihat",
+     "startMs": 520,
+     "endMs": 1060
+    },
+    {
+     "token": "wortel",
+     "startMs": 1060,
+     "endMs": 1660
+    },
+    {
+     "token": "oranye,",
+     "startMs": 1660,
+     "endMs": 2200
+    },
+    {
+     "token": "bayam",
+     "startMs": 2740,
+     "endMs": 2960
+    },
+    {
+     "token": "hijau,",
+     "startMs": 2960,
+     "endMs": 3540
+    },
+    {
+     "token": "dan",
+     "startMs": 3540,
+     "endMs": 3940
+    },
+    {
+     "token": "jagung",
+     "startMs": 3940,
+     "endMs": 4460
+    },
+    {
+     "token": "kuning.",
+     "startMs": 4460,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "“Aku belum berani mencicipinya, Bu,” kata Syakira pelan.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Aku",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "belum",
+     "startMs": 420,
+     "endMs": 820
+    },
+    {
+     "token": "berani",
+     "startMs": 820,
+     "endMs": 1340
+    },
+    {
+     "token": "mencicipinya,",
+     "startMs": 1340,
+     "endMs": 2360
+    },
+    {
+     "token": "Bu,”",
+     "startMs": 2360,
+     "endMs": 2580
+    },
+    {
+     "token": "kata",
+     "startMs": 3100,
+     "endMs": 3500
+    },
+    {
+     "token": "Syakira",
+     "startMs": 3500,
+     "endMs": 4060
+    },
+    {
+     "token": "pelan.",
+     "startMs": 4060,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Ibu tersenyum, “Cicip sedikit dulu, pilih warna kesukaanmu.”",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 340,
+     "endMs": 940
+    },
+    {
+     "token": "“Cicip",
+     "startMs": 1300,
+     "endMs": 1700
+    },
+    {
+     "token": "sedikit",
+     "startMs": 1700,
+     "endMs": 2020
+    },
+    {
+     "token": "dulu,",
+     "startMs": 2020,
+     "endMs": 2340
+    },
+    {
+     "token": "pilih",
+     "startMs": 2760,
+     "endMs": 3140
+    },
+    {
+     "token": "warna",
+     "startMs": 3140,
+     "endMs": 3500
+    },
+    {
+     "token": "kesukaanmu.”",
+     "startMs": 3500,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Syakira mengambil sepotong wortel oranye dengan sendok kecil.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Syakira",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "mengambil",
+     "startMs": 600,
+     "endMs": 1260
+    },
+    {
+     "token": "sepotong",
+     "startMs": 1260,
+     "endMs": 1940
+    },
+    {
+     "token": "wortel",
+     "startMs": 1940,
+     "endMs": 2480
+    },
+    {
+     "token": "oranye",
+     "startMs": 2480,
+     "endMs": 3040
+    },
+    {
+     "token": "dengan",
+     "startMs": 3040,
+     "endMs": 3460
+    },
+    {
+     "token": "sendok",
+     "startMs": 3460,
+     "endMs": 4160
+    },
+    {
+     "token": "kecil.",
+     "startMs": 4160,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Krak! Wortel terasa manis dan renyah di mulut Syakira.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Krak!",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "Wortel",
+     "startMs": 800,
+     "endMs": 1320
+    },
+    {
+     "token": "terasa",
+     "startMs": 1320,
+     "endMs": 1820
+    },
+    {
+     "token": "manis",
+     "startMs": 1820,
+     "endMs": 2460
+    },
+    {
+     "token": "dan",
+     "startMs": 2460,
+     "endMs": 2640
+    },
+    {
+     "token": "renyah",
+     "startMs": 2640,
+     "endMs": 3260
+    },
+    {
+     "token": "di",
+     "startMs": 3260,
+     "endMs": 3500
+    },
+    {
+     "token": "mulut",
+     "startMs": 3500,
+     "endMs": 3860
+    },
+    {
+     "token": "Syakira.",
+     "startMs": 3860,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Lalu ia mencicipi bayam hijau yang lembut dan segar.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Lalu",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "ia",
+     "startMs": 600,
+     "endMs": 900
+    },
+    {
+     "token": "mencicipi",
+     "startMs": 900,
+     "endMs": 1520
+    },
+    {
+     "token": "bayam",
+     "startMs": 1520,
+     "endMs": 2140
+    },
+    {
+     "token": "hijau",
+     "startMs": 2140,
+     "endMs": 2620
+    },
+    {
+     "token": "yang",
+     "startMs": 2620,
+     "endMs": 2860
+    },
+    {
+     "token": "lembut",
+     "startMs": 2860,
+     "endMs": 3440
+    },
+    {
+     "token": "dan",
+     "startMs": 3440,
+     "endMs": 3820
+    },
+    {
+     "token": "segar.",
+     "startMs": 3820,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Jagung kuning terasa manis, Syakira mengunyah sambil tersenyum lebar.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Jagung",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "kuning",
+     "startMs": 460,
+     "endMs": 900
+    },
+    {
+     "token": "terasa",
+     "startMs": 900,
+     "endMs": 1260
+    },
+    {
+     "token": "manis,",
+     "startMs": 1260,
+     "endMs": 2120
+    },
+    {
+     "token": "Syakira",
+     "startMs": 2360,
+     "endMs": 2840
+    },
+    {
+     "token": "mengunyah",
+     "startMs": 2840,
+     "endMs": 3380
+    },
+    {
+     "token": "sambil",
+     "startMs": 3380,
+     "endMs": 3920
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 3920,
+     "endMs": 4540
+    },
+    {
+     "token": "lebar.",
+     "startMs": 4540,
+     "endMs": 5060
+    }
+   ]
+  },
+  {
+   "text": "“Ternyata sayur warna-warni enak!” seru Syakira gembira sekali.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "“Ternyata",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "sayur",
+     "startMs": 600,
+     "endMs": 1260
+    },
+    {
+     "token": "warna-warni",
+     "startMs": 1260,
+     "endMs": 1900
+    },
+    {
+     "token": "enak!”",
+     "startMs": 1900,
+     "endMs": 2580
+    },
+    {
+     "token": "seru",
+     "startMs": 2580,
+     "endMs": 3280
+    },
+    {
+     "token": "Syakira",
+     "startMs": 3280,
+     "endMs": 4560
+    },
+    {
+     "token": "gembira",
+     "startMs": 4560,
+     "endMs": 4800
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4800,
+     "endMs": 5040
+    }
+   ]
+  },
+  {
+   "text": "Ibu berkata sayur membantu tubuh kuat dan sehat setiap hari.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "berkata",
+     "startMs": 320,
+     "endMs": 840
+    },
+    {
+     "token": "sayur",
+     "startMs": 1220,
+     "endMs": 1640
+    },
+    {
+     "token": "membantu",
+     "startMs": 1640,
+     "endMs": 2120
+    },
+    {
+     "token": "tubuh",
+     "startMs": 2120,
+     "endMs": 2500
+    },
+    {
+     "token": "kuat",
+     "startMs": 2500,
+     "endMs": 3020
+    },
+    {
+     "token": "dan",
+     "startMs": 3020,
+     "endMs": 3160
+    },
+    {
+     "token": "sehat",
+     "startMs": 3160,
+     "endMs": 3640
+    },
+    {
+     "token": "setiap",
+     "startMs": 3640,
+     "endMs": 4240
+    },
+    {
+     "token": "hari.",
+     "startMs": 4240,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Syakira menghabiskan sayurnya, lalu berterima kasih kepada Ibu.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Syakira",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "menghabiskan",
+     "startMs": 580,
+     "endMs": 1460
+    },
+    {
+     "token": "sayurnya,",
+     "startMs": 1460,
+     "endMs": 2160
+    },
+    {
+     "token": "lalu",
+     "startMs": 2160,
+     "endMs": 2800
+    },
+    {
+     "token": "berterima",
+     "startMs": 2800,
+     "endMs": 3380
+    },
+    {
+     "token": "kasih",
+     "startMs": 3380,
+     "endMs": 3960
+    },
+    {
+     "token": "kepada",
+     "startMs": 3960,
+     "endMs": 4220
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 4220,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Piring Syakira bersih, perutnya kenyang dan hatinya senang sekali.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Piring",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "Syakira",
+     "startMs": 320,
+     "endMs": 860
+    },
+    {
+     "token": "bersih,",
+     "startMs": 860,
+     "endMs": 1600
+    },
+    {
+     "token": "perutnya",
+     "startMs": 1920,
+     "endMs": 2260
+    },
+    {
+     "token": "kenyang",
+     "startMs": 2260,
+     "endMs": 2760
+    },
+    {
+     "token": "dan",
+     "startMs": 3000,
+     "endMs": 3160
+    },
+    {
+     "token": "hatinya",
+     "startMs": 3160,
+     "endMs": 3860
+    },
+    {
+     "token": "senang",
+     "startMs": 3860,
+     "endMs": 4360
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4360,
+     "endMs": 4660
+    }
+   ]
+  }
+ ]
+}

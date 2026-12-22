@@ -1,0 +1,624 @@
+{
+ "version": 1,
+ "id": "zakat-fitrah-berbagi-di-hari-raya",
+ "title": "Zakat Fitrah, Berbagi di Hari Raya",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Ramadan hampir selesai, keluarga Safia bersiap menyambut Idul Fitri.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Ramadan",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "hampir",
+     "startMs": 520,
+     "endMs": 1160
+    },
+    {
+     "token": "selesai,",
+     "startMs": 1160,
+     "endMs": 1800
+    },
+    {
+     "token": "keluarga",
+     "startMs": 2120,
+     "endMs": 2480
+    },
+    {
+     "token": "Safia",
+     "startMs": 2480,
+     "endMs": 2980
+    },
+    {
+     "token": "bersiap",
+     "startMs": 2980,
+     "endMs": 3680
+    },
+    {
+     "token": "menyambut",
+     "startMs": 3680,
+     "endMs": 4300
+    },
+    {
+     "token": "Idul",
+     "startMs": 4300,
+     "endMs": 4560
+    },
+    {
+     "token": "Fitri.",
+     "startMs": 4560,
+     "endMs": 5120
+    }
+   ]
+  },
+  {
+   "text": "Ayah berkata, “Kita tunaikan zakat fitrah untuk keluarga kita.”",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ayah",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "berkata,",
+     "startMs": 340,
+     "endMs": 840
+    },
+    {
+     "token": "“Kita",
+     "startMs": 1520,
+     "endMs": 1760
+    },
+    {
+     "token": "tunaikan",
+     "startMs": 1760,
+     "endMs": 2480
+    },
+    {
+     "token": "zakat",
+     "startMs": 2480,
+     "endMs": 2940
+    },
+    {
+     "token": "fitrah",
+     "startMs": 2940,
+     "endMs": 3300
+    },
+    {
+     "token": "untuk",
+     "startMs": 3300,
+     "endMs": 3720
+    },
+    {
+     "token": "keluarga",
+     "startMs": 3720,
+     "endMs": 4320
+    },
+    {
+     "token": "kita.”",
+     "startMs": 4320,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Zakat fitrah wajib bagi muslim yang mampu dan berkecukupan.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Zakat",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "fitrah",
+     "startMs": 440,
+     "endMs": 940
+    },
+    {
+     "token": "wajib",
+     "startMs": 1200,
+     "endMs": 1820
+    },
+    {
+     "token": "bagi",
+     "startMs": 1820,
+     "endMs": 2180
+    },
+    {
+     "token": "muslim",
+     "startMs": 2180,
+     "endMs": 2660
+    },
+    {
+     "token": "yang",
+     "startMs": 2660,
+     "endMs": 2860
+    },
+    {
+     "token": "mampu",
+     "startMs": 2860,
+     "endMs": 3480
+    },
+    {
+     "token": "dan",
+     "startMs": 3480,
+     "endMs": 3780
+    },
+    {
+     "token": "berkecukupan.",
+     "startMs": 3780,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Setiap jiwa mengeluarkan satu sha makanan pokok setempat.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Setiap",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "jiwa",
+     "startMs": 540,
+     "endMs": 960
+    },
+    {
+     "token": "mengeluarkan",
+     "startMs": 960,
+     "endMs": 1640
+    },
+    {
+     "token": "satu",
+     "startMs": 1640,
+     "endMs": 2280
+    },
+    {
+     "token": "sha",
+     "startMs": 2280,
+     "endMs": 2940
+    },
+    {
+     "token": "makanan",
+     "startMs": 2940,
+     "endMs": 3300
+    },
+    {
+     "token": "pokok",
+     "startMs": 3300,
+     "endMs": 3740
+    },
+    {
+     "token": "setempat.",
+     "startMs": 3740,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Di Indonesia, makanan pokok keluarga Safia adalah beras putih.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "Indonesia,",
+     "startMs": 320,
+     "endMs": 980
+    },
+    {
+     "token": "makanan",
+     "startMs": 1420,
+     "endMs": 1780
+    },
+    {
+     "token": "pokok",
+     "startMs": 1780,
+     "endMs": 2280
+    },
+    {
+     "token": "keluarga",
+     "startMs": 2280,
+     "endMs": 2800
+    },
+    {
+     "token": "Safia",
+     "startMs": 2800,
+     "endMs": 3460
+    },
+    {
+     "token": "adalah",
+     "startMs": 3460,
+     "endMs": 3920
+    },
+    {
+     "token": "beras",
+     "startMs": 3920,
+     "endMs": 4540
+    },
+    {
+     "token": "putih.",
+     "startMs": 4540,
+     "endMs": 5040
+    }
+   ]
+  },
+  {
+   "text": "Ibu menimbang beras dengan hati-hati untuk empat jiwa keluarga.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "menimbang",
+     "startMs": 420,
+     "endMs": 1180
+    },
+    {
+     "token": "beras",
+     "startMs": 1180,
+     "endMs": 1580
+    },
+    {
+     "token": "dengan",
+     "startMs": 1580,
+     "endMs": 1860
+    },
+    {
+     "token": "hati-hati",
+     "startMs": 1860,
+     "endMs": 2920
+    },
+    {
+     "token": "untuk",
+     "startMs": 2920,
+     "endMs": 3360
+    },
+    {
+     "token": "empat",
+     "startMs": 3360,
+     "endMs": 4040
+    },
+    {
+     "token": "jiwa",
+     "startMs": 4040,
+     "endMs": 4600
+    },
+    {
+     "token": "keluarga.",
+     "startMs": 4600,
+     "endMs": 5240
+    }
+   ]
+  },
+  {
+   "text": "Safia membantu memasukkan beras ke empat kantong putih bersih.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Safia",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "membantu",
+     "startMs": 560,
+     "endMs": 1280
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 1280,
+     "endMs": 1860
+    },
+    {
+     "token": "beras",
+     "startMs": 1860,
+     "endMs": 2440
+    },
+    {
+     "token": "ke",
+     "startMs": 2440,
+     "endMs": 2720
+    },
+    {
+     "token": "empat",
+     "startMs": 2720,
+     "endMs": 3240
+    },
+    {
+     "token": "kantong",
+     "startMs": 3240,
+     "endMs": 3840
+    },
+    {
+     "token": "putih",
+     "startMs": 3840,
+     "endMs": 4260
+    },
+    {
+     "token": "bersih.",
+     "startMs": 4260,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Ayah berniat dalam hati sebelum menyerahkan zakat fitrah keluarga.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ayah",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "berniat",
+     "startMs": 500,
+     "endMs": 1020
+    },
+    {
+     "token": "dalam",
+     "startMs": 1020,
+     "endMs": 1260
+    },
+    {
+     "token": "hati",
+     "startMs": 1260,
+     "endMs": 1960
+    },
+    {
+     "token": "sebelum",
+     "startMs": 1960,
+     "endMs": 2620
+    },
+    {
+     "token": "menyerahkan",
+     "startMs": 2620,
+     "endMs": 3280
+    },
+    {
+     "token": "zakat",
+     "startMs": 3280,
+     "endMs": 3700
+    },
+    {
+     "token": "fitrah",
+     "startMs": 3700,
+     "endMs": 4100
+    },
+    {
+     "token": "keluarga.",
+     "startMs": 4100,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Pagi Idul Fitri, mereka berangkat sebelum Sholat Id dimulai.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "Idul",
+     "startMs": 420,
+     "endMs": 880
+    },
+    {
+     "token": "Fitri,",
+     "startMs": 880,
+     "endMs": 1320
+    },
+    {
+     "token": "mereka",
+     "startMs": 1700,
+     "endMs": 1980
+    },
+    {
+     "token": "berangkat",
+     "startMs": 1980,
+     "endMs": 2700
+    },
+    {
+     "token": "sebelum",
+     "startMs": 2700,
+     "endMs": 3320
+    },
+    {
+     "token": "Sholat",
+     "startMs": 3320,
+     "endMs": 3760
+    },
+    {
+     "token": "Id",
+     "startMs": 3760,
+     "endMs": 3880
+    },
+    {
+     "token": "dimulai.",
+     "startMs": 3880,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Panitia masjid menerima dan mencatat zakat fitrah keluarga Safia.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Panitia",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "masjid",
+     "startMs": 520,
+     "endMs": 1020
+    },
+    {
+     "token": "menerima",
+     "startMs": 1020,
+     "endMs": 1680
+    },
+    {
+     "token": "dan",
+     "startMs": 1680,
+     "endMs": 2180
+    },
+    {
+     "token": "mencatat",
+     "startMs": 2180,
+     "endMs": 3140
+    },
+    {
+     "token": "zakat",
+     "startMs": 3140,
+     "endMs": 3440
+    },
+    {
+     "token": "fitrah",
+     "startMs": 3440,
+     "endMs": 3880
+    },
+    {
+     "token": "keluarga",
+     "startMs": 3880,
+     "endMs": 4460
+    },
+    {
+     "token": "Safia.",
+     "startMs": 4460,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Panitia membagikan zakat kepada orang-orang yang berhak menerimanya.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Panitia",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "membagikan",
+     "startMs": 580,
+     "endMs": 1220
+    },
+    {
+     "token": "zakat",
+     "startMs": 1220,
+     "endMs": 1780
+    },
+    {
+     "token": "kepada",
+     "startMs": 1780,
+     "endMs": 2240
+    },
+    {
+     "token": "orang-orang",
+     "startMs": 2240,
+     "endMs": 3240
+    },
+    {
+     "token": "yang",
+     "startMs": 3240,
+     "endMs": 3560
+    },
+    {
+     "token": "berhak",
+     "startMs": 3560,
+     "endMs": 4060
+    },
+    {
+     "token": "menerimanya.",
+     "startMs": 4060,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Semua bisa menyambut Idul Fitri dengan gembira dan bersyukur.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Semua",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "bisa",
+     "startMs": 500,
+     "endMs": 900
+    },
+    {
+     "token": "menyambut",
+     "startMs": 900,
+     "endMs": 1640
+    },
+    {
+     "token": "Idul",
+     "startMs": 1640,
+     "endMs": 1840
+    },
+    {
+     "token": "Fitri",
+     "startMs": 1840,
+     "endMs": 2340
+    },
+    {
+     "token": "dengan",
+     "startMs": 2340,
+     "endMs": 2700
+    },
+    {
+     "token": "gembira",
+     "startMs": 2700,
+     "endMs": 3540
+    },
+    {
+     "token": "dan",
+     "startMs": 3540,
+     "endMs": 3960
+    },
+    {
+     "token": "bersyukur.",
+     "startMs": 3960,
+     "endMs": 4900
+    }
+   ]
+  }
+ ]
+}

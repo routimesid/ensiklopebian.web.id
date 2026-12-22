@@ -1,0 +1,557 @@
+{
+ "version": 1,
+ "id": "mengikat-tali-sepatu",
+ "title": "Mengikat Tali Sepatu",
+ "locale": "id-ID",
+ "category": "aktivitas",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di bangku taman, tali sepatu biru Laras terlepas dan menjuntai.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 240
+    },
+    {
+     "token": "bangku",
+     "startMs": 240,
+     "endMs": 520
+    },
+    {
+     "token": "taman,",
+     "startMs": 520,
+     "endMs": 1100
+    },
+    {
+     "token": "tali",
+     "startMs": 1580,
+     "endMs": 1920
+    },
+    {
+     "token": "sepatu",
+     "startMs": 1920,
+     "endMs": 2260
+    },
+    {
+     "token": "biru",
+     "startMs": 2260,
+     "endMs": 2540
+    },
+    {
+     "token": "Laras",
+     "startMs": 2540,
+     "endMs": 3100
+    },
+    {
+     "token": "terlepas",
+     "startMs": 3100,
+     "endMs": 3680
+    },
+    {
+     "token": "dan",
+     "startMs": 3680,
+     "endMs": 4100
+    },
+    {
+     "token": "menjuntai.",
+     "startMs": 4100,
+     "endMs": 5060
+    }
+   ]
+  },
+  {
+   "text": "Laras duduk dan menarik kedua ujung tali sama panjang.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Laras",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "duduk",
+     "startMs": 520,
+     "endMs": 1100
+    },
+    {
+     "token": "dan",
+     "startMs": 1100,
+     "endMs": 1540
+    },
+    {
+     "token": "menarik",
+     "startMs": 1540,
+     "endMs": 2280
+    },
+    {
+     "token": "kedua",
+     "startMs": 2280,
+     "endMs": 2680
+    },
+    {
+     "token": "ujung",
+     "startMs": 2680,
+     "endMs": 2960
+    },
+    {
+     "token": "tali",
+     "startMs": 2960,
+     "endMs": 3340
+    },
+    {
+     "token": "sama",
+     "startMs": 3340,
+     "endMs": 3720
+    },
+    {
+     "token": "panjang.",
+     "startMs": 3720,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Ia menyilangkan tali kanan di atas tali kiri.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "menyilangkan",
+     "startMs": 320,
+     "endMs": 1100
+    },
+    {
+     "token": "tali",
+     "startMs": 1100,
+     "endMs": 1550
+    },
+    {
+     "token": "kanan",
+     "startMs": 1550,
+     "endMs": 2000
+    },
+    {
+     "token": "di",
+     "startMs": 2000,
+     "endMs": 2280
+    },
+    {
+     "token": "atas",
+     "startMs": 2280,
+     "endMs": 2940
+    },
+    {
+     "token": "tali",
+     "startMs": 2940,
+     "endMs": 3240
+    },
+    {
+     "token": "kiri.",
+     "startMs": 3240,
+     "endMs": 3540
+    }
+   ]
+  },
+  {
+   "text": "Ujung tali masuk lubang kecil, lalu ditarik perlahan.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ujung",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "tali",
+     "startMs": 340,
+     "endMs": 840
+    },
+    {
+     "token": "masuk",
+     "startMs": 840,
+     "endMs": 1260
+    },
+    {
+     "token": "lubang",
+     "startMs": 1260,
+     "endMs": 1640
+    },
+    {
+     "token": "kecil,",
+     "startMs": 1640,
+     "endMs": 2140
+    },
+    {
+     "token": "lalu",
+     "startMs": 2560,
+     "endMs": 2940
+    },
+    {
+     "token": "ditarik",
+     "startMs": 2940,
+     "endMs": 3740
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 3740,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Simpul pertama kini kencang, sepatu terasa pas di kaki.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Simpul",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "pertama",
+     "startMs": 520,
+     "endMs": 980
+    },
+    {
+     "token": "kini",
+     "startMs": 1200,
+     "endMs": 1380
+    },
+    {
+     "token": "kencang,",
+     "startMs": 1380,
+     "endMs": 2100
+    },
+    {
+     "token": "sepatu",
+     "startMs": 2460,
+     "endMs": 3080
+    },
+    {
+     "token": "terasa",
+     "startMs": 3080,
+     "endMs": 3460
+    },
+    {
+     "token": "pas",
+     "startMs": 3460,
+     "endMs": 3940
+    },
+    {
+     "token": "di",
+     "startMs": 3940,
+     "endMs": 4140
+    },
+    {
+     "token": "kaki.",
+     "startMs": 4140,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Laras membuat lingkaran kecil dari tali sebelah kanan.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Laras",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "membuat",
+     "startMs": 540,
+     "endMs": 980
+    },
+    {
+     "token": "lingkaran",
+     "startMs": 980,
+     "endMs": 1420
+    },
+    {
+     "token": "kecil",
+     "startMs": 1420,
+     "endMs": 1920
+    },
+    {
+     "token": "dari",
+     "startMs": 1920,
+     "endMs": 2280
+    },
+    {
+     "token": "tali",
+     "startMs": 2280,
+     "endMs": 2860
+    },
+    {
+     "token": "sebelah",
+     "startMs": 2860,
+     "endMs": 3240
+    },
+    {
+     "token": "kanan.",
+     "startMs": 3240,
+     "endMs": 3640
+    }
+   ]
+  },
+  {
+   "text": "Ia membuat lingkaran kedua dari tali sebelah kiri.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "membuat",
+     "startMs": 480,
+     "endMs": 820
+    },
+    {
+     "token": "lingkaran",
+     "startMs": 820,
+     "endMs": 1360
+    },
+    {
+     "token": "kedua",
+     "startMs": 1360,
+     "endMs": 1940
+    },
+    {
+     "token": "dari",
+     "startMs": 1940,
+     "endMs": 2380
+    },
+    {
+     "token": "tali",
+     "startMs": 2380,
+     "endMs": 2940
+    },
+    {
+     "token": "sebelah",
+     "startMs": 2940,
+     "endMs": 3320
+    },
+    {
+     "token": "kiri.",
+     "startMs": 3320,
+     "endMs": 3620
+    }
+   ]
+  },
+  {
+   "text": "Dua lingkaran itu seperti telinga kelinci yang tegak.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Dua",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "lingkaran",
+     "startMs": 360,
+     "endMs": 860
+    },
+    {
+     "token": "itu",
+     "startMs": 860,
+     "endMs": 1240
+    },
+    {
+     "token": "seperti",
+     "startMs": 1240,
+     "endMs": 1860
+    },
+    {
+     "token": "telinga",
+     "startMs": 1860,
+     "endMs": 2740
+    },
+    {
+     "token": "kelinci",
+     "startMs": 2740,
+     "endMs": 3300
+    },
+    {
+     "token": "yang",
+     "startMs": 3300,
+     "endMs": 3480
+    },
+    {
+     "token": "tegak.",
+     "startMs": 3480,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Laras menyilangkan kedua telinga, satu masuk lubang bawahnya.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Laras",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "menyilangkan",
+     "startMs": 560,
+     "endMs": 1320
+    },
+    {
+     "token": "kedua",
+     "startMs": 1320,
+     "endMs": 1800
+    },
+    {
+     "token": "telinga,",
+     "startMs": 1800,
+     "endMs": 2360
+    },
+    {
+     "token": "satu",
+     "startMs": 2360,
+     "endMs": 3080
+    },
+    {
+     "token": "masuk",
+     "startMs": 3080,
+     "endMs": 3560
+    },
+    {
+     "token": "lubang",
+     "startMs": 3560,
+     "endMs": 4040
+    },
+    {
+     "token": "bawahnya.",
+     "startMs": 4040,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Ia menarik kedua lingkaran sampai simpulnya kencang dan rapi.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "menarik",
+     "startMs": 300,
+     "endMs": 920
+    },
+    {
+     "token": "kedua",
+     "startMs": 920,
+     "endMs": 1340
+    },
+    {
+     "token": "lingkaran",
+     "startMs": 1340,
+     "endMs": 1920
+    },
+    {
+     "token": "sampai",
+     "startMs": 1920,
+     "endMs": 2460
+    },
+    {
+     "token": "simpulnya",
+     "startMs": 2460,
+     "endMs": 3240
+    },
+    {
+     "token": "kencang",
+     "startMs": 3240,
+     "endMs": 3860
+    },
+    {
+     "token": "dan",
+     "startMs": 3860,
+     "endMs": 4020
+    },
+    {
+     "token": "rapi.",
+     "startMs": 4020,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "Hebat! Laras berjalan mengelilingi taman tanpa tali menjuntai lagi.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Hebat!",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "Laras",
+     "startMs": 800,
+     "endMs": 1280
+    },
+    {
+     "token": "berjalan",
+     "startMs": 1280,
+     "endMs": 1760
+    },
+    {
+     "token": "mengelilingi",
+     "startMs": 1760,
+     "endMs": 2480
+    },
+    {
+     "token": "taman",
+     "startMs": 2480,
+     "endMs": 2780
+    },
+    {
+     "token": "tanpa",
+     "startMs": 2780,
+     "endMs": 3540
+    },
+    {
+     "token": "tali",
+     "startMs": 3540,
+     "endMs": 4060
+    },
+    {
+     "token": "menjuntai",
+     "startMs": 4060,
+     "endMs": 4640
+    },
+    {
+     "token": "lagi.",
+     "startMs": 4640,
+     "endMs": 4980
+    }
+   ]
+  }
+ ]
+}

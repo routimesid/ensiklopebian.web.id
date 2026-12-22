@@ -1,0 +1,607 @@
+{
+ "version": 1,
+ "id": "ande-ande-lumut",
+ "title": "Ande-Ande Lumut",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di Desa Dadapan tinggallah Mbok Rondo bersama tiga putrinya.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "Desa",
+     "startMs": 360,
+     "endMs": 860
+    },
+    {
+     "token": "Dadapan",
+     "startMs": 860,
+     "endMs": 1420
+    },
+    {
+     "token": "tinggallah",
+     "startMs": 1880,
+     "endMs": 2220
+    },
+    {
+     "token": "Mbok",
+     "startMs": 2220,
+     "endMs": 2770
+    },
+    {
+     "token": "Rondo",
+     "startMs": 2770,
+     "endMs": 3320
+    },
+    {
+     "token": "bersama",
+     "startMs": 3320,
+     "endMs": 4120
+    },
+    {
+     "token": "tiga",
+     "startMs": 4120,
+     "endMs": 4560
+    },
+    {
+     "token": "putrinya.",
+     "startMs": 4560,
+     "endMs": 5160
+    }
+   ]
+  },
+  {
+   "text": "Klenting Merah dan Klenting Biru suka pakaian berkilau indah.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Klenting",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "Merah",
+     "startMs": 500,
+     "endMs": 960
+    },
+    {
+     "token": "dan",
+     "startMs": 960,
+     "endMs": 1200
+    },
+    {
+     "token": "Klenting",
+     "startMs": 1200,
+     "endMs": 1820
+    },
+    {
+     "token": "Biru",
+     "startMs": 1820,
+     "endMs": 2280
+    },
+    {
+     "token": "suka",
+     "startMs": 2500,
+     "endMs": 2960
+    },
+    {
+     "token": "pakaian",
+     "startMs": 2960,
+     "endMs": 3640
+    },
+    {
+     "token": "berkilau",
+     "startMs": 3640,
+     "endMs": 4360
+    },
+    {
+     "token": "indah.",
+     "startMs": 4360,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Klenting Kuning berpakaian sederhana dan suka menolong ibunya setiap hari.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Klenting",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "Kuning",
+     "startMs": 360,
+     "endMs": 860
+    },
+    {
+     "token": "berpakaian",
+     "startMs": 860,
+     "endMs": 1600
+    },
+    {
+     "token": "sederhana",
+     "startMs": 1600,
+     "endMs": 2320
+    },
+    {
+     "token": "dan",
+     "startMs": 2320,
+     "endMs": 2840
+    },
+    {
+     "token": "suka",
+     "startMs": 2840,
+     "endMs": 3480
+    },
+    {
+     "token": "menolong",
+     "startMs": 3480,
+     "endMs": 4000
+    },
+    {
+     "token": "ibunya",
+     "startMs": 4000,
+     "endMs": 4420
+    },
+    {
+     "token": "setiap",
+     "startMs": 4420,
+     "endMs": 5220
+    },
+    {
+     "token": "hari.",
+     "startMs": 5220,
+     "endMs": 5500
+    }
+   ]
+  },
+  {
+   "text": "Suatu pagi, terdengar kabar Ande-Ande Lumut mencari pendamping hidupnya.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Suatu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "pagi,",
+     "startMs": 380,
+     "endMs": 940
+    },
+    {
+     "token": "terdengar",
+     "startMs": 1240,
+     "endMs": 1720
+    },
+    {
+     "token": "kabar",
+     "startMs": 1720,
+     "endMs": 2280
+    },
+    {
+     "token": "Ande-Ande",
+     "startMs": 2580,
+     "endMs": 3260
+    },
+    {
+     "token": "Lumut",
+     "startMs": 3260,
+     "endMs": 3660
+    },
+    {
+     "token": "mencari",
+     "startMs": 3660,
+     "endMs": 4340
+    },
+    {
+     "token": "pendamping",
+     "startMs": 4340,
+     "endMs": 5120
+    },
+    {
+     "token": "hidupnya.",
+     "startMs": 5120,
+     "endMs": 5700
+    }
+   ]
+  },
+  {
+   "text": "Ketiga saudari berjalan menuju rumah Ande-Ande Lumut di seberang sungai.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ketiga",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "saudari",
+     "startMs": 480,
+     "endMs": 1080
+    },
+    {
+     "token": "berjalan",
+     "startMs": 1080,
+     "endMs": 1700
+    },
+    {
+     "token": "menuju",
+     "startMs": 1700,
+     "endMs": 2440
+    },
+    {
+     "token": "rumah",
+     "startMs": 2440,
+     "endMs": 2920
+    },
+    {
+     "token": "Ande-Ande",
+     "startMs": 2920,
+     "endMs": 3840
+    },
+    {
+     "token": "Lumut",
+     "startMs": 3840,
+     "endMs": 4300
+    },
+    {
+     "token": "di",
+     "startMs": 4300,
+     "endMs": 4620
+    },
+    {
+     "token": "seberang",
+     "startMs": 4620,
+     "endMs": 5180
+    },
+    {
+     "token": "sungai.",
+     "startMs": 5180,
+     "endMs": 5700
+    }
+   ]
+  },
+  {
+   "text": "Di sungai, Yuyu Kangkang si kepiting besar menawarkan tumpangan menyeberang.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "sungai,",
+     "startMs": 300,
+     "endMs": 880
+    },
+    {
+     "token": "Yuyu",
+     "startMs": 1320,
+     "endMs": 1560
+    },
+    {
+     "token": "Kangkang",
+     "startMs": 1560,
+     "endMs": 2100
+    },
+    {
+     "token": "si",
+     "startMs": 2280,
+     "endMs": 2420
+    },
+    {
+     "token": "kepiting",
+     "startMs": 2420,
+     "endMs": 2880
+    },
+    {
+     "token": "besar",
+     "startMs": 2880,
+     "endMs": 3340
+    },
+    {
+     "token": "menawarkan",
+     "startMs": 3900,
+     "endMs": 4320
+    },
+    {
+     "token": "tumpangan",
+     "startMs": 4320,
+     "endMs": 5080
+    },
+    {
+     "token": "menyeberang.",
+     "startMs": 5080,
+     "endMs": 5740
+    }
+   ]
+  },
+  {
+   "text": "Merah dan Biru menyeberang naik punggung kepiting sambil tertawa riang.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Merah",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "dan",
+     "startMs": 480,
+     "endMs": 660
+    },
+    {
+     "token": "Biru",
+     "startMs": 660,
+     "endMs": 1220
+    },
+    {
+     "token": "menyeberang",
+     "startMs": 1220,
+     "endMs": 1840
+    },
+    {
+     "token": "naik",
+     "startMs": 1840,
+     "endMs": 2140
+    },
+    {
+     "token": "punggung",
+     "startMs": 2140,
+     "endMs": 2520
+    },
+    {
+     "token": "kepiting",
+     "startMs": 2520,
+     "endMs": 3020
+    },
+    {
+     "token": "sambil",
+     "startMs": 3020,
+     "endMs": 3640
+    },
+    {
+     "token": "tertawa",
+     "startMs": 3640,
+     "endMs": 4420
+    },
+    {
+     "token": "riang.",
+     "startMs": 4420,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Kuning membantu melepaskan jaring kusut dari capit Yuyu Kangkang.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Kuning",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "membantu",
+     "startMs": 440,
+     "endMs": 1040
+    },
+    {
+     "token": "melepaskan",
+     "startMs": 1040,
+     "endMs": 1900
+    },
+    {
+     "token": "jaring",
+     "startMs": 1900,
+     "endMs": 2260
+    },
+    {
+     "token": "kusut",
+     "startMs": 2260,
+     "endMs": 2880
+    },
+    {
+     "token": "dari",
+     "startMs": 2880,
+     "endMs": 3120
+    },
+    {
+     "token": "capit",
+     "startMs": 3120,
+     "endMs": 4080
+    },
+    {
+     "token": "Yuyu",
+     "startMs": 4080,
+     "endMs": 4420
+    },
+    {
+     "token": "Kangkang.",
+     "startMs": 4420,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "“Terima kasih, Kuning,” kata kepiting itu sambil mengantarnya menyeberang.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "“Terima",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "kasih,",
+     "startMs": 300,
+     "endMs": 700
+    },
+    {
+     "token": "Kuning,”",
+     "startMs": 700,
+     "endMs": 1440
+    },
+    {
+     "token": "kata",
+     "startMs": 1800,
+     "endMs": 2100
+    },
+    {
+     "token": "kepiting",
+     "startMs": 2100,
+     "endMs": 2620
+    },
+    {
+     "token": "itu",
+     "startMs": 2620,
+     "endMs": 2980
+    },
+    {
+     "token": "sambil",
+     "startMs": 2980,
+     "endMs": 3540
+    },
+    {
+     "token": "mengantarnya",
+     "startMs": 3540,
+     "endMs": 4220
+    },
+    {
+     "token": "menyeberang.",
+     "startMs": 4220,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Ande-Ande Lumut memilih Kuning yang sederhana dan baik hati.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ande-Ande",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "Lumut",
+     "startMs": 720,
+     "endMs": 1200
+    },
+    {
+     "token": "memilih",
+     "startMs": 1200,
+     "endMs": 1900
+    },
+    {
+     "token": "Kuning",
+     "startMs": 1900,
+     "endMs": 2460
+    },
+    {
+     "token": "yang",
+     "startMs": 2460,
+     "endMs": 2800
+    },
+    {
+     "token": "sederhana",
+     "startMs": 2800,
+     "endMs": 3700
+    },
+    {
+     "token": "dan",
+     "startMs": 3700,
+     "endMs": 4120
+    },
+    {
+     "token": "baik",
+     "startMs": 4120,
+     "endMs": 4520
+    },
+    {
+     "token": "hati.",
+     "startMs": 4520,
+     "endMs": 5060
+    }
+   ]
+  },
+  {
+   "text": "Merah dan Biru pun belajar menolong dengan tulus setiap hari.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Merah",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "dan",
+     "startMs": 520,
+     "endMs": 700
+    },
+    {
+     "token": "Biru",
+     "startMs": 700,
+     "endMs": 1040
+    },
+    {
+     "token": "pun",
+     "startMs": 1040,
+     "endMs": 1380
+    },
+    {
+     "token": "belajar",
+     "startMs": 1380,
+     "endMs": 1920
+    },
+    {
+     "token": "menolong",
+     "startMs": 1920,
+     "endMs": 2540
+    },
+    {
+     "token": "dengan",
+     "startMs": 2540,
+     "endMs": 2760
+    },
+    {
+     "token": "tulus",
+     "startMs": 2760,
+     "endMs": 3460
+    },
+    {
+     "token": "setiap",
+     "startMs": 3460,
+     "endMs": 4200
+    },
+    {
+     "token": "hari.",
+     "startMs": 4200,
+     "endMs": 4460
+    }
+   ]
+  }
+ ]
+}

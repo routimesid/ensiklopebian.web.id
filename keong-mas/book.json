@@ -1,0 +1,627 @@
+{
+ "version": 1,
+ "id": "keong-mas",
+ "title": "Keong Mas",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di kerajaan Daha, Putri Candra Kirana suka menolong semua orang.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "kerajaan",
+     "startMs": 280,
+     "endMs": 780
+    },
+    {
+     "token": "Daha,",
+     "startMs": 780,
+     "endMs": 1320
+    },
+    {
+     "token": "Putri",
+     "startMs": 1760,
+     "endMs": 2100
+    },
+    {
+     "token": "Candra",
+     "startMs": 2100,
+     "endMs": 2550
+    },
+    {
+     "token": "Kirana",
+     "startMs": 2550,
+     "endMs": 3000
+    },
+    {
+     "token": "suka",
+     "startMs": 3000,
+     "endMs": 3600
+    },
+    {
+     "token": "menolong",
+     "startMs": 3600,
+     "endMs": 4200
+    },
+    {
+     "token": "semua",
+     "startMs": 4200,
+     "endMs": 4560
+    },
+    {
+     "token": "orang.",
+     "startMs": 4560,
+     "endMs": 4980
+    }
+   ]
+  },
+  {
+   "text": "Kakaknya iri, lalu meminta penyihir mengubah Candra menjadi keong emas.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Kakaknya",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "iri,",
+     "startMs": 480,
+     "endMs": 1000
+    },
+    {
+     "token": "lalu",
+     "startMs": 1200,
+     "endMs": 1580
+    },
+    {
+     "token": "meminta",
+     "startMs": 1580,
+     "endMs": 2020
+    },
+    {
+     "token": "penyihir",
+     "startMs": 2020,
+     "endMs": 2560
+    },
+    {
+     "token": "mengubah",
+     "startMs": 2560,
+     "endMs": 3040
+    },
+    {
+     "token": "Candra",
+     "startMs": 3040,
+     "endMs": 3460
+    },
+    {
+     "token": "menjadi",
+     "startMs": 3460,
+     "endMs": 3780
+    },
+    {
+     "token": "keong",
+     "startMs": 3780,
+     "endMs": 4340
+    },
+    {
+     "token": "emas.",
+     "startMs": 4340,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Keong emas kecil itu hanyut perlahan mengikuti aliran sungai jernih.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Keong",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "emas",
+     "startMs": 340,
+     "endMs": 720
+    },
+    {
+     "token": "kecil",
+     "startMs": 720,
+     "endMs": 1080
+    },
+    {
+     "token": "itu",
+     "startMs": 1080,
+     "endMs": 1420
+    },
+    {
+     "token": "hanyut",
+     "startMs": 1420,
+     "endMs": 2100
+    },
+    {
+     "token": "perlahan",
+     "startMs": 2100,
+     "endMs": 2940
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 2940,
+     "endMs": 3560
+    },
+    {
+     "token": "aliran",
+     "startMs": 3560,
+     "endMs": 4080
+    },
+    {
+     "token": "sungai",
+     "startMs": 4080,
+     "endMs": 4480
+    },
+    {
+     "token": "jernih.",
+     "startMs": 4480,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Mbok Rondo menemukan keong emas dan membawanya pulang dengan lembut.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Mbok",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "Rondo",
+     "startMs": 360,
+     "endMs": 780
+    },
+    {
+     "token": "menemukan",
+     "startMs": 780,
+     "endMs": 1440
+    },
+    {
+     "token": "keong",
+     "startMs": 1440,
+     "endMs": 1900
+    },
+    {
+     "token": "emas",
+     "startMs": 1900,
+     "endMs": 2500
+    },
+    {
+     "token": "dan",
+     "startMs": 2500,
+     "endMs": 2980
+    },
+    {
+     "token": "membawanya",
+     "startMs": 2980,
+     "endMs": 3780
+    },
+    {
+     "token": "pulang",
+     "startMs": 3780,
+     "endMs": 4300
+    },
+    {
+     "token": "dengan",
+     "startMs": 4300,
+     "endMs": 4520
+    },
+    {
+     "token": "lembut.",
+     "startMs": 4520,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Setiap pagi, Mbok Rondo memberi keong itu daun segar hijau.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Setiap",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "pagi,",
+     "startMs": 500,
+     "endMs": 1060
+    },
+    {
+     "token": "Mbok",
+     "startMs": 1220,
+     "endMs": 1560
+    },
+    {
+     "token": "Rondo",
+     "startMs": 1560,
+     "endMs": 1900
+    },
+    {
+     "token": "memberi",
+     "startMs": 1900,
+     "endMs": 2680
+    },
+    {
+     "token": "keong",
+     "startMs": 2680,
+     "endMs": 3040
+    },
+    {
+     "token": "itu",
+     "startMs": 3040,
+     "endMs": 3380
+    },
+    {
+     "token": "daun",
+     "startMs": 3380,
+     "endMs": 3840
+    },
+    {
+     "token": "segar",
+     "startMs": 3840,
+     "endMs": 4320
+    },
+    {
+     "token": "hijau.",
+     "startMs": 4320,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Saat Mbok pergi ke pasar, makanan lezat tiba-tiba sudah tersaji.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "Mbok",
+     "startMs": 500,
+     "endMs": 780
+    },
+    {
+     "token": "pergi",
+     "startMs": 780,
+     "endMs": 1160
+    },
+    {
+     "token": "ke",
+     "startMs": 1160,
+     "endMs": 1300
+    },
+    {
+     "token": "pasar,",
+     "startMs": 1300,
+     "endMs": 1740
+    },
+    {
+     "token": "makanan",
+     "startMs": 2240,
+     "endMs": 2580
+    },
+    {
+     "token": "lezat",
+     "startMs": 2580,
+     "endMs": 3080
+    },
+    {
+     "token": "tiba-tiba",
+     "startMs": 3080,
+     "endMs": 3560
+    },
+    {
+     "token": "sudah",
+     "startMs": 3560,
+     "endMs": 3860
+    },
+    {
+     "token": "tersaji.",
+     "startMs": 3860,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "\"Siapa yang memasak?\" tanya Mbok Rondo sambil mengintip dari pintu.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "\"Siapa",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "yang",
+     "startMs": 540,
+     "endMs": 840
+    },
+    {
+     "token": "memasak?\"",
+     "startMs": 840,
+     "endMs": 1620
+    },
+    {
+     "token": "tanya",
+     "startMs": 1940,
+     "endMs": 2240
+    },
+    {
+     "token": "Mbok",
+     "startMs": 2240,
+     "endMs": 2650
+    },
+    {
+     "token": "Rondo",
+     "startMs": 2650,
+     "endMs": 3060
+    },
+    {
+     "token": "sambil",
+     "startMs": 3060,
+     "endMs": 3680
+    },
+    {
+     "token": "mengintip",
+     "startMs": 3680,
+     "endMs": 4320
+    },
+    {
+     "token": "dari",
+     "startMs": 4320,
+     "endMs": 4480
+    },
+    {
+     "token": "pintu.",
+     "startMs": 4480,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Ternyata Candra keluar dari cangkang emas dan memasak dengan gembira.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ternyata",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "Candra",
+     "startMs": 960,
+     "endMs": 1300
+    },
+    {
+     "token": "keluar",
+     "startMs": 1300,
+     "endMs": 1940
+    },
+    {
+     "token": "dari",
+     "startMs": 1940,
+     "endMs": 2120
+    },
+    {
+     "token": "cangkang",
+     "startMs": 2120,
+     "endMs": 2500
+    },
+    {
+     "token": "emas",
+     "startMs": 2500,
+     "endMs": 3020
+    },
+    {
+     "token": "dan",
+     "startMs": 3020,
+     "endMs": 3280
+    },
+    {
+     "token": "memasak",
+     "startMs": 3280,
+     "endMs": 4020
+    },
+    {
+     "token": "dengan",
+     "startMs": 4020,
+     "endMs": 4220
+    },
+    {
+     "token": "gembira.",
+     "startMs": 4220,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Candra bercerita, lalu Mbok Rondo memeluknya seperti anak sendiri.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Candra",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "bercerita,",
+     "startMs": 460,
+     "endMs": 1180
+    },
+    {
+     "token": "lalu",
+     "startMs": 1180,
+     "endMs": 1940
+    },
+    {
+     "token": "Mbok",
+     "startMs": 1940,
+     "endMs": 2330
+    },
+    {
+     "token": "Rondo",
+     "startMs": 2330,
+     "endMs": 2720
+    },
+    {
+     "token": "memeluknya",
+     "startMs": 2720,
+     "endMs": 3520
+    },
+    {
+     "token": "seperti",
+     "startMs": 3520,
+     "endMs": 3900
+    },
+    {
+     "token": "anak",
+     "startMs": 3900,
+     "endMs": 4420
+    },
+    {
+     "token": "sendiri.",
+     "startMs": 4420,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Pangeran Inu datang mencari Candra dan mendengar cerita Mbok Rondo.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Pangeran",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "Inu",
+     "startMs": 380,
+     "endMs": 780
+    },
+    {
+     "token": "datang",
+     "startMs": 780,
+     "endMs": 1420
+    },
+    {
+     "token": "mencari",
+     "startMs": 1420,
+     "endMs": 1820
+    },
+    {
+     "token": "Candra",
+     "startMs": 1820,
+     "endMs": 2300
+    },
+    {
+     "token": "dan",
+     "startMs": 2300,
+     "endMs": 2880
+    },
+    {
+     "token": "mendengar",
+     "startMs": 2880,
+     "endMs": 3500
+    },
+    {
+     "token": "cerita",
+     "startMs": 3500,
+     "endMs": 4020
+    },
+    {
+     "token": "Mbok",
+     "startMs": 4020,
+     "endMs": 4640
+    },
+    {
+     "token": "Rondo.",
+     "startMs": 4640,
+     "endMs": 4800
+    }
+   ]
+  },
+  {
+   "text": "Kebaikan mematahkan mantra; Candra bebas, kakaknya pun meminta maaf.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Kebaikan",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "mematahkan",
+     "startMs": 560,
+     "endMs": 1420
+    },
+    {
+     "token": "mantra;",
+     "startMs": 1420,
+     "endMs": 1880
+    },
+    {
+     "token": "Candra",
+     "startMs": 2420,
+     "endMs": 2740
+    },
+    {
+     "token": "bebas,",
+     "startMs": 2740,
+     "endMs": 3340
+    },
+    {
+     "token": "kakaknya",
+     "startMs": 3340,
+     "endMs": 4160
+    },
+    {
+     "token": "pun",
+     "startMs": 4160,
+     "endMs": 4520
+    },
+    {
+     "token": "meminta",
+     "startMs": 4520,
+     "endMs": 5060
+    },
+    {
+     "token": "maaf.",
+     "startMs": 5060,
+     "endMs": 5680
+    }
+   ]
+  }
+ ]
+}

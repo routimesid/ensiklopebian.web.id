@@ -1,0 +1,495 @@
+{
+ "version": 1,
+ "id": "sepeda-merah-baru",
+ "title": "Sepeda Merah Baru",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi ini Ayah membawa sepeda merah baru untuk Bimo.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "ini",
+     "startMs": 300,
+     "endMs": 680
+    },
+    {
+     "token": "Ayah",
+     "startMs": 1140,
+     "endMs": 1480
+    },
+    {
+     "token": "membawa",
+     "startMs": 1480,
+     "endMs": 1880
+    },
+    {
+     "token": "sepeda",
+     "startMs": 1880,
+     "endMs": 2480
+    },
+    {
+     "token": "merah",
+     "startMs": 2480,
+     "endMs": 2800
+    },
+    {
+     "token": "baru",
+     "startMs": 2800,
+     "endMs": 3140
+    },
+    {
+     "token": "untuk",
+     "startMs": 3140,
+     "endMs": 3540
+    },
+    {
+     "token": "Bimo.",
+     "startMs": 3540,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Bimo memeriksa helm biru dan memegang setang sepeda merah.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Bimo",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "memeriksa",
+     "startMs": 540,
+     "endMs": 1160
+    },
+    {
+     "token": "helm",
+     "startMs": 1160,
+     "endMs": 1630
+    },
+    {
+     "token": "biru",
+     "startMs": 1630,
+     "endMs": 2100
+    },
+    {
+     "token": "dan",
+     "startMs": 2100,
+     "endMs": 2400
+    },
+    {
+     "token": "memegang",
+     "startMs": 2400,
+     "endMs": 3260
+    },
+    {
+     "token": "setang",
+     "startMs": 3260,
+     "endMs": 3760
+    },
+    {
+     "token": "sepeda",
+     "startMs": 3760,
+     "endMs": 4240
+    },
+    {
+     "token": "merah.",
+     "startMs": 4240,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Ayah memegang sadel sambil Bimo mulai mengayuh pelan.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ayah",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "memegang",
+     "startMs": 520,
+     "endMs": 1000
+    },
+    {
+     "token": "sadel",
+     "startMs": 1000,
+     "endMs": 1580
+    },
+    {
+     "token": "sambil",
+     "startMs": 1580,
+     "endMs": 2320
+    },
+    {
+     "token": "Bimo",
+     "startMs": 2320,
+     "endMs": 2760
+    },
+    {
+     "token": "mulai",
+     "startMs": 2760,
+     "endMs": 3220
+    },
+    {
+     "token": "mengayuh",
+     "startMs": 3220,
+     "endMs": 3800
+    },
+    {
+     "token": "pelan.",
+     "startMs": 3800,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Roda berputar, Bimo menatap jalan kampung di depan.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Roda",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "berputar,",
+     "startMs": 540,
+     "endMs": 1460
+    },
+    {
+     "token": "Bimo",
+     "startMs": 1820,
+     "endMs": 2160
+    },
+    {
+     "token": "menatap",
+     "startMs": 2160,
+     "endMs": 2740
+    },
+    {
+     "token": "jalan",
+     "startMs": 2740,
+     "endMs": 3100
+    },
+    {
+     "token": "kampung",
+     "startMs": 3100,
+     "endMs": 3680
+    },
+    {
+     "token": "di",
+     "startMs": 3680,
+     "endMs": 3800
+    },
+    {
+     "token": "depan.",
+     "startMs": 3800,
+     "endMs": 4240
+    }
+   ]
+  },
+  {
+   "text": "Sepeda bergoyang sedikit, Bimo berhenti dan menarik napas.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Sepeda",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "bergoyang",
+     "startMs": 560,
+     "endMs": 1260
+    },
+    {
+     "token": "sedikit,",
+     "startMs": 1260,
+     "endMs": 1720
+    },
+    {
+     "token": "Bimo",
+     "startMs": 2420,
+     "endMs": 2620
+    },
+    {
+     "token": "berhenti",
+     "startMs": 2620,
+     "endMs": 3140
+    },
+    {
+     "token": "dan",
+     "startMs": 3140,
+     "endMs": 3580
+    },
+    {
+     "token": "menarik",
+     "startMs": 3580,
+     "endMs": 4260
+    },
+    {
+     "token": "napas.",
+     "startMs": 4260,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "\"Tidak apa-apa, coba lagi,\" kata Ayah sambil tersenyum.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "\"Tidak",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "apa-apa,",
+     "startMs": 360,
+     "endMs": 960
+    },
+    {
+     "token": "coba",
+     "startMs": 1420,
+     "endMs": 1640
+    },
+    {
+     "token": "lagi,\"",
+     "startMs": 1640,
+     "endMs": 1940
+    },
+    {
+     "token": "kata",
+     "startMs": 2460,
+     "endMs": 2720
+    },
+    {
+     "token": "Ayah",
+     "startMs": 2720,
+     "endMs": 3400
+    },
+    {
+     "token": "sambil",
+     "startMs": 3400,
+     "endMs": 3980
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 3980,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Bimo mengayuh lagi, Ayah berlari kecil di sampingnya.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Bimo",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "mengayuh",
+     "startMs": 420,
+     "endMs": 900
+    },
+    {
+     "token": "lagi,",
+     "startMs": 900,
+     "endMs": 1260
+    },
+    {
+     "token": "Ayah",
+     "startMs": 1740,
+     "endMs": 2040
+    },
+    {
+     "token": "berlari",
+     "startMs": 2040,
+     "endMs": 2500
+    },
+    {
+     "token": "kecil",
+     "startMs": 2500,
+     "endMs": 2840
+    },
+    {
+     "token": "di",
+     "startMs": 2840,
+     "endMs": 3210
+    },
+    {
+     "token": "sampingnya.",
+     "startMs": 3210,
+     "endMs": 3580
+    }
+   ]
+  },
+  {
+   "text": "Tangan Ayah lepas, Bimo meluncur sendiri dengan gembira.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Tangan",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "Ayah",
+     "startMs": 320,
+     "endMs": 720
+    },
+    {
+     "token": "lepas,",
+     "startMs": 720,
+     "endMs": 1320
+    },
+    {
+     "token": "Bimo",
+     "startMs": 1740,
+     "endMs": 2260
+    },
+    {
+     "token": "meluncur",
+     "startMs": 2260,
+     "endMs": 2880
+    },
+    {
+     "token": "sendiri",
+     "startMs": 2880,
+     "endMs": 3340
+    },
+    {
+     "token": "dengan",
+     "startMs": 3340,
+     "endMs": 3780
+    },
+    {
+     "token": "gembira.",
+     "startMs": 3780,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "Bimo menekan rem perlahan dan berhenti di dekat pohon.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Bimo",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "menekan",
+     "startMs": 620,
+     "endMs": 1000
+    },
+    {
+     "token": "rem",
+     "startMs": 1000,
+     "endMs": 1620
+    },
+    {
+     "token": "perlahan",
+     "startMs": 1620,
+     "endMs": 2240
+    },
+    {
+     "token": "dan",
+     "startMs": 2240,
+     "endMs": 2680
+    },
+    {
+     "token": "berhenti",
+     "startMs": 2680,
+     "endMs": 3400
+    },
+    {
+     "token": "di",
+     "startMs": 3400,
+     "endMs": 3580
+    },
+    {
+     "token": "dekat",
+     "startMs": 3580,
+     "endMs": 3900
+    },
+    {
+     "token": "pohon.",
+     "startMs": 3900,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "\"Aku bisa!\" seru Bimo, Ayah mengangkat kedua jempolnya.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "\"Aku",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "bisa!\"",
+     "startMs": 280,
+     "endMs": 660
+    },
+    {
+     "token": "seru",
+     "startMs": 1080,
+     "endMs": 1340
+    },
+    {
+     "token": "Bimo,",
+     "startMs": 1340,
+     "endMs": 1640
+    },
+    {
+     "token": "Ayah",
+     "startMs": 2240,
+     "endMs": 2540
+    },
+    {
+     "token": "mengangkat",
+     "startMs": 2540,
+     "endMs": 3100
+    },
+    {
+     "token": "kedua",
+     "startMs": 3100,
+     "endMs": 3540
+    },
+    {
+     "token": "jempolnya.",
+     "startMs": 3540,
+     "endMs": 4240
+    }
+   ]
+  }
+ ]
+}

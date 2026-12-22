@@ -1,0 +1,542 @@
+{
+ "version": 1,
+ "id": "antre-dengan-sabar",
+ "title": "Antre dengan Sabar",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Sinta dan Ibu pergi ke toko roti pagi ini.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "dan",
+     "startMs": 480,
+     "endMs": 780
+    },
+    {
+     "token": "Ibu",
+     "startMs": 780,
+     "endMs": 1300
+    },
+    {
+     "token": "pergi",
+     "startMs": 1300,
+     "endMs": 1680
+    },
+    {
+     "token": "ke",
+     "startMs": 1680,
+     "endMs": 2040
+    },
+    {
+     "token": "toko",
+     "startMs": 2040,
+     "endMs": 2390
+    },
+    {
+     "token": "roti",
+     "startMs": 2390,
+     "endMs": 2740
+    },
+    {
+     "token": "pagi",
+     "startMs": 2740,
+     "endMs": 3140
+    },
+    {
+     "token": "ini.",
+     "startMs": 3140,
+     "endMs": 3380
+    }
+   ]
+  },
+  {
+   "text": "Di dalam toko roti, antrean pembeli sudah panjang sekali.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 200
+    },
+    {
+     "token": "dalam",
+     "startMs": 200,
+     "endMs": 440
+    },
+    {
+     "token": "toko",
+     "startMs": 440,
+     "endMs": 860
+    },
+    {
+     "token": "roti,",
+     "startMs": 860,
+     "endMs": 1280
+    },
+    {
+     "token": "antrean",
+     "startMs": 1680,
+     "endMs": 2160
+    },
+    {
+     "token": "pembeli",
+     "startMs": 2160,
+     "endMs": 2600
+    },
+    {
+     "token": "sudah",
+     "startMs": 2600,
+     "endMs": 2800
+    },
+    {
+     "token": "panjang",
+     "startMs": 2800,
+     "endMs": 3620
+    },
+    {
+     "token": "sekali.",
+     "startMs": 3620,
+     "endMs": 3940
+    }
+   ]
+  },
+  {
+   "text": "Sinta ingin membeli roti cokelat kesukaannya yang masih hangat.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "ingin",
+     "startMs": 460,
+     "endMs": 920
+    },
+    {
+     "token": "membeli",
+     "startMs": 920,
+     "endMs": 1560
+    },
+    {
+     "token": "roti",
+     "startMs": 1560,
+     "endMs": 1940
+    },
+    {
+     "token": "cokelat",
+     "startMs": 1940,
+     "endMs": 2220
+    },
+    {
+     "token": "kesukaannya",
+     "startMs": 2220,
+     "endMs": 3020
+    },
+    {
+     "token": "yang",
+     "startMs": 3020,
+     "endMs": 3340
+    },
+    {
+     "token": "masih",
+     "startMs": 3340,
+     "endMs": 3820
+    },
+    {
+     "token": "hangat.",
+     "startMs": 3820,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "\"Ayo langsung ke depan,\" bisik Sinta tidak sabar.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "\"Ayo",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "langsung",
+     "startMs": 320,
+     "endMs": 780
+    },
+    {
+     "token": "ke",
+     "startMs": 780,
+     "endMs": 900
+    },
+    {
+     "token": "depan,\"",
+     "startMs": 900,
+     "endMs": 1280
+    },
+    {
+     "token": "bisik",
+     "startMs": 1680,
+     "endMs": 2000
+    },
+    {
+     "token": "Sinta",
+     "startMs": 2000,
+     "endMs": 2420
+    },
+    {
+     "token": "tidak",
+     "startMs": 2420,
+     "endMs": 2800
+    },
+    {
+     "token": "sabar.",
+     "startMs": 2800,
+     "endMs": 3460
+    }
+   ]
+  },
+  {
+   "text": "Ibu berkata, \"Kita menunggu giliran dengan sabar, ya.\"",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "berkata,",
+     "startMs": 320,
+     "endMs": 820
+    },
+    {
+     "token": "\"Kita",
+     "startMs": 820,
+     "endMs": 1680
+    },
+    {
+     "token": "menunggu",
+     "startMs": 1680,
+     "endMs": 2200
+    },
+    {
+     "token": "giliran",
+     "startMs": 2200,
+     "endMs": 2740
+    },
+    {
+     "token": "dengan",
+     "startMs": 2740,
+     "endMs": 3080
+    },
+    {
+     "token": "sabar,",
+     "startMs": 3080,
+     "endMs": 3860
+    },
+    {
+     "token": "ya.\"",
+     "startMs": 3860,
+     "endMs": 4060
+    }
+   ]
+  },
+  {
+   "text": "Sinta berdiri rapi di belakang nenek berkebaya ungu.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "berdiri",
+     "startMs": 520,
+     "endMs": 1120
+    },
+    {
+     "token": "rapi",
+     "startMs": 1120,
+     "endMs": 1820
+    },
+    {
+     "token": "di",
+     "startMs": 1820,
+     "endMs": 2000
+    },
+    {
+     "token": "belakang",
+     "startMs": 2000,
+     "endMs": 2560
+    },
+    {
+     "token": "nenek",
+     "startMs": 2560,
+     "endMs": 3000
+    },
+    {
+     "token": "berkebaya",
+     "startMs": 3000,
+     "endMs": 3510
+    },
+    {
+     "token": "ungu.",
+     "startMs": 3510,
+     "endMs": 4020
+    }
+   ]
+  },
+  {
+   "text": "Satu per satu, pembeli di depan selesai dilayani.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Satu",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "per",
+     "startMs": 440,
+     "endMs": 560
+    },
+    {
+     "token": "satu,",
+     "startMs": 560,
+     "endMs": 960
+    },
+    {
+     "token": "pembeli",
+     "startMs": 960,
+     "endMs": 1720
+    },
+    {
+     "token": "di",
+     "startMs": 1720,
+     "endMs": 1840
+    },
+    {
+     "token": "depan",
+     "startMs": 1840,
+     "endMs": 2320
+    },
+    {
+     "token": "selesai",
+     "startMs": 2320,
+     "endMs": 2980
+    },
+    {
+     "token": "dilayani.",
+     "startMs": 2980,
+     "endMs": 3540
+    }
+   ]
+  },
+  {
+   "text": "Sinta menghitung roti di etalase sambil menunggu gilirannya.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "menghitung",
+     "startMs": 500,
+     "endMs": 1000
+    },
+    {
+     "token": "roti",
+     "startMs": 1000,
+     "endMs": 1560
+    },
+    {
+     "token": "di",
+     "startMs": 1560,
+     "endMs": 1720
+    },
+    {
+     "token": "etalase",
+     "startMs": 1720,
+     "endMs": 2440
+    },
+    {
+     "token": "sambil",
+     "startMs": 2440,
+     "endMs": 3220
+    },
+    {
+     "token": "menunggu",
+     "startMs": 3220,
+     "endMs": 3740
+    },
+    {
+     "token": "gilirannya.",
+     "startMs": 3740,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Akhirnya, giliran Sinta tiba di depan meja kasir.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Akhirnya,",
+     "startMs": 0,
+     "endMs": 820
+    },
+    {
+     "token": "giliran",
+     "startMs": 1160,
+     "endMs": 1660
+    },
+    {
+     "token": "Sinta",
+     "startMs": 1660,
+     "endMs": 2280
+    },
+    {
+     "token": "tiba",
+     "startMs": 2280,
+     "endMs": 2860
+    },
+    {
+     "token": "di",
+     "startMs": 2860,
+     "endMs": 3280
+    },
+    {
+     "token": "depan",
+     "startMs": 3280,
+     "endMs": 3740
+    },
+    {
+     "token": "meja",
+     "startMs": 3740,
+     "endMs": 4080
+    },
+    {
+     "token": "kasir.",
+     "startMs": 4080,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "\"Terima kasih sudah sabar,\" kata penjual sambil tersenyum.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "\"Terima",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "kasih",
+     "startMs": 280,
+     "endMs": 600
+    },
+    {
+     "token": "sudah",
+     "startMs": 600,
+     "endMs": 880
+    },
+    {
+     "token": "sabar,\"",
+     "startMs": 880,
+     "endMs": 1540
+    },
+    {
+     "token": "kata",
+     "startMs": 1740,
+     "endMs": 1960
+    },
+    {
+     "token": "penjual",
+     "startMs": 1960,
+     "endMs": 2440
+    },
+    {
+     "token": "sambil",
+     "startMs": 2440,
+     "endMs": 3020
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 3020,
+     "endMs": 3620
+    }
+   ]
+  },
+  {
+   "text": "Sinta menggigit roti cokelat hangat dengan hati gembira.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "menggigit",
+     "startMs": 520,
+     "endMs": 1380
+    },
+    {
+     "token": "roti",
+     "startMs": 1380,
+     "endMs": 1860
+    },
+    {
+     "token": "cokelat",
+     "startMs": 1860,
+     "endMs": 2200
+    },
+    {
+     "token": "hangat",
+     "startMs": 2200,
+     "endMs": 2760
+    },
+    {
+     "token": "dengan",
+     "startMs": 2760,
+     "endMs": 3140
+    },
+    {
+     "token": "hati",
+     "startMs": 3140,
+     "endMs": 3780
+    },
+    {
+     "token": "gembira.",
+     "startMs": 3780,
+     "endMs": 4320
+    }
+   ]
+  }
+ ]
+}

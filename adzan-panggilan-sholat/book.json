@@ -1,0 +1,562 @@
+{
+ "version": 1,
+ "id": "adzan-panggilan-sholat",
+ "title": "Adzan, Panggilan Sholat",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Yusuf bermain balok kayu di ruang keluarga sore hari.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Yusuf",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "bermain",
+     "startMs": 620,
+     "endMs": 1200
+    },
+    {
+     "token": "balok",
+     "startMs": 1200,
+     "endMs": 1760
+    },
+    {
+     "token": "kayu",
+     "startMs": 1760,
+     "endMs": 2300
+    },
+    {
+     "token": "di",
+     "startMs": 2300,
+     "endMs": 2440
+    },
+    {
+     "token": "ruang",
+     "startMs": 2440,
+     "endMs": 2960
+    },
+    {
+     "token": "keluarga",
+     "startMs": 2960,
+     "endMs": 3500
+    },
+    {
+     "token": "sore",
+     "startMs": 3500,
+     "endMs": 3780
+    },
+    {
+     "token": "hari.",
+     "startMs": 3780,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Dari masjid kampung, suara adzan terdengar merdu sekali.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Dari",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "masjid",
+     "startMs": 420,
+     "endMs": 1020
+    },
+    {
+     "token": "kampung,",
+     "startMs": 1020,
+     "endMs": 1700
+    },
+    {
+     "token": "suara",
+     "startMs": 1700,
+     "endMs": 2300
+    },
+    {
+     "token": "adzan",
+     "startMs": 2300,
+     "endMs": 2900
+    },
+    {
+     "token": "terdengar",
+     "startMs": 2900,
+     "endMs": 3520
+    },
+    {
+     "token": "merdu",
+     "startMs": 3520,
+     "endMs": 4200
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4200,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "“Allahu Akbar, Allahu Akbar,” kata muadzin dari masjid.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Allahu",
+     "startMs": 0,
+     "endMs": 700
+    },
+    {
+     "token": "Akbar,",
+     "startMs": 700,
+     "endMs": 960
+    },
+    {
+     "token": "Allahu",
+     "startMs": 1420,
+     "endMs": 2080
+    },
+    {
+     "token": "Akbar,”",
+     "startMs": 2080,
+     "endMs": 2440
+    },
+    {
+     "token": "kata",
+     "startMs": 2920,
+     "endMs": 3460
+    },
+    {
+     "token": "muadzin",
+     "startMs": 3460,
+     "endMs": 4220
+    },
+    {
+     "token": "dari",
+     "startMs": 4220,
+     "endMs": 4440
+    },
+    {
+     "token": "masjid.",
+     "startMs": 4440,
+     "endMs": 4980
+    }
+   ]
+  },
+  {
+   "text": "Artinya Allah Maha Besar, Yusuf mendengarkan dengan tenang.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Artinya",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "Allah",
+     "startMs": 560,
+     "endMs": 1220
+    },
+    {
+     "token": "Maha",
+     "startMs": 1220,
+     "endMs": 1580
+    },
+    {
+     "token": "Besar,",
+     "startMs": 1580,
+     "endMs": 2120
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 2720,
+     "endMs": 3100
+    },
+    {
+     "token": "mendengarkan",
+     "startMs": 3100,
+     "endMs": 3360
+    },
+    {
+     "token": "dengan",
+     "startMs": 3360,
+     "endMs": 4120
+    },
+    {
+     "token": "tenang.",
+     "startMs": 4120,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Muadzin mengajak, “Hayya alash sholah,” marilah kita Sholat.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Muadzin",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "mengajak,",
+     "startMs": 620,
+     "endMs": 1300
+    },
+    {
+     "token": "“Hayya",
+     "startMs": 1600,
+     "endMs": 1980
+    },
+    {
+     "token": "alash",
+     "startMs": 1980,
+     "endMs": 2200
+    },
+    {
+     "token": "sholah,”",
+     "startMs": 2200,
+     "endMs": 2580
+    },
+    {
+     "token": "marilah",
+     "startMs": 2580,
+     "endMs": 3540
+    },
+    {
+     "token": "kita",
+     "startMs": 3540,
+     "endMs": 3940
+    },
+    {
+     "token": "Sholat.",
+     "startMs": 3940,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "“Hayya alal falah,” marilah menuju kemenangan yang baik.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "“Hayya",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "alal",
+     "startMs": 520,
+     "endMs": 800
+    },
+    {
+     "token": "falah,”",
+     "startMs": 800,
+     "endMs": 1200
+    },
+    {
+     "token": "marilah",
+     "startMs": 1840,
+     "endMs": 2320
+    },
+    {
+     "token": "menuju",
+     "startMs": 2320,
+     "endMs": 2960
+    },
+    {
+     "token": "kemenangan",
+     "startMs": 2960,
+     "endMs": 3680
+    },
+    {
+     "token": "yang",
+     "startMs": 3680,
+     "endMs": 3980
+    },
+    {
+     "token": "baik.",
+     "startMs": 3980,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Yusuf menirukan kalimat adzan lain dengan pelan mengikuti muadzin.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Yusuf",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "menirukan",
+     "startMs": 560,
+     "endMs": 1180
+    },
+    {
+     "token": "kalimat",
+     "startMs": 1180,
+     "endMs": 1720
+    },
+    {
+     "token": "adzan",
+     "startMs": 1720,
+     "endMs": 2160
+    },
+    {
+     "token": "lain",
+     "startMs": 2160,
+     "endMs": 2420
+    },
+    {
+     "token": "dengan",
+     "startMs": 2420,
+     "endMs": 2740
+    },
+    {
+     "token": "pelan",
+     "startMs": 2740,
+     "endMs": 3440
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 3440,
+     "endMs": 4120
+    },
+    {
+     "token": "muadzin.",
+     "startMs": 4120,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Saat dua ajakan itu, Yusuf menjawab la haula wa la quwwata illa billah.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "dua",
+     "startMs": 500,
+     "endMs": 800
+    },
+    {
+     "token": "ajakan",
+     "startMs": 800,
+     "endMs": 1260
+    },
+    {
+     "token": "itu,",
+     "startMs": 1260,
+     "endMs": 1640
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 2000,
+     "endMs": 2320
+    },
+    {
+     "token": "menjawab",
+     "startMs": 2320,
+     "endMs": 2900
+    },
+    {
+     "token": "la",
+     "startMs": 2900,
+     "endMs": 3440
+    },
+    {
+     "token": "haula",
+     "startMs": 3440,
+     "endMs": 3940
+    },
+    {
+     "token": "wa",
+     "startMs": 4140,
+     "endMs": 4220
+    },
+    {
+     "token": "la",
+     "startMs": 4220,
+     "endMs": 4300
+    },
+    {
+     "token": "quwwata",
+     "startMs": 4300,
+     "endMs": 4960
+    },
+    {
+     "token": "illa",
+     "startMs": 4960,
+     "endMs": 5600
+    },
+    {
+     "token": "billah.",
+     "startMs": 5600,
+     "endMs": 5960
+    }
+   ]
+  },
+  {
+   "text": "Adzan selesai, Yusuf bersholawat lalu berdoa dengan khusyuk.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Adzan",
+     "startMs": 0,
+     "endMs": 800
+    },
+    {
+     "token": "selesai,",
+     "startMs": 800,
+     "endMs": 1080
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 1540,
+     "endMs": 1940
+    },
+    {
+     "token": "bersholawat",
+     "startMs": 1940,
+     "endMs": 2840
+    },
+    {
+     "token": "lalu",
+     "startMs": 3020,
+     "endMs": 3380
+    },
+    {
+     "token": "berdoa",
+     "startMs": 3380,
+     "endMs": 3850
+    },
+    {
+     "token": "dengan",
+     "startMs": 3850,
+     "endMs": 4320
+    },
+    {
+     "token": "khusyuk.",
+     "startMs": 4320,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Yusuf berwudhu, lalu memakai peci putih kesayangannya rapi.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Yusuf",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "berwudhu,",
+     "startMs": 600,
+     "endMs": 1320
+    },
+    {
+     "token": "lalu",
+     "startMs": 1540,
+     "endMs": 1980
+    },
+    {
+     "token": "memakai",
+     "startMs": 1980,
+     "endMs": 2680
+    },
+    {
+     "token": "peci",
+     "startMs": 2680,
+     "endMs": 3140
+    },
+    {
+     "token": "putih",
+     "startMs": 3140,
+     "endMs": 3620
+    },
+    {
+     "token": "kesayangannya",
+     "startMs": 3620,
+     "endMs": 4340
+    },
+    {
+     "token": "rapi.",
+     "startMs": 4340,
+     "endMs": 5120
+    }
+   ]
+  },
+  {
+   "text": "Bersama Ayah, Yusuf berjalan tenang menuju masjid kampung.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Bersama",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "Ayah,",
+     "startMs": 580,
+     "endMs": 1160
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 1460,
+     "endMs": 1880
+    },
+    {
+     "token": "berjalan",
+     "startMs": 1880,
+     "endMs": 2360
+    },
+    {
+     "token": "tenang",
+     "startMs": 2360,
+     "endMs": 3040
+    },
+    {
+     "token": "menuju",
+     "startMs": 3040,
+     "endMs": 3580
+    },
+    {
+     "token": "masjid",
+     "startMs": 3580,
+     "endMs": 4160
+    },
+    {
+     "token": "kampung.",
+     "startMs": 4160,
+     "endMs": 4660
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "id": "jejak",
+  "title": "Jejak di Kebun",
+  "locale": "id-ID",
+  "category": "aktivitas",
+  "cover": "cover.webp",
+  "pages": [
+    {
+      "text": "Mari mencari penghuni kebun bersama Hana. Bentuk tanganmu seperti kaca pembesar.",
+      "image": "01.webp",
+      "audio": "01.mp3",
+      "words": [
+        {
+          "token": "Mari",
+          "startMs": 100,
+          "endMs": 547
+        },
+        {
+          "token": "mencari",
+          "startMs": 547,
+          "endMs": 968
+        },
+        {
+          "token": "penghuni",
+          "startMs": 968,
+          "endMs": 1495
+        },
+        {
+          "token": "kebun",
+          "startMs": 1495,
+          "endMs": 1982
+        },
+        {
+          "token": "bersama",
+          "startMs": 1982,
+          "endMs": 2587
+        },
+        {
+          "token": "Hana.",
+          "startMs": 2587,
+          "endMs": 3166
+        },
+        {
+          "token": "Bentuk",
+          "startMs": 4050,
+          "endMs": 4537
+        },
+        {
+          "token": "tanganmu",
+          "startMs": 4537,
+          "endMs": 5155
+        },
+        {
+          "token": "seperti",
+          "startMs": 5155,
+          "endMs": 5589
+        },
+        {
+          "token": "kaca",
+          "startMs": 5589,
+          "endMs": 6063
+        },
+        {
+          "token": "pembesar.",
+          "startMs": 6063,
+          "endMs": 6839
+        }
+      ]
+    },
+    {
+      "text": "Ada kumbang kecil di atas daun. Coba tunjuk punggungnya yang merah.",
+      "image": "02.webp",
+      "audio": "02.mp3",
+      "words": [
+        {
+          "token": "Ada",
+          "startMs": 100,
+          "endMs": 495
+        },
+        {
+          "token": "kumbang",
+          "startMs": 495,
+          "endMs": 929
+        },
+        {
+          "token": "kecil",
+          "startMs": 929,
+          "endMs": 1416
+        },
+        {
+          "token": "di",
+          "startMs": 1416,
+          "endMs": 1587
+        },
+        {
+          "token": "atas",
+          "startMs": 1587,
+          "endMs": 2113
+        },
+        {
+          "token": "daun.",
+          "startMs": 2113,
+          "endMs": 2705
+        },
+        {
+          "token": "Coba",
+          "startMs": 3589,
+          "endMs": 4037
+        },
+        {
+          "token": "tunjuk",
+          "startMs": 4037,
+          "endMs": 4484
+        },
+        {
+          "token": "punggungnya",
+          "startMs": 4484,
+          "endMs": 5103
+        },
+        {
+          "token": "yang",
+          "startMs": 5103,
+          "endMs": 5392
+        },
+        {
+          "token": "merah.",
+          "startMs": 5392,
+          "endMs": 5984
+        }
+      ]
+    },
+    {
+      "text": "Lihat lebih dekat. Bentuk apa yang kamu lihat pada bintik hitam itu?",
+      "image": "03.webp",
+      "audio": "03.mp3",
+      "words": [
+        {
+          "token": "Lihat",
+          "startMs": 100,
+          "endMs": 666
+        },
+        {
+          "token": "lebih",
+          "startMs": 666,
+          "endMs": 1113
+        },
+        {
+          "token": "dekat.",
+          "startMs": 1113,
+          "endMs": 1534
+        },
+        {
+          "token": "Bentuk",
+          "startMs": 2418,
+          "endMs": 2879
+        },
+        {
+          "token": "apa",
+          "startMs": 2879,
+          "endMs": 3261
+        },
+        {
+          "token": "yang",
+          "startMs": 3261,
+          "endMs": 3458
+        },
+        {
+          "token": "kamu",
+          "startMs": 3458,
+          "endMs": 3747
+        },
+        {
+          "token": "lihat",
+          "startMs": 3747,
+          "endMs": 4221
+        },
+        {
+          "token": "pada",
+          "startMs": 4221,
+          "endMs": 4484
+        },
+        {
+          "token": "bintik",
+          "startMs": 4484,
+          "endMs": 4971
+        },
+        {
+          "token": "hitam",
+          "startMs": 4971,
+          "endMs": 5313
+        },
+        {
+          "token": "itu?",
+          "startMs": 5313,
+          "endMs": 5800
+        }
+      ]
+    },
+    {
+      "text": "Sayapnya terbuka! Gerakkan jarimu mengikuti kumbang yang terbang. Sampai jumpa!",
+      "image": "04.webp",
+      "audio": "04.mp3",
+      "words": [
+        {
+          "token": "Sayapnya",
+          "startMs": 100,
+          "endMs": 863
+        },
+        {
+          "token": "terbuka!",
+          "startMs": 863,
+          "endMs": 1692
+        },
+        {
+          "token": "Gerakkan",
+          "startMs": 2576,
+          "endMs": 3234
+        },
+        {
+          "token": "jarimu",
+          "startMs": 3234,
+          "endMs": 3747
+        },
+        {
+          "token": "mengikuti",
+          "startMs": 3747,
+          "endMs": 4326
+        },
+        {
+          "token": "kumbang",
+          "startMs": 4326,
+          "endMs": 4905
+        },
+        {
+          "token": "yang",
+          "startMs": 4905,
+          "endMs": 5089
+        },
+        {
+          "token": "terbang.",
+          "startMs": 5089,
+          "endMs": 5734
+        },
+        {
+          "token": "Sampai",
+          "startMs": 6616,
+          "endMs": 7221
+        },
+        {
+          "token": "jumpa!",
+          "startMs": 7221,
+          "endMs": 7997
+        }
+      ]
+    }
+  ],
+  "urutan": 6,
+  "deskripsi": "Ayo temani Hana mengamati daun, mencari kumbang merah dan menirukan gerak sayapnya."
+}

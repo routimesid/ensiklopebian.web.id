@@ -1,0 +1,891 @@
+{
+ "version": 1,
+ "id": "kenapa-bentuk-bulan-berubah",
+ "title": "Kenapa Bentuk Bulan Berubah?",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Malam ini Bulan bulat penuh. “Kenapa kadang Bulan tampak sabit, Kek?” tanya Bimo.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Malam",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "ini",
+     "startMs": 380,
+     "endMs": 640
+    },
+    {
+     "token": "Bulan",
+     "startMs": 880,
+     "endMs": 1340
+    },
+    {
+     "token": "bulat",
+     "startMs": 1340,
+     "endMs": 1780
+    },
+    {
+     "token": "penuh.",
+     "startMs": 1780,
+     "endMs": 2140
+    },
+    {
+     "token": "“Kenapa",
+     "startMs": 2660,
+     "endMs": 3080
+    },
+    {
+     "token": "kadang",
+     "startMs": 3080,
+     "endMs": 3500
+    },
+    {
+     "token": "Bulan",
+     "startMs": 3500,
+     "endMs": 3920
+    },
+    {
+     "token": "tampak",
+     "startMs": 3920,
+     "endMs": 4240
+    },
+    {
+     "token": "sabit,",
+     "startMs": 4240,
+     "endMs": 4780
+    },
+    {
+     "token": "Kek?”",
+     "startMs": 4860,
+     "endMs": 5060
+    },
+    {
+     "token": "tanya",
+     "startMs": 5480,
+     "endMs": 5740
+    },
+    {
+     "token": "Bimo.",
+     "startMs": 5740,
+     "endMs": 6080
+    }
+   ]
+  },
+  {
+   "text": "Kakek mengambil bola putih dan senter kuning. “Kita coba di teras yang gelap,” katanya.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Kakek",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "mengambil",
+     "startMs": 500,
+     "endMs": 960
+    },
+    {
+     "token": "bola",
+     "startMs": 960,
+     "endMs": 1220
+    },
+    {
+     "token": "putih",
+     "startMs": 1220,
+     "endMs": 1720
+    },
+    {
+     "token": "dan",
+     "startMs": 1720,
+     "endMs": 2140
+    },
+    {
+     "token": "senter",
+     "startMs": 2140,
+     "endMs": 2620
+    },
+    {
+     "token": "kuning.",
+     "startMs": 2620,
+     "endMs": 3040
+    },
+    {
+     "token": "“Kita",
+     "startMs": 3500,
+     "endMs": 3880
+    },
+    {
+     "token": "coba",
+     "startMs": 3880,
+     "endMs": 4240
+    },
+    {
+     "token": "di",
+     "startMs": 4240,
+     "endMs": 4460
+    },
+    {
+     "token": "teras",
+     "startMs": 4460,
+     "endMs": 4940
+    },
+    {
+     "token": "yang",
+     "startMs": 4940,
+     "endMs": 5140
+    },
+    {
+     "token": "gelap,”",
+     "startMs": 5140,
+     "endMs": 5620
+    },
+    {
+     "token": "katanya.",
+     "startMs": 5620,
+     "endMs": 6040
+    }
+   ]
+  },
+  {
+   "text": "Senter menyinari separuh bola. Bimo berjalan mengelilinginya, dan bagian terang bola tampak berubah.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Senter",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "menyinari",
+     "startMs": 580,
+     "endMs": 1120
+    },
+    {
+     "token": "separuh",
+     "startMs": 1120,
+     "endMs": 1760
+    },
+    {
+     "token": "bola.",
+     "startMs": 1760,
+     "endMs": 2040
+    },
+    {
+     "token": "Bimo",
+     "startMs": 2680,
+     "endMs": 3020
+    },
+    {
+     "token": "berjalan",
+     "startMs": 3020,
+     "endMs": 3520
+    },
+    {
+     "token": "mengelilinginya,",
+     "startMs": 3520,
+     "endMs": 4400
+    },
+    {
+     "token": "dan",
+     "startMs": 4400,
+     "endMs": 4940
+    },
+    {
+     "token": "bagian",
+     "startMs": 4940,
+     "endMs": 5560
+    },
+    {
+     "token": "terang",
+     "startMs": 5560,
+     "endMs": 5880
+    },
+    {
+     "token": "bola",
+     "startMs": 5880,
+     "endMs": 6240
+    },
+    {
+     "token": "tampak",
+     "startMs": 6240,
+     "endMs": 6840
+    },
+    {
+     "token": "berubah.",
+     "startMs": 6840,
+     "endMs": 7300
+    }
+   ]
+  },
+  {
+   "text": "Bulan tidak bercahaya sendiri. Matahari menyinari separuhnya, sedangkan Bulan mengelilingi Bumi hampir sebulan.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Bulan",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "tidak",
+     "startMs": 420,
+     "endMs": 880
+    },
+    {
+     "token": "bercahaya",
+     "startMs": 880,
+     "endMs": 1460
+    },
+    {
+     "token": "sendiri.",
+     "startMs": 1460,
+     "endMs": 1920
+    },
+    {
+     "token": "Matahari",
+     "startMs": 2480,
+     "endMs": 2920
+    },
+    {
+     "token": "menyinari",
+     "startMs": 2920,
+     "endMs": 3480
+    },
+    {
+     "token": "separuhnya,",
+     "startMs": 3480,
+     "endMs": 4360
+    },
+    {
+     "token": "sedangkan",
+     "startMs": 4360,
+     "endMs": 4980
+    },
+    {
+     "token": "Bulan",
+     "startMs": 4980,
+     "endMs": 5600
+    },
+    {
+     "token": "mengelilingi",
+     "startMs": 5600,
+     "endMs": 6300
+    },
+    {
+     "token": "Bumi",
+     "startMs": 6300,
+     "endMs": 6700
+    },
+    {
+     "token": "hampir",
+     "startMs": 6700,
+     "endMs": 7200
+    },
+    {
+     "token": "sebulan.",
+     "startMs": 7200,
+     "endMs": 7820
+    }
+   ]
+  },
+  {
+   "text": "Saat sisi terang Bulan membelakangi kita, Bulan tampak gelap. Itulah bulan baru.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "sisi",
+     "startMs": 380,
+     "endMs": 820
+    },
+    {
+     "token": "terang",
+     "startMs": 820,
+     "endMs": 1200
+    },
+    {
+     "token": "Bulan",
+     "startMs": 1200,
+     "endMs": 1680
+    },
+    {
+     "token": "membelakangi",
+     "startMs": 1680,
+     "endMs": 2420
+    },
+    {
+     "token": "kita,",
+     "startMs": 2420,
+     "endMs": 2820
+    },
+    {
+     "token": "Bulan",
+     "startMs": 3280,
+     "endMs": 3620
+    },
+    {
+     "token": "tampak",
+     "startMs": 3620,
+     "endMs": 3940
+    },
+    {
+     "token": "gelap.",
+     "startMs": 3940,
+     "endMs": 4360
+    },
+    {
+     "token": "Itulah",
+     "startMs": 4760,
+     "endMs": 5140
+    },
+    {
+     "token": "bulan",
+     "startMs": 5140,
+     "endMs": 5600
+    },
+    {
+     "token": "baru.",
+     "startMs": 5600,
+     "endMs": 5900
+    }
+   ]
+  },
+  {
+   "text": "Beberapa malam kemudian, tampak sabit tipis terang di sisi kanan Bulan.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Beberapa",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "malam",
+     "startMs": 580,
+     "endMs": 1080
+    },
+    {
+     "token": "kemudian,",
+     "startMs": 1080,
+     "endMs": 1680
+    },
+    {
+     "token": "tampak",
+     "startMs": 2000,
+     "endMs": 2520
+    },
+    {
+     "token": "sabit",
+     "startMs": 2520,
+     "endMs": 3060
+    },
+    {
+     "token": "tipis",
+     "startMs": 3060,
+     "endMs": 3520
+    },
+    {
+     "token": "terang",
+     "startMs": 3520,
+     "endMs": 4020
+    },
+    {
+     "token": "di",
+     "startMs": 4020,
+     "endMs": 4280
+    },
+    {
+     "token": "sisi",
+     "startMs": 4280,
+     "endMs": 4640
+    },
+    {
+     "token": "kanan",
+     "startMs": 4640,
+     "endMs": 5080
+    },
+    {
+     "token": "Bulan.",
+     "startMs": 5080,
+     "endMs": 5560
+    }
+   ]
+  },
+  {
+   "text": "Bagian terang bertambah. Kini separuh kanan Bulan tampak terang dari Bumi.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Bagian",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "terang",
+     "startMs": 380,
+     "endMs": 860
+    },
+    {
+     "token": "bertambah.",
+     "startMs": 860,
+     "endMs": 1480
+    },
+    {
+     "token": "Kini",
+     "startMs": 1780,
+     "endMs": 2260
+    },
+    {
+     "token": "separuh",
+     "startMs": 2260,
+     "endMs": 2940
+    },
+    {
+     "token": "kanan",
+     "startMs": 2940,
+     "endMs": 3280
+    },
+    {
+     "token": "Bulan",
+     "startMs": 3280,
+     "endMs": 3620
+    },
+    {
+     "token": "tampak",
+     "startMs": 3620,
+     "endMs": 3960
+    },
+    {
+     "token": "terang",
+     "startMs": 3960,
+     "endMs": 4340
+    },
+    {
+     "token": "dari",
+     "startMs": 4340,
+     "endMs": 4580
+    },
+    {
+     "token": "Bumi.",
+     "startMs": 4580,
+     "endMs": 5000
+    }
+   ]
+  },
+  {
+   "text": "Terang Bulan makin lebar dan cembung, hampir menjadi lingkaran penuh.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Terang",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "Bulan",
+     "startMs": 360,
+     "endMs": 940
+    },
+    {
+     "token": "makin",
+     "startMs": 1140,
+     "endMs": 1480
+    },
+    {
+     "token": "lebar",
+     "startMs": 1480,
+     "endMs": 1960
+    },
+    {
+     "token": "dan",
+     "startMs": 1960,
+     "endMs": 2280
+    },
+    {
+     "token": "cembung,",
+     "startMs": 2280,
+     "endMs": 2920
+    },
+    {
+     "token": "hampir",
+     "startMs": 3220,
+     "endMs": 3660
+    },
+    {
+     "token": "menjadi",
+     "startMs": 3660,
+     "endMs": 3920
+    },
+    {
+     "token": "lingkaran",
+     "startMs": 3920,
+     "endMs": 4640
+    },
+    {
+     "token": "penuh.",
+     "startMs": 4640,
+     "endMs": 5000
+    }
+   ]
+  },
+  {
+   "text": "Saat seluruh sisi yang menghadap kita terang, terjadilah bulan purnama yang bulat.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "seluruh",
+     "startMs": 420,
+     "endMs": 1260
+    },
+    {
+     "token": "sisi",
+     "startMs": 1260,
+     "endMs": 1560
+    },
+    {
+     "token": "yang",
+     "startMs": 1560,
+     "endMs": 1780
+    },
+    {
+     "token": "menghadap",
+     "startMs": 1780,
+     "endMs": 2280
+    },
+    {
+     "token": "kita",
+     "startMs": 2280,
+     "endMs": 2540
+    },
+    {
+     "token": "terang,",
+     "startMs": 2540,
+     "endMs": 3140
+    },
+    {
+     "token": "terjadilah",
+     "startMs": 3520,
+     "endMs": 4140
+    },
+    {
+     "token": "bulan",
+     "startMs": 4140,
+     "endMs": 4540
+    },
+    {
+     "token": "purnama",
+     "startMs": 4540,
+     "endMs": 5000
+    },
+    {
+     "token": "yang",
+     "startMs": 5000,
+     "endMs": 5240
+    },
+    {
+     "token": "bulat.",
+     "startMs": 5240,
+     "endMs": 5960
+    }
+   ]
+  },
+  {
+   "text": "Sesudah purnama, bagian terang berkurang di sisi kanan, tetapi Bulan masih tampak cembung.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Sesudah",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "purnama,",
+     "startMs": 580,
+     "endMs": 1080
+    },
+    {
+     "token": "bagian",
+     "startMs": 1640,
+     "endMs": 1940
+    },
+    {
+     "token": "terang",
+     "startMs": 1940,
+     "endMs": 2340
+    },
+    {
+     "token": "berkurang",
+     "startMs": 2340,
+     "endMs": 3040
+    },
+    {
+     "token": "di",
+     "startMs": 3040,
+     "endMs": 3280
+    },
+    {
+     "token": "sisi",
+     "startMs": 3280,
+     "endMs": 3560
+    },
+    {
+     "token": "kanan,",
+     "startMs": 3560,
+     "endMs": 4120
+    },
+    {
+     "token": "tetapi",
+     "startMs": 4580,
+     "endMs": 4960
+    },
+    {
+     "token": "Bulan",
+     "startMs": 4960,
+     "endMs": 5620
+    },
+    {
+     "token": "masih",
+     "startMs": 5620,
+     "endMs": 5860
+    },
+    {
+     "token": "tampak",
+     "startMs": 5860,
+     "endMs": 6320
+    },
+    {
+     "token": "cembung.",
+     "startMs": 6320,
+     "endMs": 6780
+    }
+   ]
+  },
+  {
+   "text": "Kini separuh kiri Bulan terang. Bentuk terangnya berkurang setiap malam.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Kini",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "separuh",
+     "startMs": 360,
+     "endMs": 1180
+    },
+    {
+     "token": "kiri",
+     "startMs": 1180,
+     "endMs": 1540
+    },
+    {
+     "token": "Bulan",
+     "startMs": 1540,
+     "endMs": 1940
+    },
+    {
+     "token": "terang.",
+     "startMs": 1940,
+     "endMs": 2340
+    },
+    {
+     "token": "Bentuk",
+     "startMs": 2640,
+     "endMs": 3020
+    },
+    {
+     "token": "terangnya",
+     "startMs": 3020,
+     "endMs": 3540
+    },
+    {
+     "token": "berkurang",
+     "startMs": 3540,
+     "endMs": 4120
+    },
+    {
+     "token": "setiap",
+     "startMs": 4120,
+     "endMs": 4520
+    },
+    {
+     "token": "malam.",
+     "startMs": 4520,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Terang tinggal sabit tipis di kiri, lalu Bulan kembali gelap seperti bulan baru.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Terang",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "tinggal",
+     "startMs": 420,
+     "endMs": 900
+    },
+    {
+     "token": "sabit",
+     "startMs": 900,
+     "endMs": 1500
+    },
+    {
+     "token": "tipis",
+     "startMs": 1500,
+     "endMs": 1920
+    },
+    {
+     "token": "di",
+     "startMs": 1920,
+     "endMs": 2040
+    },
+    {
+     "token": "kiri,",
+     "startMs": 2040,
+     "endMs": 2520
+    },
+    {
+     "token": "lalu",
+     "startMs": 2800,
+     "endMs": 3180
+    },
+    {
+     "token": "Bulan",
+     "startMs": 3180,
+     "endMs": 3760
+    },
+    {
+     "token": "kembali",
+     "startMs": 3760,
+     "endMs": 4120
+    },
+    {
+     "token": "gelap",
+     "startMs": 4120,
+     "endMs": 4660
+    },
+    {
+     "token": "seperti",
+     "startMs": 4660,
+     "endMs": 5060
+    },
+    {
+     "token": "bulan",
+     "startMs": 5060,
+     "endMs": 5620
+    },
+    {
+     "token": "baru.",
+     "startMs": 5620,
+     "endMs": 6020
+    }
+   ]
+  },
+  {
+   "text": "Amati Bulan bersama orang dewasa beberapa malam. Gambarlah bagian terangnya di buku catatanmu!",
+   "image": "13.webp",
+   "audio": "13.mp3",
+   "words": [
+    {
+     "token": "Amati",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "Bulan",
+     "startMs": 420,
+     "endMs": 880
+    },
+    {
+     "token": "bersama",
+     "startMs": 880,
+     "endMs": 1340
+    },
+    {
+     "token": "orang",
+     "startMs": 1340,
+     "endMs": 1720
+    },
+    {
+     "token": "dewasa",
+     "startMs": 1720,
+     "endMs": 2320
+    },
+    {
+     "token": "beberapa",
+     "startMs": 2320,
+     "endMs": 2700
+    },
+    {
+     "token": "malam.",
+     "startMs": 2700,
+     "endMs": 3200
+    },
+    {
+     "token": "Gambarlah",
+     "startMs": 3760,
+     "endMs": 4240
+    },
+    {
+     "token": "bagian",
+     "startMs": 4240,
+     "endMs": 4600
+    },
+    {
+     "token": "terangnya",
+     "startMs": 4600,
+     "endMs": 5120
+    },
+    {
+     "token": "di",
+     "startMs": 5120,
+     "endMs": 5280
+    },
+    {
+     "token": "buku",
+     "startMs": 5280,
+     "endMs": 5600
+    },
+    {
+     "token": "catatanmu!",
+     "startMs": 5600,
+     "endMs": 6240
+    }
+   ]
+  }
+ ]
+}

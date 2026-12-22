@@ -1,0 +1,480 @@
+{
+ "version": 1,
+ "id": "melipat-baju-sendiri",
+ "title": "Melipat Baju Sendiri",
+ "locale": "id-ID",
+ "category": "aktivitas",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Bian melihat tumpukan baju bersih di atas kasur.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Bian",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "melihat",
+     "startMs": 480,
+     "endMs": 1160
+    },
+    {
+     "token": "tumpukan",
+     "startMs": 1160,
+     "endMs": 1960
+    },
+    {
+     "token": "baju",
+     "startMs": 1960,
+     "endMs": 2460
+    },
+    {
+     "token": "bersih",
+     "startMs": 2460,
+     "endMs": 2980
+    },
+    {
+     "token": "di",
+     "startMs": 2980,
+     "endMs": 3280
+    },
+    {
+     "token": "atas",
+     "startMs": 3280,
+     "endMs": 3740
+    },
+    {
+     "token": "kasur.",
+     "startMs": 3740,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Ia mengambil satu kaus kuning bergambar roket merah.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "mengambil",
+     "startMs": 260,
+     "endMs": 840
+    },
+    {
+     "token": "satu",
+     "startMs": 840,
+     "endMs": 1200
+    },
+    {
+     "token": "kaus",
+     "startMs": 1200,
+     "endMs": 1620
+    },
+    {
+     "token": "kuning",
+     "startMs": 1620,
+     "endMs": 2100
+    },
+    {
+     "token": "bergambar",
+     "startMs": 2100,
+     "endMs": 2800
+    },
+    {
+     "token": "roket",
+     "startMs": 2800,
+     "endMs": 3120
+    },
+    {
+     "token": "merah.",
+     "startMs": 3120,
+     "endMs": 3700
+    }
+   ]
+  },
+  {
+   "text": "Bian membentangkan kaus itu di atas kasur biru.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Bian",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "membentangkan",
+     "startMs": 520,
+     "endMs": 1420
+    },
+    {
+     "token": "kaus",
+     "startMs": 1420,
+     "endMs": 1720
+    },
+    {
+     "token": "itu",
+     "startMs": 1720,
+     "endMs": 2180
+    },
+    {
+     "token": "di",
+     "startMs": 2180,
+     "endMs": 2400
+    },
+    {
+     "token": "atas",
+     "startMs": 2400,
+     "endMs": 2780
+    },
+    {
+     "token": "kasur",
+     "startMs": 2780,
+     "endMs": 3180
+    },
+    {
+     "token": "biru.",
+     "startMs": 3180,
+     "endMs": 3640
+    }
+   ]
+  },
+  {
+   "text": "Ia melipat lengan kanan kaus ke tengah perlahan.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "melipat",
+     "startMs": 360,
+     "endMs": 1380
+    },
+    {
+     "token": "lengan",
+     "startMs": 1380,
+     "endMs": 1840
+    },
+    {
+     "token": "kanan",
+     "startMs": 1840,
+     "endMs": 2260
+    },
+    {
+     "token": "kaus",
+     "startMs": 2260,
+     "endMs": 2800
+    },
+    {
+     "token": "ke",
+     "startMs": 2800,
+     "endMs": 3100
+    },
+    {
+     "token": "tengah",
+     "startMs": 3100,
+     "endMs": 3840
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 3840,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Lalu ia melipat lengan kiri ke tengah juga.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Lalu",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "ia",
+     "startMs": 480,
+     "endMs": 800
+    },
+    {
+     "token": "melipat",
+     "startMs": 800,
+     "endMs": 1520
+    },
+    {
+     "token": "lengan",
+     "startMs": 1520,
+     "endMs": 1860
+    },
+    {
+     "token": "kiri",
+     "startMs": 1860,
+     "endMs": 2220
+    },
+    {
+     "token": "ke",
+     "startMs": 2220,
+     "endMs": 2480
+    },
+    {
+     "token": "tengah",
+     "startMs": 2480,
+     "endMs": 2900
+    },
+    {
+     "token": "juga.",
+     "startMs": 2900,
+     "endMs": 3200
+    }
+   ]
+  },
+  {
+   "text": "Bian melipat bagian bawah kaus ke atas perlahan.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Bian",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "melipat",
+     "startMs": 460,
+     "endMs": 1020
+    },
+    {
+     "token": "bagian",
+     "startMs": 1020,
+     "endMs": 1420
+    },
+    {
+     "token": "bawah",
+     "startMs": 1420,
+     "endMs": 1780
+    },
+    {
+     "token": "kaus",
+     "startMs": 1780,
+     "endMs": 2260
+    },
+    {
+     "token": "ke",
+     "startMs": 2260,
+     "endMs": 2480
+    },
+    {
+     "token": "atas",
+     "startMs": 2480,
+     "endMs": 3120
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 3120,
+     "endMs": 3760
+    }
+   ]
+  },
+  {
+   "text": "Ia merapikan lipatan dengan kedua telapak tangannya perlahan.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "merapikan",
+     "startMs": 560,
+     "endMs": 1040
+    },
+    {
+     "token": "lipatan",
+     "startMs": 1040,
+     "endMs": 1640
+    },
+    {
+     "token": "dengan",
+     "startMs": 1640,
+     "endMs": 1980
+    },
+    {
+     "token": "kedua",
+     "startMs": 1980,
+     "endMs": 2680
+    },
+    {
+     "token": "telapak",
+     "startMs": 2680,
+     "endMs": 3120
+    },
+    {
+     "token": "tangannya",
+     "startMs": 3120,
+     "endMs": 3680
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 3680,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "Kaus kuning kini terlipat rapi sekali di kasur.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Kaus",
+     "startMs": 0,
+     "endMs": 240
+    },
+    {
+     "token": "kuning",
+     "startMs": 240,
+     "endMs": 740
+    },
+    {
+     "token": "kini",
+     "startMs": 740,
+     "endMs": 1040
+    },
+    {
+     "token": "terlipat",
+     "startMs": 1040,
+     "endMs": 1780
+    },
+    {
+     "token": "rapi",
+     "startMs": 1780,
+     "endMs": 2480
+    },
+    {
+     "token": "sekali",
+     "startMs": 2480,
+     "endMs": 2720
+    },
+    {
+     "token": "di",
+     "startMs": 2720,
+     "endMs": 2860
+    },
+    {
+     "token": "kasur.",
+     "startMs": 2860,
+     "endMs": 3340
+    }
+   ]
+  },
+  {
+   "text": "Bian meletakkan kaus itu ke dalam lemari kayu.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Bian",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 480,
+     "endMs": 1300
+    },
+    {
+     "token": "kaus",
+     "startMs": 1300,
+     "endMs": 1660
+    },
+    {
+     "token": "itu",
+     "startMs": 1660,
+     "endMs": 2020
+    },
+    {
+     "token": "ke",
+     "startMs": 2020,
+     "endMs": 2200
+    },
+    {
+     "token": "dalam",
+     "startMs": 2200,
+     "endMs": 2480
+    },
+    {
+     "token": "lemari",
+     "startMs": 2480,
+     "endMs": 3220
+    },
+    {
+     "token": "kayu.",
+     "startMs": 3220,
+     "endMs": 3720
+    }
+   ]
+  },
+  {
+   "text": "“Aku bisa melipat bajuku sendiri!” kata Bian gembira.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "“Aku",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "bisa",
+     "startMs": 380,
+     "endMs": 700
+    },
+    {
+     "token": "melipat",
+     "startMs": 700,
+     "endMs": 1280
+    },
+    {
+     "token": "bajuku",
+     "startMs": 1280,
+     "endMs": 1620
+    },
+    {
+     "token": "sendiri!”",
+     "startMs": 1620,
+     "endMs": 2240
+    },
+    {
+     "token": "kata",
+     "startMs": 2620,
+     "endMs": 2920
+    },
+    {
+     "token": "Bian",
+     "startMs": 2920,
+     "endMs": 3520
+    },
+    {
+     "token": "gembira.",
+     "startMs": 3520,
+     "endMs": 4100
+    }
+   ]
+  }
+ ]
+}

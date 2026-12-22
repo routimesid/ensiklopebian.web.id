@@ -1,0 +1,702 @@
+{
+ "version": 1,
+ "id": "bayanganku-mengikutiku",
+ "title": "Bayanganku Mengikutiku",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi cerah, Raisa berlari kecil di lapangan. Bayangan gelap mengikutinya di rumput hijau.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "cerah,",
+     "startMs": 320,
+     "endMs": 800
+    },
+    {
+     "token": "Raisa",
+     "startMs": 1300,
+     "endMs": 1680
+    },
+    {
+     "token": "berlari",
+     "startMs": 1680,
+     "endMs": 2340
+    },
+    {
+     "token": "kecil",
+     "startMs": 2340,
+     "endMs": 2740
+    },
+    {
+     "token": "di",
+     "startMs": 2740,
+     "endMs": 2920
+    },
+    {
+     "token": "lapangan.",
+     "startMs": 2920,
+     "endMs": 3460
+    },
+    {
+     "token": "Bayangan",
+     "startMs": 4060,
+     "endMs": 4500
+    },
+    {
+     "token": "gelap",
+     "startMs": 4500,
+     "endMs": 4960
+    },
+    {
+     "token": "mengikutinya",
+     "startMs": 4960,
+     "endMs": 5800
+    },
+    {
+     "token": "di",
+     "startMs": 5800,
+     "endMs": 6060
+    },
+    {
+     "token": "rumput",
+     "startMs": 6060,
+     "endMs": 6560
+    },
+    {
+     "token": "hijau.",
+     "startMs": 6560,
+     "endMs": 7080
+    }
+   ]
+  },
+  {
+   "text": "Raisa berhenti dan melambai. Bayangan itu ikut melambai, seolah menirukan gerakannya.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Raisa",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "berhenti",
+     "startMs": 500,
+     "endMs": 920
+    },
+    {
+     "token": "dan",
+     "startMs": 920,
+     "endMs": 1360
+    },
+    {
+     "token": "melambai.",
+     "startMs": 1360,
+     "endMs": 2180
+    },
+    {
+     "token": "Bayangan",
+     "startMs": 2680,
+     "endMs": 3060
+    },
+    {
+     "token": "itu",
+     "startMs": 3060,
+     "endMs": 3400
+    },
+    {
+     "token": "ikut",
+     "startMs": 3400,
+     "endMs": 3840
+    },
+    {
+     "token": "melambai,",
+     "startMs": 3840,
+     "endMs": 4460
+    },
+    {
+     "token": "seolah",
+     "startMs": 4720,
+     "endMs": 5040
+    },
+    {
+     "token": "menirukan",
+     "startMs": 5040,
+     "endMs": 5720
+    },
+    {
+     "token": "gerakannya.",
+     "startMs": 5720,
+     "endMs": 6440
+    }
+   ]
+  },
+  {
+   "text": "“Kenapa bayanganku selalu mengikuti?” tanya Raisa sambil menatap tanah.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Kenapa",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "bayanganku",
+     "startMs": 540,
+     "endMs": 1360
+    },
+    {
+     "token": "selalu",
+     "startMs": 1360,
+     "endMs": 2100
+    },
+    {
+     "token": "mengikuti?”",
+     "startMs": 2100,
+     "endMs": 2760
+    },
+    {
+     "token": "tanya",
+     "startMs": 3240,
+     "endMs": 3540
+    },
+    {
+     "token": "Raisa",
+     "startMs": 3540,
+     "endMs": 4080
+    },
+    {
+     "token": "sambil",
+     "startMs": 4080,
+     "endMs": 4600
+    },
+    {
+     "token": "menatap",
+     "startMs": 4600,
+     "endMs": 5080
+    },
+    {
+     "token": "tanah.",
+     "startMs": 5080,
+     "endMs": 5440
+    }
+   ]
+  },
+  {
+   "text": "Matahari bersinar terang dari langit. Cahayanya berjalan lurus menuju lapangan.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Matahari",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "bersinar",
+     "startMs": 720,
+     "endMs": 1380
+    },
+    {
+     "token": "terang",
+     "startMs": 1380,
+     "endMs": 1800
+    },
+    {
+     "token": "dari",
+     "startMs": 1800,
+     "endMs": 2060
+    },
+    {
+     "token": "langit.",
+     "startMs": 2060,
+     "endMs": 2560
+    },
+    {
+     "token": "Cahayanya",
+     "startMs": 3160,
+     "endMs": 3700
+    },
+    {
+     "token": "berjalan",
+     "startMs": 3700,
+     "endMs": 4240
+    },
+    {
+     "token": "lurus",
+     "startMs": 4240,
+     "endMs": 4920
+    },
+    {
+     "token": "menuju",
+     "startMs": 4920,
+     "endMs": 5300
+    },
+    {
+     "token": "lapangan.",
+     "startMs": 5300,
+     "endMs": 5860
+    }
+   ]
+  },
+  {
+   "text": "Tubuh Raisa menghalangi sebagian cahaya Matahari. Di belakang tubuhnya, cahaya tidak sampai.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Tubuh",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "Raisa",
+     "startMs": 380,
+     "endMs": 840
+    },
+    {
+     "token": "menghalangi",
+     "startMs": 840,
+     "endMs": 1740
+    },
+    {
+     "token": "sebagian",
+     "startMs": 1740,
+     "endMs": 2460
+    },
+    {
+     "token": "cahaya",
+     "startMs": 2460,
+     "endMs": 2860
+    },
+    {
+     "token": "Matahari.",
+     "startMs": 2860,
+     "endMs": 3460
+    },
+    {
+     "token": "Di",
+     "startMs": 4040,
+     "endMs": 4140
+    },
+    {
+     "token": "belakang",
+     "startMs": 4140,
+     "endMs": 4460
+    },
+    {
+     "token": "tubuhnya,",
+     "startMs": 4460,
+     "endMs": 5060
+    },
+    {
+     "token": "cahaya",
+     "startMs": 5560,
+     "endMs": 5940
+    },
+    {
+     "token": "tidak",
+     "startMs": 5940,
+     "endMs": 6180
+    },
+    {
+     "token": "sampai.",
+     "startMs": 6180,
+     "endMs": 6660
+    }
+   ]
+  },
+  {
+   "text": "Daerah gelap tanpa cahaya itulah bayangan. Bentuknya mengikuti bentuk tubuh Raisa.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Daerah",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "gelap",
+     "startMs": 520,
+     "endMs": 960
+    },
+    {
+     "token": "tanpa",
+     "startMs": 960,
+     "endMs": 1320
+    },
+    {
+     "token": "cahaya",
+     "startMs": 1320,
+     "endMs": 1860
+    },
+    {
+     "token": "itulah",
+     "startMs": 2300,
+     "endMs": 2700
+    },
+    {
+     "token": "bayangan.",
+     "startMs": 2700,
+     "endMs": 3140
+    },
+    {
+     "token": "Bentuknya",
+     "startMs": 3840,
+     "endMs": 4360
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 4360,
+     "endMs": 5040
+    },
+    {
+     "token": "bentuk",
+     "startMs": 5040,
+     "endMs": 5480
+    },
+    {
+     "token": "tubuh",
+     "startMs": 5480,
+     "endMs": 5820
+    },
+    {
+     "token": "Raisa.",
+     "startMs": 5820,
+     "endMs": 6260
+    }
+   ]
+  },
+  {
+   "text": "Raisa melompat, bayangannya ikut berubah. Raisa berputar, bayangannya ikut berputar.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Raisa",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "melompat,",
+     "startMs": 500,
+     "endMs": 1200
+    },
+    {
+     "token": "bayangannya",
+     "startMs": 1560,
+     "endMs": 2080
+    },
+    {
+     "token": "ikut",
+     "startMs": 2080,
+     "endMs": 2460
+    },
+    {
+     "token": "berubah.",
+     "startMs": 2460,
+     "endMs": 2900
+    },
+    {
+     "token": "Raisa",
+     "startMs": 3460,
+     "endMs": 3920
+    },
+    {
+     "token": "berputar,",
+     "startMs": 3920,
+     "endMs": 4540
+    },
+    {
+     "token": "bayangannya",
+     "startMs": 4880,
+     "endMs": 5380
+    },
+    {
+     "token": "ikut",
+     "startMs": 5380,
+     "endMs": 5900
+    },
+    {
+     "token": "berputar.",
+     "startMs": 5900,
+     "endMs": 6520
+    }
+   ]
+  },
+  {
+   "text": "Saat Matahari masih rendah, bayangan Raisa memanjang jauh di rumput.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "Matahari",
+     "startMs": 480,
+     "endMs": 1240
+    },
+    {
+     "token": "masih",
+     "startMs": 1240,
+     "endMs": 1480
+    },
+    {
+     "token": "rendah,",
+     "startMs": 1480,
+     "endMs": 2120
+    },
+    {
+     "token": "bayangan",
+     "startMs": 2500,
+     "endMs": 2780
+    },
+    {
+     "token": "Raisa",
+     "startMs": 2780,
+     "endMs": 3280
+    },
+    {
+     "token": "memanjang",
+     "startMs": 3280,
+     "endMs": 4080
+    },
+    {
+     "token": "jauh",
+     "startMs": 4080,
+     "endMs": 4800
+    },
+    {
+     "token": "di",
+     "startMs": 4800,
+     "endMs": 4920
+    },
+    {
+     "token": "rumput.",
+     "startMs": 4920,
+     "endMs": 5480
+    }
+   ]
+  },
+  {
+   "text": "Menjelang siang, Matahari hampir di atas kepala. Bayangan Raisa pendek di dekat kakinya.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Menjelang",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "siang,",
+     "startMs": 540,
+     "endMs": 1060
+    },
+    {
+     "token": "Matahari",
+     "startMs": 1440,
+     "endMs": 1900
+    },
+    {
+     "token": "hampir",
+     "startMs": 1900,
+     "endMs": 2500
+    },
+    {
+     "token": "di",
+     "startMs": 2500,
+     "endMs": 2640
+    },
+    {
+     "token": "atas",
+     "startMs": 2640,
+     "endMs": 2900
+    },
+    {
+     "token": "kepala.",
+     "startMs": 2900,
+     "endMs": 3340
+    },
+    {
+     "token": "Bayangan",
+     "startMs": 4040,
+     "endMs": 4340
+    },
+    {
+     "token": "Raisa",
+     "startMs": 4340,
+     "endMs": 4740
+    },
+    {
+     "token": "pendek",
+     "startMs": 4740,
+     "endMs": 5320
+    },
+    {
+     "token": "di",
+     "startMs": 5320,
+     "endMs": 5520
+    },
+    {
+     "token": "dekat",
+     "startMs": 5520,
+     "endMs": 5860
+    },
+    {
+     "token": "kakinya.",
+     "startMs": 5860,
+     "endMs": 6320
+    }
+   ]
+  },
+  {
+   "text": "Raisa berdiri di bawah pohon rindang. Bayangan daun menutupinya dari cahaya Matahari.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Raisa",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "berdiri",
+     "startMs": 580,
+     "endMs": 1060
+    },
+    {
+     "token": "di",
+     "startMs": 1060,
+     "endMs": 1260
+    },
+    {
+     "token": "bawah",
+     "startMs": 1260,
+     "endMs": 1600
+    },
+    {
+     "token": "pohon",
+     "startMs": 1600,
+     "endMs": 1940
+    },
+    {
+     "token": "rindang.",
+     "startMs": 1940,
+     "endMs": 2520
+    },
+    {
+     "token": "Bayangan",
+     "startMs": 3060,
+     "endMs": 3500
+    },
+    {
+     "token": "daun",
+     "startMs": 3500,
+     "endMs": 4100
+    },
+    {
+     "token": "menutupinya",
+     "startMs": 4100,
+     "endMs": 4960
+    },
+    {
+     "token": "dari",
+     "startMs": 4960,
+     "endMs": 5240
+    },
+    {
+     "token": "cahaya",
+     "startMs": 5240,
+     "endMs": 5760
+    },
+    {
+     "token": "Matahari.",
+     "startMs": 5760,
+     "endMs": 6360
+    }
+   ]
+  },
+  {
+   "text": "Raisa tersenyum dan melambai lagi. “Kamu bukan mengejarku, kamu tanda cahaya terhalang!”",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Raisa",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 400,
+     "endMs": 980
+    },
+    {
+     "token": "dan",
+     "startMs": 980,
+     "endMs": 1340
+    },
+    {
+     "token": "melambai",
+     "startMs": 1340,
+     "endMs": 1980
+    },
+    {
+     "token": "lagi.",
+     "startMs": 1980,
+     "endMs": 2340
+    },
+    {
+     "token": "“Kamu",
+     "startMs": 2940,
+     "endMs": 3220
+    },
+    {
+     "token": "bukan",
+     "startMs": 3220,
+     "endMs": 3440
+    },
+    {
+     "token": "mengejarku,",
+     "startMs": 3440,
+     "endMs": 4220
+    },
+    {
+     "token": "kamu",
+     "startMs": 4620,
+     "endMs": 4840
+    },
+    {
+     "token": "tanda",
+     "startMs": 4840,
+     "endMs": 5400
+    },
+    {
+     "token": "cahaya",
+     "startMs": 5400,
+     "endMs": 5860
+    },
+    {
+     "token": "terhalang!”",
+     "startMs": 5860,
+     "endMs": 6520
+    }
+   ]
+  }
+ ]
+}

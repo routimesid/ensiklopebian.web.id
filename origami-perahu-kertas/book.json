@@ -1,0 +1,634 @@
+{
+ "version": 1,
+ "id": "origami-perahu-kertas",
+ "title": "Origami Perahu Kertas",
+ "locale": "id-ID",
+ "category": "aktivitas",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Laras menyiapkan selembar kertas kuning persegi panjang di meja kayu.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Laras",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "menyiapkan",
+     "startMs": 600,
+     "endMs": 1340
+    },
+    {
+     "token": "selembar",
+     "startMs": 1340,
+     "endMs": 1980
+    },
+    {
+     "token": "kertas",
+     "startMs": 1980,
+     "endMs": 2420
+    },
+    {
+     "token": "kuning",
+     "startMs": 2420,
+     "endMs": 2960
+    },
+    {
+     "token": "persegi",
+     "startMs": 2960,
+     "endMs": 3440
+    },
+    {
+     "token": "panjang",
+     "startMs": 3440,
+     "endMs": 4040
+    },
+    {
+     "token": "di",
+     "startMs": 4040,
+     "endMs": 4300
+    },
+    {
+     "token": "meja",
+     "startMs": 4300,
+     "endMs": 4740
+    },
+    {
+     "token": "kayu.",
+     "startMs": 4740,
+     "endMs": 5260
+    }
+   ]
+  },
+  {
+   "text": "Laras melipat kertas menjadi dua, tepinya bertemu dengan rapi.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Laras",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "melipat",
+     "startMs": 560,
+     "endMs": 1000
+    },
+    {
+     "token": "kertas",
+     "startMs": 1000,
+     "endMs": 1380
+    },
+    {
+     "token": "menjadi",
+     "startMs": 1380,
+     "endMs": 1740
+    },
+    {
+     "token": "dua,",
+     "startMs": 1740,
+     "endMs": 2180
+    },
+    {
+     "token": "tepinya",
+     "startMs": 2700,
+     "endMs": 3280
+    },
+    {
+     "token": "bertemu",
+     "startMs": 3280,
+     "endMs": 3920
+    },
+    {
+     "token": "dengan",
+     "startMs": 3920,
+     "endMs": 4220
+    },
+    {
+     "token": "rapi.",
+     "startMs": 4220,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Sudut kanan atas dilipat miring menuju garis tengah kertas.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Sudut",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "kanan",
+     "startMs": 520,
+     "endMs": 900
+    },
+    {
+     "token": "atas",
+     "startMs": 900,
+     "endMs": 1520
+    },
+    {
+     "token": "dilipat",
+     "startMs": 1520,
+     "endMs": 2260
+    },
+    {
+     "token": "miring",
+     "startMs": 2260,
+     "endMs": 2820
+    },
+    {
+     "token": "menuju",
+     "startMs": 2820,
+     "endMs": 3280
+    },
+    {
+     "token": "garis",
+     "startMs": 3280,
+     "endMs": 3820
+    },
+    {
+     "token": "tengah",
+     "startMs": 3820,
+     "endMs": 4120
+    },
+    {
+     "token": "kertas.",
+     "startMs": 4120,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Sudut kiri atas dilipat juga, terbentuk atap segitiga kecil.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Sudut",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "kiri",
+     "startMs": 420,
+     "endMs": 660
+    },
+    {
+     "token": "atas",
+     "startMs": 660,
+     "endMs": 1080
+    },
+    {
+     "token": "dilipat",
+     "startMs": 1080,
+     "endMs": 1720
+    },
+    {
+     "token": "juga,",
+     "startMs": 1720,
+     "endMs": 2100
+    },
+    {
+     "token": "terbentuk",
+     "startMs": 2580,
+     "endMs": 3060
+    },
+    {
+     "token": "atap",
+     "startMs": 3060,
+     "endMs": 3640
+    },
+    {
+     "token": "segitiga",
+     "startMs": 3640,
+     "endMs": 4200
+    },
+    {
+     "token": "kecil.",
+     "startMs": 4200,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "Sisa kertas di bawah dilipat ke atas menutupi segitiga.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Sisa",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "kertas",
+     "startMs": 420,
+     "endMs": 760
+    },
+    {
+     "token": "di",
+     "startMs": 760,
+     "endMs": 960
+    },
+    {
+     "token": "bawah",
+     "startMs": 960,
+     "endMs": 1520
+    },
+    {
+     "token": "dilipat",
+     "startMs": 1660,
+     "endMs": 2120
+    },
+    {
+     "token": "ke",
+     "startMs": 2120,
+     "endMs": 2200
+    },
+    {
+     "token": "atas",
+     "startMs": 2200,
+     "endMs": 2880
+    },
+    {
+     "token": "menutupi",
+     "startMs": 3060,
+     "endMs": 3680
+    },
+    {
+     "token": "segitiga.",
+     "startMs": 3680,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Laras membalik kertas, lalu melipat sisa bawahnya ke atas.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Laras",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "membalik",
+     "startMs": 560,
+     "endMs": 1140
+    },
+    {
+     "token": "kertas,",
+     "startMs": 1140,
+     "endMs": 1760
+    },
+    {
+     "token": "lalu",
+     "startMs": 2080,
+     "endMs": 2460
+    },
+    {
+     "token": "melipat",
+     "startMs": 2460,
+     "endMs": 3120
+    },
+    {
+     "token": "sisa",
+     "startMs": 3120,
+     "endMs": 3420
+    },
+    {
+     "token": "bawahnya",
+     "startMs": 3420,
+     "endMs": 3920
+    },
+    {
+     "token": "ke",
+     "startMs": 3920,
+     "endMs": 4100
+    },
+    {
+     "token": "atas.",
+     "startMs": 4100,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Bentuk topi segitiga selesai, Laras membuka bagian bawahnya perlahan.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Bentuk",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "topi",
+     "startMs": 500,
+     "endMs": 920
+    },
+    {
+     "token": "segitiga",
+     "startMs": 920,
+     "endMs": 1440
+    },
+    {
+     "token": "selesai,",
+     "startMs": 1440,
+     "endMs": 2100
+    },
+    {
+     "token": "Laras",
+     "startMs": 2560,
+     "endMs": 2920
+    },
+    {
+     "token": "membuka",
+     "startMs": 2920,
+     "endMs": 3400
+    },
+    {
+     "token": "bagian",
+     "startMs": 3400,
+     "endMs": 3820
+    },
+    {
+     "token": "bawahnya",
+     "startMs": 3820,
+     "endMs": 4360
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 4360,
+     "endMs": 5120
+    }
+   ]
+  },
+  {
+   "text": "Kedua sisi ditarik perlahan hingga menjadi belah ketupat.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Kedua",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "sisi",
+     "startMs": 380,
+     "endMs": 840
+    },
+    {
+     "token": "ditarik",
+     "startMs": 840,
+     "endMs": 1540
+    },
+    {
+     "token": "perlahan",
+     "startMs": 1540,
+     "endMs": 2300
+    },
+    {
+     "token": "hingga",
+     "startMs": 2300,
+     "endMs": 2740
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2740,
+     "endMs": 3100
+    },
+    {
+     "token": "belah",
+     "startMs": 3100,
+     "endMs": 3800
+    },
+    {
+     "token": "ketupat.",
+     "startMs": 3800,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Ujung bawah dilipat ke atas, dibalik, lalu diulangi lagi.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Ujung",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "bawah",
+     "startMs": 280,
+     "endMs": 840
+    },
+    {
+     "token": "dilipat",
+     "startMs": 840,
+     "endMs": 1660
+    },
+    {
+     "token": "ke",
+     "startMs": 1660,
+     "endMs": 1720
+    },
+    {
+     "token": "atas,",
+     "startMs": 1720,
+     "endMs": 2340
+    },
+    {
+     "token": "dibalik,",
+     "startMs": 2580,
+     "endMs": 3240
+    },
+    {
+     "token": "lalu",
+     "startMs": 3440,
+     "endMs": 3820
+    },
+    {
+     "token": "diulangi",
+     "startMs": 3820,
+     "endMs": 4420
+    },
+    {
+     "token": "lagi.",
+     "startMs": 4420,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "Laras membuka lipatan itu menjadi belah ketupat yang kecil.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Laras",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "membuka",
+     "startMs": 560,
+     "endMs": 1060
+    },
+    {
+     "token": "lipatan",
+     "startMs": 1060,
+     "endMs": 1520
+    },
+    {
+     "token": "itu",
+     "startMs": 1520,
+     "endMs": 1900
+    },
+    {
+     "token": "menjadi",
+     "startMs": 1900,
+     "endMs": 2420
+    },
+    {
+     "token": "belah",
+     "startMs": 2420,
+     "endMs": 3400
+    },
+    {
+     "token": "ketupat",
+     "startMs": 3400,
+     "endMs": 3980
+    },
+    {
+     "token": "yang",
+     "startMs": 3980,
+     "endMs": 4120
+    },
+    {
+     "token": "kecil.",
+     "startMs": 4120,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Dua ujung atas dipegang, lalu ditarik perlahan ke luar.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Dua",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "ujung",
+     "startMs": 420,
+     "endMs": 920
+    },
+    {
+     "token": "atas",
+     "startMs": 920,
+     "endMs": 1420
+    },
+    {
+     "token": "dipegang,",
+     "startMs": 1420,
+     "endMs": 2180
+    },
+    {
+     "token": "lalu",
+     "startMs": 2400,
+     "endMs": 2800
+    },
+    {
+     "token": "ditarik",
+     "startMs": 2800,
+     "endMs": 3600
+    },
+    {
+     "token": "perlahan",
+     "startMs": 3600,
+     "endMs": 4200
+    },
+    {
+     "token": "ke",
+     "startMs": 4200,
+     "endMs": 4300
+    },
+    {
+     "token": "luar.",
+     "startMs": 4300,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Hore, perahu kertas kuning meluncur pelan di baskom biru!",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Hore,",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "perahu",
+     "startMs": 880,
+     "endMs": 1320
+    },
+    {
+     "token": "kertas",
+     "startMs": 1320,
+     "endMs": 1620
+    },
+    {
+     "token": "kuning",
+     "startMs": 1620,
+     "endMs": 2140
+    },
+    {
+     "token": "meluncur",
+     "startMs": 2140,
+     "endMs": 2840
+    },
+    {
+     "token": "pelan",
+     "startMs": 2840,
+     "endMs": 3280
+    },
+    {
+     "token": "di",
+     "startMs": 3280,
+     "endMs": 3680
+    },
+    {
+     "token": "baskom",
+     "startMs": 3680,
+     "endMs": 4000
+    },
+    {
+     "token": "biru!",
+     "startMs": 4000,
+     "endMs": 4800
+    }
+   ]
+  }
+ ]
+}

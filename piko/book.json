@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "id": "piko",
+  "title": "Piko si Penyu",
+  "locale": "id-ID",
+  "category": "fakta",
+  "cover": "cover.webp",
+  "pages": [
+    {
+      "text": "Namaku Piko. Aku penyu hijau. Ayo, berenang bersamaku!",
+      "image": "01.webp",
+      "audio": "01.mp3",
+      "words": [
+        {
+          "token": "Namaku",
+          "startMs": 100,
+          "endMs": 797
+        },
+        {
+          "token": "Piko.",
+          "startMs": 797,
+          "endMs": 1561
+        },
+        {
+          "token": "Aku",
+          "startMs": 2445,
+          "endMs": 2866
+        },
+        {
+          "token": "penyu",
+          "startMs": 2866,
+          "endMs": 3326
+        },
+        {
+          "token": "hijau.",
+          "startMs": 3326,
+          "endMs": 4089
+        },
+        {
+          "token": "Ayo,",
+          "startMs": 4971,
+          "endMs": 5642
+        },
+        {
+          "token": "berenang",
+          "startMs": 6011,
+          "endMs": 6524
+        },
+        {
+          "token": "bersamaku!",
+          "startMs": 6524,
+          "endMs": 7471
+        }
+      ]
+    },
+    {
+      "text": "Sebentar, aku perlu udara. Aku naik ke permukaan laut untuk bernapas.",
+      "image": "02.webp",
+      "audio": "02.mp3",
+      "words": [
+        {
+          "token": "Sebentar,",
+          "startMs": 100,
+          "endMs": 968
+        },
+        {
+          "token": "aku",
+          "startMs": 1337,
+          "endMs": 1639
+        },
+        {
+          "token": "perlu",
+          "startMs": 1639,
+          "endMs": 2060
+        },
+        {
+          "token": "udara.",
+          "startMs": 2061,
+          "endMs": 2811
+        },
+        {
+          "token": "Aku",
+          "startMs": 3695,
+          "endMs": 4063
+        },
+        {
+          "token": "naik",
+          "startMs": 4063,
+          "endMs": 4392
+        },
+        {
+          "token": "ke",
+          "startMs": 4392,
+          "endMs": 4511
+        },
+        {
+          "token": "permukaan",
+          "startMs": 4511,
+          "endMs": 5076
+        },
+        {
+          "token": "laut",
+          "startMs": 5076,
+          "endMs": 5471
+        },
+        {
+          "token": "untuk",
+          "startMs": 5471,
+          "endMs": 6024
+        },
+        {
+          "token": "bernapas.",
+          "startMs": 6024,
+          "endMs": 6918
+        }
+      ]
+    },
+    {
+      "text": "Sekarang aku menyelam lagi. Kedua sirip depanku mengayuh seperti sayap.",
+      "image": "03.webp",
+      "audio": "03.mp3",
+      "words": [
+        {
+          "token": "Sekarang",
+          "startMs": 100,
+          "endMs": 732
+        },
+        {
+          "token": "aku",
+          "startMs": 732,
+          "endMs": 1166
+        },
+        {
+          "token": "menyelam",
+          "startMs": 1166,
+          "endMs": 1639
+        },
+        {
+          "token": "lagi.",
+          "startMs": 1639,
+          "endMs": 2218
+        },
+        {
+          "token": "Kedua",
+          "startMs": 3103,
+          "endMs": 3524
+        },
+        {
+          "token": "sirip",
+          "startMs": 3524,
+          "endMs": 3905
+        },
+        {
+          "token": "depanku",
+          "startMs": 3905,
+          "endMs": 4484
+        },
+        {
+          "token": "mengayuh",
+          "startMs": 4484,
+          "endMs": 5208
+        },
+        {
+          "token": "seperti",
+          "startMs": 5208,
+          "endMs": 5787
+        },
+        {
+          "token": "sayap.",
+          "startMs": 5787,
+          "endMs": 6287
+        }
+      ]
+    },
+    {
+      "text": "Hai, Ikan Badut! Ini rumah kami. Yuk, jaga laut tetap bersih!",
+      "image": "04.webp",
+      "audio": "04.mp3",
+      "words": [
+        {
+          "token": "Hai,",
+          "startMs": 100,
+          "endMs": 718
+        },
+        {
+          "token": "Ikan",
+          "startMs": 1074,
+          "endMs": 1468
+        },
+        {
+          "token": "Badut!",
+          "startMs": 1468,
+          "endMs": 1982
+        },
+        {
+          "token": "Ini",
+          "startMs": 2866,
+          "endMs": 3274
+        },
+        {
+          "token": "rumah",
+          "startMs": 3274,
+          "endMs": 3760
+        },
+        {
+          "token": "kami.",
+          "startMs": 3761,
+          "endMs": 4405
+        },
+        {
+          "token": "Yuk,",
+          "startMs": 5287,
+          "endMs": 5708
+        },
+        {
+          "token": "jaga",
+          "startMs": 6142,
+          "endMs": 6576
+        },
+        {
+          "token": "laut",
+          "startMs": 6576,
+          "endMs": 6905
+        },
+        {
+          "token": "tetap",
+          "startMs": 6905,
+          "endMs": 7208
+        },
+        {
+          "token": "bersih!",
+          "startMs": 7208,
+          "endMs": 7839
+        }
+      ]
+    }
+  ],
+  "urutan": 2,
+  "deskripsi": "Ikuti Piko berenang di antara karang dan mencari tahu mengapa penyu harus naik ke permukaan."
+}

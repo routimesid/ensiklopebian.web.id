@@ -1,0 +1,485 @@
+{
+ "version": 1,
+ "id": "bentuk-di-sekitarku",
+ "title": "Bentuk di Sekitarku",
+ "locale": "id-ID",
+ "category": "calistung",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Nadia melihat bentuk seru di rumah dan taman.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Nadia",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "melihat",
+     "startMs": 540,
+     "endMs": 920
+    },
+    {
+     "token": "bentuk",
+     "startMs": 920,
+     "endMs": 1380
+    },
+    {
+     "token": "seru",
+     "startMs": 1380,
+     "endMs": 1780
+    },
+    {
+     "token": "di",
+     "startMs": 1780,
+     "endMs": 2020
+    },
+    {
+     "token": "rumah",
+     "startMs": 2020,
+     "endMs": 2480
+    },
+    {
+     "token": "dan",
+     "startMs": 2480,
+     "endMs": 2880
+    },
+    {
+     "token": "taman.",
+     "startMs": 2880,
+     "endMs": 3500
+    }
+   ]
+  },
+  {
+   "text": "Piring putih bundar ini berbentuk lingkaran sempurna sekali.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Piring",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "putih",
+     "startMs": 320,
+     "endMs": 780
+    },
+    {
+     "token": "bundar",
+     "startMs": 780,
+     "endMs": 1220
+    },
+    {
+     "token": "ini",
+     "startMs": 1220,
+     "endMs": 1560
+    },
+    {
+     "token": "berbentuk",
+     "startMs": 1560,
+     "endMs": 2440
+    },
+    {
+     "token": "lingkaran",
+     "startMs": 2440,
+     "endMs": 2960
+    },
+    {
+     "token": "sempurna",
+     "startMs": 2960,
+     "endMs": 3900
+    },
+    {
+     "token": "sekali.",
+     "startMs": 3900,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Roda sepeda hitam juga berbentuk lingkaran yang berputar.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Roda",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "sepeda",
+     "startMs": 380,
+     "endMs": 860
+    },
+    {
+     "token": "hitam",
+     "startMs": 860,
+     "endMs": 1340
+    },
+    {
+     "token": "juga",
+     "startMs": 1340,
+     "endMs": 1840
+    },
+    {
+     "token": "berbentuk",
+     "startMs": 1840,
+     "endMs": 2660
+    },
+    {
+     "token": "lingkaran",
+     "startMs": 2660,
+     "endMs": 3300
+    },
+    {
+     "token": "yang",
+     "startMs": 3300,
+     "endMs": 3620
+    },
+    {
+     "token": "berputar.",
+     "startMs": 3620,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Atap rumah cokelat tampak segitiga dari depan sini.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Atap",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "rumah",
+     "startMs": 340,
+     "endMs": 820
+    },
+    {
+     "token": "cokelat",
+     "startMs": 820,
+     "endMs": 1240
+    },
+    {
+     "token": "tampak",
+     "startMs": 1240,
+     "endMs": 2080
+    },
+    {
+     "token": "segitiga",
+     "startMs": 2080,
+     "endMs": 2920
+    },
+    {
+     "token": "dari",
+     "startMs": 2920,
+     "endMs": 3320
+    },
+    {
+     "token": "depan",
+     "startMs": 3320,
+     "endMs": 3760
+    },
+    {
+     "token": "sini.",
+     "startMs": 3760,
+     "endMs": 4080
+    }
+   ]
+  },
+  {
+   "text": "Segitiga punya tiga sisi dan tiga sudut tajam.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Segitiga",
+     "startMs": 0,
+     "endMs": 780
+    },
+    {
+     "token": "punya",
+     "startMs": 780,
+     "endMs": 1200
+    },
+    {
+     "token": "tiga",
+     "startMs": 1200,
+     "endMs": 1760
+    },
+    {
+     "token": "sisi",
+     "startMs": 1760,
+     "endMs": 2340
+    },
+    {
+     "token": "dan",
+     "startMs": 2340,
+     "endMs": 2640
+    },
+    {
+     "token": "tiga",
+     "startMs": 2640,
+     "endMs": 3300
+    },
+    {
+     "token": "sudut",
+     "startMs": 3300,
+     "endMs": 3800
+    },
+    {
+     "token": "tajam.",
+     "startMs": 3800,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Jendela kayu ini berbentuk persegi dengan sisi sama.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Jendela",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "kayu",
+     "startMs": 540,
+     "endMs": 980
+    },
+    {
+     "token": "ini",
+     "startMs": 980,
+     "endMs": 1300
+    },
+    {
+     "token": "berbentuk",
+     "startMs": 1300,
+     "endMs": 1940
+    },
+    {
+     "token": "persegi",
+     "startMs": 1940,
+     "endMs": 2520
+    },
+    {
+     "token": "dengan",
+     "startMs": 2520,
+     "endMs": 2940
+    },
+    {
+     "token": "sisi",
+     "startMs": 2940,
+     "endMs": 3580
+    },
+    {
+     "token": "sama.",
+     "startMs": 3580,
+     "endMs": 4000
+    }
+   ]
+  },
+  {
+   "text": "Persegi punya empat sisi sama panjang semuanya ya.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Persegi",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "punya",
+     "startMs": 500,
+     "endMs": 840
+    },
+    {
+     "token": "empat",
+     "startMs": 840,
+     "endMs": 1460
+    },
+    {
+     "token": "sisi",
+     "startMs": 1460,
+     "endMs": 1880
+    },
+    {
+     "token": "sama",
+     "startMs": 1880,
+     "endMs": 2160
+    },
+    {
+     "token": "panjang",
+     "startMs": 2160,
+     "endMs": 2700
+    },
+    {
+     "token": "semuanya",
+     "startMs": 2700,
+     "endMs": 3260
+    },
+    {
+     "token": "ya.",
+     "startMs": 3260,
+     "endMs": 3440
+    }
+   ]
+  },
+  {
+   "text": "Buku biru ini berbentuk persegi panjang yang rapi.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Buku",
+     "startMs": 0,
+     "endMs": 370
+    },
+    {
+     "token": "biru",
+     "startMs": 370,
+     "endMs": 740
+    },
+    {
+     "token": "ini",
+     "startMs": 740,
+     "endMs": 1040
+    },
+    {
+     "token": "berbentuk",
+     "startMs": 1040,
+     "endMs": 1960
+    },
+    {
+     "token": "persegi",
+     "startMs": 1960,
+     "endMs": 2500
+    },
+    {
+     "token": "panjang",
+     "startMs": 2500,
+     "endMs": 3060
+    },
+    {
+     "token": "yang",
+     "startMs": 3060,
+     "endMs": 3360
+    },
+    {
+     "token": "rapi.",
+     "startMs": 3360,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Nadia menyusun lingkaran segitiga persegi menjadi rumah mainan.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Nadia",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "menyusun",
+     "startMs": 560,
+     "endMs": 1240
+    },
+    {
+     "token": "lingkaran",
+     "startMs": 1240,
+     "endMs": 2180
+    },
+    {
+     "token": "segitiga",
+     "startMs": 2280,
+     "endMs": 2920
+    },
+    {
+     "token": "persegi",
+     "startMs": 3100,
+     "endMs": 3520
+    },
+    {
+     "token": "menjadi",
+     "startMs": 3520,
+     "endMs": 4060
+    },
+    {
+     "token": "rumah",
+     "startMs": 4060,
+     "endMs": 4500
+    },
+    {
+     "token": "mainan.",
+     "startMs": 4500,
+     "endMs": 5120
+    }
+   ]
+  },
+  {
+   "text": "Bentuk apa yang kamu temukan di sekitarmu hari ini?",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Bentuk",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "apa",
+     "startMs": 420,
+     "endMs": 680
+    },
+    {
+     "token": "yang",
+     "startMs": 680,
+     "endMs": 1000
+    },
+    {
+     "token": "kamu",
+     "startMs": 1000,
+     "endMs": 1340
+    },
+    {
+     "token": "temukan",
+     "startMs": 1340,
+     "endMs": 1840
+    },
+    {
+     "token": "di",
+     "startMs": 1840,
+     "endMs": 2160
+    },
+    {
+     "token": "sekitarmu",
+     "startMs": 2160,
+     "endMs": 2760
+    },
+    {
+     "token": "hari",
+     "startMs": 2760,
+     "endMs": 3220
+    },
+    {
+     "token": "ini?",
+     "startMs": 3220,
+     "endMs": 3460
+    }
+   ]
+  }
+ ]
+}

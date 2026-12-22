@@ -1,0 +1,527 @@
+{
+ "version": 1,
+ "id": "bagaimana-pelangi-terbentuk",
+ "title": "Bagaimana Pelangi Terbentuk?",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Hujan baru reda di halaman rumah Sinta sore.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Hujan",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "baru",
+     "startMs": 620,
+     "endMs": 1040
+    },
+    {
+     "token": "reda",
+     "startMs": 1040,
+     "endMs": 1460
+    },
+    {
+     "token": "di",
+     "startMs": 1460,
+     "endMs": 1880
+    },
+    {
+     "token": "halaman",
+     "startMs": 1880,
+     "endMs": 2560
+    },
+    {
+     "token": "rumah",
+     "startMs": 2560,
+     "endMs": 3020
+    },
+    {
+     "token": "Sinta",
+     "startMs": 3020,
+     "endMs": 3420
+    },
+    {
+     "token": "sore.",
+     "startMs": 3420,
+     "endMs": 4100
+    }
+   ]
+  },
+  {
+   "text": "Sinta melihat pelangi melengkung indah di langit timur.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "melihat",
+     "startMs": 460,
+     "endMs": 900
+    },
+    {
+     "token": "pelangi",
+     "startMs": 900,
+     "endMs": 1540
+    },
+    {
+     "token": "melengkung",
+     "startMs": 1540,
+     "endMs": 2220
+    },
+    {
+     "token": "indah",
+     "startMs": 2220,
+     "endMs": 2940
+    },
+    {
+     "token": "di",
+     "startMs": 2940,
+     "endMs": 3080
+    },
+    {
+     "token": "langit",
+     "startMs": 3080,
+     "endMs": 3600
+    },
+    {
+     "token": "timur.",
+     "startMs": 3600,
+     "endMs": 3980
+    }
+   ]
+  },
+  {
+   "text": "“Bagaimana pelangi terbentuk, Bu?” tanya Sinta sambil menunjuk.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Bagaimana",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "pelangi",
+     "startMs": 600,
+     "endMs": 1240
+    },
+    {
+     "token": "terbentuk,",
+     "startMs": 1240,
+     "endMs": 1900
+    },
+    {
+     "token": "Bu?”",
+     "startMs": 1900,
+     "endMs": 2120
+    },
+    {
+     "token": "tanya",
+     "startMs": 2700,
+     "endMs": 2960
+    },
+    {
+     "token": "Sinta",
+     "startMs": 2960,
+     "endMs": 3500
+    },
+    {
+     "token": "sambil",
+     "startMs": 3500,
+     "endMs": 3940
+    },
+    {
+     "token": "menunjuk.",
+     "startMs": 3940,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Ibu tersenyum, “Matahari bersinar dari belakang kita, Nak.”",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 360,
+     "endMs": 1000
+    },
+    {
+     "token": "“Matahari",
+     "startMs": 1560,
+     "endMs": 2060
+    },
+    {
+     "token": "bersinar",
+     "startMs": 2060,
+     "endMs": 2700
+    },
+    {
+     "token": "dari",
+     "startMs": 2700,
+     "endMs": 2980
+    },
+    {
+     "token": "belakang",
+     "startMs": 2980,
+     "endMs": 3520
+    },
+    {
+     "token": "kita,",
+     "startMs": 3520,
+     "endMs": 3840
+    },
+    {
+     "token": "Nak.”",
+     "startMs": 4060,
+     "endMs": 4120
+    }
+   ]
+  },
+  {
+   "text": "Di udara masih melayang banyak tetes hujan kecil.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "udara",
+     "startMs": 380,
+     "endMs": 1100
+    },
+    {
+     "token": "masih",
+     "startMs": 1360,
+     "endMs": 1740
+    },
+    {
+     "token": "melayang",
+     "startMs": 1740,
+     "endMs": 2600
+    },
+    {
+     "token": "banyak",
+     "startMs": 2600,
+     "endMs": 3140
+    },
+    {
+     "token": "tetes",
+     "startMs": 3140,
+     "endMs": 3660
+    },
+    {
+     "token": "hujan",
+     "startMs": 3660,
+     "endMs": 3980
+    },
+    {
+     "token": "kecil.",
+     "startMs": 3980,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Cahaya Matahari masuk ke dalam setiap tetes air.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Cahaya",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "Matahari",
+     "startMs": 520,
+     "endMs": 1220
+    },
+    {
+     "token": "masuk",
+     "startMs": 1220,
+     "endMs": 1530
+    },
+    {
+     "token": "ke",
+     "startMs": 1530,
+     "endMs": 1840
+    },
+    {
+     "token": "dalam",
+     "startMs": 1840,
+     "endMs": 2340
+    },
+    {
+     "token": "setiap",
+     "startMs": 2340,
+     "endMs": 3220
+    },
+    {
+     "token": "tetes",
+     "startMs": 3220,
+     "endMs": 3700
+    },
+    {
+     "token": "air.",
+     "startMs": 3700,
+     "endMs": 3980
+    }
+   ]
+  },
+  {
+   "text": "Tetes air membelokkan cahaya dan memisahkan warna-warnanya perlahan.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Tetes",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "air",
+     "startMs": 420,
+     "endMs": 740
+    },
+    {
+     "token": "membelokkan",
+     "startMs": 740,
+     "endMs": 1580
+    },
+    {
+     "token": "cahaya",
+     "startMs": 1580,
+     "endMs": 2140
+    },
+    {
+     "token": "dan",
+     "startMs": 2140,
+     "endMs": 2660
+    },
+    {
+     "token": "memisahkan",
+     "startMs": 2660,
+     "endMs": 3660
+    },
+    {
+     "token": "warna-warnanya",
+     "startMs": 3660,
+     "endMs": 4560
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 4560,
+     "endMs": 5260
+    }
+   ]
+  },
+  {
+   "text": "Warna merah sampai ungu tampak berurutan rapi melengkung.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Warna",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "merah",
+     "startMs": 400,
+     "endMs": 800
+    },
+    {
+     "token": "sampai",
+     "startMs": 800,
+     "endMs": 1180
+    },
+    {
+     "token": "ungu",
+     "startMs": 1180,
+     "endMs": 1800
+    },
+    {
+     "token": "tampak",
+     "startMs": 1920,
+     "endMs": 2280
+    },
+    {
+     "token": "berurutan",
+     "startMs": 2280,
+     "endMs": 3060
+    },
+    {
+     "token": "rapi",
+     "startMs": 3480,
+     "endMs": 4160
+    },
+    {
+     "token": "melengkung.",
+     "startMs": 4320,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Setiap tetes mengirim satu warna ke mata kita.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Setiap",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "tetes",
+     "startMs": 640,
+     "endMs": 1160
+    },
+    {
+     "token": "mengirim",
+     "startMs": 1160,
+     "endMs": 1620
+    },
+    {
+     "token": "satu",
+     "startMs": 1620,
+     "endMs": 2120
+    },
+    {
+     "token": "warna",
+     "startMs": 2120,
+     "endMs": 2620
+    },
+    {
+     "token": "ke",
+     "startMs": 2620,
+     "endMs": 2860
+    },
+    {
+     "token": "mata",
+     "startMs": 2860,
+     "endMs": 3100
+    },
+    {
+     "token": "kita.",
+     "startMs": 3100,
+     "endMs": 3440
+    }
+   ]
+  },
+  {
+   "text": "Jutaan tetes bersama membentuk lengkung pelangi yang besar.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Jutaan",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "tetes",
+     "startMs": 520,
+     "endMs": 1120
+    },
+    {
+     "token": "bersama",
+     "startMs": 1120,
+     "endMs": 1820
+    },
+    {
+     "token": "membentuk",
+     "startMs": 1820,
+     "endMs": 2660
+    },
+    {
+     "token": "lengkung",
+     "startMs": 2660,
+     "endMs": 3340
+    },
+    {
+     "token": "pelangi",
+     "startMs": 3340,
+     "endMs": 3760
+    },
+    {
+     "token": "yang",
+     "startMs": 3760,
+     "endMs": 3940
+    },
+    {
+     "token": "besar.",
+     "startMs": 3940,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Sinta tersenyum, pelangi lahir dari cahaya dan hujan.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 540,
+     "endMs": 1280
+    },
+    {
+     "token": "pelangi",
+     "startMs": 1680,
+     "endMs": 2100
+    },
+    {
+     "token": "lahir",
+     "startMs": 2100,
+     "endMs": 2680
+    },
+    {
+     "token": "dari",
+     "startMs": 2680,
+     "endMs": 2880
+    },
+    {
+     "token": "cahaya",
+     "startMs": 2880,
+     "endMs": 3560
+    },
+    {
+     "token": "dan",
+     "startMs": 3560,
+     "endMs": 3820
+    },
+    {
+     "token": "hujan.",
+     "startMs": 3820,
+     "endMs": 4260
+    }
+   ]
+  }
+ ]
+}

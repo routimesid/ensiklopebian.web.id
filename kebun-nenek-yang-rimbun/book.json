@@ -1,0 +1,535 @@
+{
+ "version": 1,
+ "id": "kebun-nenek-yang-rimbun",
+ "title": "Kebun Nenek yang Rimbun",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi cerah, Sinta dan Bimo tiba di kebun belakang rumah Nenek.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "cerah,",
+     "startMs": 320,
+     "endMs": 920
+    },
+    {
+     "token": "Sinta",
+     "startMs": 1340,
+     "endMs": 1660
+    },
+    {
+     "token": "dan",
+     "startMs": 1660,
+     "endMs": 1940
+    },
+    {
+     "token": "Bimo",
+     "startMs": 1940,
+     "endMs": 2620
+    },
+    {
+     "token": "tiba",
+     "startMs": 2620,
+     "endMs": 3020
+    },
+    {
+     "token": "di",
+     "startMs": 3020,
+     "endMs": 3320
+    },
+    {
+     "token": "kebun",
+     "startMs": 3320,
+     "endMs": 3780
+    },
+    {
+     "token": "belakang",
+     "startMs": 3780,
+     "endMs": 4200
+    },
+    {
+     "token": "rumah",
+     "startMs": 4200,
+     "endMs": 4440
+    },
+    {
+     "token": "Nenek.",
+     "startMs": 4440,
+     "endMs": 5080
+    }
+   ]
+  },
+  {
+   "text": "Nenek tersenyum sambil membawa keranjang anyaman bambu cokelat kosong.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Nenek",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 420,
+     "endMs": 1140
+    },
+    {
+     "token": "sambil",
+     "startMs": 1140,
+     "endMs": 1820
+    },
+    {
+     "token": "membawa",
+     "startMs": 1820,
+     "endMs": 2280
+    },
+    {
+     "token": "keranjang",
+     "startMs": 2280,
+     "endMs": 2900
+    },
+    {
+     "token": "anyaman",
+     "startMs": 2900,
+     "endMs": 3360
+    },
+    {
+     "token": "bambu",
+     "startMs": 3360,
+     "endMs": 3880
+    },
+    {
+     "token": "cokelat",
+     "startMs": 3880,
+     "endMs": 4200
+    },
+    {
+     "token": "kosong.",
+     "startMs": 4200,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Daun tomat hijau rimbun, buahnya merah dan siap dipanen.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Daun",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "tomat",
+     "startMs": 420,
+     "endMs": 840
+    },
+    {
+     "token": "hijau",
+     "startMs": 840,
+     "endMs": 1280
+    },
+    {
+     "token": "rimbun,",
+     "startMs": 1280,
+     "endMs": 2040
+    },
+    {
+     "token": "buahnya",
+     "startMs": 2400,
+     "endMs": 2760
+    },
+    {
+     "token": "merah",
+     "startMs": 2760,
+     "endMs": 3400
+    },
+    {
+     "token": "dan",
+     "startMs": 3400,
+     "endMs": 3660
+    },
+    {
+     "token": "siap",
+     "startMs": 3660,
+     "endMs": 4280
+    },
+    {
+     "token": "dipanen.",
+     "startMs": 4280,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Sinta memetik tomat merah matang lalu memasukkannya ke keranjang.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "memetik",
+     "startMs": 460,
+     "endMs": 1080
+    },
+    {
+     "token": "tomat",
+     "startMs": 1080,
+     "endMs": 1460
+    },
+    {
+     "token": "merah",
+     "startMs": 1460,
+     "endMs": 1780
+    },
+    {
+     "token": "matang",
+     "startMs": 1780,
+     "endMs": 2420
+    },
+    {
+     "token": "lalu",
+     "startMs": 2520,
+     "endMs": 2960
+    },
+    {
+     "token": "memasukkannya",
+     "startMs": 2960,
+     "endMs": 3880
+    },
+    {
+     "token": "ke",
+     "startMs": 3880,
+     "endMs": 4120
+    },
+    {
+     "token": "keranjang.",
+     "startMs": 4120,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Bimo melihat cabai merah dan hijau di tanaman kecil.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Bimo",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "melihat",
+     "startMs": 480,
+     "endMs": 1020
+    },
+    {
+     "token": "cabai",
+     "startMs": 1020,
+     "endMs": 1490
+    },
+    {
+     "token": "merah",
+     "startMs": 1490,
+     "endMs": 1960
+    },
+    {
+     "token": "dan",
+     "startMs": 1960,
+     "endMs": 2300
+    },
+    {
+     "token": "hijau",
+     "startMs": 2300,
+     "endMs": 3000
+    },
+    {
+     "token": "di",
+     "startMs": 3000,
+     "endMs": 3260
+    },
+    {
+     "token": "tanaman",
+     "startMs": 3260,
+     "endMs": 3740
+    },
+    {
+     "token": "kecil.",
+     "startMs": 3740,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Nenek berkata, “Pilih cabai merah saja, petik pelan-pelan ya.”",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Nenek",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "berkata,",
+     "startMs": 400,
+     "endMs": 940
+    },
+    {
+     "token": "“Pilih",
+     "startMs": 1620,
+     "endMs": 1960
+    },
+    {
+     "token": "cabai",
+     "startMs": 1960,
+     "endMs": 2280
+    },
+    {
+     "token": "merah",
+     "startMs": 2280,
+     "endMs": 2580
+    },
+    {
+     "token": "saja,",
+     "startMs": 2580,
+     "endMs": 2940
+    },
+    {
+     "token": "petik",
+     "startMs": 3540,
+     "endMs": 3840
+    },
+    {
+     "token": "pelan-pelan",
+     "startMs": 3840,
+     "endMs": 4160
+    },
+    {
+     "token": "ya.”",
+     "startMs": 4160,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Bimo memetik cabai merah dan meletakkannya di atas tomat.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Bimo",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "memetik",
+     "startMs": 500,
+     "endMs": 1060
+    },
+    {
+     "token": "cabai",
+     "startMs": 1060,
+     "endMs": 1460
+    },
+    {
+     "token": "merah",
+     "startMs": 1460,
+     "endMs": 2020
+    },
+    {
+     "token": "dan",
+     "startMs": 2020,
+     "endMs": 2380
+    },
+    {
+     "token": "meletakkannya",
+     "startMs": 2380,
+     "endMs": 3620
+    },
+    {
+     "token": "di",
+     "startMs": 3620,
+     "endMs": 3960
+    },
+    {
+     "token": "atas",
+     "startMs": 3960,
+     "endMs": 4420
+    },
+    {
+     "token": "tomat.",
+     "startMs": 4420,
+     "endMs": 4980
+    }
+   ]
+  },
+  {
+   "text": "Seekor kupu-kupu kuning hinggap sebentar di daun tomat.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Seekor",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "kupu-kupu",
+     "startMs": 720,
+     "endMs": 1520
+    },
+    {
+     "token": "kuning",
+     "startMs": 1520,
+     "endMs": 2100
+    },
+    {
+     "token": "hinggap",
+     "startMs": 2100,
+     "endMs": 2580
+    },
+    {
+     "token": "sebentar",
+     "startMs": 2580,
+     "endMs": 3220
+    },
+    {
+     "token": "di",
+     "startMs": 3220,
+     "endMs": 3580
+    },
+    {
+     "token": "daun",
+     "startMs": 3580,
+     "endMs": 4100
+    },
+    {
+     "token": "tomat.",
+     "startMs": 4100,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Keranjang kini penuh tomat merah dan cabai merah segar.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Keranjang",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "kini",
+     "startMs": 620,
+     "endMs": 1060
+    },
+    {
+     "token": "penuh",
+     "startMs": 1060,
+     "endMs": 1760
+    },
+    {
+     "token": "tomat",
+     "startMs": 1760,
+     "endMs": 2200
+    },
+    {
+     "token": "merah",
+     "startMs": 2200,
+     "endMs": 2720
+    },
+    {
+     "token": "dan",
+     "startMs": 2720,
+     "endMs": 2960
+    },
+    {
+     "token": "cabai",
+     "startMs": 2960,
+     "endMs": 3580
+    },
+    {
+     "token": "merah",
+     "startMs": 3580,
+     "endMs": 3920
+    },
+    {
+     "token": "segar.",
+     "startMs": 3920,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Setelah dicuci, mereka mencicipi tomat segar dan tersenyum bersama.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Setelah",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "dicuci,",
+     "startMs": 480,
+     "endMs": 1180
+    },
+    {
+     "token": "mereka",
+     "startMs": 1440,
+     "endMs": 1700
+    },
+    {
+     "token": "mencicipi",
+     "startMs": 1700,
+     "endMs": 2680
+    },
+    {
+     "token": "tomat",
+     "startMs": 2680,
+     "endMs": 3080
+    },
+    {
+     "token": "segar",
+     "startMs": 3080,
+     "endMs": 3440
+    },
+    {
+     "token": "dan",
+     "startMs": 3440,
+     "endMs": 3740
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 3740,
+     "endMs": 4540
+    },
+    {
+     "token": "bersama.",
+     "startMs": 4540,
+     "endMs": 5040
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,617 @@
+{
+ "version": 1,
+ "id": "pak-belalang",
+ "title": "Pak Belalang",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di desa hijau, Pak Belalang merawat sawah kecilnya setiap pagi.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "desa",
+     "startMs": 300,
+     "endMs": 720
+    },
+    {
+     "token": "hijau,",
+     "startMs": 720,
+     "endMs": 1200
+    },
+    {
+     "token": "Pak",
+     "startMs": 1580,
+     "endMs": 1640
+    },
+    {
+     "token": "Belalang",
+     "startMs": 1640,
+     "endMs": 2180
+    },
+    {
+     "token": "merawat",
+     "startMs": 2180,
+     "endMs": 2580
+    },
+    {
+     "token": "sawah",
+     "startMs": 2580,
+     "endMs": 2920
+    },
+    {
+     "token": "kecilnya",
+     "startMs": 2920,
+     "endMs": 3580
+    },
+    {
+     "token": "setiap",
+     "startMs": 3580,
+     "endMs": 4360
+    },
+    {
+     "token": "pagi.",
+     "startMs": 4360,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Istrinya, Bu Warti, membawakan bekal dalam rantang bambu anyaman.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Istrinya,",
+     "startMs": 0,
+     "endMs": 740
+    },
+    {
+     "token": "Bu",
+     "startMs": 1000,
+     "endMs": 1280
+    },
+    {
+     "token": "Warti,",
+     "startMs": 1280,
+     "endMs": 1560
+    },
+    {
+     "token": "membawakan",
+     "startMs": 2060,
+     "endMs": 2580
+    },
+    {
+     "token": "bekal",
+     "startMs": 2580,
+     "endMs": 3140
+    },
+    {
+     "token": "dalam",
+     "startMs": 3140,
+     "endMs": 3420
+    },
+    {
+     "token": "rantang",
+     "startMs": 3420,
+     "endMs": 4120
+    },
+    {
+     "token": "bambu",
+     "startMs": 4120,
+     "endMs": 4560
+    },
+    {
+     "token": "anyaman.",
+     "startMs": 4560,
+     "endMs": 5020
+    }
+   ]
+  },
+  {
+   "text": "Suatu hari utusan raja datang membawa kabar penting dari istana.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Suatu",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "hari",
+     "startMs": 400,
+     "endMs": 820
+    },
+    {
+     "token": "utusan",
+     "startMs": 1200,
+     "endMs": 1600
+    },
+    {
+     "token": "raja",
+     "startMs": 1600,
+     "endMs": 2020
+    },
+    {
+     "token": "datang",
+     "startMs": 2020,
+     "endMs": 2680
+    },
+    {
+     "token": "membawa",
+     "startMs": 2680,
+     "endMs": 3060
+    },
+    {
+     "token": "kabar",
+     "startMs": 3060,
+     "endMs": 3480
+    },
+    {
+     "token": "penting",
+     "startMs": 3480,
+     "endMs": 4040
+    },
+    {
+     "token": "dari",
+     "startMs": 4040,
+     "endMs": 4240
+    },
+    {
+     "token": "istana.",
+     "startMs": 4240,
+     "endMs": 4800
+    }
+   ]
+  },
+  {
+   "text": "Cincin emas raja hilang saat berjalan di taman istana.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Cincin",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "emas",
+     "startMs": 560,
+     "endMs": 880
+    },
+    {
+     "token": "raja",
+     "startMs": 880,
+     "endMs": 1320
+    },
+    {
+     "token": "hilang",
+     "startMs": 1320,
+     "endMs": 2080
+    },
+    {
+     "token": "saat",
+     "startMs": 2080,
+     "endMs": 2340
+    },
+    {
+     "token": "berjalan",
+     "startMs": 2340,
+     "endMs": 2940
+    },
+    {
+     "token": "di",
+     "startMs": 2940,
+     "endMs": 3260
+    },
+    {
+     "token": "taman",
+     "startMs": 3260,
+     "endMs": 3680
+    },
+    {
+     "token": "istana.",
+     "startMs": 3680,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "“Aku bukan peramal,” kata Pak Belalang. “Aku hanya suka mengamati.”",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "“Aku",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "bukan",
+     "startMs": 400,
+     "endMs": 720
+    },
+    {
+     "token": "peramal,”",
+     "startMs": 720,
+     "endMs": 1500
+    },
+    {
+     "token": "kata",
+     "startMs": 1760,
+     "endMs": 1980
+    },
+    {
+     "token": "Pak",
+     "startMs": 1980,
+     "endMs": 2320
+    },
+    {
+     "token": "Belalang.",
+     "startMs": 2320,
+     "endMs": 2920
+    },
+    {
+     "token": "“Aku",
+     "startMs": 3420,
+     "endMs": 3660
+    },
+    {
+     "token": "hanya",
+     "startMs": 3660,
+     "endMs": 3960
+    },
+    {
+     "token": "suka",
+     "startMs": 3960,
+     "endMs": 4420
+    },
+    {
+     "token": "mengamati.”",
+     "startMs": 4420,
+     "endMs": 5260
+    }
+   ]
+  },
+  {
+   "text": "Ia mengikuti jejak kaki yang berputar dekat pohon mangga besar.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 300,
+     "endMs": 900
+    },
+    {
+     "token": "jejak",
+     "startMs": 900,
+     "endMs": 1460
+    },
+    {
+     "token": "kaki",
+     "startMs": 1460,
+     "endMs": 1860
+    },
+    {
+     "token": "yang",
+     "startMs": 1860,
+     "endMs": 2120
+    },
+    {
+     "token": "berputar",
+     "startMs": 2120,
+     "endMs": 2900
+    },
+    {
+     "token": "dekat",
+     "startMs": 2900,
+     "endMs": 3380
+    },
+    {
+     "token": "pohon",
+     "startMs": 3380,
+     "endMs": 3720
+    },
+    {
+     "token": "mangga",
+     "startMs": 3720,
+     "endMs": 4000
+    },
+    {
+     "token": "besar.",
+     "startMs": 4000,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Jejak itu berhenti di semak melati yang berbunga putih.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Jejak",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "itu",
+     "startMs": 460,
+     "endMs": 680
+    },
+    {
+     "token": "berhenti",
+     "startMs": 680,
+     "endMs": 1260
+    },
+    {
+     "token": "di",
+     "startMs": 1260,
+     "endMs": 1580
+    },
+    {
+     "token": "semak",
+     "startMs": 1580,
+     "endMs": 2220
+    },
+    {
+     "token": "melati",
+     "startMs": 2220,
+     "endMs": 2740
+    },
+    {
+     "token": "yang",
+     "startMs": 2740,
+     "endMs": 2980
+    },
+    {
+     "token": "berbunga",
+     "startMs": 2980,
+     "endMs": 3680
+    },
+    {
+     "token": "putih.",
+     "startMs": 3680,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Di bawah daun melati, cincin emas berkilau tertimpa cahaya matahari.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "bawah",
+     "startMs": 260,
+     "endMs": 660
+    },
+    {
+     "token": "daun",
+     "startMs": 660,
+     "endMs": 1000
+    },
+    {
+     "token": "melati,",
+     "startMs": 1000,
+     "endMs": 1500
+    },
+    {
+     "token": "cincin",
+     "startMs": 2160,
+     "endMs": 2500
+    },
+    {
+     "token": "emas",
+     "startMs": 2500,
+     "endMs": 2760
+    },
+    {
+     "token": "berkilau",
+     "startMs": 2760,
+     "endMs": 3680
+    },
+    {
+     "token": "tertimpa",
+     "startMs": 3680,
+     "endMs": 4540
+    },
+    {
+     "token": "cahaya",
+     "startMs": 4540,
+     "endMs": 4980
+    },
+    {
+     "token": "matahari.",
+     "startMs": 4980,
+     "endMs": 5580
+    }
+   ]
+  },
+  {
+   "text": "Pak Belalang mengembalikan cincin itu kepada raja dengan jujur.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Pak",
+     "startMs": 0,
+     "endMs": 180
+    },
+    {
+     "token": "Belalang",
+     "startMs": 180,
+     "endMs": 860
+    },
+    {
+     "token": "mengembalikan",
+     "startMs": 860,
+     "endMs": 1640
+    },
+    {
+     "token": "cincin",
+     "startMs": 1640,
+     "endMs": 2280
+    },
+    {
+     "token": "itu",
+     "startMs": 2280,
+     "endMs": 2620
+    },
+    {
+     "token": "kepada",
+     "startMs": 2620,
+     "endMs": 2940
+    },
+    {
+     "token": "raja",
+     "startMs": 2940,
+     "endMs": 3480
+    },
+    {
+     "token": "dengan",
+     "startMs": 3480,
+     "endMs": 3920
+    },
+    {
+     "token": "jujur.",
+     "startMs": 3920,
+     "endMs": 4940
+    }
+   ]
+  },
+  {
+   "text": "Raja tersenyum dan memberi benih padi untuk dibagikan ke desa.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Raja",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 440,
+     "endMs": 1180
+    },
+    {
+     "token": "dan",
+     "startMs": 1180,
+     "endMs": 1380
+    },
+    {
+     "token": "memberi",
+     "startMs": 1380,
+     "endMs": 2020
+    },
+    {
+     "token": "benih",
+     "startMs": 2020,
+     "endMs": 2340
+    },
+    {
+     "token": "padi",
+     "startMs": 2340,
+     "endMs": 2820
+    },
+    {
+     "token": "untuk",
+     "startMs": 2820,
+     "endMs": 3060
+    },
+    {
+     "token": "dibagikan",
+     "startMs": 3060,
+     "endMs": 3820
+    },
+    {
+     "token": "ke",
+     "startMs": 3820,
+     "endMs": 4090
+    },
+    {
+     "token": "desa.",
+     "startMs": 4090,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "“Akal dan kejujuran menolong kita,” kata Pak Belalang sambil tersenyum.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "“Akal",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "dan",
+     "startMs": 600,
+     "endMs": 760
+    },
+    {
+     "token": "kejujuran",
+     "startMs": 760,
+     "endMs": 1560
+    },
+    {
+     "token": "menolong",
+     "startMs": 1560,
+     "endMs": 2320
+    },
+    {
+     "token": "kita,”",
+     "startMs": 2320,
+     "endMs": 2620
+    },
+    {
+     "token": "kata",
+     "startMs": 2620,
+     "endMs": 3340
+    },
+    {
+     "token": "Pak",
+     "startMs": 3340,
+     "endMs": 3640
+    },
+    {
+     "token": "Belalang",
+     "startMs": 3640,
+     "endMs": 4200
+    },
+    {
+     "token": "sambil",
+     "startMs": 4200,
+     "endMs": 4540
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 4540,
+     "endMs": 5080
+    }
+   ]
+  }
+ ]
+}

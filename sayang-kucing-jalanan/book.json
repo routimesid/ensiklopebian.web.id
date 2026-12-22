@@ -1,0 +1,495 @@
+{
+ "version": 1,
+ "id": "sayang-kucing-jalanan",
+ "title": "Sayang Kucing Jalanan",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di teras rumah, Kila mendengar suara meong yang pelan.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "teras",
+     "startMs": 340,
+     "endMs": 800
+    },
+    {
+     "token": "rumah,",
+     "startMs": 800,
+     "endMs": 1360
+    },
+    {
+     "token": "Kila",
+     "startMs": 1720,
+     "endMs": 1960
+    },
+    {
+     "token": "mendengar",
+     "startMs": 1960,
+     "endMs": 2540
+    },
+    {
+     "token": "suara",
+     "startMs": 2540,
+     "endMs": 3000
+    },
+    {
+     "token": "meong",
+     "startMs": 3000,
+     "endMs": 3800
+    },
+    {
+     "token": "yang",
+     "startMs": 3800,
+     "endMs": 3960
+    },
+    {
+     "token": "pelan.",
+     "startMs": 3960,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Seekor kucing abu-abu kurus bersembunyi di bawah bangku kayu.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Seekor",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "kucing",
+     "startMs": 620,
+     "endMs": 1260
+    },
+    {
+     "token": "abu-abu",
+     "startMs": 1260,
+     "endMs": 1940
+    },
+    {
+     "token": "kurus",
+     "startMs": 1940,
+     "endMs": 2440
+    },
+    {
+     "token": "bersembunyi",
+     "startMs": 2440,
+     "endMs": 3340
+    },
+    {
+     "token": "di",
+     "startMs": 3340,
+     "endMs": 3520
+    },
+    {
+     "token": "bawah",
+     "startMs": 3520,
+     "endMs": 4100
+    },
+    {
+     "token": "bangku",
+     "startMs": 4100,
+     "endMs": 4480
+    },
+    {
+     "token": "kayu.",
+     "startMs": 4480,
+     "endMs": 4940
+    }
+   ]
+  },
+  {
+   "text": "Kila segera memanggil Ibu, tidak mengejar kucing itu.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Kila",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "segera",
+     "startMs": 400,
+     "endMs": 1160
+    },
+    {
+     "token": "memanggil",
+     "startMs": 1160,
+     "endMs": 1580
+    },
+    {
+     "token": "Ibu,",
+     "startMs": 1580,
+     "endMs": 1980
+    },
+    {
+     "token": "tidak",
+     "startMs": 2260,
+     "endMs": 2520
+    },
+    {
+     "token": "mengejar",
+     "startMs": 2520,
+     "endMs": 3260
+    },
+    {
+     "token": "kucing",
+     "startMs": 3260,
+     "endMs": 3660
+    },
+    {
+     "token": "itu.",
+     "startMs": 3660,
+     "endMs": 3960
+    }
+   ]
+  },
+  {
+   "text": "“Bu, bolehkah kita memberi makan kucing ini?” tanya Kila.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "“Bu,",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "bolehkah",
+     "startMs": 720,
+     "endMs": 1240
+    },
+    {
+     "token": "kita",
+     "startMs": 1240,
+     "endMs": 1520
+    },
+    {
+     "token": "memberi",
+     "startMs": 1520,
+     "endMs": 1990
+    },
+    {
+     "token": "makan",
+     "startMs": 1990,
+     "endMs": 2460
+    },
+    {
+     "token": "kucing",
+     "startMs": 2460,
+     "endMs": 3000
+    },
+    {
+     "token": "ini?”",
+     "startMs": 3000,
+     "endMs": 3280
+    },
+    {
+     "token": "tanya",
+     "startMs": 3280,
+     "endMs": 4060
+    },
+    {
+     "token": "Kila.",
+     "startMs": 4060,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Ibu membawa mangkuk makanan dan mangkuk air bersih.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "membawa",
+     "startMs": 420,
+     "endMs": 980
+    },
+    {
+     "token": "mangkuk",
+     "startMs": 980,
+     "endMs": 1540
+    },
+    {
+     "token": "makanan",
+     "startMs": 1540,
+     "endMs": 2220
+    },
+    {
+     "token": "dan",
+     "startMs": 2220,
+     "endMs": 2660
+    },
+    {
+     "token": "mangkuk",
+     "startMs": 2660,
+     "endMs": 3520
+    },
+    {
+     "token": "air",
+     "startMs": 3520,
+     "endMs": 3760
+    },
+    {
+     "token": "bersih.",
+     "startMs": 3760,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Kila meletakkan kedua mangkuk perlahan di dekat bangku.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Kila",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 360,
+     "endMs": 1140
+    },
+    {
+     "token": "kedua",
+     "startMs": 1140,
+     "endMs": 1640
+    },
+    {
+     "token": "mangkuk",
+     "startMs": 1640,
+     "endMs": 2080
+    },
+    {
+     "token": "perlahan",
+     "startMs": 2080,
+     "endMs": 2980
+    },
+    {
+     "token": "di",
+     "startMs": 2980,
+     "endMs": 3240
+    },
+    {
+     "token": "dekat",
+     "startMs": 3240,
+     "endMs": 3680
+    },
+    {
+     "token": "bangku.",
+     "startMs": 3680,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Ia mundur dan menunggu dengan tenang tanpa berisik.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 240
+    },
+    {
+     "token": "mundur",
+     "startMs": 240,
+     "endMs": 760
+    },
+    {
+     "token": "dan",
+     "startMs": 760,
+     "endMs": 1000
+    },
+    {
+     "token": "menunggu",
+     "startMs": 1000,
+     "endMs": 1700
+    },
+    {
+     "token": "dengan",
+     "startMs": 1700,
+     "endMs": 1960
+    },
+    {
+     "token": "tenang",
+     "startMs": 1960,
+     "endMs": 2600
+    },
+    {
+     "token": "tanpa",
+     "startMs": 2600,
+     "endMs": 3220
+    },
+    {
+     "token": "berisik.",
+     "startMs": 3220,
+     "endMs": 3800
+    }
+   ]
+  },
+  {
+   "text": "Kucing itu keluar, lalu makan perlahan dengan tenang.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Kucing",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "itu",
+     "startMs": 400,
+     "endMs": 580
+    },
+    {
+     "token": "keluar,",
+     "startMs": 580,
+     "endMs": 980
+    },
+    {
+     "token": "lalu",
+     "startMs": 1600,
+     "endMs": 1960
+    },
+    {
+     "token": "makan",
+     "startMs": 1960,
+     "endMs": 2560
+    },
+    {
+     "token": "perlahan",
+     "startMs": 2560,
+     "endMs": 3580
+    },
+    {
+     "token": "dengan",
+     "startMs": 3580,
+     "endMs": 3880
+    },
+    {
+     "token": "tenang.",
+     "startMs": 3880,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Kucing itu mendengkur lembut, matanya terpejam senang sekali.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Kucing",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "itu",
+     "startMs": 400,
+     "endMs": 660
+    },
+    {
+     "token": "mendengkur",
+     "startMs": 660,
+     "endMs": 1440
+    },
+    {
+     "token": "lembut,",
+     "startMs": 1440,
+     "endMs": 2200
+    },
+    {
+     "token": "matanya",
+     "startMs": 2420,
+     "endMs": 2840
+    },
+    {
+     "token": "terpejam",
+     "startMs": 2840,
+     "endMs": 3440
+    },
+    {
+     "token": "senang",
+     "startMs": 3440,
+     "endMs": 4180
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4180,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Kila mencuci tangan dengan sabun setelah menolong kucing.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Kila",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "mencuci",
+     "startMs": 420,
+     "endMs": 920
+    },
+    {
+     "token": "tangan",
+     "startMs": 920,
+     "endMs": 1420
+    },
+    {
+     "token": "dengan",
+     "startMs": 1420,
+     "endMs": 1700
+    },
+    {
+     "token": "sabun",
+     "startMs": 1700,
+     "endMs": 2440
+    },
+    {
+     "token": "setelah",
+     "startMs": 2480,
+     "endMs": 3080
+    },
+    {
+     "token": "menolong",
+     "startMs": 3080,
+     "endMs": 3600
+    },
+    {
+     "token": "kucing.",
+     "startMs": 3600,
+     "endMs": 4060
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+  "version": 1,
+  "id": "bintang",
+  "title": "Bintang Ramadan",
+  "locale": "id-ID",
+  "category": "islam",
+  "cover": "cover.webp",
+  "pages": [
+    {
+      "text": "Malam pertama Ramadan, Ayah menyalakan lentera bintang. “Besok, aku mau membantu!” kata Bilal.",
+      "image": "01.webp",
+      "audio": "01.mp3",
+      "words": [
+        {
+          "token": "Malam",
+          "startMs": 100,
+          "endMs": 547
+        },
+        {
+          "token": "pertama",
+          "startMs": 547,
+          "endMs": 982
+        },
+        {
+          "token": "Ramadan,",
+          "startMs": 982,
+          "endMs": 1666
+        },
+        {
+          "token": "Ayah",
+          "startMs": 2047,
+          "endMs": 2403
+        },
+        {
+          "token": "menyalakan",
+          "startMs": 2403,
+          "endMs": 3021
+        },
+        {
+          "token": "lentera",
+          "startMs": 3021,
+          "endMs": 3560
+        },
+        {
+          "token": "bintang.",
+          "startMs": 3561,
+          "endMs": 4324
+        },
+        {
+          "token": "“Besok,",
+          "startMs": 5208,
+          "endMs": 5826
+        },
+        {
+          "token": "aku",
+          "startMs": 6234,
+          "endMs": 6576
+        },
+        {
+          "token": "mau",
+          "startMs": 6576,
+          "endMs": 6813
+        },
+        {
+          "token": "membantu!”",
+          "startMs": 6813,
+          "endMs": 7682
+        },
+        {
+          "token": "kata",
+          "startMs": 8103,
+          "endMs": 8458
+        },
+        {
+          "token": "Bilal.",
+          "startMs": 8458,
+          "endMs": 9142
+        }
+      ]
+    },
+    {
+      "text": "Menjelang waktu berbuka puasa, Bilal menata kurma di meja. Ada satu piring ekstra.",
+      "image": "02.webp",
+      "audio": "02.mp3",
+      "words": [
+        {
+          "token": "Menjelang",
+          "startMs": 100,
+          "endMs": 666
+        },
+        {
+          "token": "waktu",
+          "startMs": 666,
+          "endMs": 1047
+        },
+        {
+          "token": "berbuka",
+          "startMs": 1047,
+          "endMs": 1521
+        },
+        {
+          "token": "puasa,",
+          "startMs": 1521,
+          "endMs": 2271
+        },
+        {
+          "token": "Bilal",
+          "startMs": 2653,
+          "endMs": 3047
+        },
+        {
+          "token": "menata",
+          "startMs": 3047,
+          "endMs": 3442
+        },
+        {
+          "token": "kurma",
+          "startMs": 3442,
+          "endMs": 3968
+        },
+        {
+          "token": "di",
+          "startMs": 3968,
+          "endMs": 4153
+        },
+        {
+          "token": "meja.",
+          "startMs": 4153,
+          "endMs": 4810
+        },
+        {
+          "token": "Ada",
+          "startMs": 5695,
+          "endMs": 6076
+        },
+        {
+          "token": "satu",
+          "startMs": 6076,
+          "endMs": 6484
+        },
+        {
+          "token": "piring",
+          "startMs": 6484,
+          "endMs": 6945
+        },
+        {
+          "token": "ekstra.",
+          "startMs": 6945,
+          "endMs": 7695
+        }
+      ]
+    },
+    {
+      "text": "Bilal mengetuk pintu sebelah. “Assalamualaikum, Nek. Ini kurma untuk berbuka.”",
+      "image": "03.webp",
+      "audio": "03.mp3",
+      "words": [
+        {
+          "token": "Bilal",
+          "startMs": 100,
+          "endMs": 626
+        },
+        {
+          "token": "mengetuk",
+          "startMs": 626,
+          "endMs": 1100
+        },
+        {
+          "token": "pintu",
+          "startMs": 1100,
+          "endMs": 1561
+        },
+        {
+          "token": "sebelah.",
+          "startMs": 1561,
+          "endMs": 2258
+        },
+        {
+          "token": "“Assalamualaikum,",
+          "startMs": 3142,
+          "endMs": 4576
+        },
+        {
+          "token": "Nek.",
+          "startMs": 4932,
+          "endMs": 5339
+        },
+        {
+          "token": "Ini",
+          "startMs": 6221,
+          "endMs": 6563
+        },
+        {
+          "token": "kurma",
+          "startMs": 6563,
+          "endMs": 7050
+        },
+        {
+          "token": "untuk",
+          "startMs": 7050,
+          "endMs": 7563
+        },
+        {
+          "token": "berbuka.”",
+          "startMs": 7563,
+          "endMs": 8247
+        }
+      ]
+    },
+    {
+      "text": "Azan Magrib terdengar. “Bismillah.” Bilal minum bersama keluarga. Hangat hatinya setelah berbagi.",
+      "image": "04.webp",
+      "audio": "04.mp3",
+      "words": [
+        {
+          "token": "Azan",
+          "startMs": 100,
+          "endMs": 587
+        },
+        {
+          "token": "Magrib",
+          "startMs": 587,
+          "endMs": 1113
+        },
+        {
+          "token": "terdengar.",
+          "startMs": 1113,
+          "endMs": 1968
+        },
+        {
+          "token": "“Bismillah.”",
+          "startMs": 2853,
+          "endMs": 3905
+        },
+        {
+          "token": "Bilal",
+          "startMs": 4905,
+          "endMs": 5353
+        },
+        {
+          "token": "minum",
+          "startMs": 5353,
+          "endMs": 5813
+        },
+        {
+          "token": "bersama",
+          "startMs": 5813,
+          "endMs": 6405
+        },
+        {
+          "token": "keluarga.",
+          "startMs": 6405,
+          "endMs": 7313
+        },
+        {
+          "token": "Hangat",
+          "startMs": 8195,
+          "endMs": 8708
+        },
+        {
+          "token": "hatinya",
+          "startMs": 8708,
+          "endMs": 9379
+        },
+        {
+          "token": "setelah",
+          "startMs": 9379,
+          "endMs": 9945
+        },
+        {
+          "token": "berbagi.",
+          "startMs": 9945,
+          "endMs": 10721
+        }
+      ]
+    }
+  ],
+  "urutan": 4,
+  "deskripsi": "Bilal menyiapkan satu piring kurma lebih banyak menjelang berbuka. Siapa yang akan mendapatkannya?"
+}

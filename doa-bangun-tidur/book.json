@@ -1,0 +1,577 @@
+{
+ "version": 1,
+ "id": "doa-bangun-tidur",
+ "title": "Doa Bangun Tidur",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Fajar menyingsing, ayam berkokok di luar jendela kamar Faris.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Fajar",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "menyingsing,",
+     "startMs": 460,
+     "endMs": 1060
+    },
+    {
+     "token": "ayam",
+     "startMs": 1680,
+     "endMs": 2000
+    },
+    {
+     "token": "berkokok",
+     "startMs": 2000,
+     "endMs": 2560
+    },
+    {
+     "token": "di",
+     "startMs": 2560,
+     "endMs": 2820
+    },
+    {
+     "token": "luar",
+     "startMs": 2820,
+     "endMs": 3280
+    },
+    {
+     "token": "jendela",
+     "startMs": 3280,
+     "endMs": 3700
+    },
+    {
+     "token": "kamar",
+     "startMs": 3700,
+     "endMs": 4060
+    },
+    {
+     "token": "Faris.",
+     "startMs": 4060,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Faris membuka mata dan tersenyum melihat cahaya pagi.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Faris",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "membuka",
+     "startMs": 520,
+     "endMs": 1100
+    },
+    {
+     "token": "mata",
+     "startMs": 1100,
+     "endMs": 1520
+    },
+    {
+     "token": "dan",
+     "startMs": 1520,
+     "endMs": 2120
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 2120,
+     "endMs": 2980
+    },
+    {
+     "token": "melihat",
+     "startMs": 2980,
+     "endMs": 3480
+    },
+    {
+     "token": "cahaya",
+     "startMs": 3480,
+     "endMs": 4020
+    },
+    {
+     "token": "pagi.",
+     "startMs": 4020,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Ia duduk perlahan di atas kasur sambil menguap kecil.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "duduk",
+     "startMs": 380,
+     "endMs": 1040
+    },
+    {
+     "token": "perlahan",
+     "startMs": 1040,
+     "endMs": 1820
+    },
+    {
+     "token": "di",
+     "startMs": 1820,
+     "endMs": 1940
+    },
+    {
+     "token": "atas",
+     "startMs": 1940,
+     "endMs": 2220
+    },
+    {
+     "token": "kasur",
+     "startMs": 2220,
+     "endMs": 2820
+    },
+    {
+     "token": "sambil",
+     "startMs": 2820,
+     "endMs": 3640
+    },
+    {
+     "token": "menguap",
+     "startMs": 3640,
+     "endMs": 4400
+    },
+    {
+     "token": "kecil.",
+     "startMs": 4400,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "“Alhamdu lillahilladzi ahyanaa ba'da maa amaatanaa wa ilaihin nusyuur,” ucap Faris.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "“Alhamdu",
+     "startMs": 0,
+     "endMs": 530
+    },
+    {
+     "token": "lillahilladzi",
+     "startMs": 530,
+     "endMs": 1060
+    },
+    {
+     "token": "ahyanaa",
+     "startMs": 1340,
+     "endMs": 1420
+    },
+    {
+     "token": "ba'da",
+     "startMs": 1420,
+     "endMs": 1920
+    },
+    {
+     "token": "maa",
+     "startMs": 1920,
+     "endMs": 2420
+    },
+    {
+     "token": "amaatanaa",
+     "startMs": 2420,
+     "endMs": 3060
+    },
+    {
+     "token": "wa",
+     "startMs": 3060,
+     "endMs": 3700
+    },
+    {
+     "token": "ilaihin",
+     "startMs": 3700,
+     "endMs": 4530
+    },
+    {
+     "token": "nusyuur,”",
+     "startMs": 4530,
+     "endMs": 5360
+    },
+    {
+     "token": "ucap",
+     "startMs": 5360,
+     "endMs": 6430
+    },
+    {
+     "token": "Faris.",
+     "startMs": 6430,
+     "endMs": 7500
+    }
+   ]
+  },
+  {
+   "text": "Artinya, segala puji bagi Allah yang menghidupkan kami setelah tidur.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Artinya,",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "segala",
+     "startMs": 980,
+     "endMs": 1440
+    },
+    {
+     "token": "puji",
+     "startMs": 1440,
+     "endMs": 1800
+    },
+    {
+     "token": "bagi",
+     "startMs": 1800,
+     "endMs": 2140
+    },
+    {
+     "token": "Allah",
+     "startMs": 2140,
+     "endMs": 2420
+    },
+    {
+     "token": "yang",
+     "startMs": 2420,
+     "endMs": 2800
+    },
+    {
+     "token": "menghidupkan",
+     "startMs": 2800,
+     "endMs": 3640
+    },
+    {
+     "token": "kami",
+     "startMs": 3640,
+     "endMs": 4020
+    },
+    {
+     "token": "setelah",
+     "startMs": 4020,
+     "endMs": 4440
+    },
+    {
+     "token": "tidur.",
+     "startMs": 4440,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Kepada Allah pula kami akan kembali dan dibangkitkan.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Kepada",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "Allah",
+     "startMs": 380,
+     "endMs": 800
+    },
+    {
+     "token": "pula",
+     "startMs": 800,
+     "endMs": 1300
+    },
+    {
+     "token": "kami",
+     "startMs": 1560,
+     "endMs": 1780
+    },
+    {
+     "token": "akan",
+     "startMs": 1780,
+     "endMs": 2000
+    },
+    {
+     "token": "kembali",
+     "startMs": 2000,
+     "endMs": 2680
+    },
+    {
+     "token": "dan",
+     "startMs": 2680,
+     "endMs": 3200
+    },
+    {
+     "token": "dibangkitkan.",
+     "startMs": 3200,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Faris bersyukur karena badannya sehat dan hatinya gembira.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Faris",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "bersyukur",
+     "startMs": 380,
+     "endMs": 1100
+    },
+    {
+     "token": "karena",
+     "startMs": 1100,
+     "endMs": 1480
+    },
+    {
+     "token": "badannya",
+     "startMs": 1480,
+     "endMs": 2240
+    },
+    {
+     "token": "sehat",
+     "startMs": 2240,
+     "endMs": 2860
+    },
+    {
+     "token": "dan",
+     "startMs": 2860,
+     "endMs": 3280
+    },
+    {
+     "token": "hatinya",
+     "startMs": 3280,
+     "endMs": 3980
+    },
+    {
+     "token": "gembira.",
+     "startMs": 3980,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Ia melipat selimut birunya dengan rapi di kasur.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "melipat",
+     "startMs": 400,
+     "endMs": 1320
+    },
+    {
+     "token": "selimut",
+     "startMs": 1320,
+     "endMs": 1800
+    },
+    {
+     "token": "birunya",
+     "startMs": 1800,
+     "endMs": 2300
+    },
+    {
+     "token": "dengan",
+     "startMs": 2300,
+     "endMs": 2640
+    },
+    {
+     "token": "rapi",
+     "startMs": 2640,
+     "endMs": 3440
+    },
+    {
+     "token": "di",
+     "startMs": 3440,
+     "endMs": 3620
+    },
+    {
+     "token": "kasur.",
+     "startMs": 3620,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Faris merapikan bantal putihnya sampai kasurnya tampak rapi.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Faris",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "merapikan",
+     "startMs": 480,
+     "endMs": 1160
+    },
+    {
+     "token": "bantal",
+     "startMs": 1160,
+     "endMs": 1740
+    },
+    {
+     "token": "putihnya",
+     "startMs": 1740,
+     "endMs": 2360
+    },
+    {
+     "token": "sampai",
+     "startMs": 2360,
+     "endMs": 2940
+    },
+    {
+     "token": "kasurnya",
+     "startMs": 2940,
+     "endMs": 3940
+    },
+    {
+     "token": "tampak",
+     "startMs": 3940,
+     "endMs": 4400
+    },
+    {
+     "token": "rapi.",
+     "startMs": 4400,
+     "endMs": 5020
+    }
+   ]
+  },
+  {
+   "text": "Ia berjalan menuju kamar mandi untuk berwudhu sebelum Sholat Shubuh.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "berjalan",
+     "startMs": 540,
+     "endMs": 1060
+    },
+    {
+     "token": "menuju",
+     "startMs": 1060,
+     "endMs": 1600
+    },
+    {
+     "token": "kamar",
+     "startMs": 1600,
+     "endMs": 2040
+    },
+    {
+     "token": "mandi",
+     "startMs": 2040,
+     "endMs": 2540
+    },
+    {
+     "token": "untuk",
+     "startMs": 2540,
+     "endMs": 2840
+    },
+    {
+     "token": "berwudhu",
+     "startMs": 2840,
+     "endMs": 3700
+    },
+    {
+     "token": "sebelum",
+     "startMs": 3700,
+     "endMs": 4260
+    },
+    {
+     "token": "Sholat",
+     "startMs": 4260,
+     "endMs": 4580
+    },
+    {
+     "token": "Shubuh.",
+     "startMs": 4580,
+     "endMs": 5060
+    }
+   ]
+  },
+  {
+   "text": "Ibu tersenyum, “Pagi yang baik dimulai dengan syukur, Faris.”",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 360,
+     "endMs": 960
+    },
+    {
+     "token": "“Pagi",
+     "startMs": 1440,
+     "endMs": 1920
+    },
+    {
+     "token": "yang",
+     "startMs": 1920,
+     "endMs": 2060
+    },
+    {
+     "token": "baik",
+     "startMs": 2060,
+     "endMs": 2380
+    },
+    {
+     "token": "dimulai",
+     "startMs": 2380,
+     "endMs": 3060
+    },
+    {
+     "token": "dengan",
+     "startMs": 3060,
+     "endMs": 3340
+    },
+    {
+     "token": "syukur,",
+     "startMs": 3340,
+     "endMs": 3920
+    },
+    {
+     "token": "Faris.”",
+     "startMs": 3920,
+     "endMs": 4620
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,547 @@
+{
+ "version": 1,
+ "id": "memakai-sepatu-sendiri",
+ "title": "Memakai Sepatu Sendiri",
+ "locale": "id-ID",
+ "category": "aktivitas",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi ini, Bimo bersiap berangkat ke sekolah bersama Ibu.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "ini,",
+     "startMs": 340,
+     "endMs": 800
+    },
+    {
+     "token": "Bimo",
+     "startMs": 1140,
+     "endMs": 1540
+    },
+    {
+     "token": "bersiap",
+     "startMs": 1540,
+     "endMs": 2260
+    },
+    {
+     "token": "berangkat",
+     "startMs": 2260,
+     "endMs": 2860
+    },
+    {
+     "token": "ke",
+     "startMs": 2860,
+     "endMs": 2960
+    },
+    {
+     "token": "sekolah",
+     "startMs": 2960,
+     "endMs": 3600
+    },
+    {
+     "token": "bersama",
+     "startMs": 3600,
+     "endMs": 4160
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 4160,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Sepatu merah Bimo menunggu rapi di teras rumah.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Sepatu",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "merah",
+     "startMs": 540,
+     "endMs": 860
+    },
+    {
+     "token": "Bimo",
+     "startMs": 860,
+     "endMs": 1280
+    },
+    {
+     "token": "menunggu",
+     "startMs": 1280,
+     "endMs": 2140
+    },
+    {
+     "token": "rapi",
+     "startMs": 2140,
+     "endMs": 2980
+    },
+    {
+     "token": "di",
+     "startMs": 2980,
+     "endMs": 3180
+    },
+    {
+     "token": "teras",
+     "startMs": 3180,
+     "endMs": 3640
+    },
+    {
+     "token": "rumah.",
+     "startMs": 3640,
+     "endMs": 3940
+    }
+   ]
+  },
+  {
+   "text": "Bimo duduk di bangku kayu dekat pintu rumah.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Bimo",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "duduk",
+     "startMs": 520,
+     "endMs": 1060
+    },
+    {
+     "token": "di",
+     "startMs": 1060,
+     "endMs": 1240
+    },
+    {
+     "token": "bangku",
+     "startMs": 1240,
+     "endMs": 1760
+    },
+    {
+     "token": "kayu",
+     "startMs": 1760,
+     "endMs": 2240
+    },
+    {
+     "token": "dekat",
+     "startMs": 2240,
+     "endMs": 2640
+    },
+    {
+     "token": "pintu",
+     "startMs": 2640,
+     "endMs": 3040
+    },
+    {
+     "token": "rumah.",
+     "startMs": 3040,
+     "endMs": 3260
+    }
+   ]
+  },
+  {
+   "text": "Ia meletakkan kedua sepatu berdampingan di lantai teras.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 280,
+     "endMs": 1020
+    },
+    {
+     "token": "kedua",
+     "startMs": 1020,
+     "endMs": 1520
+    },
+    {
+     "token": "sepatu",
+     "startMs": 1520,
+     "endMs": 2140
+    },
+    {
+     "token": "berdampingan",
+     "startMs": 2140,
+     "endMs": 3040
+    },
+    {
+     "token": "di",
+     "startMs": 3040,
+     "endMs": 3240
+    },
+    {
+     "token": "lantai",
+     "startMs": 3240,
+     "endMs": 3780
+    },
+    {
+     "token": "teras.",
+     "startMs": 3780,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Bagian melengkung kedua sepatu saling berdekatan di tengah.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Bagian",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "melengkung",
+     "startMs": 620,
+     "endMs": 1160
+    },
+    {
+     "token": "kedua",
+     "startMs": 1160,
+     "endMs": 1700
+    },
+    {
+     "token": "sepatu",
+     "startMs": 1700,
+     "endMs": 2420
+    },
+    {
+     "token": "saling",
+     "startMs": 2420,
+     "endMs": 2960
+    },
+    {
+     "token": "berdekatan",
+     "startMs": 2960,
+     "endMs": 3620
+    },
+    {
+     "token": "di",
+     "startMs": 3620,
+     "endMs": 3820
+    },
+    {
+     "token": "tengah.",
+     "startMs": 3820,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Bimo membuka perekat sepatu kanan dengan kedua tangannya.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Bimo",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "membuka",
+     "startMs": 480,
+     "endMs": 1040
+    },
+    {
+     "token": "perekat",
+     "startMs": 1040,
+     "endMs": 1480
+    },
+    {
+     "token": "sepatu",
+     "startMs": 1480,
+     "endMs": 1930
+    },
+    {
+     "token": "kanan",
+     "startMs": 1930,
+     "endMs": 2380
+    },
+    {
+     "token": "dengan",
+     "startMs": 2380,
+     "endMs": 2660
+    },
+    {
+     "token": "kedua",
+     "startMs": 2660,
+     "endMs": 3300
+    },
+    {
+     "token": "tangannya.",
+     "startMs": 3300,
+     "endMs": 3880
+    }
+   ]
+  },
+  {
+   "text": "Kaki kanan Bimo masuk perlahan sampai tumitnya pas.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Kaki",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "kanan",
+     "startMs": 340,
+     "endMs": 700
+    },
+    {
+     "token": "Bimo",
+     "startMs": 700,
+     "endMs": 1060
+    },
+    {
+     "token": "masuk",
+     "startMs": 1060,
+     "endMs": 1720
+    },
+    {
+     "token": "perlahan",
+     "startMs": 1720,
+     "endMs": 2460
+    },
+    {
+     "token": "sampai",
+     "startMs": 2460,
+     "endMs": 2840
+    },
+    {
+     "token": "tumitnya",
+     "startMs": 2840,
+     "endMs": 3620
+    },
+    {
+     "token": "pas.",
+     "startMs": 3620,
+     "endMs": 4000
+    }
+   ]
+  },
+  {
+   "text": "Ia menekan perekat sepatu kanan hingga terdengar bunyi krek.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "menekan",
+     "startMs": 500,
+     "endMs": 980
+    },
+    {
+     "token": "perekat",
+     "startMs": 980,
+     "endMs": 1400
+    },
+    {
+     "token": "sepatu",
+     "startMs": 1400,
+     "endMs": 1840
+    },
+    {
+     "token": "kanan",
+     "startMs": 1840,
+     "endMs": 2400
+    },
+    {
+     "token": "hingga",
+     "startMs": 2400,
+     "endMs": 2940
+    },
+    {
+     "token": "terdengar",
+     "startMs": 2940,
+     "endMs": 3640
+    },
+    {
+     "token": "bunyi",
+     "startMs": 3640,
+     "endMs": 4180
+    },
+    {
+     "token": "krek.",
+     "startMs": 4180,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Bimo membuka perekat sepatu kiri lalu memasukkan kaki kirinya.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Bimo",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "membuka",
+     "startMs": 460,
+     "endMs": 940
+    },
+    {
+     "token": "perekat",
+     "startMs": 940,
+     "endMs": 1500
+    },
+    {
+     "token": "sepatu",
+     "startMs": 1500,
+     "endMs": 1900
+    },
+    {
+     "token": "kiri",
+     "startMs": 1900,
+     "endMs": 2280
+    },
+    {
+     "token": "lalu",
+     "startMs": 2600,
+     "endMs": 2960
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 2960,
+     "endMs": 3640
+    },
+    {
+     "token": "kaki",
+     "startMs": 3640,
+     "endMs": 4100
+    },
+    {
+     "token": "kirinya.",
+     "startMs": 4100,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Ia menekan perekatnya, lalu berdiri dan melompat kecil.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "menekan",
+     "startMs": 560,
+     "endMs": 1000
+    },
+    {
+     "token": "perekatnya,",
+     "startMs": 1000,
+     "endMs": 1700
+    },
+    {
+     "token": "lalu",
+     "startMs": 2080,
+     "endMs": 2340
+    },
+    {
+     "token": "berdiri",
+     "startMs": 2340,
+     "endMs": 2920
+    },
+    {
+     "token": "dan",
+     "startMs": 2920,
+     "endMs": 3320
+    },
+    {
+     "token": "melompat",
+     "startMs": 3320,
+     "endMs": 4180
+    },
+    {
+     "token": "kecil.",
+     "startMs": 4180,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Hebat! Bimo memakai sepatu sendiri tanpa terbalik hari ini.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Hebat!",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "Bimo",
+     "startMs": 980,
+     "endMs": 1340
+    },
+    {
+     "token": "memakai",
+     "startMs": 1340,
+     "endMs": 1760
+    },
+    {
+     "token": "sepatu",
+     "startMs": 1760,
+     "endMs": 2160
+    },
+    {
+     "token": "sendiri",
+     "startMs": 2160,
+     "endMs": 2560
+    },
+    {
+     "token": "tanpa",
+     "startMs": 2560,
+     "endMs": 3220
+    },
+    {
+     "token": "terbalik",
+     "startMs": 3220,
+     "endMs": 3880
+    },
+    {
+     "token": "hari",
+     "startMs": 3880,
+     "endMs": 4080
+    },
+    {
+     "token": "ini.",
+     "startMs": 4080,
+     "endMs": 4360
+    }
+   ]
+  }
+ ]
+}

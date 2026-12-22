@@ -1,0 +1,594 @@
+{
+ "version": 1,
+ "id": "abu-nawas-dan-kendi-ajaib",
+ "title": "Abu Nawas dan Kendi Ajaib",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di kota Baghdad, Abu Nawas menyapa tetangganya, Ibu Laila.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "kota",
+     "startMs": 280,
+     "endMs": 640
+    },
+    {
+     "token": "Baghdad,",
+     "startMs": 640,
+     "endMs": 1300
+    },
+    {
+     "token": "Abu",
+     "startMs": 1660,
+     "endMs": 1860
+    },
+    {
+     "token": "Nawas",
+     "startMs": 1860,
+     "endMs": 2300
+    },
+    {
+     "token": "menyapa",
+     "startMs": 2300,
+     "endMs": 2760
+    },
+    {
+     "token": "tetangganya,",
+     "startMs": 2760,
+     "endMs": 3600
+    },
+    {
+     "token": "Ibu",
+     "startMs": 3600,
+     "endMs": 4080
+    },
+    {
+     "token": "Laila.",
+     "startMs": 4080,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Ibu Laila memegang kendi tanah liat bergaris kuning.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "Laila",
+     "startMs": 320,
+     "endMs": 900
+    },
+    {
+     "token": "memegang",
+     "startMs": 900,
+     "endMs": 1520
+    },
+    {
+     "token": "kendi",
+     "startMs": 1520,
+     "endMs": 2120
+    },
+    {
+     "token": "tanah",
+     "startMs": 2120,
+     "endMs": 2580
+    },
+    {
+     "token": "liat",
+     "startMs": 2580,
+     "endMs": 3000
+    },
+    {
+     "token": "bergaris",
+     "startMs": 3000,
+     "endMs": 3520
+    },
+    {
+     "token": "kuning.",
+     "startMs": 3520,
+     "endMs": 3940
+    }
+   ]
+  },
+  {
+   "text": "“Kendi ini ajaib, airnya selalu cepat habis,” katanya.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Kendi",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "ini",
+     "startMs": 340,
+     "endMs": 760
+    },
+    {
+     "token": "ajaib,",
+     "startMs": 760,
+     "endMs": 1600
+    },
+    {
+     "token": "airnya",
+     "startMs": 2080,
+     "endMs": 2500
+    },
+    {
+     "token": "selalu",
+     "startMs": 2500,
+     "endMs": 3160
+    },
+    {
+     "token": "cepat",
+     "startMs": 3160,
+     "endMs": 3540
+    },
+    {
+     "token": "habis,”",
+     "startMs": 3540,
+     "endMs": 4000
+    },
+    {
+     "token": "katanya.",
+     "startMs": 4000,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Abu Nawas tersenyum dan meminta izin memeriksa kendi itu.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Abu",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "Nawas",
+     "startMs": 360,
+     "endMs": 720
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 720,
+     "endMs": 1460
+    },
+    {
+     "token": "dan",
+     "startMs": 1640,
+     "endMs": 1760
+    },
+    {
+     "token": "meminta",
+     "startMs": 1760,
+     "endMs": 2480
+    },
+    {
+     "token": "izin",
+     "startMs": 2480,
+     "endMs": 2940
+    },
+    {
+     "token": "memeriksa",
+     "startMs": 2940,
+     "endMs": 3640
+    },
+    {
+     "token": "kendi",
+     "startMs": 3640,
+     "endMs": 4140
+    },
+    {
+     "token": "itu.",
+     "startMs": 4140,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Ia mengisi kendi dengan air dari sumur batu.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "mengisi",
+     "startMs": 300,
+     "endMs": 820
+    },
+    {
+     "token": "kendi",
+     "startMs": 820,
+     "endMs": 1300
+    },
+    {
+     "token": "dengan",
+     "startMs": 1300,
+     "endMs": 1700
+    },
+    {
+     "token": "air",
+     "startMs": 1700,
+     "endMs": 2360
+    },
+    {
+     "token": "dari",
+     "startMs": 2360,
+     "endMs": 2760
+    },
+    {
+     "token": "sumur",
+     "startMs": 2760,
+     "endMs": 3260
+    },
+    {
+     "token": "batu.",
+     "startMs": 3260,
+     "endMs": 3720
+    }
+   ]
+  },
+  {
+   "text": "Tetes kecil jatuh dari retakan halus di bawah kendi.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Tetes",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "kecil",
+     "startMs": 400,
+     "endMs": 800
+    },
+    {
+     "token": "jatuh",
+     "startMs": 800,
+     "endMs": 1500
+    },
+    {
+     "token": "dari",
+     "startMs": 1500,
+     "endMs": 1840
+    },
+    {
+     "token": "retakan",
+     "startMs": 1840,
+     "endMs": 2560
+    },
+    {
+     "token": "halus",
+     "startMs": 2560,
+     "endMs": 3140
+    },
+    {
+     "token": "di",
+     "startMs": 3140,
+     "endMs": 3280
+    },
+    {
+     "token": "bawah",
+     "startMs": 3280,
+     "endMs": 3620
+    },
+    {
+     "token": "kendi.",
+     "startMs": 3620,
+     "endMs": 3900
+    }
+   ]
+  },
+  {
+   "text": "“Bukan ajaib, kendinya bocor,” kata Abu Nawas lembut.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "“Bukan",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "ajaib,",
+     "startMs": 360,
+     "endMs": 1000
+    },
+    {
+     "token": "kendinya",
+     "startMs": 1280,
+     "endMs": 1660
+    },
+    {
+     "token": "bocor,”",
+     "startMs": 1660,
+     "endMs": 2320
+    },
+    {
+     "token": "kata",
+     "startMs": 2320,
+     "endMs": 2860
+    },
+    {
+     "token": "Abu",
+     "startMs": 2860,
+     "endMs": 3220
+    },
+    {
+     "token": "Nawas",
+     "startMs": 3220,
+     "endMs": 3640
+    },
+    {
+     "token": "lembut.",
+     "startMs": 3640,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Ia menambal retakan itu dengan tanah liat basah.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "menambal",
+     "startMs": 320,
+     "endMs": 1100
+    },
+    {
+     "token": "retakan",
+     "startMs": 1100,
+     "endMs": 1520
+    },
+    {
+     "token": "itu",
+     "startMs": 1520,
+     "endMs": 1900
+    },
+    {
+     "token": "dengan",
+     "startMs": 1900,
+     "endMs": 2240
+    },
+    {
+     "token": "tanah",
+     "startMs": 2240,
+     "endMs": 2860
+    },
+    {
+     "token": "liat",
+     "startMs": 2860,
+     "endMs": 3180
+    },
+    {
+     "token": "basah.",
+     "startMs": 3180,
+     "endMs": 3660
+    }
+   ]
+  },
+  {
+   "text": "Kendi dijemur di bawah matahari sampai tambalannya kering.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Kendi",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "dijemur",
+     "startMs": 340,
+     "endMs": 1280
+    },
+    {
+     "token": "di",
+     "startMs": 1280,
+     "endMs": 1480
+    },
+    {
+     "token": "bawah",
+     "startMs": 1480,
+     "endMs": 1860
+    },
+    {
+     "token": "matahari",
+     "startMs": 1860,
+     "endMs": 2440
+    },
+    {
+     "token": "sampai",
+     "startMs": 2660,
+     "endMs": 3000
+    },
+    {
+     "token": "tambalannya",
+     "startMs": 3000,
+     "endMs": 3880
+    },
+    {
+     "token": "kering.",
+     "startMs": 3880,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Abu Nawas mengisi kendi itu lagi dengan hati-hati.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Abu",
+     "startMs": 0,
+     "endMs": 410
+    },
+    {
+     "token": "Nawas",
+     "startMs": 410,
+     "endMs": 820
+    },
+    {
+     "token": "mengisi",
+     "startMs": 820,
+     "endMs": 1460
+    },
+    {
+     "token": "kendi",
+     "startMs": 1460,
+     "endMs": 2040
+    },
+    {
+     "token": "itu",
+     "startMs": 2040,
+     "endMs": 2340
+    },
+    {
+     "token": "lagi",
+     "startMs": 2340,
+     "endMs": 2780
+    },
+    {
+     "token": "dengan",
+     "startMs": 2780,
+     "endMs": 3320
+    },
+    {
+     "token": "hati-hati.",
+     "startMs": 3320,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Kali ini, air di dalam kendi tetap penuh.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Kali",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "ini,",
+     "startMs": 300,
+     "endMs": 660
+    },
+    {
+     "token": "air",
+     "startMs": 1040,
+     "endMs": 1420
+    },
+    {
+     "token": "di",
+     "startMs": 1420,
+     "endMs": 1580
+    },
+    {
+     "token": "dalam",
+     "startMs": 1580,
+     "endMs": 1800
+    },
+    {
+     "token": "kendi",
+     "startMs": 1800,
+     "endMs": 2180
+    },
+    {
+     "token": "tetap",
+     "startMs": 2180,
+     "endMs": 3080
+    },
+    {
+     "token": "penuh.",
+     "startMs": 3080,
+     "endMs": 3420
+    }
+   ]
+  },
+  {
+   "text": "Ibu Laila tertawa dan menyiram bunga bersama Abu Nawas.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "Laila",
+     "startMs": 300,
+     "endMs": 740
+    },
+    {
+     "token": "tertawa",
+     "startMs": 740,
+     "endMs": 1320
+    },
+    {
+     "token": "dan",
+     "startMs": 1320,
+     "endMs": 1840
+    },
+    {
+     "token": "menyiram",
+     "startMs": 1840,
+     "endMs": 2580
+    },
+    {
+     "token": "bunga",
+     "startMs": 2580,
+     "endMs": 3040
+    },
+    {
+     "token": "bersama",
+     "startMs": 3040,
+     "endMs": 3540
+    },
+    {
+     "token": "Abu",
+     "startMs": 3540,
+     "endMs": 3940
+    },
+    {
+     "token": "Nawas.",
+     "startMs": 3940,
+     "endMs": 4460
+    }
+   ]
+  }
+ ]
+}

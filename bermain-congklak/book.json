@@ -1,0 +1,634 @@
+{
+ "version": 1,
+ "id": "bermain-congklak",
+ "title": "Bermain Congklak",
+ "locale": "id-ID",
+ "category": "aktivitas",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Fandi membawa papan congklak kayu ke beranda rumah Nadia.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Fandi",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "membawa",
+     "startMs": 400,
+     "endMs": 1020
+    },
+    {
+     "token": "papan",
+     "startMs": 1020,
+     "endMs": 1580
+    },
+    {
+     "token": "congklak",
+     "startMs": 1580,
+     "endMs": 2080
+    },
+    {
+     "token": "kayu",
+     "startMs": 2080,
+     "endMs": 2700
+    },
+    {
+     "token": "ke",
+     "startMs": 2700,
+     "endMs": 2980
+    },
+    {
+     "token": "beranda",
+     "startMs": 2980,
+     "endMs": 3580
+    },
+    {
+     "token": "rumah",
+     "startMs": 3580,
+     "endMs": 3960
+    },
+    {
+     "token": "Nadia.",
+     "startMs": 3960,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Nadia menghitung lubang kecilnya. “Tujuh di sisiku, tujuh di sisimu.”",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Nadia",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "menghitung",
+     "startMs": 460,
+     "endMs": 1040
+    },
+    {
+     "token": "lubang",
+     "startMs": 1040,
+     "endMs": 1540
+    },
+    {
+     "token": "kecilnya.",
+     "startMs": 1540,
+     "endMs": 2120
+    },
+    {
+     "token": "“Tujuh",
+     "startMs": 2640,
+     "endMs": 3000
+    },
+    {
+     "token": "di",
+     "startMs": 3000,
+     "endMs": 3120
+    },
+    {
+     "token": "sisiku,",
+     "startMs": 3120,
+     "endMs": 3660
+    },
+    {
+     "token": "tujuh",
+     "startMs": 4040,
+     "endMs": 4380
+    },
+    {
+     "token": "di",
+     "startMs": 4380,
+     "endMs": 4520
+    },
+    {
+     "token": "sisimu.”",
+     "startMs": 4520,
+     "endMs": 4940
+    }
+   ]
+  },
+  {
+   "text": "Dua lubang besar di kedua ujung papan disebut lumbung.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Dua",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "lubang",
+     "startMs": 420,
+     "endMs": 780
+    },
+    {
+     "token": "besar",
+     "startMs": 780,
+     "endMs": 1100
+    },
+    {
+     "token": "di",
+     "startMs": 1100,
+     "endMs": 1460
+    },
+    {
+     "token": "kedua",
+     "startMs": 1460,
+     "endMs": 2020
+    },
+    {
+     "token": "ujung",
+     "startMs": 2020,
+     "endMs": 2320
+    },
+    {
+     "token": "papan",
+     "startMs": 2320,
+     "endMs": 2820
+    },
+    {
+     "token": "disebut",
+     "startMs": 2820,
+     "endMs": 3520
+    },
+    {
+     "token": "lumbung.",
+     "startMs": 3520,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Mereka mengisi setiap lubang kecil dengan tujuh biji kerang.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Mereka",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "mengisi",
+     "startMs": 380,
+     "endMs": 1000
+    },
+    {
+     "token": "setiap",
+     "startMs": 1000,
+     "endMs": 1800
+    },
+    {
+     "token": "lubang",
+     "startMs": 1800,
+     "endMs": 2120
+    },
+    {
+     "token": "kecil",
+     "startMs": 2120,
+     "endMs": 2540
+    },
+    {
+     "token": "dengan",
+     "startMs": 2540,
+     "endMs": 2900
+    },
+    {
+     "token": "tujuh",
+     "startMs": 2900,
+     "endMs": 3740
+    },
+    {
+     "token": "biji",
+     "startMs": 3740,
+     "endMs": 4200
+    },
+    {
+     "token": "kerang.",
+     "startMs": 4200,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Lumbung dibiarkan kosong. “Siapa mulai?” tanya Fandi sambil tersenyum.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Lumbung",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "dibiarkan",
+     "startMs": 560,
+     "endMs": 1020
+    },
+    {
+     "token": "kosong.",
+     "startMs": 1020,
+     "endMs": 1620
+    },
+    {
+     "token": "“Siapa",
+     "startMs": 2280,
+     "endMs": 2700
+    },
+    {
+     "token": "mulai?”",
+     "startMs": 2700,
+     "endMs": 3160
+    },
+    {
+     "token": "tanya",
+     "startMs": 3580,
+     "endMs": 3780
+    },
+    {
+     "token": "Fandi",
+     "startMs": 3780,
+     "endMs": 4240
+    },
+    {
+     "token": "sambil",
+     "startMs": 4240,
+     "endMs": 4900
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 4900,
+     "endMs": 5520
+    }
+   ]
+  },
+  {
+   "text": "Nadia mengambil semua biji dari satu lubang sisinya.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Nadia",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "mengambil",
+     "startMs": 600,
+     "endMs": 1240
+    },
+    {
+     "token": "semua",
+     "startMs": 1240,
+     "endMs": 1600
+    },
+    {
+     "token": "biji",
+     "startMs": 1600,
+     "endMs": 2260
+    },
+    {
+     "token": "dari",
+     "startMs": 2260,
+     "endMs": 2520
+    },
+    {
+     "token": "satu",
+     "startMs": 2520,
+     "endMs": 3140
+    },
+    {
+     "token": "lubang",
+     "startMs": 3140,
+     "endMs": 3640
+    },
+    {
+     "token": "sisinya.",
+     "startMs": 3640,
+     "endMs": 4240
+    }
+   ]
+  },
+  {
+   "text": "Ia menjatuhkan biji satu per satu searah jarum jam.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "menjatuhkan",
+     "startMs": 340,
+     "endMs": 1240
+    },
+    {
+     "token": "biji",
+     "startMs": 1240,
+     "endMs": 1760
+    },
+    {
+     "token": "satu",
+     "startMs": 1760,
+     "endMs": 2280
+    },
+    {
+     "token": "per",
+     "startMs": 2280,
+     "endMs": 2610
+    },
+    {
+     "token": "satu",
+     "startMs": 2610,
+     "endMs": 2940
+    },
+    {
+     "token": "searah",
+     "startMs": 2940,
+     "endMs": 3780
+    },
+    {
+     "token": "jarum",
+     "startMs": 3780,
+     "endMs": 4240
+    },
+    {
+     "token": "jam.",
+     "startMs": 4240,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Biji terakhir masuk lumbung Nadia, jadi ia bermain lagi.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Biji",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "terakhir",
+     "startMs": 540,
+     "endMs": 1080
+    },
+    {
+     "token": "masuk",
+     "startMs": 1080,
+     "endMs": 1500
+    },
+    {
+     "token": "lumbung",
+     "startMs": 1500,
+     "endMs": 2020
+    },
+    {
+     "token": "Nadia,",
+     "startMs": 2020,
+     "endMs": 2600
+    },
+    {
+     "token": "jadi",
+     "startMs": 2840,
+     "endMs": 3140
+    },
+    {
+     "token": "ia",
+     "startMs": 3140,
+     "endMs": 3800
+    },
+    {
+     "token": "bermain",
+     "startMs": 3800,
+     "endMs": 4400
+    },
+    {
+     "token": "lagi.",
+     "startMs": 4400,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "Kini giliran Fandi. Nadia menunggu sambil menghitung biji lumbungnya.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Kini",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "giliran",
+     "startMs": 340,
+     "endMs": 960
+    },
+    {
+     "token": "Fandi.",
+     "startMs": 960,
+     "endMs": 1400
+    },
+    {
+     "token": "Nadia",
+     "startMs": 2000,
+     "endMs": 2480
+    },
+    {
+     "token": "menunggu",
+     "startMs": 2480,
+     "endMs": 3020
+    },
+    {
+     "token": "sambil",
+     "startMs": 3020,
+     "endMs": 3620
+    },
+    {
+     "token": "menghitung",
+     "startMs": 3620,
+     "endMs": 4160
+    },
+    {
+     "token": "biji",
+     "startMs": 4160,
+     "endMs": 4680
+    },
+    {
+     "token": "lumbungnya.",
+     "startMs": 4680,
+     "endMs": 5260
+    }
+   ]
+  },
+  {
+   "text": "Mereka bermain bergantian, sabar menunggu, dan tetap tertawa bersama.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Mereka",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "bermain",
+     "startMs": 400,
+     "endMs": 940
+    },
+    {
+     "token": "bergantian,",
+     "startMs": 940,
+     "endMs": 1700
+    },
+    {
+     "token": "sabar",
+     "startMs": 2120,
+     "endMs": 2440
+    },
+    {
+     "token": "menunggu,",
+     "startMs": 2440,
+     "endMs": 2960
+    },
+    {
+     "token": "dan",
+     "startMs": 2960,
+     "endMs": 3300
+    },
+    {
+     "token": "tetap",
+     "startMs": 3300,
+     "endMs": 4040
+    },
+    {
+     "token": "tertawa",
+     "startMs": 4040,
+     "endMs": 4480
+    },
+    {
+     "token": "bersama.",
+     "startMs": 4480,
+     "endMs": 5020
+    }
+   ]
+  },
+  {
+   "text": "Saat lubang kecil kosong, mereka menghitung biji di lumbung.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "lubang",
+     "startMs": 440,
+     "endMs": 940
+    },
+    {
+     "token": "kecil",
+     "startMs": 940,
+     "endMs": 1300
+    },
+    {
+     "token": "kosong,",
+     "startMs": 1300,
+     "endMs": 1900
+    },
+    {
+     "token": "mereka",
+     "startMs": 1900,
+     "endMs": 2640
+    },
+    {
+     "token": "menghitung",
+     "startMs": 2640,
+     "endMs": 3480
+    },
+    {
+     "token": "biji",
+     "startMs": 3480,
+     "endMs": 4060
+    },
+    {
+     "token": "di",
+     "startMs": 4060,
+     "endMs": 4280
+    },
+    {
+     "token": "lumbung.",
+     "startMs": 4280,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Biji terbanyak menentukan pemenang, dan keduanya tetap tertawa bersahabat.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Biji",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "terbanyak",
+     "startMs": 500,
+     "endMs": 1080
+    },
+    {
+     "token": "menentukan",
+     "startMs": 1080,
+     "endMs": 1640
+    },
+    {
+     "token": "pemenang,",
+     "startMs": 1640,
+     "endMs": 2180
+    },
+    {
+     "token": "dan",
+     "startMs": 2580,
+     "endMs": 2820
+    },
+    {
+     "token": "keduanya",
+     "startMs": 2820,
+     "endMs": 3440
+    },
+    {
+     "token": "tetap",
+     "startMs": 3440,
+     "endMs": 3840
+    },
+    {
+     "token": "tertawa",
+     "startMs": 3840,
+     "endMs": 4440
+    },
+    {
+     "token": "bersahabat.",
+     "startMs": 4440,
+     "endMs": 5260
+    }
+   ]
+  }
+ ]
+}

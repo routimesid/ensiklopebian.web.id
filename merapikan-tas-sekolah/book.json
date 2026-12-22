@@ -1,0 +1,582 @@
+{
+ "version": 1,
+ "id": "merapikan-tas-sekolah",
+ "title": "Merapikan Tas Sekolah",
+ "locale": "id-ID",
+ "category": "aktivitas",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Malam ini, Raka menyiapkan tas sekolah untuk besok pagi.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Malam",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "ini,",
+     "startMs": 380,
+     "endMs": 760
+    },
+    {
+     "token": "Raka",
+     "startMs": 1080,
+     "endMs": 1480
+    },
+    {
+     "token": "menyiapkan",
+     "startMs": 1480,
+     "endMs": 2200
+    },
+    {
+     "token": "tas",
+     "startMs": 2200,
+     "endMs": 2520
+    },
+    {
+     "token": "sekolah",
+     "startMs": 2520,
+     "endMs": 3160
+    },
+    {
+     "token": "untuk",
+     "startMs": 3160,
+     "endMs": 3460
+    },
+    {
+     "token": "besok",
+     "startMs": 3460,
+     "endMs": 4040
+    },
+    {
+     "token": "pagi.",
+     "startMs": 4040,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Ia mengeluarkan semua isi tas ke atas meja belajar.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "mengeluarkan",
+     "startMs": 320,
+     "endMs": 1040
+    },
+    {
+     "token": "semua",
+     "startMs": 1040,
+     "endMs": 1680
+    },
+    {
+     "token": "isi",
+     "startMs": 1680,
+     "endMs": 2080
+    },
+    {
+     "token": "tas",
+     "startMs": 2080,
+     "endMs": 2480
+    },
+    {
+     "token": "ke",
+     "startMs": 2480,
+     "endMs": 2860
+    },
+    {
+     "token": "atas",
+     "startMs": 2860,
+     "endMs": 3320
+    },
+    {
+     "token": "meja",
+     "startMs": 3320,
+     "endMs": 3600
+    },
+    {
+     "token": "belajar.",
+     "startMs": 3600,
+     "endMs": 4080
+    }
+   ]
+  },
+  {
+   "text": "Ada buku biru, kotak pensil kuning, dan botol minum hijau.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ada",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "buku",
+     "startMs": 340,
+     "endMs": 820
+    },
+    {
+     "token": "biru,",
+     "startMs": 820,
+     "endMs": 1440
+    },
+    {
+     "token": "kotak",
+     "startMs": 1700,
+     "endMs": 1980
+    },
+    {
+     "token": "pensil",
+     "startMs": 1980,
+     "endMs": 2260
+    },
+    {
+     "token": "kuning,",
+     "startMs": 2260,
+     "endMs": 2960
+    },
+    {
+     "token": "dan",
+     "startMs": 2960,
+     "endMs": 3260
+    },
+    {
+     "token": "botol",
+     "startMs": 3260,
+     "endMs": 3860
+    },
+    {
+     "token": "minum",
+     "startMs": 3860,
+     "endMs": 4260
+    },
+    {
+     "token": "hijau.",
+     "startMs": 4260,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Raka memeriksa jadwal pelajaran untuk besok pagi dengan teliti.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Raka",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "memeriksa",
+     "startMs": 440,
+     "endMs": 1240
+    },
+    {
+     "token": "jadwal",
+     "startMs": 1240,
+     "endMs": 1660
+    },
+    {
+     "token": "pelajaran",
+     "startMs": 1660,
+     "endMs": 2260
+    },
+    {
+     "token": "untuk",
+     "startMs": 2260,
+     "endMs": 2560
+    },
+    {
+     "token": "besok",
+     "startMs": 2560,
+     "endMs": 3020
+    },
+    {
+     "token": "pagi",
+     "startMs": 3020,
+     "endMs": 3520
+    },
+    {
+     "token": "dengan",
+     "startMs": 3520,
+     "endMs": 3740
+    },
+    {
+     "token": "teliti.",
+     "startMs": 3740,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Buku biru dimasukkan tegak ke bagian belakang tas merah.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Buku",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "biru",
+     "startMs": 520,
+     "endMs": 1040
+    },
+    {
+     "token": "dimasukkan",
+     "startMs": 1040,
+     "endMs": 1640
+    },
+    {
+     "token": "tegak",
+     "startMs": 1640,
+     "endMs": 2400
+    },
+    {
+     "token": "ke",
+     "startMs": 2400,
+     "endMs": 2640
+    },
+    {
+     "token": "bagian",
+     "startMs": 2640,
+     "endMs": 3180
+    },
+    {
+     "token": "belakang",
+     "startMs": 3180,
+     "endMs": 3660
+    },
+    {
+     "token": "tas",
+     "startMs": 3660,
+     "endMs": 4060
+    },
+    {
+     "token": "merah.",
+     "startMs": 4060,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Kotak pensil kuning diletakkan di depan buku biru itu.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Kotak",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "pensil",
+     "startMs": 460,
+     "endMs": 880
+    },
+    {
+     "token": "kuning",
+     "startMs": 880,
+     "endMs": 1460
+    },
+    {
+     "token": "diletakkan",
+     "startMs": 1460,
+     "endMs": 2500
+    },
+    {
+     "token": "di",
+     "startMs": 2500,
+     "endMs": 2680
+    },
+    {
+     "token": "depan",
+     "startMs": 2680,
+     "endMs": 3340
+    },
+    {
+     "token": "buku",
+     "startMs": 3340,
+     "endMs": 3760
+    },
+    {
+     "token": "biru",
+     "startMs": 3760,
+     "endMs": 4200
+    },
+    {
+     "token": "itu.",
+     "startMs": 4200,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Botol minum hijau dimasukkan ke saku samping tas merah.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Botol",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "minum",
+     "startMs": 500,
+     "endMs": 800
+    },
+    {
+     "token": "hijau",
+     "startMs": 800,
+     "endMs": 1400
+    },
+    {
+     "token": "dimasukkan",
+     "startMs": 1400,
+     "endMs": 2400
+    },
+    {
+     "token": "ke",
+     "startMs": 2400,
+     "endMs": 2640
+    },
+    {
+     "token": "saku",
+     "startMs": 2640,
+     "endMs": 3140
+    },
+    {
+     "token": "samping",
+     "startMs": 3140,
+     "endMs": 3680
+    },
+    {
+     "token": "tas",
+     "startMs": 3680,
+     "endMs": 3900
+    },
+    {
+     "token": "merah.",
+     "startMs": 3900,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Ibu memberikan kotak bekal oranye untuk bekal besok pagi.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "memberikan",
+     "startMs": 380,
+     "endMs": 960
+    },
+    {
+     "token": "kotak",
+     "startMs": 960,
+     "endMs": 1620
+    },
+    {
+     "token": "bekal",
+     "startMs": 1620,
+     "endMs": 1940
+    },
+    {
+     "token": "oranye",
+     "startMs": 1940,
+     "endMs": 2440
+    },
+    {
+     "token": "untuk",
+     "startMs": 2440,
+     "endMs": 2980
+    },
+    {
+     "token": "bekal",
+     "startMs": 2980,
+     "endMs": 3780
+    },
+    {
+     "token": "besok",
+     "startMs": 3780,
+     "endMs": 4100
+    },
+    {
+     "token": "pagi.",
+     "startMs": 4100,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Raka meletakkan kotak bekal ke dalam tas merahnya.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Raka",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 460,
+     "endMs": 1140
+    },
+    {
+     "token": "kotak",
+     "startMs": 1140,
+     "endMs": 1680
+    },
+    {
+     "token": "bekal",
+     "startMs": 1680,
+     "endMs": 2160
+    },
+    {
+     "token": "ke",
+     "startMs": 2160,
+     "endMs": 2300
+    },
+    {
+     "token": "dalam",
+     "startMs": 2300,
+     "endMs": 2540
+    },
+    {
+     "token": "tas",
+     "startMs": 2540,
+     "endMs": 2940
+    },
+    {
+     "token": "merahnya.",
+     "startMs": 2940,
+     "endMs": 3580
+    }
+   ]
+  },
+  {
+   "text": "Raka menutup tas merah lalu meletakkannya dekat pintu kamar.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Raka",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "menutup",
+     "startMs": 440,
+     "endMs": 1160
+    },
+    {
+     "token": "tas",
+     "startMs": 1160,
+     "endMs": 1400
+    },
+    {
+     "token": "merah",
+     "startMs": 1400,
+     "endMs": 1960
+    },
+    {
+     "token": "lalu",
+     "startMs": 2260,
+     "endMs": 2640
+    },
+    {
+     "token": "meletakkannya",
+     "startMs": 2640,
+     "endMs": 3620
+    },
+    {
+     "token": "dekat",
+     "startMs": 3620,
+     "endMs": 4060
+    },
+    {
+     "token": "pintu",
+     "startMs": 4060,
+     "endMs": 4520
+    },
+    {
+     "token": "kamar.",
+     "startMs": 4520,
+     "endMs": 5020
+    }
+   ]
+  },
+  {
+   "text": "Pagi tiba, Raka berangkat ke sekolah sambil tersenyum riang.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "tiba,",
+     "startMs": 320,
+     "endMs": 740
+    },
+    {
+     "token": "Raka",
+     "startMs": 1200,
+     "endMs": 1480
+    },
+    {
+     "token": "berangkat",
+     "startMs": 1480,
+     "endMs": 1960
+    },
+    {
+     "token": "ke",
+     "startMs": 1960,
+     "endMs": 2040
+    },
+    {
+     "token": "sekolah",
+     "startMs": 2040,
+     "endMs": 2500
+    },
+    {
+     "token": "sambil",
+     "startMs": 2500,
+     "endMs": 3140
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 3140,
+     "endMs": 3660
+    },
+    {
+     "token": "riang.",
+     "startMs": 3660,
+     "endMs": 4180
+    }
+   ]
+  }
+ ]
+}

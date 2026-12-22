@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "id": "kancil",
+  "title": "Kancil dan Siput",
+  "locale": "id-ID",
+  "category": "dongeng",
+  "cover": "cover.webp",
+  "pages": [
+    {
+      "text": "Kancil tertawa. “Siput, berani lomba lari denganku?” Siput mengangguk.",
+      "image": "01.webp",
+      "audio": "01.mp3",
+      "words": [
+        {
+          "token": "Kancil",
+          "startMs": 102,
+          "endMs": 799
+        },
+        {
+          "token": "tertawa.",
+          "startMs": 799,
+          "endMs": 1681
+        },
+        {
+          "token": "“Siput,",
+          "startMs": 2563,
+          "endMs": 3287
+        },
+        {
+          "token": "berani",
+          "startMs": 3747,
+          "endMs": 4195
+        },
+        {
+          "token": "lomba",
+          "startMs": 4195,
+          "endMs": 4563
+        },
+        {
+          "token": "lari",
+          "startMs": 4563,
+          "endMs": 4879
+        },
+        {
+          "token": "denganku?”",
+          "startMs": 4879,
+          "endMs": 5642
+        },
+        {
+          "token": "Siput",
+          "startMs": 6642,
+          "endMs": 7287
+        },
+        {
+          "token": "mengangguk.",
+          "startMs": 7287,
+          "endMs": 8010
+        }
+      ]
+    },
+    {
+      "text": "Siput mengajak para sepupunya berbaris di sepanjang sungai. Mereka tampak serupa!",
+      "image": "02.webp",
+      "audio": "02.mp3",
+      "words": [
+        {
+          "token": "Siput",
+          "startMs": 100,
+          "endMs": 679
+        },
+        {
+          "token": "mengajak",
+          "startMs": 679,
+          "endMs": 1153
+        },
+        {
+          "token": "para",
+          "startMs": 1153,
+          "endMs": 1429
+        },
+        {
+          "token": "sepupunya",
+          "startMs": 1429,
+          "endMs": 2074
+        },
+        {
+          "token": "berbaris",
+          "startMs": 2074,
+          "endMs": 2889
+        },
+        {
+          "token": "di",
+          "startMs": 2889,
+          "endMs": 3034
+        },
+        {
+          "token": "sepanjang",
+          "startMs": 3034,
+          "endMs": 3692
+        },
+        {
+          "token": "sungai.",
+          "startMs": 3692,
+          "endMs": 4363
+        },
+        {
+          "token": "Mereka",
+          "startMs": 5247,
+          "endMs": 5761
+        },
+        {
+          "token": "tampak",
+          "startMs": 5761,
+          "endMs": 6221
+        },
+        {
+          "token": "serupa!",
+          "startMs": 6221,
+          "endMs": 6945
+        }
+      ]
+    },
+    {
+      "text": "“Siput, di mana kamu?” Setiap kali Kancil memanggil, seekor siput menjawab dari depan.",
+      "image": "03.webp",
+      "audio": "03.mp3",
+      "words": [
+        {
+          "token": "“Siput,",
+          "startMs": 100,
+          "endMs": 837
+        },
+        {
+          "token": "di",
+          "startMs": 1297,
+          "endMs": 1495
+        },
+        {
+          "token": "mana",
+          "startMs": 1495,
+          "endMs": 1824
+        },
+        {
+          "token": "kamu?”",
+          "startMs": 1824,
+          "endMs": 2403
+        },
+        {
+          "token": "Setiap",
+          "startMs": 3418,
+          "endMs": 3984
+        },
+        {
+          "token": "kali",
+          "startMs": 3984,
+          "endMs": 4287
+        },
+        {
+          "token": "Kancil",
+          "startMs": 4287,
+          "endMs": 4734
+        },
+        {
+          "token": "memanggil,",
+          "startMs": 4734,
+          "endMs": 5524
+        },
+        {
+          "token": "seekor",
+          "startMs": 5853,
+          "endMs": 6405
+        },
+        {
+          "token": "siput",
+          "startMs": 6405,
+          "endMs": 6892
+        },
+        {
+          "token": "menjawab",
+          "startMs": 6892,
+          "endMs": 7550
+        },
+        {
+          "token": "dari",
+          "startMs": 7550,
+          "endMs": 7866
+        },
+        {
+          "token": "depan.",
+          "startMs": 7866,
+          "endMs": 8471
+        }
+      ]
+    },
+    {
+      "text": "Kancil akhirnya melihat semua siput. “Kalian kompak sekali! Maaf, aku tadi mengejekmu.”",
+      "image": "04.webp",
+      "audio": "04.mp3",
+      "words": [
+        {
+          "token": "Kancil",
+          "startMs": 100,
+          "endMs": 679
+        },
+        {
+          "token": "akhirnya",
+          "startMs": 679,
+          "endMs": 1258
+        },
+        {
+          "token": "melihat",
+          "startMs": 1258,
+          "endMs": 1745
+        },
+        {
+          "token": "semua",
+          "startMs": 1745,
+          "endMs": 2245
+        },
+        {
+          "token": "siput.",
+          "startMs": 2245,
+          "endMs": 2732
+        },
+        {
+          "token": "“Kalian",
+          "startMs": 3616,
+          "endMs": 4287
+        },
+        {
+          "token": "kompak",
+          "startMs": 4287,
+          "endMs": 4747
+        },
+        {
+          "token": "sekali!",
+          "startMs": 4747,
+          "endMs": 5484
+        },
+        {
+          "token": "Maaf,",
+          "startMs": 6366,
+          "endMs": 7089
+        },
+        {
+          "token": "aku",
+          "startMs": 7471,
+          "endMs": 7774
+        },
+        {
+          "token": "tadi",
+          "startMs": 7774,
+          "endMs": 8168
+        },
+        {
+          "token": "mengejekmu.”",
+          "startMs": 8168,
+          "endMs": 9221
+        }
+      ]
+    }
+  ],
+  "urutan": 5,
+  "deskripsi": "Kancil mengajak Siput berlomba. Setiap kali ia memanggil, jawaban selalu terdengar dari depan."
+}

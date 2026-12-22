@@ -1,0 +1,562 @@
+{
+ "version": 1,
+ "id": "orangutan-penjaga-hutan",
+ "title": "Orangutan Penjaga Hutan",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di hutan Kalimantan, Kirana melihat induk orangutan bersama anaknya.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "hutan",
+     "startMs": 340,
+     "endMs": 760
+    },
+    {
+     "token": "Kalimantan,",
+     "startMs": 760,
+     "endMs": 1680
+    },
+    {
+     "token": "Kirana",
+     "startMs": 2080,
+     "endMs": 2440
+    },
+    {
+     "token": "melihat",
+     "startMs": 2440,
+     "endMs": 2960
+    },
+    {
+     "token": "induk",
+     "startMs": 2960,
+     "endMs": 3640
+    },
+    {
+     "token": "orangutan",
+     "startMs": 3640,
+     "endMs": 4260
+    },
+    {
+     "token": "bersama",
+     "startMs": 4260,
+     "endMs": 4920
+    },
+    {
+     "token": "anaknya.",
+     "startMs": 4920,
+     "endMs": 5560
+    }
+   ]
+  },
+  {
+   "text": "Lengan orangutan sangat panjang, kuat untuk bergelantungan di pohon.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Lengan",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "orangutan",
+     "startMs": 540,
+     "endMs": 1100
+    },
+    {
+     "token": "sangat",
+     "startMs": 1100,
+     "endMs": 1740
+    },
+    {
+     "token": "panjang,",
+     "startMs": 1740,
+     "endMs": 2260
+    },
+    {
+     "token": "kuat",
+     "startMs": 2620,
+     "endMs": 2920
+    },
+    {
+     "token": "untuk",
+     "startMs": 2920,
+     "endMs": 3180
+    },
+    {
+     "token": "bergelantungan",
+     "startMs": 3180,
+     "endMs": 4120
+    },
+    {
+     "token": "di",
+     "startMs": 4120,
+     "endMs": 4220
+    },
+    {
+     "token": "pohon.",
+     "startMs": 4220,
+     "endMs": 4640
+    }
+   ]
+  },
+  {
+   "text": "Anaknya menempel erat sambil belajar memanjat dari induknya.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Anaknya",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "menempel",
+     "startMs": 540,
+     "endMs": 1200
+    },
+    {
+     "token": "erat",
+     "startMs": 1200,
+     "endMs": 1700
+    },
+    {
+     "token": "sambil",
+     "startMs": 1700,
+     "endMs": 2260
+    },
+    {
+     "token": "belajar",
+     "startMs": 2260,
+     "endMs": 2720
+    },
+    {
+     "token": "memanjat",
+     "startMs": 2720,
+     "endMs": 3320
+    },
+    {
+     "token": "dari",
+     "startMs": 3320,
+     "endMs": 3560
+    },
+    {
+     "token": "induknya.",
+     "startMs": 3560,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Induk memetik buah ara matang lalu memakannya perlahan.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Induk",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "memetik",
+     "startMs": 500,
+     "endMs": 1080
+    },
+    {
+     "token": "buah",
+     "startMs": 1080,
+     "endMs": 1400
+    },
+    {
+     "token": "ara",
+     "startMs": 1400,
+     "endMs": 1700
+    },
+    {
+     "token": "matang",
+     "startMs": 1700,
+     "endMs": 2300
+    },
+    {
+     "token": "lalu",
+     "startMs": 2460,
+     "endMs": 2980
+    },
+    {
+     "token": "memakannya",
+     "startMs": 2980,
+     "endMs": 3840
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 3840,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Ia juga makan daun muda, kulit kayu, dan serangga kecil.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "juga",
+     "startMs": 300,
+     "endMs": 540
+    },
+    {
+     "token": "makan",
+     "startMs": 540,
+     "endMs": 960
+    },
+    {
+     "token": "daun",
+     "startMs": 960,
+     "endMs": 1420
+    },
+    {
+     "token": "muda,",
+     "startMs": 1420,
+     "endMs": 2040
+    },
+    {
+     "token": "kulit",
+     "startMs": 2260,
+     "endMs": 2540
+    },
+    {
+     "token": "kayu,",
+     "startMs": 2540,
+     "endMs": 3100
+    },
+    {
+     "token": "dan",
+     "startMs": 3100,
+     "endMs": 3380
+    },
+    {
+     "token": "serangga",
+     "startMs": 3380,
+     "endMs": 4020
+    },
+    {
+     "token": "kecil.",
+     "startMs": 4020,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Biji buah ikut tertelan, lalu keluar bersama kotorannya.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Biji",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "buah",
+     "startMs": 400,
+     "endMs": 920
+    },
+    {
+     "token": "ikut",
+     "startMs": 920,
+     "endMs": 1220
+    },
+    {
+     "token": "tertelan,",
+     "startMs": 1220,
+     "endMs": 1860
+    },
+    {
+     "token": "lalu",
+     "startMs": 2060,
+     "endMs": 2500
+    },
+    {
+     "token": "keluar",
+     "startMs": 2500,
+     "endMs": 3140
+    },
+    {
+     "token": "bersama",
+     "startMs": 3140,
+     "endMs": 3540
+    },
+    {
+     "token": "kotorannya.",
+     "startMs": 3540,
+     "endMs": 4120
+    }
+   ]
+  },
+  {
+   "text": "Biji yang jatuh jauh dapat tumbuh menjadi pohon baru.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Biji",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "yang",
+     "startMs": 540,
+     "endMs": 740
+    },
+    {
+     "token": "jatuh",
+     "startMs": 740,
+     "endMs": 1260
+    },
+    {
+     "token": "jauh",
+     "startMs": 1260,
+     "endMs": 1940
+    },
+    {
+     "token": "dapat",
+     "startMs": 1940,
+     "endMs": 2180
+    },
+    {
+     "token": "tumbuh",
+     "startMs": 2180,
+     "endMs": 2820
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2820,
+     "endMs": 3160
+    },
+    {
+     "token": "pohon",
+     "startMs": 3160,
+     "endMs": 3720
+    },
+    {
+     "token": "baru.",
+     "startMs": 3720,
+     "endMs": 4040
+    }
+   ]
+  },
+  {
+   "text": "Karena menyebar biji, orangutan membantu hutan tetap rimbun.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Karena",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "menyebar",
+     "startMs": 380,
+     "endMs": 1040
+    },
+    {
+     "token": "biji,",
+     "startMs": 1040,
+     "endMs": 1620
+    },
+    {
+     "token": "orangutan",
+     "startMs": 2000,
+     "endMs": 2540
+    },
+    {
+     "token": "membantu",
+     "startMs": 2540,
+     "endMs": 3360
+    },
+    {
+     "token": "hutan",
+     "startMs": 3360,
+     "endMs": 3880
+    },
+    {
+     "token": "tetap",
+     "startMs": 3880,
+     "endMs": 4460
+    },
+    {
+     "token": "rimbun.",
+     "startMs": 4460,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Saat sore, induk membuat sarang dari ranting dan daun.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "sore,",
+     "startMs": 500,
+     "endMs": 840
+    },
+    {
+     "token": "induk",
+     "startMs": 1400,
+     "endMs": 1780
+    },
+    {
+     "token": "membuat",
+     "startMs": 1780,
+     "endMs": 2160
+    },
+    {
+     "token": "sarang",
+     "startMs": 2160,
+     "endMs": 2760
+    },
+    {
+     "token": "dari",
+     "startMs": 2760,
+     "endMs": 3040
+    },
+    {
+     "token": "ranting",
+     "startMs": 3040,
+     "endMs": 3640
+    },
+    {
+     "token": "dan",
+     "startMs": 3640,
+     "endMs": 3980
+    },
+    {
+     "token": "daun.",
+     "startMs": 3980,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Anak orangutan tinggal bersama induknya bertahun-tahun dengan aman.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Anak",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "orangutan",
+     "startMs": 280,
+     "endMs": 1120
+    },
+    {
+     "token": "tinggal",
+     "startMs": 1120,
+     "endMs": 1600
+    },
+    {
+     "token": "bersama",
+     "startMs": 1600,
+     "endMs": 2060
+    },
+    {
+     "token": "induknya",
+     "startMs": 2060,
+     "endMs": 2620
+    },
+    {
+     "token": "bertahun-tahun",
+     "startMs": 2620,
+     "endMs": 3840
+    },
+    {
+     "token": "dengan",
+     "startMs": 3840,
+     "endMs": 4060
+    },
+    {
+     "token": "aman.",
+     "startMs": 4060,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Kita menjaga hutan dan melihat orangutan dari jauh saja.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Kita",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "menjaga",
+     "startMs": 360,
+     "endMs": 860
+    },
+    {
+     "token": "hutan",
+     "startMs": 860,
+     "endMs": 1440
+    },
+    {
+     "token": "dan",
+     "startMs": 1440,
+     "endMs": 1880
+    },
+    {
+     "token": "melihat",
+     "startMs": 1880,
+     "endMs": 2560
+    },
+    {
+     "token": "orangutan",
+     "startMs": 2560,
+     "endMs": 3220
+    },
+    {
+     "token": "dari",
+     "startMs": 3220,
+     "endMs": 3500
+    },
+    {
+     "token": "jauh",
+     "startMs": 3500,
+     "endMs": 4080
+    },
+    {
+     "token": "saja.",
+     "startMs": 4080,
+     "endMs": 4380
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,575 @@
+{
+ "version": 1,
+ "id": "merawat-buku-kesayangan",
+ "title": "Merawat Buku Kesayangan",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Naila punya buku cerita kesayangan bersampul hijau bergambar pohon rindang.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Naila",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "punya",
+     "startMs": 500,
+     "endMs": 780
+    },
+    {
+     "token": "buku",
+     "startMs": 780,
+     "endMs": 1360
+    },
+    {
+     "token": "cerita",
+     "startMs": 1360,
+     "endMs": 1680
+    },
+    {
+     "token": "kesayangan",
+     "startMs": 1680,
+     "endMs": 2420
+    },
+    {
+     "token": "bersampul",
+     "startMs": 2600,
+     "endMs": 3100
+    },
+    {
+     "token": "hijau",
+     "startMs": 3100,
+     "endMs": 3720
+    },
+    {
+     "token": "bergambar",
+     "startMs": 3920,
+     "endMs": 4540
+    },
+    {
+     "token": "pohon",
+     "startMs": 4540,
+     "endMs": 4920
+    },
+    {
+     "token": "rindang.",
+     "startMs": 4920,
+     "endMs": 5520
+    }
+   ]
+  },
+  {
+   "text": "Setiap malam, Naila membaca buku itu sebelum tidur dengan gembira.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Setiap",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "malam,",
+     "startMs": 640,
+     "endMs": 1160
+    },
+    {
+     "token": "Naila",
+     "startMs": 1520,
+     "endMs": 1840
+    },
+    {
+     "token": "membaca",
+     "startMs": 1840,
+     "endMs": 2260
+    },
+    {
+     "token": "buku",
+     "startMs": 2260,
+     "endMs": 2720
+    },
+    {
+     "token": "itu",
+     "startMs": 2720,
+     "endMs": 3000
+    },
+    {
+     "token": "sebelum",
+     "startMs": 3000,
+     "endMs": 3480
+    },
+    {
+     "token": "tidur",
+     "startMs": 3480,
+     "endMs": 3920
+    },
+    {
+     "token": "dengan",
+     "startMs": 3920,
+     "endMs": 4380
+    },
+    {
+     "token": "gembira.",
+     "startMs": 4380,
+     "endMs": 5260
+    }
+   ]
+  },
+  {
+   "text": "Suatu hari, sudut sampul bukunya terlipat dan mulai robek kecil.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Suatu",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "hari,",
+     "startMs": 400,
+     "endMs": 740
+    },
+    {
+     "token": "sudut",
+     "startMs": 740,
+     "endMs": 1660
+    },
+    {
+     "token": "sampul",
+     "startMs": 1660,
+     "endMs": 2040
+    },
+    {
+     "token": "bukunya",
+     "startMs": 2040,
+     "endMs": 2660
+    },
+    {
+     "token": "terlipat",
+     "startMs": 2660,
+     "endMs": 3640
+    },
+    {
+     "token": "dan",
+     "startMs": 3640,
+     "endMs": 4020
+    },
+    {
+     "token": "mulai",
+     "startMs": 4020,
+     "endMs": 4740
+    },
+    {
+     "token": "robek",
+     "startMs": 4740,
+     "endMs": 5140
+    },
+    {
+     "token": "kecil.",
+     "startMs": 5140,
+     "endMs": 5640
+    }
+   ]
+  },
+  {
+   "text": "“Aku harus merawat bukuku,” kata Naila sambil mengusap sampulnya pelan.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "“Aku",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "harus",
+     "startMs": 400,
+     "endMs": 780
+    },
+    {
+     "token": "merawat",
+     "startMs": 780,
+     "endMs": 1320
+    },
+    {
+     "token": "bukuku,”",
+     "startMs": 1320,
+     "endMs": 2040
+    },
+    {
+     "token": "kata",
+     "startMs": 2320,
+     "endMs": 2680
+    },
+    {
+     "token": "Naila",
+     "startMs": 2680,
+     "endMs": 3320
+    },
+    {
+     "token": "sambil",
+     "startMs": 3320,
+     "endMs": 3980
+    },
+    {
+     "token": "mengusap",
+     "startMs": 3980,
+     "endMs": 4620
+    },
+    {
+     "token": "sampulnya",
+     "startMs": 4620,
+     "endMs": 5260
+    },
+    {
+     "token": "pelan.",
+     "startMs": 5260,
+     "endMs": 5760
+    }
+   ]
+  },
+  {
+   "text": "Ibu membantu Naila membungkus buku itu dengan sampul plastik bening.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "membantu",
+     "startMs": 380,
+     "endMs": 880
+    },
+    {
+     "token": "Naila",
+     "startMs": 880,
+     "endMs": 1420
+    },
+    {
+     "token": "membungkus",
+     "startMs": 1420,
+     "endMs": 2040
+    },
+    {
+     "token": "buku",
+     "startMs": 2040,
+     "endMs": 2380
+    },
+    {
+     "token": "itu",
+     "startMs": 2380,
+     "endMs": 2660
+    },
+    {
+     "token": "dengan",
+     "startMs": 2660,
+     "endMs": 3000
+    },
+    {
+     "token": "sampul",
+     "startMs": 3000,
+     "endMs": 3860
+    },
+    {
+     "token": "plastik",
+     "startMs": 3860,
+     "endMs": 4240
+    },
+    {
+     "token": "bening.",
+     "startMs": 4240,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Naila menyelipkan pembatas buku berpita merah di halaman terakhir dibacanya.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Naila",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "menyelipkan",
+     "startMs": 600,
+     "endMs": 1360
+    },
+    {
+     "token": "pembatas",
+     "startMs": 1360,
+     "endMs": 2080
+    },
+    {
+     "token": "buku",
+     "startMs": 2080,
+     "endMs": 2580
+    },
+    {
+     "token": "berpita",
+     "startMs": 2580,
+     "endMs": 3140
+    },
+    {
+     "token": "merah",
+     "startMs": 3140,
+     "endMs": 3700
+    },
+    {
+     "token": "di",
+     "startMs": 3700,
+     "endMs": 3980
+    },
+    {
+     "token": "halaman",
+     "startMs": 3980,
+     "endMs": 4620
+    },
+    {
+     "token": "terakhir",
+     "startMs": 4620,
+     "endMs": 5420
+    },
+    {
+     "token": "dibacanya.",
+     "startMs": 5420,
+     "endMs": 6140
+    }
+   ]
+  },
+  {
+   "text": "Saat membaca, Naila membuka halaman pelan-pelan dengan tangan yang bersih.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "membaca,",
+     "startMs": 440,
+     "endMs": 940
+    },
+    {
+     "token": "Naila",
+     "startMs": 1480,
+     "endMs": 1780
+    },
+    {
+     "token": "membuka",
+     "startMs": 1780,
+     "endMs": 2180
+    },
+    {
+     "token": "halaman",
+     "startMs": 2180,
+     "endMs": 2600
+    },
+    {
+     "token": "pelan-pelan",
+     "startMs": 2600,
+     "endMs": 3520
+    },
+    {
+     "token": "dengan",
+     "startMs": 3520,
+     "endMs": 3780
+    },
+    {
+     "token": "tangan",
+     "startMs": 3780,
+     "endMs": 4280
+    },
+    {
+     "token": "yang",
+     "startMs": 4280,
+     "endMs": 4420
+    },
+    {
+     "token": "bersih.",
+     "startMs": 4420,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Ia tidak melipat halaman dan tidak mencoret-coret buku kesayangannya.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "tidak",
+     "startMs": 260,
+     "endMs": 720
+    },
+    {
+     "token": "melipat",
+     "startMs": 720,
+     "endMs": 1220
+    },
+    {
+     "token": "halaman",
+     "startMs": 1220,
+     "endMs": 1680
+    },
+    {
+     "token": "dan",
+     "startMs": 1680,
+     "endMs": 2080
+    },
+    {
+     "token": "tidak",
+     "startMs": 2080,
+     "endMs": 2840
+    },
+    {
+     "token": "mencoret-coret",
+     "startMs": 2840,
+     "endMs": 3720
+    },
+    {
+     "token": "buku",
+     "startMs": 3720,
+     "endMs": 4120
+    },
+    {
+     "token": "kesayangannya.",
+     "startMs": 4120,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Selesai membaca, Naila menyimpan buku itu tegak di rak kayunya.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Selesai",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "membaca,",
+     "startMs": 500,
+     "endMs": 1060
+    },
+    {
+     "token": "Naila",
+     "startMs": 1500,
+     "endMs": 1920
+    },
+    {
+     "token": "menyimpan",
+     "startMs": 1920,
+     "endMs": 2440
+    },
+    {
+     "token": "buku",
+     "startMs": 2440,
+     "endMs": 2760
+    },
+    {
+     "token": "itu",
+     "startMs": 2760,
+     "endMs": 2980
+    },
+    {
+     "token": "tegak",
+     "startMs": 2980,
+     "endMs": 3620
+    },
+    {
+     "token": "di",
+     "startMs": 3620,
+     "endMs": 3860
+    },
+    {
+     "token": "rak",
+     "startMs": 3860,
+     "endMs": 4200
+    },
+    {
+     "token": "kayunya.",
+     "startMs": 4200,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Buku Naila tetap rapi dan siap dibaca lagi esok hari.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Buku",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "Naila",
+     "startMs": 380,
+     "endMs": 920
+    },
+    {
+     "token": "tetap",
+     "startMs": 920,
+     "endMs": 1240
+    },
+    {
+     "token": "rapi",
+     "startMs": 1240,
+     "endMs": 1900
+    },
+    {
+     "token": "dan",
+     "startMs": 1900,
+     "endMs": 2100
+    },
+    {
+     "token": "siap",
+     "startMs": 2100,
+     "endMs": 2800
+    },
+    {
+     "token": "dibaca",
+     "startMs": 2800,
+     "endMs": 3180
+    },
+    {
+     "token": "lagi",
+     "startMs": 3180,
+     "endMs": 3540
+    },
+    {
+     "token": "esok",
+     "startMs": 3540,
+     "endMs": 4040
+    },
+    {
+     "token": "hari.",
+     "startMs": 4040,
+     "endMs": 4320
+    }
+   ]
+  }
+ ]
+}

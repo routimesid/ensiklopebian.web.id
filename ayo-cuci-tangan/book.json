@@ -1,0 +1,612 @@
+{
+ "version": 1,
+ "id": "ayo-cuci-tangan",
+ "title": "Ayo Cuci Tangan!",
+ "locale": "id-ID",
+ "category": "aktivitas",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Dimas pulang bermain bola, tangannya kotor berdebu. Ibu mengajaknya mencuci tangan.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Dimas",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "pulang",
+     "startMs": 420,
+     "endMs": 780
+    },
+    {
+     "token": "bermain",
+     "startMs": 780,
+     "endMs": 1120
+    },
+    {
+     "token": "bola,",
+     "startMs": 1120,
+     "endMs": 1440
+    },
+    {
+     "token": "tangannya",
+     "startMs": 1880,
+     "endMs": 2200
+    },
+    {
+     "token": "kotor",
+     "startMs": 2200,
+     "endMs": 2880
+    },
+    {
+     "token": "berdebu.",
+     "startMs": 2880,
+     "endMs": 3520
+    },
+    {
+     "token": "Ibu",
+     "startMs": 4080,
+     "endMs": 4280
+    },
+    {
+     "token": "mengajaknya",
+     "startMs": 4280,
+     "endMs": 4920
+    },
+    {
+     "token": "mencuci",
+     "startMs": 4920,
+     "endMs": 5420
+    },
+    {
+     "token": "tangan.",
+     "startMs": 5420,
+     "endMs": 5860
+    }
+   ]
+  },
+  {
+   "text": "“Sebelum makan, kita cuci tangan dulu ya,” kata Ibu sambil tersenyum.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Sebelum",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "makan,",
+     "startMs": 440,
+     "endMs": 860
+    },
+    {
+     "token": "kita",
+     "startMs": 1220,
+     "endMs": 1460
+    },
+    {
+     "token": "cuci",
+     "startMs": 1460,
+     "endMs": 1980
+    },
+    {
+     "token": "tangan",
+     "startMs": 1980,
+     "endMs": 2280
+    },
+    {
+     "token": "dulu",
+     "startMs": 2280,
+     "endMs": 2480
+    },
+    {
+     "token": "ya,”",
+     "startMs": 2480,
+     "endMs": 2760
+    },
+    {
+     "token": "kata",
+     "startMs": 3180,
+     "endMs": 3360
+    },
+    {
+     "token": "Ibu",
+     "startMs": 3360,
+     "endMs": 3780
+    },
+    {
+     "token": "sambil",
+     "startMs": 3780,
+     "endMs": 4260
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 4260,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Dimas berdiri di depan wastafel putih dan membuka keran air.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Dimas",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "berdiri",
+     "startMs": 440,
+     "endMs": 920
+    },
+    {
+     "token": "di",
+     "startMs": 920,
+     "endMs": 1060
+    },
+    {
+     "token": "depan",
+     "startMs": 1060,
+     "endMs": 1480
+    },
+    {
+     "token": "wastafel",
+     "startMs": 1480,
+     "endMs": 2020
+    },
+    {
+     "token": "putih",
+     "startMs": 2020,
+     "endMs": 2560
+    },
+    {
+     "token": "dan",
+     "startMs": 2560,
+     "endMs": 2800
+    },
+    {
+     "token": "membuka",
+     "startMs": 2800,
+     "endMs": 3540
+    },
+    {
+     "token": "keran",
+     "startMs": 3540,
+     "endMs": 3820
+    },
+    {
+     "token": "air.",
+     "startMs": 3820,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Air mengalir membasahi kedua tangan Dimas yang masih kotor.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Air",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "mengalir",
+     "startMs": 300,
+     "endMs": 1020
+    },
+    {
+     "token": "membasahi",
+     "startMs": 1020,
+     "endMs": 1840
+    },
+    {
+     "token": "kedua",
+     "startMs": 1840,
+     "endMs": 2360
+    },
+    {
+     "token": "tangan",
+     "startMs": 2360,
+     "endMs": 2760
+    },
+    {
+     "token": "Dimas",
+     "startMs": 2760,
+     "endMs": 3200
+    },
+    {
+     "token": "yang",
+     "startMs": 3200,
+     "endMs": 3380
+    },
+    {
+     "token": "masih",
+     "startMs": 3380,
+     "endMs": 3920
+    },
+    {
+     "token": "kotor.",
+     "startMs": 3920,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Dimas mengambil sabun cair dari botol hijau di samping wastafel.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Dimas",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "mengambil",
+     "startMs": 560,
+     "endMs": 1280
+    },
+    {
+     "token": "sabun",
+     "startMs": 1280,
+     "endMs": 1730
+    },
+    {
+     "token": "cair",
+     "startMs": 1730,
+     "endMs": 2180
+    },
+    {
+     "token": "dari",
+     "startMs": 2180,
+     "endMs": 2420
+    },
+    {
+     "token": "botol",
+     "startMs": 2420,
+     "endMs": 2980
+    },
+    {
+     "token": "hijau",
+     "startMs": 2980,
+     "endMs": 3480
+    },
+    {
+     "token": "di",
+     "startMs": 3480,
+     "endMs": 3740
+    },
+    {
+     "token": "samping",
+     "startMs": 3740,
+     "endMs": 4240
+    },
+    {
+     "token": "wastafel.",
+     "startMs": 4240,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Gosok telapak tangan sampai busa putihnya banyak dan lembut.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Gosok",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "telapak",
+     "startMs": 540,
+     "endMs": 960
+    },
+    {
+     "token": "tangan",
+     "startMs": 960,
+     "endMs": 1460
+    },
+    {
+     "token": "sampai",
+     "startMs": 1460,
+     "endMs": 1880
+    },
+    {
+     "token": "busa",
+     "startMs": 1880,
+     "endMs": 2540
+    },
+    {
+     "token": "putihnya",
+     "startMs": 2540,
+     "endMs": 3000
+    },
+    {
+     "token": "banyak",
+     "startMs": 3000,
+     "endMs": 3540
+    },
+    {
+     "token": "dan",
+     "startMs": 3540,
+     "endMs": 3840
+    },
+    {
+     "token": "lembut.",
+     "startMs": 3840,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Gosok punggung tangan dan sela-sela jari, jangan sampai terlewat.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Gosok",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "punggung",
+     "startMs": 520,
+     "endMs": 820
+    },
+    {
+     "token": "tangan",
+     "startMs": 820,
+     "endMs": 1380
+    },
+    {
+     "token": "dan",
+     "startMs": 1380,
+     "endMs": 1680
+    },
+    {
+     "token": "sela-sela",
+     "startMs": 1680,
+     "endMs": 2190
+    },
+    {
+     "token": "jari,",
+     "startMs": 2190,
+     "endMs": 2700
+    },
+    {
+     "token": "jangan",
+     "startMs": 2700,
+     "endMs": 3540
+    },
+    {
+     "token": "sampai",
+     "startMs": 3540,
+     "endMs": 4020
+    },
+    {
+     "token": "terlewat.",
+     "startMs": 4020,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "Gosok kedua ibu jari dan ujung kuku dengan hati-hati.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Gosok",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "kedua",
+     "startMs": 580,
+     "endMs": 1080
+    },
+    {
+     "token": "ibu",
+     "startMs": 1080,
+     "endMs": 1280
+    },
+    {
+     "token": "jari",
+     "startMs": 1280,
+     "endMs": 1720
+    },
+    {
+     "token": "dan",
+     "startMs": 1720,
+     "endMs": 2060
+    },
+    {
+     "token": "ujung",
+     "startMs": 2060,
+     "endMs": 2540
+    },
+    {
+     "token": "kuku",
+     "startMs": 2540,
+     "endMs": 2940
+    },
+    {
+     "token": "dengan",
+     "startMs": 2940,
+     "endMs": 3260
+    },
+    {
+     "token": "hati-hati.",
+     "startMs": 3260,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Dimas membilas tangannya sampai busa sabun hilang semua.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Dimas",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "membilas",
+     "startMs": 520,
+     "endMs": 1020
+    },
+    {
+     "token": "tangannya",
+     "startMs": 1020,
+     "endMs": 1520
+    },
+    {
+     "token": "sampai",
+     "startMs": 1520,
+     "endMs": 2000
+    },
+    {
+     "token": "busa",
+     "startMs": 2000,
+     "endMs": 2660
+    },
+    {
+     "token": "sabun",
+     "startMs": 2660,
+     "endMs": 3080
+    },
+    {
+     "token": "hilang",
+     "startMs": 3080,
+     "endMs": 3660
+    },
+    {
+     "token": "semua.",
+     "startMs": 3660,
+     "endMs": 3900
+    }
+   ]
+  },
+  {
+   "text": "Tangannya bersih dan wangi. Dimas mengeringkannya dengan handuk biru.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Tangannya",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "bersih",
+     "startMs": 420,
+     "endMs": 1000
+    },
+    {
+     "token": "dan",
+     "startMs": 1000,
+     "endMs": 1260
+    },
+    {
+     "token": "wangi.",
+     "startMs": 1260,
+     "endMs": 1760
+    },
+    {
+     "token": "Dimas",
+     "startMs": 2420,
+     "endMs": 2660
+    },
+    {
+     "token": "mengeringkannya",
+     "startMs": 2660,
+     "endMs": 3460
+    },
+    {
+     "token": "dengan",
+     "startMs": 3460,
+     "endMs": 3820
+    },
+    {
+     "token": "handuk",
+     "startMs": 3820,
+     "endMs": 4340
+    },
+    {
+     "token": "biru.",
+     "startMs": 4340,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Sekarang Dimas siap makan dengan tangan yang bersih dan sehat.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Sekarang",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "Dimas",
+     "startMs": 860,
+     "endMs": 1240
+    },
+    {
+     "token": "siap",
+     "startMs": 1240,
+     "endMs": 1620
+    },
+    {
+     "token": "makan",
+     "startMs": 1620,
+     "endMs": 1900
+    },
+    {
+     "token": "dengan",
+     "startMs": 1900,
+     "endMs": 2220
+    },
+    {
+     "token": "tangan",
+     "startMs": 2220,
+     "endMs": 2680
+    },
+    {
+     "token": "yang",
+     "startMs": 2680,
+     "endMs": 2780
+    },
+    {
+     "token": "bersih",
+     "startMs": 2780,
+     "endMs": 3420
+    },
+    {
+     "token": "dan",
+     "startMs": 3420,
+     "endMs": 3700
+    },
+    {
+     "token": "sehat.",
+     "startMs": 3700,
+     "endMs": 4380
+    }
+   ]
+  }
+ ]
+}

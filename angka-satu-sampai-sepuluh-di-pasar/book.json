@@ -1,0 +1,634 @@
+{
+ "version": 1,
+ "id": "angka-satu-sampai-sepuluh-di-pasar",
+ "title": "Angka Satu sampai Sepuluh di Pasar",
+ "locale": "id-ID",
+ "category": "calistung",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi ini Dita pergi ke pasar buah bersama Ibu.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "ini",
+     "startMs": 300,
+     "endMs": 760
+    },
+    {
+     "token": "Dita",
+     "startMs": 1160,
+     "endMs": 1460
+    },
+    {
+     "token": "pergi",
+     "startMs": 1460,
+     "endMs": 1840
+    },
+    {
+     "token": "ke",
+     "startMs": 1840,
+     "endMs": 2140
+    },
+    {
+     "token": "pasar",
+     "startMs": 2140,
+     "endMs": 2520
+    },
+    {
+     "token": "buah",
+     "startMs": 2520,
+     "endMs": 3120
+    },
+    {
+     "token": "bersama",
+     "startMs": 3120,
+     "endMs": 3580
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 3580,
+     "endMs": 3860
+    }
+   ]
+  },
+  {
+   "text": "Satu mangga kuning besar masuk ke keranjang anyaman Dita.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Satu",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "mangga",
+     "startMs": 500,
+     "endMs": 1020
+    },
+    {
+     "token": "kuning",
+     "startMs": 1020,
+     "endMs": 1440
+    },
+    {
+     "token": "besar",
+     "startMs": 1440,
+     "endMs": 1860
+    },
+    {
+     "token": "masuk",
+     "startMs": 2300,
+     "endMs": 2580
+    },
+    {
+     "token": "ke",
+     "startMs": 2580,
+     "endMs": 2920
+    },
+    {
+     "token": "keranjang",
+     "startMs": 2920,
+     "endMs": 3560
+    },
+    {
+     "token": "anyaman",
+     "startMs": 3560,
+     "endMs": 4020
+    },
+    {
+     "token": "Dita.",
+     "startMs": 4020,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Dua jeruk oranye menggelinding pelan di atas meja kayu.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Dua",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "jeruk",
+     "startMs": 480,
+     "endMs": 860
+    },
+    {
+     "token": "oranye",
+     "startMs": 860,
+     "endMs": 1300
+    },
+    {
+     "token": "menggelinding",
+     "startMs": 1300,
+     "endMs": 2300
+    },
+    {
+     "token": "pelan",
+     "startMs": 2300,
+     "endMs": 2940
+    },
+    {
+     "token": "di",
+     "startMs": 2940,
+     "endMs": 3080
+    },
+    {
+     "token": "atas",
+     "startMs": 3080,
+     "endMs": 3400
+    },
+    {
+     "token": "meja",
+     "startMs": 3400,
+     "endMs": 3680
+    },
+    {
+     "token": "kayu.",
+     "startMs": 3680,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Tiga apel merah berjajar rapi di samping timbangan kuningan.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Tiga",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "apel",
+     "startMs": 320,
+     "endMs": 760
+    },
+    {
+     "token": "merah",
+     "startMs": 760,
+     "endMs": 1240
+    },
+    {
+     "token": "berjajar",
+     "startMs": 1240,
+     "endMs": 1880
+    },
+    {
+     "token": "rapi",
+     "startMs": 1880,
+     "endMs": 2480
+    },
+    {
+     "token": "di",
+     "startMs": 2480,
+     "endMs": 2720
+    },
+    {
+     "token": "samping",
+     "startMs": 2720,
+     "endMs": 3320
+    },
+    {
+     "token": "timbangan",
+     "startMs": 3320,
+     "endMs": 3760
+    },
+    {
+     "token": "kuningan.",
+     "startMs": 3760,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Empat pisang kuning melengkung seperti senyum di pagi hari.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Empat",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "pisang",
+     "startMs": 600,
+     "endMs": 1060
+    },
+    {
+     "token": "kuning",
+     "startMs": 1060,
+     "endMs": 1580
+    },
+    {
+     "token": "melengkung",
+     "startMs": 1580,
+     "endMs": 2460
+    },
+    {
+     "token": "seperti",
+     "startMs": 2460,
+     "endMs": 3000
+    },
+    {
+     "token": "senyum",
+     "startMs": 3000,
+     "endMs": 3760
+    },
+    {
+     "token": "di",
+     "startMs": 3760,
+     "endMs": 3960
+    },
+    {
+     "token": "pagi",
+     "startMs": 3960,
+     "endMs": 4320
+    },
+    {
+     "token": "hari.",
+     "startMs": 4320,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Lima stroberi merah kecil berkumpul di piring daun pisang.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Lima",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "stroberi",
+     "startMs": 400,
+     "endMs": 1020
+    },
+    {
+     "token": "merah",
+     "startMs": 1020,
+     "endMs": 1840
+    },
+    {
+     "token": "kecil",
+     "startMs": 1840,
+     "endMs": 2260
+    },
+    {
+     "token": "berkumpul",
+     "startMs": 2260,
+     "endMs": 2680
+    },
+    {
+     "token": "di",
+     "startMs": 2680,
+     "endMs": 2860
+    },
+    {
+     "token": "piring",
+     "startMs": 2860,
+     "endMs": 3280
+    },
+    {
+     "token": "daun",
+     "startMs": 3280,
+     "endMs": 3540
+    },
+    {
+     "token": "pisang.",
+     "startMs": 3540,
+     "endMs": 4020
+    }
+   ]
+  },
+  {
+   "text": "Enam jambu biji hijau menunggu di dalam bakul bambu.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Enam",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "jambu",
+     "startMs": 580,
+     "endMs": 1100
+    },
+    {
+     "token": "biji",
+     "startMs": 1100,
+     "endMs": 1460
+    },
+    {
+     "token": "hijau",
+     "startMs": 1460,
+     "endMs": 2000
+    },
+    {
+     "token": "menunggu",
+     "startMs": 2000,
+     "endMs": 2720
+    },
+    {
+     "token": "di",
+     "startMs": 2720,
+     "endMs": 2960
+    },
+    {
+     "token": "dalam",
+     "startMs": 2960,
+     "endMs": 3420
+    },
+    {
+     "token": "bakul",
+     "startMs": 3420,
+     "endMs": 3960
+    },
+    {
+     "token": "bambu.",
+     "startMs": 3960,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Tujuh duku cokelat muda tersusun melingkar di tampah anyaman.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Tujuh",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "duku",
+     "startMs": 440,
+     "endMs": 880
+    },
+    {
+     "token": "cokelat",
+     "startMs": 880,
+     "endMs": 1260
+    },
+    {
+     "token": "muda",
+     "startMs": 1260,
+     "endMs": 1940
+    },
+    {
+     "token": "tersusun",
+     "startMs": 2120,
+     "endMs": 2700
+    },
+    {
+     "token": "melingkar",
+     "startMs": 2700,
+     "endMs": 3460
+    },
+    {
+     "token": "di",
+     "startMs": 3460,
+     "endMs": 3740
+    },
+    {
+     "token": "tampah",
+     "startMs": 3740,
+     "endMs": 4340
+    },
+    {
+     "token": "anyaman.",
+     "startMs": 4340,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Delapan rambutan merah berambut halus memenuhi mangkuk tanah liat.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Delapan",
+     "startMs": 0,
+     "endMs": 700
+    },
+    {
+     "token": "rambutan",
+     "startMs": 700,
+     "endMs": 1320
+    },
+    {
+     "token": "merah",
+     "startMs": 1320,
+     "endMs": 1800
+    },
+    {
+     "token": "berambut",
+     "startMs": 1800,
+     "endMs": 2300
+    },
+    {
+     "token": "halus",
+     "startMs": 2300,
+     "endMs": 2860
+    },
+    {
+     "token": "memenuhi",
+     "startMs": 2860,
+     "endMs": 3840
+    },
+    {
+     "token": "mangkuk",
+     "startMs": 3840,
+     "endMs": 4220
+    },
+    {
+     "token": "tanah",
+     "startMs": 4220,
+     "endMs": 4660
+    },
+    {
+     "token": "liat.",
+     "startMs": 4660,
+     "endMs": 5120
+    }
+   ]
+  },
+  {
+   "text": "Sembilan anggur ungu berkilau tergantung pada tangkai hijau panjang.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Sembilan",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "anggur",
+     "startMs": 720,
+     "endMs": 1160
+    },
+    {
+     "token": "ungu",
+     "startMs": 1160,
+     "endMs": 1500
+    },
+    {
+     "token": "berkilau",
+     "startMs": 1500,
+     "endMs": 2340
+    },
+    {
+     "token": "tergantung",
+     "startMs": 2340,
+     "endMs": 3080
+    },
+    {
+     "token": "pada",
+     "startMs": 3080,
+     "endMs": 3320
+    },
+    {
+     "token": "tangkai",
+     "startMs": 3320,
+     "endMs": 3900
+    },
+    {
+     "token": "hijau",
+     "startMs": 3900,
+     "endMs": 4320
+    },
+    {
+     "token": "panjang.",
+     "startMs": 4320,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Sepuluh kelengkeng cokelat kecil berbaris dua baris sama panjang.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Sepuluh",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "kelengkeng",
+     "startMs": 460,
+     "endMs": 1320
+    },
+    {
+     "token": "cokelat",
+     "startMs": 1320,
+     "endMs": 1680
+    },
+    {
+     "token": "kecil",
+     "startMs": 1680,
+     "endMs": 2220
+    },
+    {
+     "token": "berbaris",
+     "startMs": 2220,
+     "endMs": 3060
+    },
+    {
+     "token": "dua",
+     "startMs": 3060,
+     "endMs": 3440
+    },
+    {
+     "token": "baris",
+     "startMs": 3440,
+     "endMs": 3940
+    },
+    {
+     "token": "sama",
+     "startMs": 3940,
+     "endMs": 4200
+    },
+    {
+     "token": "panjang.",
+     "startMs": 4200,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Dita menghitung lagi satu sampai sepuluh. Keranjangnya penuh warna!",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Dita",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "menghitung",
+     "startMs": 400,
+     "endMs": 780
+    },
+    {
+     "token": "lagi",
+     "startMs": 780,
+     "endMs": 1120
+    },
+    {
+     "token": "satu",
+     "startMs": 1120,
+     "endMs": 1700
+    },
+    {
+     "token": "sampai",
+     "startMs": 1700,
+     "endMs": 2000
+    },
+    {
+     "token": "sepuluh.",
+     "startMs": 2000,
+     "endMs": 3120
+    },
+    {
+     "token": "Keranjangnya",
+     "startMs": 3120,
+     "endMs": 3740
+    },
+    {
+     "token": "penuh",
+     "startMs": 3740,
+     "endMs": 4280
+    },
+    {
+     "token": "warna!",
+     "startMs": 4280,
+     "endMs": 4720
+    }
+   ]
+  }
+ ]
+}

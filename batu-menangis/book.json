@@ -1,0 +1,684 @@
+{
+ "version": 1,
+ "id": "batu-menangis",
+ "title": "Batu Menangis",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di desa Kalimantan Barat, Darmi tinggal bersama Ibu yang rajin bekerja.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "desa",
+     "startMs": 260,
+     "endMs": 820
+    },
+    {
+     "token": "Kalimantan",
+     "startMs": 820,
+     "endMs": 1400
+    },
+    {
+     "token": "Barat,",
+     "startMs": 1400,
+     "endMs": 1960
+    },
+    {
+     "token": "Darmi",
+     "startMs": 2320,
+     "endMs": 2700
+    },
+    {
+     "token": "tinggal",
+     "startMs": 2700,
+     "endMs": 3260
+    },
+    {
+     "token": "bersama",
+     "startMs": 3260,
+     "endMs": 3860
+    },
+    {
+     "token": "Ibu",
+     "startMs": 3860,
+     "endMs": 4260
+    },
+    {
+     "token": "yang",
+     "startMs": 4260,
+     "endMs": 4560
+    },
+    {
+     "token": "rajin",
+     "startMs": 4560,
+     "endMs": 5220
+    },
+    {
+     "token": "bekerja.",
+     "startMs": 5220,
+     "endMs": 5720
+    }
+   ]
+  },
+  {
+   "text": "Ibu menenun kain dan menjualnya ke pasar setiap pekan.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "menenun",
+     "startMs": 440,
+     "endMs": 1060
+    },
+    {
+     "token": "kain",
+     "startMs": 1060,
+     "endMs": 1500
+    },
+    {
+     "token": "dan",
+     "startMs": 1500,
+     "endMs": 2080
+    },
+    {
+     "token": "menjualnya",
+     "startMs": 2080,
+     "endMs": 3000
+    },
+    {
+     "token": "ke",
+     "startMs": 3000,
+     "endMs": 3360
+    },
+    {
+     "token": "pasar",
+     "startMs": 3360,
+     "endMs": 3720
+    },
+    {
+     "token": "setiap",
+     "startMs": 3720,
+     "endMs": 4480
+    },
+    {
+     "token": "pekan.",
+     "startMs": 4480,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Darmi suka bercermin dan ingin gaun baru yang indah.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Darmi",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "suka",
+     "startMs": 480,
+     "endMs": 980
+    },
+    {
+     "token": "bercermin",
+     "startMs": 1160,
+     "endMs": 1740
+    },
+    {
+     "token": "dan",
+     "startMs": 1900,
+     "endMs": 2060
+    },
+    {
+     "token": "ingin",
+     "startMs": 2060,
+     "endMs": 2560
+    },
+    {
+     "token": "gaun",
+     "startMs": 2560,
+     "endMs": 3060
+    },
+    {
+     "token": "baru",
+     "startMs": 3060,
+     "endMs": 3420
+    },
+    {
+     "token": "yang",
+     "startMs": 3420,
+     "endMs": 3580
+    },
+    {
+     "token": "indah.",
+     "startMs": 3580,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "“Ibu, belikan gaun merah muda di pasar, ya?” pinta Darmi.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "“Ibu,",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "belikan",
+     "startMs": 760,
+     "endMs": 1240
+    },
+    {
+     "token": "gaun",
+     "startMs": 1240,
+     "endMs": 1760
+    },
+    {
+     "token": "merah",
+     "startMs": 1760,
+     "endMs": 2080
+    },
+    {
+     "token": "muda",
+     "startMs": 2080,
+     "endMs": 2380
+    },
+    {
+     "token": "di",
+     "startMs": 2380,
+     "endMs": 2480
+    },
+    {
+     "token": "pasar,",
+     "startMs": 2480,
+     "endMs": 2840
+    },
+    {
+     "token": "ya?”",
+     "startMs": 2840,
+     "endMs": 3180
+    },
+    {
+     "token": "pinta",
+     "startMs": 3640,
+     "endMs": 3960
+    },
+    {
+     "token": "Darmi.",
+     "startMs": 3960,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Ibu tersenyum sambil membawa bakul rotan berisi kain tenun.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 360,
+     "endMs": 1080
+    },
+    {
+     "token": "sambil",
+     "startMs": 1080,
+     "endMs": 1620
+    },
+    {
+     "token": "membawa",
+     "startMs": 1620,
+     "endMs": 2140
+    },
+    {
+     "token": "bakul",
+     "startMs": 2140,
+     "endMs": 2580
+    },
+    {
+     "token": "rotan",
+     "startMs": 2580,
+     "endMs": 3200
+    },
+    {
+     "token": "berisi",
+     "startMs": 3200,
+     "endMs": 3740
+    },
+    {
+     "token": "kain",
+     "startMs": 3740,
+     "endMs": 4160
+    },
+    {
+     "token": "tenun.",
+     "startMs": 4160,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Di pasar, teman-teman Darmi bertanya, “Siapa perempuan di belakangmu itu?”",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "pasar,",
+     "startMs": 260,
+     "endMs": 720
+    },
+    {
+     "token": "teman-teman",
+     "startMs": 1240,
+     "endMs": 1720
+    },
+    {
+     "token": "Darmi",
+     "startMs": 1720,
+     "endMs": 2320
+    },
+    {
+     "token": "bertanya,",
+     "startMs": 2320,
+     "endMs": 2780
+    },
+    {
+     "token": "“Siapa",
+     "startMs": 2780,
+     "endMs": 3780
+    },
+    {
+     "token": "perempuan",
+     "startMs": 3780,
+     "endMs": 4340
+    },
+    {
+     "token": "di",
+     "startMs": 4340,
+     "endMs": 4560
+    },
+    {
+     "token": "belakangmu",
+     "startMs": 4560,
+     "endMs": 5200
+    },
+    {
+     "token": "itu?”",
+     "startMs": 5200,
+     "endMs": 5440
+    }
+   ]
+  },
+  {
+   "text": "Darmi malu lalu berkata pelan, “Dia hanya pembantu di rumahku.”",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Darmi",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "malu",
+     "startMs": 520,
+     "endMs": 1060
+    },
+    {
+     "token": "lalu",
+     "startMs": 1060,
+     "endMs": 1420
+    },
+    {
+     "token": "berkata",
+     "startMs": 1420,
+     "endMs": 1980
+    },
+    {
+     "token": "pelan,",
+     "startMs": 1980,
+     "endMs": 2420
+    },
+    {
+     "token": "“Dia",
+     "startMs": 3140,
+     "endMs": 3340
+    },
+    {
+     "token": "hanya",
+     "startMs": 3340,
+     "endMs": 3660
+    },
+    {
+     "token": "pembantu",
+     "startMs": 3660,
+     "endMs": 4400
+    },
+    {
+     "token": "di",
+     "startMs": 4400,
+     "endMs": 4790
+    },
+    {
+     "token": "rumahku.”",
+     "startMs": 4790,
+     "endMs": 5180
+    }
+   ]
+  },
+  {
+   "text": "Ibu mendengar kata itu. Matanya basah, hatinya sangat sedih.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "mendengar",
+     "startMs": 420,
+     "endMs": 980
+    },
+    {
+     "token": "kata",
+     "startMs": 980,
+     "endMs": 1260
+    },
+    {
+     "token": "itu.",
+     "startMs": 1260,
+     "endMs": 1600
+    },
+    {
+     "token": "Matanya",
+     "startMs": 2220,
+     "endMs": 2620
+    },
+    {
+     "token": "basah,",
+     "startMs": 2620,
+     "endMs": 3360
+    },
+    {
+     "token": "hatinya",
+     "startMs": 3360,
+     "endMs": 4180
+    },
+    {
+     "token": "sangat",
+     "startMs": 4180,
+     "endMs": 4820
+    },
+    {
+     "token": "sedih.",
+     "startMs": 4820,
+     "endMs": 5360
+    }
+   ]
+  },
+  {
+   "text": "Hujan turun. Darmi berlari mengejar Ibu melewati batu besar berlumut.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Hujan",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "turun.",
+     "startMs": 440,
+     "endMs": 940
+    },
+    {
+     "token": "Darmi",
+     "startMs": 1440,
+     "endMs": 1780
+    },
+    {
+     "token": "berlari",
+     "startMs": 1780,
+     "endMs": 2420
+    },
+    {
+     "token": "mengejar",
+     "startMs": 2420,
+     "endMs": 2840
+    },
+    {
+     "token": "Ibu",
+     "startMs": 2840,
+     "endMs": 3220
+    },
+    {
+     "token": "melewati",
+     "startMs": 3220,
+     "endMs": 4120
+    },
+    {
+     "token": "batu",
+     "startMs": 4120,
+     "endMs": 4600
+    },
+    {
+     "token": "besar",
+     "startMs": 4600,
+     "endMs": 4900
+    },
+    {
+     "token": "berlumut.",
+     "startMs": 4900,
+     "endMs": 5600
+    }
+   ]
+  },
+  {
+   "text": "“Maafkan Darmi, Ibu. Darmi menyesal dan sangat menyayangi Ibu,” katanya.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "“Maafkan",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "Darmi,",
+     "startMs": 660,
+     "endMs": 1140
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 1140,
+     "endMs": 1640
+    },
+    {
+     "token": "Darmi",
+     "startMs": 2380,
+     "endMs": 2680
+    },
+    {
+     "token": "menyesal",
+     "startMs": 2680,
+     "endMs": 3440
+    },
+    {
+     "token": "dan",
+     "startMs": 3440,
+     "endMs": 3720
+    },
+    {
+     "token": "sangat",
+     "startMs": 3720,
+     "endMs": 4360
+    },
+    {
+     "token": "menyayangi",
+     "startMs": 4360,
+     "endMs": 4960
+    },
+    {
+     "token": "Ibu,”",
+     "startMs": 4960,
+     "endMs": 5400
+    },
+    {
+     "token": "katanya.",
+     "startMs": 5400,
+     "endMs": 6020
+    }
+   ]
+  },
+  {
+   "text": "Ibu memeluk Darmi. Batu basah itu tampak seperti ikut menangis.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "memeluk",
+     "startMs": 340,
+     "endMs": 800
+    },
+    {
+     "token": "Darmi.",
+     "startMs": 800,
+     "endMs": 1220
+    },
+    {
+     "token": "Batu",
+     "startMs": 1880,
+     "endMs": 2260
+    },
+    {
+     "token": "basah",
+     "startMs": 2260,
+     "endMs": 2620
+    },
+    {
+     "token": "itu",
+     "startMs": 2620,
+     "endMs": 2980
+    },
+    {
+     "token": "tampak",
+     "startMs": 2980,
+     "endMs": 3700
+    },
+    {
+     "token": "seperti",
+     "startMs": 3700,
+     "endMs": 4060
+    },
+    {
+     "token": "ikut",
+     "startMs": 4060,
+     "endMs": 4560
+    },
+    {
+     "token": "menangis.",
+     "startMs": 4560,
+     "endMs": 5220
+    }
+   ]
+  },
+  {
+   "text": "Sejak itu, Darmi bangga berjalan di samping Ibu ke mana pun.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Sejak",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "itu,",
+     "startMs": 380,
+     "endMs": 800
+    },
+    {
+     "token": "Darmi",
+     "startMs": 1160,
+     "endMs": 1640
+    },
+    {
+     "token": "bangga",
+     "startMs": 1640,
+     "endMs": 2260
+    },
+    {
+     "token": "berjalan",
+     "startMs": 2260,
+     "endMs": 2820
+    },
+    {
+     "token": "di",
+     "startMs": 2820,
+     "endMs": 3040
+    },
+    {
+     "token": "samping",
+     "startMs": 3040,
+     "endMs": 3460
+    },
+    {
+     "token": "Ibu",
+     "startMs": 3460,
+     "endMs": 3760
+    },
+    {
+     "token": "ke",
+     "startMs": 3760,
+     "endMs": 4020
+    },
+    {
+     "token": "mana",
+     "startMs": 4020,
+     "endMs": 4460
+    },
+    {
+     "token": "pun.",
+     "startMs": 4460,
+     "endMs": 4820
+    }
+   ]
+  }
+ ]
+}

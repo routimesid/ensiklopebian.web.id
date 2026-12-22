@@ -1,0 +1,510 @@
+{
+ "version": 1,
+ "id": "menyapu-halaman",
+ "title": "Menyapu Halaman",
+ "locale": "id-ID",
+ "category": "aktivitas",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi ini halaman rumah Jati penuh daun kering.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "ini",
+     "startMs": 300,
+     "endMs": 660
+    },
+    {
+     "token": "halaman",
+     "startMs": 1020,
+     "endMs": 1420
+    },
+    {
+     "token": "rumah",
+     "startMs": 1420,
+     "endMs": 1640
+    },
+    {
+     "token": "Jati",
+     "startMs": 1640,
+     "endMs": 2160
+    },
+    {
+     "token": "penuh",
+     "startMs": 2160,
+     "endMs": 2720
+    },
+    {
+     "token": "daun",
+     "startMs": 2720,
+     "endMs": 3040
+    },
+    {
+     "token": "kering.",
+     "startMs": 3040,
+     "endMs": 3320
+    }
+   ]
+  },
+  {
+   "text": "Jati mengambil sapu lidi dari dekat teras rumah.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Jati",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "mengambil",
+     "startMs": 520,
+     "endMs": 1300
+    },
+    {
+     "token": "sapu",
+     "startMs": 1300,
+     "endMs": 1800
+    },
+    {
+     "token": "lidi",
+     "startMs": 1800,
+     "endMs": 2120
+    },
+    {
+     "token": "dari",
+     "startMs": 2120,
+     "endMs": 2520
+    },
+    {
+     "token": "dekat",
+     "startMs": 2520,
+     "endMs": 3160
+    },
+    {
+     "token": "teras",
+     "startMs": 3160,
+     "endMs": 3580
+    },
+    {
+     "token": "rumah.",
+     "startMs": 3580,
+     "endMs": 3860
+    }
+   ]
+  },
+  {
+   "text": "Ia menyapu pelan-pelan, mulai dari sudut halaman paling jauh.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "menyapu",
+     "startMs": 320,
+     "endMs": 920
+    },
+    {
+     "token": "pelan-pelan,",
+     "startMs": 920,
+     "endMs": 1820
+    },
+    {
+     "token": "mulai",
+     "startMs": 2180,
+     "endMs": 2500
+    },
+    {
+     "token": "dari",
+     "startMs": 2500,
+     "endMs": 2660
+    },
+    {
+     "token": "sudut",
+     "startMs": 2660,
+     "endMs": 3220
+    },
+    {
+     "token": "halaman",
+     "startMs": 3220,
+     "endMs": 3620
+    },
+    {
+     "token": "paling",
+     "startMs": 3620,
+     "endMs": 4080
+    },
+    {
+     "token": "jauh.",
+     "startMs": 4080,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Sret, sret! Daun kering bergerak sedikit demi sedikit.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Sret,",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "sret!",
+     "startMs": 440,
+     "endMs": 820
+    },
+    {
+     "token": "Daun",
+     "startMs": 1260,
+     "endMs": 1590
+    },
+    {
+     "token": "kering",
+     "startMs": 1590,
+     "endMs": 1920
+    },
+    {
+     "token": "bergerak",
+     "startMs": 1920,
+     "endMs": 2760
+    },
+    {
+     "token": "sedikit",
+     "startMs": 2760,
+     "endMs": 3420
+    },
+    {
+     "token": "demi",
+     "startMs": 3420,
+     "endMs": 3820
+    },
+    {
+     "token": "sedikit.",
+     "startMs": 3820,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Jati menyapu ke satu arah, tidak ke segala arah.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Jati",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "menyapu",
+     "startMs": 520,
+     "endMs": 1160
+    },
+    {
+     "token": "ke",
+     "startMs": 1160,
+     "endMs": 1360
+    },
+    {
+     "token": "satu",
+     "startMs": 1360,
+     "endMs": 1740
+    },
+    {
+     "token": "arah,",
+     "startMs": 1740,
+     "endMs": 2460
+    },
+    {
+     "token": "tidak",
+     "startMs": 2460,
+     "endMs": 2700
+    },
+    {
+     "token": "ke",
+     "startMs": 2700,
+     "endMs": 3060
+    },
+    {
+     "token": "segala",
+     "startMs": 3060,
+     "endMs": 3720
+    },
+    {
+     "token": "arah.",
+     "startMs": 3720,
+     "endMs": 4240
+    }
+   ]
+  },
+  {
+   "text": "Daun-daun berkumpul menjadi satu tumpukan kecil cokelat di tengah halaman.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Daun-daun",
+     "startMs": 0,
+     "endMs": 700
+    },
+    {
+     "token": "berkumpul",
+     "startMs": 700,
+     "endMs": 1520
+    },
+    {
+     "token": "menjadi",
+     "startMs": 1520,
+     "endMs": 1840
+    },
+    {
+     "token": "satu",
+     "startMs": 1840,
+     "endMs": 2580
+    },
+    {
+     "token": "tumpukan",
+     "startMs": 2580,
+     "endMs": 3140
+    },
+    {
+     "token": "kecil",
+     "startMs": 3140,
+     "endMs": 3560
+    },
+    {
+     "token": "cokelat",
+     "startMs": 3560,
+     "endMs": 4020
+    },
+    {
+     "token": "di",
+     "startMs": 4020,
+     "endMs": 4320
+    },
+    {
+     "token": "tengah",
+     "startMs": 4320,
+     "endMs": 4780
+    },
+    {
+     "token": "halaman.",
+     "startMs": 4780,
+     "endMs": 5180
+    }
+   ]
+  },
+  {
+   "text": "Jati mengambil pengki biru dan menyapu daun ke dalamnya.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Jati",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "mengambil",
+     "startMs": 480,
+     "endMs": 1180
+    },
+    {
+     "token": "pengki",
+     "startMs": 1180,
+     "endMs": 1670
+    },
+    {
+     "token": "biru",
+     "startMs": 1670,
+     "endMs": 2160
+    },
+    {
+     "token": "dan",
+     "startMs": 2160,
+     "endMs": 2440
+    },
+    {
+     "token": "menyapu",
+     "startMs": 2440,
+     "endMs": 3020
+    },
+    {
+     "token": "daun",
+     "startMs": 3020,
+     "endMs": 3600
+    },
+    {
+     "token": "ke",
+     "startMs": 3600,
+     "endMs": 3720
+    },
+    {
+     "token": "dalamnya.",
+     "startMs": 3720,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Ia menuang daun kering ke bak kompos cokelat.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "menuang",
+     "startMs": 300,
+     "endMs": 920
+    },
+    {
+     "token": "daun",
+     "startMs": 920,
+     "endMs": 1140
+    },
+    {
+     "token": "kering",
+     "startMs": 1140,
+     "endMs": 1620
+    },
+    {
+     "token": "ke",
+     "startMs": 1620,
+     "endMs": 1920
+    },
+    {
+     "token": "bak",
+     "startMs": 1920,
+     "endMs": 2100
+    },
+    {
+     "token": "kompos",
+     "startMs": 2100,
+     "endMs": 2280
+    },
+    {
+     "token": "cokelat.",
+     "startMs": 2280,
+     "endMs": 3200
+    }
+   ]
+  },
+  {
+   "text": "Sedikit daun tersisa, Jati menyapunya sekali lagi pelan.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Sedikit",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "daun",
+     "startMs": 560,
+     "endMs": 980
+    },
+    {
+     "token": "tersisa,",
+     "startMs": 980,
+     "endMs": 1500
+    },
+    {
+     "token": "Jati",
+     "startMs": 2200,
+     "endMs": 2560
+    },
+    {
+     "token": "menyapunya",
+     "startMs": 2560,
+     "endMs": 3200
+    },
+    {
+     "token": "sekali",
+     "startMs": 3200,
+     "endMs": 3800
+    },
+    {
+     "token": "lagi",
+     "startMs": 3800,
+     "endMs": 4200
+    },
+    {
+     "token": "pelan.",
+     "startMs": 4200,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Halaman kini bersih! Jati tersenyum sambil bersandar pada sapunya.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Halaman",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "kini",
+     "startMs": 480,
+     "endMs": 840
+    },
+    {
+     "token": "bersih!",
+     "startMs": 840,
+     "endMs": 1480
+    },
+    {
+     "token": "Jati",
+     "startMs": 2180,
+     "endMs": 2420
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 2420,
+     "endMs": 2960
+    },
+    {
+     "token": "sambil",
+     "startMs": 2960,
+     "endMs": 3480
+    },
+    {
+     "token": "bersandar",
+     "startMs": 3480,
+     "endMs": 4140
+    },
+    {
+     "token": "pada",
+     "startMs": 4140,
+     "endMs": 4340
+    },
+    {
+     "token": "sapunya.",
+     "startMs": 4340,
+     "endMs": 4880
+    }
+   ]
+  }
+ ]
+}

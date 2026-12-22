@@ -1,0 +1,510 @@
+{
+ "version": 1,
+ "id": "kucing-oren-di-pasar",
+ "title": "Kucing Oren di Pasar",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi-pagi, kucing oren kecil datang ke pasar yang ramai.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi-pagi,",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "kucing",
+     "startMs": 1100,
+     "endMs": 1440
+    },
+    {
+     "token": "oren",
+     "startMs": 1440,
+     "endMs": 1680
+    },
+    {
+     "token": "kecil",
+     "startMs": 1680,
+     "endMs": 2200
+    },
+    {
+     "token": "datang",
+     "startMs": 2200,
+     "endMs": 2900
+    },
+    {
+     "token": "ke",
+     "startMs": 2900,
+     "endMs": 3140
+    },
+    {
+     "token": "pasar",
+     "startMs": 3140,
+     "endMs": 3580
+    },
+    {
+     "token": "yang",
+     "startMs": 3580,
+     "endMs": 3840
+    },
+    {
+     "token": "ramai.",
+     "startMs": 3840,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Ia duduk menunggu dekat lapak ikan Pak Darto.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "duduk",
+     "startMs": 540,
+     "endMs": 920
+    },
+    {
+     "token": "menunggu",
+     "startMs": 920,
+     "endMs": 1400
+    },
+    {
+     "token": "dekat",
+     "startMs": 1400,
+     "endMs": 1940
+    },
+    {
+     "token": "lapak",
+     "startMs": 1940,
+     "endMs": 2440
+    },
+    {
+     "token": "ikan",
+     "startMs": 2440,
+     "endMs": 2780
+    },
+    {
+     "token": "Pak",
+     "startMs": 2780,
+     "endMs": 2980
+    },
+    {
+     "token": "Darto.",
+     "startMs": 2980,
+     "endMs": 3460
+    }
+   ]
+  },
+  {
+   "text": "Pak Darto memberi sepotong ikan kecil di piring biru.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Pak",
+     "startMs": 0,
+     "endMs": 200
+    },
+    {
+     "token": "Darto",
+     "startMs": 200,
+     "endMs": 640
+    },
+    {
+     "token": "memberi",
+     "startMs": 640,
+     "endMs": 1340
+    },
+    {
+     "token": "sepotong",
+     "startMs": 1340,
+     "endMs": 2040
+    },
+    {
+     "token": "ikan",
+     "startMs": 2040,
+     "endMs": 2360
+    },
+    {
+     "token": "kecil",
+     "startMs": 2360,
+     "endMs": 2760
+    },
+    {
+     "token": "di",
+     "startMs": 2760,
+     "endMs": 3080
+    },
+    {
+     "token": "piring",
+     "startMs": 3080,
+     "endMs": 3580
+    },
+    {
+     "token": "biru.",
+     "startMs": 3580,
+     "endMs": 4080
+    }
+   ]
+  },
+  {
+   "text": "Kucing oren makan perlahan, lalu mengeong terima kasih.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Kucing",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "oren",
+     "startMs": 440,
+     "endMs": 900
+    },
+    {
+     "token": "makan",
+     "startMs": 900,
+     "endMs": 1360
+    },
+    {
+     "token": "perlahan,",
+     "startMs": 1360,
+     "endMs": 2500
+    },
+    {
+     "token": "lalu",
+     "startMs": 2600,
+     "endMs": 2980
+    },
+    {
+     "token": "mengeong",
+     "startMs": 2980,
+     "endMs": 3720
+    },
+    {
+     "token": "terima",
+     "startMs": 3720,
+     "endMs": 4240
+    },
+    {
+     "token": "kasih.",
+     "startMs": 4240,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Setiap pagi, kucing oren kembali menemani Pak Darto berjualan.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Setiap",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "pagi,",
+     "startMs": 500,
+     "endMs": 1020
+    },
+    {
+     "token": "kucing",
+     "startMs": 1220,
+     "endMs": 1540
+    },
+    {
+     "token": "oren",
+     "startMs": 1540,
+     "endMs": 1880
+    },
+    {
+     "token": "kembali",
+     "startMs": 1880,
+     "endMs": 2540
+    },
+    {
+     "token": "menemani",
+     "startMs": 2540,
+     "endMs": 3080
+    },
+    {
+     "token": "Pak",
+     "startMs": 3080,
+     "endMs": 3300
+    },
+    {
+     "token": "Darto",
+     "startMs": 3300,
+     "endMs": 3740
+    },
+    {
+     "token": "berjualan.",
+     "startMs": 3740,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Ia duduk manis dan tidak mengganggu pembeli yang datang.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "duduk",
+     "startMs": 640,
+     "endMs": 860
+    },
+    {
+     "token": "manis",
+     "startMs": 860,
+     "endMs": 1540
+    },
+    {
+     "token": "dan",
+     "startMs": 1700,
+     "endMs": 1760
+    },
+    {
+     "token": "tidak",
+     "startMs": 1760,
+     "endMs": 2360
+    },
+    {
+     "token": "mengganggu",
+     "startMs": 2360,
+     "endMs": 3000
+    },
+    {
+     "token": "pembeli",
+     "startMs": 3000,
+     "endMs": 3560
+    },
+    {
+     "token": "yang",
+     "startMs": 3560,
+     "endMs": 3640
+    },
+    {
+     "token": "datang.",
+     "startMs": 3640,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Suatu hari, hujan deras membuat pasar menjadi sepi sekali.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Suatu",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "hari,",
+     "startMs": 400,
+     "endMs": 760
+    },
+    {
+     "token": "hujan",
+     "startMs": 1180,
+     "endMs": 1440
+    },
+    {
+     "token": "deras",
+     "startMs": 1440,
+     "endMs": 1980
+    },
+    {
+     "token": "membuat",
+     "startMs": 1980,
+     "endMs": 2380
+    },
+    {
+     "token": "pasar",
+     "startMs": 2380,
+     "endMs": 2820
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2820,
+     "endMs": 3220
+    },
+    {
+     "token": "sepi",
+     "startMs": 3220,
+     "endMs": 4000
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4000,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Kucing oren menggigil basah di dekat meja lapak.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Kucing",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "oren",
+     "startMs": 500,
+     "endMs": 1040
+    },
+    {
+     "token": "menggigil",
+     "startMs": 1040,
+     "endMs": 2000
+    },
+    {
+     "token": "basah",
+     "startMs": 2000,
+     "endMs": 2660
+    },
+    {
+     "token": "di",
+     "startMs": 2660,
+     "endMs": 2880
+    },
+    {
+     "token": "dekat",
+     "startMs": 2880,
+     "endMs": 3360
+    },
+    {
+     "token": "meja",
+     "startMs": 3360,
+     "endMs": 3680
+    },
+    {
+     "token": "lapak.",
+     "startMs": 3680,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Pak Darto membawanya pulang dalam keranjang rotan berselimut.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Pak",
+     "startMs": 0,
+     "endMs": 200
+    },
+    {
+     "token": "Darto",
+     "startMs": 200,
+     "endMs": 800
+    },
+    {
+     "token": "membawanya",
+     "startMs": 800,
+     "endMs": 1420
+    },
+    {
+     "token": "pulang",
+     "startMs": 1420,
+     "endMs": 1980
+    },
+    {
+     "token": "dalam",
+     "startMs": 1980,
+     "endMs": 2220
+    },
+    {
+     "token": "keranjang",
+     "startMs": 2220,
+     "endMs": 2960
+    },
+    {
+     "token": "rotan",
+     "startMs": 2960,
+     "endMs": 3520
+    },
+    {
+     "token": "berselimut.",
+     "startMs": 3520,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Sekarang kucing oren punya rumah dan sahabat yang sayang.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Sekarang",
+     "startMs": 0,
+     "endMs": 760
+    },
+    {
+     "token": "kucing",
+     "startMs": 760,
+     "endMs": 1260
+    },
+    {
+     "token": "oren",
+     "startMs": 1260,
+     "endMs": 1560
+    },
+    {
+     "token": "punya",
+     "startMs": 1560,
+     "endMs": 1900
+    },
+    {
+     "token": "rumah",
+     "startMs": 1900,
+     "endMs": 2280
+    },
+    {
+     "token": "dan",
+     "startMs": 2280,
+     "endMs": 2900
+    },
+    {
+     "token": "sahabat",
+     "startMs": 2900,
+     "endMs": 3640
+    },
+    {
+     "token": "yang",
+     "startMs": 3640,
+     "endMs": 3740
+    },
+    {
+     "token": "sayang.",
+     "startMs": 3740,
+     "endMs": 4340
+    }
+   ]
+  }
+ ]
+}

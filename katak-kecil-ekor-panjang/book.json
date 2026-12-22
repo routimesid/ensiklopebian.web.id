@@ -1,0 +1,587 @@
+{
+ "version": 1,
+ "id": "katak-kecil-ekor-panjang",
+ "title": "Katak Kecil Ekor Panjang",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di tepi kolam desa, Nadia menemukan gumpalan telur katak jernih.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "tepi",
+     "startMs": 320,
+     "endMs": 740
+    },
+    {
+     "token": "kolam",
+     "startMs": 740,
+     "endMs": 1060
+    },
+    {
+     "token": "desa,",
+     "startMs": 1060,
+     "endMs": 1580
+    },
+    {
+     "token": "Nadia",
+     "startMs": 1980,
+     "endMs": 2280
+    },
+    {
+     "token": "menemukan",
+     "startMs": 2280,
+     "endMs": 2780
+    },
+    {
+     "token": "gumpalan",
+     "startMs": 2780,
+     "endMs": 3540
+    },
+    {
+     "token": "telur",
+     "startMs": 3540,
+     "endMs": 4020
+    },
+    {
+     "token": "katak",
+     "startMs": 4020,
+     "endMs": 4440
+    },
+    {
+     "token": "jernih.",
+     "startMs": 4440,
+     "endMs": 5040
+    }
+   ]
+  },
+  {
+   "text": "Telur-telur kecil itu menempel aman pada daun teratai hijau.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Telur-telur",
+     "startMs": 0,
+     "endMs": 740
+    },
+    {
+     "token": "kecil",
+     "startMs": 740,
+     "endMs": 1080
+    },
+    {
+     "token": "itu",
+     "startMs": 1080,
+     "endMs": 1460
+    },
+    {
+     "token": "menempel",
+     "startMs": 1460,
+     "endMs": 2360
+    },
+    {
+     "token": "aman",
+     "startMs": 2360,
+     "endMs": 2840
+    },
+    {
+     "token": "pada",
+     "startMs": 2840,
+     "endMs": 3360
+    },
+    {
+     "token": "daun",
+     "startMs": 3360,
+     "endMs": 3920
+    },
+    {
+     "token": "teratai",
+     "startMs": 3920,
+     "endMs": 4460
+    },
+    {
+     "token": "hijau.",
+     "startMs": 4460,
+     "endMs": 4940
+    }
+   ]
+  },
+  {
+   "text": "Beberapa hari kemudian, kecebong kecil berenang keluar dari telur.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Beberapa",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "hari",
+     "startMs": 480,
+     "endMs": 720
+    },
+    {
+     "token": "kemudian,",
+     "startMs": 720,
+     "endMs": 1360
+    },
+    {
+     "token": "kecebong",
+     "startMs": 1860,
+     "endMs": 2260
+    },
+    {
+     "token": "kecil",
+     "startMs": 2260,
+     "endMs": 2860
+    },
+    {
+     "token": "berenang",
+     "startMs": 2860,
+     "endMs": 3540
+    },
+    {
+     "token": "keluar",
+     "startMs": 3540,
+     "endMs": 4060
+    },
+    {
+     "token": "dari",
+     "startMs": 4060,
+     "endMs": 4300
+    },
+    {
+     "token": "telur.",
+     "startMs": 4300,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Kecebong bernapas di dalam air sambil mengibaskan ekor panjangnya.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Kecebong",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "bernapas",
+     "startMs": 560,
+     "endMs": 1220
+    },
+    {
+     "token": "di",
+     "startMs": 1220,
+     "endMs": 1380
+    },
+    {
+     "token": "dalam",
+     "startMs": 1380,
+     "endMs": 1580
+    },
+    {
+     "token": "air",
+     "startMs": 1580,
+     "endMs": 2080
+    },
+    {
+     "token": "sambil",
+     "startMs": 2380,
+     "endMs": 2920
+    },
+    {
+     "token": "mengibaskan",
+     "startMs": 2920,
+     "endMs": 3760
+    },
+    {
+     "token": "ekor",
+     "startMs": 3760,
+     "endMs": 4220
+    },
+    {
+     "token": "panjangnya.",
+     "startMs": 4220,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Ia makan ganggang hijau lembut yang tumbuh di batu.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "makan",
+     "startMs": 260,
+     "endMs": 620
+    },
+    {
+     "token": "ganggang",
+     "startMs": 620,
+     "endMs": 1300
+    },
+    {
+     "token": "hijau",
+     "startMs": 1300,
+     "endMs": 1780
+    },
+    {
+     "token": "lembut",
+     "startMs": 1780,
+     "endMs": 2260
+    },
+    {
+     "token": "yang",
+     "startMs": 2260,
+     "endMs": 2480
+    },
+    {
+     "token": "tumbuh",
+     "startMs": 2480,
+     "endMs": 3060
+    },
+    {
+     "token": "di",
+     "startMs": 3060,
+     "endMs": 3160
+    },
+    {
+     "token": "batu.",
+     "startMs": 3160,
+     "endMs": 3660
+    }
+   ]
+  },
+  {
+   "text": "Lalu, dua kaki belakang kecil perlahan tumbuh di tubuhnya.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Lalu,",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "dua",
+     "startMs": 800,
+     "endMs": 1160
+    },
+    {
+     "token": "kaki",
+     "startMs": 1160,
+     "endMs": 1620
+    },
+    {
+     "token": "belakang",
+     "startMs": 1620,
+     "endMs": 2000
+    },
+    {
+     "token": "kecil",
+     "startMs": 2000,
+     "endMs": 2520
+    },
+    {
+     "token": "perlahan",
+     "startMs": 2520,
+     "endMs": 3360
+    },
+    {
+     "token": "tumbuh",
+     "startMs": 3360,
+     "endMs": 3940
+    },
+    {
+     "token": "di",
+     "startMs": 3940,
+     "endMs": 4100
+    },
+    {
+     "token": "tubuhnya.",
+     "startMs": 4100,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Kaki belakangnya makin kuat untuk menendang air dan berenang.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Kaki",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "belakangnya",
+     "startMs": 380,
+     "endMs": 940
+    },
+    {
+     "token": "makin",
+     "startMs": 940,
+     "endMs": 1440
+    },
+    {
+     "token": "kuat",
+     "startMs": 1440,
+     "endMs": 1920
+    },
+    {
+     "token": "untuk",
+     "startMs": 1920,
+     "endMs": 2220
+    },
+    {
+     "token": "menendang",
+     "startMs": 2220,
+     "endMs": 2820
+    },
+    {
+     "token": "air",
+     "startMs": 2820,
+     "endMs": 3140
+    },
+    {
+     "token": "dan",
+     "startMs": 3140,
+     "endMs": 3420
+    },
+    {
+     "token": "berenang.",
+     "startMs": 3420,
+     "endMs": 4100
+    }
+   ]
+  },
+  {
+   "text": "Kemudian, dua kaki depan muncul dekat kepalanya yang membesar.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Kemudian,",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "dua",
+     "startMs": 880,
+     "endMs": 1220
+    },
+    {
+     "token": "kaki",
+     "startMs": 1220,
+     "endMs": 1660
+    },
+    {
+     "token": "depan",
+     "startMs": 1660,
+     "endMs": 2000
+    },
+    {
+     "token": "muncul",
+     "startMs": 2000,
+     "endMs": 2560
+    },
+    {
+     "token": "dekat",
+     "startMs": 2560,
+     "endMs": 2980
+    },
+    {
+     "token": "kepalanya",
+     "startMs": 2980,
+     "endMs": 3600
+    },
+    {
+     "token": "yang",
+     "startMs": 3600,
+     "endMs": 3840
+    },
+    {
+     "token": "membesar.",
+     "startMs": 3840,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "Ekor panjangnya makin pendek, tubuhnya berubah seperti katak kecil.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Ekor",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "panjangnya",
+     "startMs": 300,
+     "endMs": 820
+    },
+    {
+     "token": "makin",
+     "startMs": 820,
+     "endMs": 1160
+    },
+    {
+     "token": "pendek,",
+     "startMs": 1160,
+     "endMs": 1880
+    },
+    {
+     "token": "tubuhnya",
+     "startMs": 2080,
+     "endMs": 2580
+    },
+    {
+     "token": "berubah",
+     "startMs": 2580,
+     "endMs": 3260
+    },
+    {
+     "token": "seperti",
+     "startMs": 3260,
+     "endMs": 3580
+    },
+    {
+     "token": "katak",
+     "startMs": 3580,
+     "endMs": 4060
+    },
+    {
+     "token": "kecil.",
+     "startMs": 4060,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Katak kecil itu bernapas dengan paru-paru di udara segar.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Katak",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "kecil",
+     "startMs": 340,
+     "endMs": 680
+    },
+    {
+     "token": "itu",
+     "startMs": 680,
+     "endMs": 1080
+    },
+    {
+     "token": "bernapas",
+     "startMs": 1080,
+     "endMs": 1940
+    },
+    {
+     "token": "dengan",
+     "startMs": 1940,
+     "endMs": 2180
+    },
+    {
+     "token": "paru-paru",
+     "startMs": 2180,
+     "endMs": 3080
+    },
+    {
+     "token": "di",
+     "startMs": 3080,
+     "endMs": 3530
+    },
+    {
+     "token": "udara",
+     "startMs": 3530,
+     "endMs": 3980
+    },
+    {
+     "token": "segar.",
+     "startMs": 3980,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Ia melompat ke daun teratai, siap menjelajahi tepi kolam.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "melompat",
+     "startMs": 320,
+     "endMs": 1040
+    },
+    {
+     "token": "ke",
+     "startMs": 1040,
+     "endMs": 1200
+    },
+    {
+     "token": "daun",
+     "startMs": 1200,
+     "endMs": 1660
+    },
+    {
+     "token": "teratai,",
+     "startMs": 1660,
+     "endMs": 2400
+    },
+    {
+     "token": "siap",
+     "startMs": 2620,
+     "endMs": 3020
+    },
+    {
+     "token": "menjelajahi",
+     "startMs": 3020,
+     "endMs": 3680
+    },
+    {
+     "token": "tepi",
+     "startMs": 3680,
+     "endMs": 4110
+    },
+    {
+     "token": "kolam.",
+     "startMs": 4110,
+     "endMs": 4540
+    }
+   ]
+  }
+ ]
+}

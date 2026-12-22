@@ -1,0 +1,567 @@
+{
+ "version": 1,
+ "id": "dari-mana-hujan-turun",
+ "title": "Dari Mana Hujan Turun?",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Hujan turun membasahi halaman rumah Bimo pada sore hari.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Hujan",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "turun",
+     "startMs": 440,
+     "endMs": 980
+    },
+    {
+     "token": "membasahi",
+     "startMs": 980,
+     "endMs": 1720
+    },
+    {
+     "token": "halaman",
+     "startMs": 1720,
+     "endMs": 2200
+    },
+    {
+     "token": "rumah",
+     "startMs": 2200,
+     "endMs": 2460
+    },
+    {
+     "token": "Bimo",
+     "startMs": 2460,
+     "endMs": 3140
+    },
+    {
+     "token": "pada",
+     "startMs": 3140,
+     "endMs": 3480
+    },
+    {
+     "token": "sore",
+     "startMs": 3480,
+     "endMs": 3940
+    },
+    {
+     "token": "hari.",
+     "startMs": 3940,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "“Dari mana hujan turun, Kek?” tanya Bimo penasaran.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Dari",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "mana",
+     "startMs": 360,
+     "endMs": 640
+    },
+    {
+     "token": "hujan",
+     "startMs": 640,
+     "endMs": 1000
+    },
+    {
+     "token": "turun,",
+     "startMs": 1000,
+     "endMs": 1440
+    },
+    {
+     "token": "Kek?”",
+     "startMs": 1440,
+     "endMs": 1840
+    },
+    {
+     "token": "tanya",
+     "startMs": 2260,
+     "endMs": 2560
+    },
+    {
+     "token": "Bimo",
+     "startMs": 2560,
+     "endMs": 3080
+    },
+    {
+     "token": "penasaran.",
+     "startMs": 3080,
+     "endMs": 3680
+    }
+   ]
+  },
+  {
+   "text": "Kakek menunjuk laut biru yang disinari Matahari hangat terang.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Kakek",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "menunjuk",
+     "startMs": 380,
+     "endMs": 940
+    },
+    {
+     "token": "laut",
+     "startMs": 940,
+     "endMs": 1200
+    },
+    {
+     "token": "biru",
+     "startMs": 1200,
+     "endMs": 1840
+    },
+    {
+     "token": "yang",
+     "startMs": 1840,
+     "endMs": 2040
+    },
+    {
+     "token": "disinari",
+     "startMs": 2040,
+     "endMs": 2800
+    },
+    {
+     "token": "Matahari",
+     "startMs": 2800,
+     "endMs": 3500
+    },
+    {
+     "token": "hangat",
+     "startMs": 3500,
+     "endMs": 4060
+    },
+    {
+     "token": "terang.",
+     "startMs": 4060,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Panas Matahari membuat air laut menguap perlahan ke udara.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Panas",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "Matahari",
+     "startMs": 460,
+     "endMs": 1100
+    },
+    {
+     "token": "membuat",
+     "startMs": 1100,
+     "endMs": 1940
+    },
+    {
+     "token": "air",
+     "startMs": 1940,
+     "endMs": 2460
+    },
+    {
+     "token": "laut",
+     "startMs": 2460,
+     "endMs": 2820
+    },
+    {
+     "token": "menguap",
+     "startMs": 2820,
+     "endMs": 3580
+    },
+    {
+     "token": "perlahan",
+     "startMs": 3580,
+     "endMs": 4260
+    },
+    {
+     "token": "ke",
+     "startMs": 4260,
+     "endMs": 4380
+    },
+    {
+     "token": "udara.",
+     "startMs": 4380,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Uap air itu tidak terlihat, lalu naik tinggi sekali.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Uap",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "air",
+     "startMs": 400,
+     "endMs": 660
+    },
+    {
+     "token": "itu",
+     "startMs": 660,
+     "endMs": 1040
+    },
+    {
+     "token": "tidak",
+     "startMs": 1040,
+     "endMs": 1380
+    },
+    {
+     "token": "terlihat,",
+     "startMs": 1380,
+     "endMs": 2200
+    },
+    {
+     "token": "lalu",
+     "startMs": 2440,
+     "endMs": 2800
+    },
+    {
+     "token": "naik",
+     "startMs": 2800,
+     "endMs": 3440
+    },
+    {
+     "token": "tinggi",
+     "startMs": 3440,
+     "endMs": 3980
+    },
+    {
+     "token": "sekali.",
+     "startMs": 3980,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Di atas, uap mendingin dan berkumpul menjadi awan putih.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 240
+    },
+    {
+     "token": "atas,",
+     "startMs": 240,
+     "endMs": 880
+    },
+    {
+     "token": "uap",
+     "startMs": 1200,
+     "endMs": 1520
+    },
+    {
+     "token": "mendingin",
+     "startMs": 1520,
+     "endMs": 2260
+    },
+    {
+     "token": "dan",
+     "startMs": 2260,
+     "endMs": 2620
+    },
+    {
+     "token": "berkumpul",
+     "startMs": 2620,
+     "endMs": 3440
+    },
+    {
+     "token": "menjadi",
+     "startMs": 3440,
+     "endMs": 3800
+    },
+    {
+     "token": "awan",
+     "startMs": 3800,
+     "endMs": 4360
+    },
+    {
+     "token": "putih.",
+     "startMs": 4360,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Awan berisi banyak tetes air yang sangat kecil sekali.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Awan",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "berisi",
+     "startMs": 540,
+     "endMs": 1080
+    },
+    {
+     "token": "banyak",
+     "startMs": 1080,
+     "endMs": 1700
+    },
+    {
+     "token": "tetes",
+     "startMs": 1700,
+     "endMs": 2220
+    },
+    {
+     "token": "air",
+     "startMs": 2220,
+     "endMs": 2440
+    },
+    {
+     "token": "yang",
+     "startMs": 2440,
+     "endMs": 2680
+    },
+    {
+     "token": "sangat",
+     "startMs": 2680,
+     "endMs": 3300
+    },
+    {
+     "token": "kecil",
+     "startMs": 3300,
+     "endMs": 3880
+    },
+    {
+     "token": "sekali.",
+     "startMs": 3880,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Tetes-tetes kecil bergabung, membesar, lalu menjadi semakin berat.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Tetes-tetes",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "kecil",
+     "startMs": 640,
+     "endMs": 1080
+    },
+    {
+     "token": "bergabung,",
+     "startMs": 1080,
+     "endMs": 2120
+    },
+    {
+     "token": "membesar,",
+     "startMs": 2300,
+     "endMs": 3120
+    },
+    {
+     "token": "lalu",
+     "startMs": 3320,
+     "endMs": 3580
+    },
+    {
+     "token": "menjadi",
+     "startMs": 3580,
+     "endMs": 4160
+    },
+    {
+     "token": "semakin",
+     "startMs": 4160,
+     "endMs": 4580
+    },
+    {
+     "token": "berat.",
+     "startMs": 4580,
+     "endMs": 5160
+    }
+   ]
+  },
+  {
+   "text": "Tetes yang berat jatuh ke bumi sebagai hujan.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Tetes",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "yang",
+     "startMs": 300,
+     "endMs": 600
+    },
+    {
+     "token": "berat",
+     "startMs": 600,
+     "endMs": 1100
+    },
+    {
+     "token": "jatuh",
+     "startMs": 1500,
+     "endMs": 1820
+    },
+    {
+     "token": "ke",
+     "startMs": 1820,
+     "endMs": 1940
+    },
+    {
+     "token": "bumi",
+     "startMs": 1940,
+     "endMs": 2320
+    },
+    {
+     "token": "sebagai",
+     "startMs": 2320,
+     "endMs": 2800
+    },
+    {
+     "token": "hujan.",
+     "startMs": 2800,
+     "endMs": 3260
+    }
+   ]
+  },
+  {
+   "text": "Air hujan mengalir ke sungai, lalu kembali ke laut.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Air",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "hujan",
+     "startMs": 280,
+     "endMs": 780
+    },
+    {
+     "token": "mengalir",
+     "startMs": 780,
+     "endMs": 1520
+    },
+    {
+     "token": "ke",
+     "startMs": 1520,
+     "endMs": 1910
+    },
+    {
+     "token": "sungai,",
+     "startMs": 1910,
+     "endMs": 2300
+    },
+    {
+     "token": "lalu",
+     "startMs": 2520,
+     "endMs": 2960
+    },
+    {
+     "token": "kembali",
+     "startMs": 2960,
+     "endMs": 3580
+    },
+    {
+     "token": "ke",
+     "startMs": 3580,
+     "endMs": 3760
+    },
+    {
+     "token": "laut.",
+     "startMs": 3760,
+     "endMs": 4120
+    }
+   ]
+  },
+  {
+   "text": "Begitulah air berkeliling terus: menguap, berawan, lalu hujan lagi.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Begitulah",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "air",
+     "startMs": 620,
+     "endMs": 1020
+    },
+    {
+     "token": "berkeliling",
+     "startMs": 1020,
+     "endMs": 1640
+    },
+    {
+     "token": "terus:",
+     "startMs": 1640,
+     "endMs": 2040
+    },
+    {
+     "token": "menguap,",
+     "startMs": 2660,
+     "endMs": 3200
+    },
+    {
+     "token": "berawan,",
+     "startMs": 3600,
+     "endMs": 4420
+    },
+    {
+     "token": "lalu",
+     "startMs": 4660,
+     "endMs": 4960
+    },
+    {
+     "token": "hujan",
+     "startMs": 4960,
+     "endMs": 5460
+    },
+    {
+     "token": "lagi.",
+     "startMs": 5460,
+     "endMs": 5820
+    }
+   ]
+  }
+ ]
+}

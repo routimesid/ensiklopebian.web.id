@@ -1,0 +1,537 @@
+{
+ "version": 1,
+ "id": "sikat-gigi-pagi-dan-malam",
+ "title": "Sikat Gigi Pagi dan Malam",
+ "locale": "id-ID",
+ "category": "aktivitas",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi hari, Nadia berdiri di depan wastafel kamar mandi.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "hari,",
+     "startMs": 420,
+     "endMs": 720
+    },
+    {
+     "token": "Nadia",
+     "startMs": 1140,
+     "endMs": 1620
+    },
+    {
+     "token": "berdiri",
+     "startMs": 1620,
+     "endMs": 2260
+    },
+    {
+     "token": "di",
+     "startMs": 2260,
+     "endMs": 2480
+    },
+    {
+     "token": "depan",
+     "startMs": 2480,
+     "endMs": 3040
+    },
+    {
+     "token": "wastafel",
+     "startMs": 3040,
+     "endMs": 3880
+    },
+    {
+     "token": "kamar",
+     "startMs": 3880,
+     "endMs": 4240
+    },
+    {
+     "token": "mandi.",
+     "startMs": 4240,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "Ibu menemani Nadia sambil tersenyum di sampingnya dengan hangat.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "menemani",
+     "startMs": 420,
+     "endMs": 880
+    },
+    {
+     "token": "Nadia",
+     "startMs": 880,
+     "endMs": 1460
+    },
+    {
+     "token": "sambil",
+     "startMs": 1460,
+     "endMs": 2100
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 2100,
+     "endMs": 2720
+    },
+    {
+     "token": "di",
+     "startMs": 2720,
+     "endMs": 2900
+    },
+    {
+     "token": "sampingnya",
+     "startMs": 2900,
+     "endMs": 3460
+    },
+    {
+     "token": "dengan",
+     "startMs": 3460,
+     "endMs": 3760
+    },
+    {
+     "token": "hangat.",
+     "startMs": 3760,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Nadia mengambil sikat gigi biru kesayangannya dari gelas.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Nadia",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "mengambil",
+     "startMs": 560,
+     "endMs": 1400
+    },
+    {
+     "token": "sikat",
+     "startMs": 1400,
+     "endMs": 1800
+    },
+    {
+     "token": "gigi",
+     "startMs": 1800,
+     "endMs": 2200
+    },
+    {
+     "token": "biru",
+     "startMs": 2200,
+     "endMs": 2600
+    },
+    {
+     "token": "kesayangannya",
+     "startMs": 2600,
+     "endMs": 3380
+    },
+    {
+     "token": "dari",
+     "startMs": 3380,
+     "endMs": 3820
+    },
+    {
+     "token": "gelas.",
+     "startMs": 3820,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Ia memberi pasta gigi sebesar kacang polong saja.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "memberi",
+     "startMs": 300,
+     "endMs": 820
+    },
+    {
+     "token": "pasta",
+     "startMs": 820,
+     "endMs": 1140
+    },
+    {
+     "token": "gigi",
+     "startMs": 1140,
+     "endMs": 1560
+    },
+    {
+     "token": "sebesar",
+     "startMs": 1560,
+     "endMs": 2240
+    },
+    {
+     "token": "kacang",
+     "startMs": 2240,
+     "endMs": 2760
+    },
+    {
+     "token": "polong",
+     "startMs": 2760,
+     "endMs": 3160
+    },
+    {
+     "token": "saja.",
+     "startMs": 3160,
+     "endMs": 3500
+    }
+   ]
+  },
+  {
+   "text": "Nadia menyikat gigi depan dengan gerakan kecil melingkar.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Nadia",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "menyikat",
+     "startMs": 580,
+     "endMs": 1240
+    },
+    {
+     "token": "gigi",
+     "startMs": 1240,
+     "endMs": 1600
+    },
+    {
+     "token": "depan",
+     "startMs": 1600,
+     "endMs": 2080
+    },
+    {
+     "token": "dengan",
+     "startMs": 2080,
+     "endMs": 2460
+    },
+    {
+     "token": "gerakan",
+     "startMs": 2460,
+     "endMs": 3300
+    },
+    {
+     "token": "kecil",
+     "startMs": 3300,
+     "endMs": 3820
+    },
+    {
+     "token": "melingkar.",
+     "startMs": 3820,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Lalu ia menyikat gigi samping kanan dan kiri.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Lalu",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "ia",
+     "startMs": 480,
+     "endMs": 740
+    },
+    {
+     "token": "menyikat",
+     "startMs": 740,
+     "endMs": 1260
+    },
+    {
+     "token": "gigi",
+     "startMs": 1260,
+     "endMs": 1620
+    },
+    {
+     "token": "samping",
+     "startMs": 1620,
+     "endMs": 1900
+    },
+    {
+     "token": "kanan",
+     "startMs": 1900,
+     "endMs": 2520
+    },
+    {
+     "token": "dan",
+     "startMs": 2520,
+     "endMs": 2720
+    },
+    {
+     "token": "kiri.",
+     "startMs": 2720,
+     "endMs": 3240
+    }
+   ]
+  },
+  {
+   "text": "Nadia menyikat bagian dalam gigi dengan hati-hati sekali.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Nadia",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "menyikat",
+     "startMs": 600,
+     "endMs": 1340
+    },
+    {
+     "token": "bagian",
+     "startMs": 1340,
+     "endMs": 1760
+    },
+    {
+     "token": "dalam",
+     "startMs": 1760,
+     "endMs": 1980
+    },
+    {
+     "token": "gigi",
+     "startMs": 1980,
+     "endMs": 2540
+    },
+    {
+     "token": "dengan",
+     "startMs": 2540,
+     "endMs": 2740
+    },
+    {
+     "token": "hati-hati",
+     "startMs": 2740,
+     "endMs": 3840
+    },
+    {
+     "token": "sekali.",
+     "startMs": 3840,
+     "endMs": 4240
+    }
+   ]
+  },
+  {
+   "text": "Ia menyikat lidah pelan-pelan agar napas tetap segar.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "menyikat",
+     "startMs": 300,
+     "endMs": 840
+    },
+    {
+     "token": "lidah",
+     "startMs": 840,
+     "endMs": 1240
+    },
+    {
+     "token": "pelan-pelan",
+     "startMs": 1240,
+     "endMs": 2220
+    },
+    {
+     "token": "agar",
+     "startMs": 2220,
+     "endMs": 2920
+    },
+    {
+     "token": "napas",
+     "startMs": 2920,
+     "endMs": 3420
+    },
+    {
+     "token": "tetap",
+     "startMs": 3420,
+     "endMs": 3780
+    },
+    {
+     "token": "segar.",
+     "startMs": 3780,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Nadia berkumur dengan air bersih lalu membuangnya perlahan.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Nadia",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "berkumur",
+     "startMs": 480,
+     "endMs": 1080
+    },
+    {
+     "token": "dengan",
+     "startMs": 1080,
+     "endMs": 1360
+    },
+    {
+     "token": "air",
+     "startMs": 1360,
+     "endMs": 1820
+    },
+    {
+     "token": "bersih",
+     "startMs": 1820,
+     "endMs": 2280
+    },
+    {
+     "token": "lalu",
+     "startMs": 2580,
+     "endMs": 2980
+    },
+    {
+     "token": "membuangnya",
+     "startMs": 2980,
+     "endMs": 3900
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 3900,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Malam hari, Nadia menyikat gigi lagi sebelum tidur.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Malam",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "hari,",
+     "startMs": 400,
+     "endMs": 780
+    },
+    {
+     "token": "Nadia",
+     "startMs": 1140,
+     "endMs": 1700
+    },
+    {
+     "token": "menyikat",
+     "startMs": 1700,
+     "endMs": 2460
+    },
+    {
+     "token": "gigi",
+     "startMs": 2460,
+     "endMs": 2880
+    },
+    {
+     "token": "lagi",
+     "startMs": 2880,
+     "endMs": 3140
+    },
+    {
+     "token": "sebelum",
+     "startMs": 3140,
+     "endMs": 3680
+    },
+    {
+     "token": "tidur.",
+     "startMs": 3680,
+     "endMs": 4100
+    }
+   ]
+  },
+  {
+   "text": "Gigi Nadia bersih dan senyumnya cerah sepanjang hari.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Gigi",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "Nadia",
+     "startMs": 440,
+     "endMs": 1000
+    },
+    {
+     "token": "bersih",
+     "startMs": 1000,
+     "endMs": 1700
+    },
+    {
+     "token": "dan",
+     "startMs": 1700,
+     "endMs": 2000
+    },
+    {
+     "token": "senyumnya",
+     "startMs": 2000,
+     "endMs": 2880
+    },
+    {
+     "token": "cerah",
+     "startMs": 2880,
+     "endMs": 3500
+    },
+    {
+     "token": "sepanjang",
+     "startMs": 3500,
+     "endMs": 3980
+    },
+    {
+     "token": "hari.",
+     "startMs": 3980,
+     "endMs": 4320
+    }
+   ]
+  }
+ ]
+}

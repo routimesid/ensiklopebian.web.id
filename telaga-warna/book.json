@@ -1,0 +1,584 @@
+{
+ "version": 1,
+ "id": "telaga-warna",
+ "title": "Telaga Warna",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Putri Rukmini tinggal bersama Raja dan Ratu di Dieng.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Putri",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "Rukmini",
+     "startMs": 440,
+     "endMs": 1240
+    },
+    {
+     "token": "tinggal",
+     "startMs": 1240,
+     "endMs": 1740
+    },
+    {
+     "token": "bersama",
+     "startMs": 1740,
+     "endMs": 2320
+    },
+    {
+     "token": "Raja",
+     "startMs": 2320,
+     "endMs": 2900
+    },
+    {
+     "token": "dan",
+     "startMs": 2900,
+     "endMs": 3220
+    },
+    {
+     "token": "Ratu",
+     "startMs": 3220,
+     "endMs": 3800
+    },
+    {
+     "token": "di",
+     "startMs": 3800,
+     "endMs": 4060
+    },
+    {
+     "token": "Dieng.",
+     "startMs": 4060,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Ia berulang tahun dan menerima kalung emas berpermata.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "berulang",
+     "startMs": 340,
+     "endMs": 960
+    },
+    {
+     "token": "tahun",
+     "startMs": 960,
+     "endMs": 1340
+    },
+    {
+     "token": "dan",
+     "startMs": 1340,
+     "endMs": 1800
+    },
+    {
+     "token": "menerima",
+     "startMs": 1800,
+     "endMs": 2540
+    },
+    {
+     "token": "kalung",
+     "startMs": 2540,
+     "endMs": 3100
+    },
+    {
+     "token": "emas",
+     "startMs": 3100,
+     "endMs": 3500
+    },
+    {
+     "token": "berpermata.",
+     "startMs": 3500,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Permata kalung berkilau merah, hijau, biru, dan kuning.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Permata",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "kalung",
+     "startMs": 480,
+     "endMs": 1000
+    },
+    {
+     "token": "berkilau",
+     "startMs": 1000,
+     "endMs": 1600
+    },
+    {
+     "token": "merah,",
+     "startMs": 1600,
+     "endMs": 2240
+    },
+    {
+     "token": "hijau,",
+     "startMs": 2460,
+     "endMs": 3040
+    },
+    {
+     "token": "biru,",
+     "startMs": 3260,
+     "endMs": 3780
+    },
+    {
+     "token": "dan",
+     "startMs": 3780,
+     "endMs": 4040
+    },
+    {
+     "token": "kuning.",
+     "startMs": 4040,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "“Aku ingin kalung yang lebih besar lagi!” kata Rukmini.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "“Aku",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "ingin",
+     "startMs": 400,
+     "endMs": 820
+    },
+    {
+     "token": "kalung",
+     "startMs": 820,
+     "endMs": 1260
+    },
+    {
+     "token": "yang",
+     "startMs": 1260,
+     "endMs": 1380
+    },
+    {
+     "token": "lebih",
+     "startMs": 1380,
+     "endMs": 2000
+    },
+    {
+     "token": "besar",
+     "startMs": 2000,
+     "endMs": 2480
+    },
+    {
+     "token": "lagi!”",
+     "startMs": 2480,
+     "endMs": 2960
+    },
+    {
+     "token": "kata",
+     "startMs": 3280,
+     "endMs": 3600
+    },
+    {
+     "token": "Rukmini.",
+     "startMs": 3600,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Raja dan Ratu sedih mendengar kata-kata putri mereka.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Raja",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "dan",
+     "startMs": 560,
+     "endMs": 960
+    },
+    {
+     "token": "Ratu",
+     "startMs": 960,
+     "endMs": 1500
+    },
+    {
+     "token": "sedih",
+     "startMs": 1500,
+     "endMs": 2060
+    },
+    {
+     "token": "mendengar",
+     "startMs": 2060,
+     "endMs": 2820
+    },
+    {
+     "token": "kata-kata",
+     "startMs": 2820,
+     "endMs": 3480
+    },
+    {
+     "token": "putri",
+     "startMs": 3480,
+     "endMs": 3980
+    },
+    {
+     "token": "mereka.",
+     "startMs": 3980,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Rukmini melempar kalung itu ke tengah telaga jernih.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Rukmini",
+     "startMs": 0,
+     "endMs": 780
+    },
+    {
+     "token": "melempar",
+     "startMs": 780,
+     "endMs": 1640
+    },
+    {
+     "token": "kalung",
+     "startMs": 1640,
+     "endMs": 2040
+    },
+    {
+     "token": "itu",
+     "startMs": 2040,
+     "endMs": 2340
+    },
+    {
+     "token": "ke",
+     "startMs": 2340,
+     "endMs": 2700
+    },
+    {
+     "token": "tengah",
+     "startMs": 2700,
+     "endMs": 3340
+    },
+    {
+     "token": "telaga",
+     "startMs": 3340,
+     "endMs": 3800
+    },
+    {
+     "token": "jernih.",
+     "startMs": 3800,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Plung! Kalung tenggelam dan permata tersebar di air.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Plung!",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "Kalung",
+     "startMs": 920,
+     "endMs": 1400
+    },
+    {
+     "token": "tenggelam",
+     "startMs": 1400,
+     "endMs": 2040
+    },
+    {
+     "token": "dan",
+     "startMs": 2040,
+     "endMs": 2400
+    },
+    {
+     "token": "permata",
+     "startMs": 2400,
+     "endMs": 3140
+    },
+    {
+     "token": "tersebar",
+     "startMs": 3140,
+     "endMs": 3860
+    },
+    {
+     "token": "di",
+     "startMs": 3860,
+     "endMs": 4100
+    },
+    {
+     "token": "air.",
+     "startMs": 4100,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Air telaga perlahan berubah warna-warni seperti pelangi indah.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Air",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "telaga",
+     "startMs": 360,
+     "endMs": 1220
+    },
+    {
+     "token": "perlahan",
+     "startMs": 1220,
+     "endMs": 1980
+    },
+    {
+     "token": "berubah",
+     "startMs": 1980,
+     "endMs": 2400
+    },
+    {
+     "token": "warna-warni",
+     "startMs": 2400,
+     "endMs": 3420
+    },
+    {
+     "token": "seperti",
+     "startMs": 3420,
+     "endMs": 4180
+    },
+    {
+     "token": "pelangi",
+     "startMs": 4180,
+     "endMs": 5000
+    },
+    {
+     "token": "indah.",
+     "startMs": 5000,
+     "endMs": 5560
+    }
+   ]
+  },
+  {
+   "text": "Rukmini terkejut melihat telaga berkilau sangat indah sekali.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Rukmini",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "terkejut",
+     "startMs": 680,
+     "endMs": 1420
+    },
+    {
+     "token": "melihat",
+     "startMs": 1420,
+     "endMs": 1980
+    },
+    {
+     "token": "telaga",
+     "startMs": 1980,
+     "endMs": 2620
+    },
+    {
+     "token": "berkilau",
+     "startMs": 2620,
+     "endMs": 3460
+    },
+    {
+     "token": "sangat",
+     "startMs": 3460,
+     "endMs": 3940
+    },
+    {
+     "token": "indah",
+     "startMs": 3940,
+     "endMs": 4460
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4460,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Ia meminta maaf kepada Raja dan Ratu tersayang.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "meminta",
+     "startMs": 320,
+     "endMs": 820
+    },
+    {
+     "token": "maaf",
+     "startMs": 820,
+     "endMs": 1280
+    },
+    {
+     "token": "kepada",
+     "startMs": 1280,
+     "endMs": 1500
+    },
+    {
+     "token": "Raja",
+     "startMs": 1500,
+     "endMs": 2120
+    },
+    {
+     "token": "dan",
+     "startMs": 2120,
+     "endMs": 2440
+    },
+    {
+     "token": "Ratu",
+     "startMs": 2440,
+     "endMs": 2960
+    },
+    {
+     "token": "tersayang.",
+     "startMs": 2960,
+     "endMs": 3520
+    }
+   ]
+  },
+  {
+   "text": "“Terima kasih atas hadiah dan kasih sayang kalian.”",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "“Terima",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "kasih",
+     "startMs": 360,
+     "endMs": 760
+    },
+    {
+     "token": "atas",
+     "startMs": 760,
+     "endMs": 1380
+    },
+    {
+     "token": "hadiah",
+     "startMs": 1380,
+     "endMs": 2040
+    },
+    {
+     "token": "dan",
+     "startMs": 2040,
+     "endMs": 2380
+    },
+    {
+     "token": "kasih",
+     "startMs": 2380,
+     "endMs": 2980
+    },
+    {
+     "token": "sayang",
+     "startMs": 2980,
+     "endMs": 3560
+    },
+    {
+     "token": "kalian.”",
+     "startMs": 3560,
+     "endMs": 3860
+    }
+   ]
+  },
+  {
+   "text": "Sejak itu, Telaga Warna berkilau mengingatkan untuk bersyukur.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Sejak",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "itu,",
+     "startMs": 360,
+     "endMs": 840
+    },
+    {
+     "token": "Telaga",
+     "startMs": 1160,
+     "endMs": 1520
+    },
+    {
+     "token": "Warna",
+     "startMs": 1520,
+     "endMs": 1960
+    },
+    {
+     "token": "berkilau",
+     "startMs": 1960,
+     "endMs": 2780
+    },
+    {
+     "token": "mengingatkan",
+     "startMs": 2780,
+     "endMs": 3520
+    },
+    {
+     "token": "untuk",
+     "startMs": 3520,
+     "endMs": 3880
+    },
+    {
+     "token": "bersyukur.",
+     "startMs": 3880,
+     "endMs": 4780
+    }
+   ]
+  }
+ ]
+}

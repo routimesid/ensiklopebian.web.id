@@ -1,0 +1,757 @@
+{
+ "version": 1,
+ "id": "menyeberang-jalan-dengan-aman",
+ "title": "Menyeberang Jalan dengan Aman",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi cerah, Galih berjalan ke sekolah bersama Ibu. Di seberang jalan, gerbang sekolah terlihat.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "cerah,",
+     "startMs": 320,
+     "endMs": 860
+    },
+    {
+     "token": "Galih",
+     "startMs": 1300,
+     "endMs": 1580
+    },
+    {
+     "token": "berjalan",
+     "startMs": 1580,
+     "endMs": 2220
+    },
+    {
+     "token": "ke",
+     "startMs": 2220,
+     "endMs": 2560
+    },
+    {
+     "token": "sekolah",
+     "startMs": 2560,
+     "endMs": 3140
+    },
+    {
+     "token": "bersama",
+     "startMs": 3140,
+     "endMs": 3620
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 3620,
+     "endMs": 4020
+    },
+    {
+     "token": "Di",
+     "startMs": 4020,
+     "endMs": 4820
+    },
+    {
+     "token": "seberang",
+     "startMs": 4820,
+     "endMs": 5180
+    },
+    {
+     "token": "jalan,",
+     "startMs": 5180,
+     "endMs": 5680
+    },
+    {
+     "token": "gerbang",
+     "startMs": 5680,
+     "endMs": 6280
+    },
+    {
+     "token": "sekolah",
+     "startMs": 6280,
+     "endMs": 6860
+    },
+    {
+     "token": "terlihat.",
+     "startMs": 6860,
+     "endMs": 7380
+    }
+   ]
+  },
+  {
+   "text": "Jalan raya ramai sekali. Mobil dan motor melaju cepat melewati depan Galih.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Jalan",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "raya",
+     "startMs": 420,
+     "endMs": 860
+    },
+    {
+     "token": "ramai",
+     "startMs": 860,
+     "endMs": 1440
+    },
+    {
+     "token": "sekali.",
+     "startMs": 1440,
+     "endMs": 1880
+    },
+    {
+     "token": "Mobil",
+     "startMs": 2320,
+     "endMs": 2700
+    },
+    {
+     "token": "dan",
+     "startMs": 2700,
+     "endMs": 3020
+    },
+    {
+     "token": "motor",
+     "startMs": 3020,
+     "endMs": 3440
+    },
+    {
+     "token": "melaju",
+     "startMs": 3440,
+     "endMs": 4080
+    },
+    {
+     "token": "cepat",
+     "startMs": 4080,
+     "endMs": 4580
+    },
+    {
+     "token": "melewati",
+     "startMs": 4580,
+     "endMs": 5120
+    },
+    {
+     "token": "depan",
+     "startMs": 5120,
+     "endMs": 5440
+    },
+    {
+     "token": "Galih.",
+     "startMs": 5440,
+     "endMs": 5820
+    }
+   ]
+  },
+  {
+   "text": "Galih ingin berlari menyeberang. Ibu menahan tangannya dengan lembut. “Berhenti dulu, Galih.”",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Galih",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "ingin",
+     "startMs": 400,
+     "endMs": 880
+    },
+    {
+     "token": "berlari",
+     "startMs": 880,
+     "endMs": 1520
+    },
+    {
+     "token": "menyeberang.",
+     "startMs": 1520,
+     "endMs": 2060
+    },
+    {
+     "token": "Ibu",
+     "startMs": 2460,
+     "endMs": 2960
+    },
+    {
+     "token": "menahan",
+     "startMs": 2960,
+     "endMs": 3420
+    },
+    {
+     "token": "tangannya",
+     "startMs": 3420,
+     "endMs": 3960
+    },
+    {
+     "token": "dengan",
+     "startMs": 3960,
+     "endMs": 4160
+    },
+    {
+     "token": "lembut.",
+     "startMs": 4160,
+     "endMs": 4660
+    },
+    {
+     "token": "“Berhenti",
+     "startMs": 5200,
+     "endMs": 5600
+    },
+    {
+     "token": "dulu,",
+     "startMs": 5600,
+     "endMs": 5840
+    },
+    {
+     "token": "Galih.”",
+     "startMs": 6000,
+     "endMs": 6160
+    }
+   ]
+  },
+  {
+   "text": "“Kita menyeberang di zebra cross,” kata Ibu sambil menunjuk garis putih lebar.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "“Kita",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "menyeberang",
+     "startMs": 380,
+     "endMs": 1080
+    },
+    {
+     "token": "di",
+     "startMs": 1080,
+     "endMs": 1340
+    },
+    {
+     "token": "zebra",
+     "startMs": 1340,
+     "endMs": 1880
+    },
+    {
+     "token": "cross,”",
+     "startMs": 1880,
+     "endMs": 2360
+    },
+    {
+     "token": "kata",
+     "startMs": 2660,
+     "endMs": 2860
+    },
+    {
+     "token": "Ibu",
+     "startMs": 2860,
+     "endMs": 3260
+    },
+    {
+     "token": "sambil",
+     "startMs": 3260,
+     "endMs": 4020
+    },
+    {
+     "token": "menunjuk",
+     "startMs": 4020,
+     "endMs": 4560
+    },
+    {
+     "token": "garis",
+     "startMs": 4560,
+     "endMs": 5000
+    },
+    {
+     "token": "putih",
+     "startMs": 5000,
+     "endMs": 5400
+    },
+    {
+     "token": "lebar.",
+     "startMs": 5400,
+     "endMs": 5880
+    }
+   ]
+  },
+  {
+   "text": "Mereka berdiri di trotoar, jauh dari tepi jalan. Galih memegang tangan Ibu erat.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Mereka",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "berdiri",
+     "startMs": 320,
+     "endMs": 780
+    },
+    {
+     "token": "di",
+     "startMs": 780,
+     "endMs": 1020
+    },
+    {
+     "token": "trotoar,",
+     "startMs": 1020,
+     "endMs": 1780
+    },
+    {
+     "token": "jauh",
+     "startMs": 2140,
+     "endMs": 2540
+    },
+    {
+     "token": "dari",
+     "startMs": 2540,
+     "endMs": 2780
+    },
+    {
+     "token": "tepi",
+     "startMs": 2780,
+     "endMs": 3100
+    },
+    {
+     "token": "jalan.",
+     "startMs": 3100,
+     "endMs": 3480
+    },
+    {
+     "token": "Galih",
+     "startMs": 4120,
+     "endMs": 4380
+    },
+    {
+     "token": "memegang",
+     "startMs": 4380,
+     "endMs": 4960
+    },
+    {
+     "token": "tangan",
+     "startMs": 4960,
+     "endMs": 5380
+    },
+    {
+     "token": "Ibu",
+     "startMs": 5380,
+     "endMs": 5700
+    },
+    {
+     "token": "erat.",
+     "startMs": 5700,
+     "endMs": 6160
+    }
+   ]
+  },
+  {
+   "text": "Lampu penyeberang masih merah. Galih menunggu dengan sabar, tidak melangkah turun.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Lampu",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "penyeberang",
+     "startMs": 460,
+     "endMs": 920
+    },
+    {
+     "token": "masih",
+     "startMs": 920,
+     "endMs": 1200
+    },
+    {
+     "token": "merah.",
+     "startMs": 1200,
+     "endMs": 1760
+    },
+    {
+     "token": "Galih",
+     "startMs": 2100,
+     "endMs": 2460
+    },
+    {
+     "token": "menunggu",
+     "startMs": 2460,
+     "endMs": 2980
+    },
+    {
+     "token": "dengan",
+     "startMs": 2980,
+     "endMs": 3260
+    },
+    {
+     "token": "sabar,",
+     "startMs": 3260,
+     "endMs": 4040
+    },
+    {
+     "token": "tidak",
+     "startMs": 4040,
+     "endMs": 4480
+    },
+    {
+     "token": "melangkah",
+     "startMs": 4480,
+     "endMs": 5000
+    },
+    {
+     "token": "turun.",
+     "startMs": 5000,
+     "endMs": 5460
+    }
+   ]
+  },
+  {
+   "text": "Lampu berubah hijau bergambar orang berjalan. Kendaraan berhenti di belakang garis.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Lampu",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "berubah",
+     "startMs": 660,
+     "endMs": 1040
+    },
+    {
+     "token": "hijau",
+     "startMs": 1040,
+     "endMs": 1540
+    },
+    {
+     "token": "bergambar",
+     "startMs": 1800,
+     "endMs": 2340
+    },
+    {
+     "token": "orang",
+     "startMs": 2340,
+     "endMs": 2600
+    },
+    {
+     "token": "berjalan.",
+     "startMs": 2600,
+     "endMs": 3120
+    },
+    {
+     "token": "Kendaraan",
+     "startMs": 3620,
+     "endMs": 4100
+    },
+    {
+     "token": "berhenti",
+     "startMs": 4100,
+     "endMs": 4580
+    },
+    {
+     "token": "di",
+     "startMs": 4580,
+     "endMs": 4760
+    },
+    {
+     "token": "belakang",
+     "startMs": 4760,
+     "endMs": 5140
+    },
+    {
+     "token": "garis.",
+     "startMs": 5140,
+     "endMs": 5460
+    }
+   ]
+  },
+  {
+   "text": "Sebelum melangkah, Galih menengok kanan, kiri, lalu kanan lagi. Jalan tampak aman.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Sebelum",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "melangkah,",
+     "startMs": 440,
+     "endMs": 880
+    },
+    {
+     "token": "Galih",
+     "startMs": 1360,
+     "endMs": 1620
+    },
+    {
+     "token": "menengok",
+     "startMs": 1620,
+     "endMs": 2200
+    },
+    {
+     "token": "kanan,",
+     "startMs": 2200,
+     "endMs": 2780
+    },
+    {
+     "token": "kiri,",
+     "startMs": 3040,
+     "endMs": 3280
+    },
+    {
+     "token": "lalu",
+     "startMs": 3740,
+     "endMs": 3860
+    },
+    {
+     "token": "kanan",
+     "startMs": 3860,
+     "endMs": 4180
+    },
+    {
+     "token": "lagi.",
+     "startMs": 4180,
+     "endMs": 4520
+    },
+    {
+     "token": "Jalan",
+     "startMs": 5140,
+     "endMs": 5360
+    },
+    {
+     "token": "tampak",
+     "startMs": 5360,
+     "endMs": 5800
+    },
+    {
+     "token": "aman.",
+     "startMs": 5800,
+     "endMs": 6080
+    }
+   ]
+  },
+  {
+   "text": "Galih berjalan tegak di atas garis putih. Ia tidak berlari dan tidak bermain.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Galih",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "berjalan",
+     "startMs": 460,
+     "endMs": 1020
+    },
+    {
+     "token": "tegak",
+     "startMs": 1020,
+     "endMs": 1720
+    },
+    {
+     "token": "di",
+     "startMs": 1720,
+     "endMs": 1880
+    },
+    {
+     "token": "atas",
+     "startMs": 1880,
+     "endMs": 2160
+    },
+    {
+     "token": "garis",
+     "startMs": 2160,
+     "endMs": 2420
+    },
+    {
+     "token": "putih.",
+     "startMs": 2420,
+     "endMs": 2880
+    },
+    {
+     "token": "Ia",
+     "startMs": 3440,
+     "endMs": 3600
+    },
+    {
+     "token": "tidak",
+     "startMs": 3600,
+     "endMs": 3800
+    },
+    {
+     "token": "berlari",
+     "startMs": 3800,
+     "endMs": 4520
+    },
+    {
+     "token": "dan",
+     "startMs": 4520,
+     "endMs": 4800
+    },
+    {
+     "token": "tidak",
+     "startMs": 4800,
+     "endMs": 5280
+    },
+    {
+     "token": "bermain.",
+     "startMs": 5280,
+     "endMs": 5780
+    }
+   ]
+  },
+  {
+   "text": "Di tengah jalan, Galih tetap menengok dan mendengarkan. Tangan Ibu tidak dilepaskan.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "tengah",
+     "startMs": 260,
+     "endMs": 720
+    },
+    {
+     "token": "jalan,",
+     "startMs": 720,
+     "endMs": 1060
+    },
+    {
+     "token": "Galih",
+     "startMs": 1460,
+     "endMs": 1700
+    },
+    {
+     "token": "tetap",
+     "startMs": 1700,
+     "endMs": 2080
+    },
+    {
+     "token": "menengok",
+     "startMs": 2080,
+     "endMs": 2660
+    },
+    {
+     "token": "dan",
+     "startMs": 2660,
+     "endMs": 3000
+    },
+    {
+     "token": "mendengarkan.",
+     "startMs": 3000,
+     "endMs": 3700
+    },
+    {
+     "token": "Tangan",
+     "startMs": 4360,
+     "endMs": 4660
+    },
+    {
+     "token": "Ibu",
+     "startMs": 4660,
+     "endMs": 4960
+    },
+    {
+     "token": "tidak",
+     "startMs": 4960,
+     "endMs": 5460
+    },
+    {
+     "token": "dilepaskan.",
+     "startMs": 5460,
+     "endMs": 6360
+    }
+   ]
+  },
+  {
+   "text": "Sampai di seberang, Galih tersenyum lega. “Berhenti, menengok, lalu berjalan. Aman!” katanya.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Sampai",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "di",
+     "startMs": 380,
+     "endMs": 500
+    },
+    {
+     "token": "seberang,",
+     "startMs": 500,
+     "endMs": 940
+    },
+    {
+     "token": "Galih",
+     "startMs": 1380,
+     "endMs": 1520
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 1520,
+     "endMs": 2100
+    },
+    {
+     "token": "lega.",
+     "startMs": 2100,
+     "endMs": 2560
+    },
+    {
+     "token": "“Berhenti,",
+     "startMs": 3060,
+     "endMs": 3460
+    },
+    {
+     "token": "menengok,",
+     "startMs": 3460,
+     "endMs": 4360
+    },
+    {
+     "token": "lalu",
+     "startMs": 4360,
+     "endMs": 4840
+    },
+    {
+     "token": "berjalan.",
+     "startMs": 4840,
+     "endMs": 5320
+    },
+    {
+     "token": "Aman!”",
+     "startMs": 5840,
+     "endMs": 6120
+    },
+    {
+     "token": "katanya.",
+     "startMs": 6120,
+     "endMs": 6900
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,612 @@
+{
+ "version": 1,
+ "id": "kelelawar-terbang-malam-hari",
+ "title": "Kelelawar Terbang Malam Hari",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Senja tiba. Kelelawar kecil membuka mata di lubang pohon jambu.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Senja",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "tiba.",
+     "startMs": 620,
+     "endMs": 1100
+    },
+    {
+     "token": "Kelelawar",
+     "startMs": 1620,
+     "endMs": 2180
+    },
+    {
+     "token": "kecil",
+     "startMs": 2180,
+     "endMs": 2540
+    },
+    {
+     "token": "membuka",
+     "startMs": 2540,
+     "endMs": 3100
+    },
+    {
+     "token": "mata",
+     "startMs": 3100,
+     "endMs": 3500
+    },
+    {
+     "token": "di",
+     "startMs": 3500,
+     "endMs": 3780
+    },
+    {
+     "token": "lubang",
+     "startMs": 3780,
+     "endMs": 4240
+    },
+    {
+     "token": "pohon",
+     "startMs": 4240,
+     "endMs": 4640
+    },
+    {
+     "token": "jambu.",
+     "startMs": 4640,
+     "endMs": 5120
+    }
+   ]
+  },
+  {
+   "text": "Ia menggantung terbalik, lalu meregangkan sayap cokelatnya yang lebar sekali.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "menggantung",
+     "startMs": 300,
+     "endMs": 1080
+    },
+    {
+     "token": "terbalik,",
+     "startMs": 1080,
+     "endMs": 1800
+    },
+    {
+     "token": "lalu",
+     "startMs": 1940,
+     "endMs": 2300
+    },
+    {
+     "token": "meregangkan",
+     "startMs": 2300,
+     "endMs": 3220
+    },
+    {
+     "token": "sayap",
+     "startMs": 3220,
+     "endMs": 3660
+    },
+    {
+     "token": "cokelatnya",
+     "startMs": 3660,
+     "endMs": 3960
+    },
+    {
+     "token": "yang",
+     "startMs": 3960,
+     "endMs": 4280
+    },
+    {
+     "token": "lebar",
+     "startMs": 4280,
+     "endMs": 5060
+    },
+    {
+     "token": "sekali.",
+     "startMs": 5060,
+     "endMs": 5540
+    }
+   ]
+  },
+  {
+   "text": "Kelelawar pemakan serangga ini siap terbang mencari makanan malam ini.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Kelelawar",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "pemakan",
+     "startMs": 560,
+     "endMs": 1060
+    },
+    {
+     "token": "serangga",
+     "startMs": 1060,
+     "endMs": 1600
+    },
+    {
+     "token": "ini",
+     "startMs": 1600,
+     "endMs": 1920
+    },
+    {
+     "token": "siap",
+     "startMs": 1920,
+     "endMs": 2560
+    },
+    {
+     "token": "terbang",
+     "startMs": 2560,
+     "endMs": 2980
+    },
+    {
+     "token": "mencari",
+     "startMs": 2980,
+     "endMs": 3500
+    },
+    {
+     "token": "makanan",
+     "startMs": 3500,
+     "endMs": 3980
+    },
+    {
+     "token": "malam",
+     "startMs": 3980,
+     "endMs": 4400
+    },
+    {
+     "token": "ini.",
+     "startMs": 4400,
+     "endMs": 4640
+    }
+   ]
+  },
+  {
+   "text": "Ia mengeluarkan bunyi sangat tinggi yang tidak terdengar telinga kita.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 220
+    },
+    {
+     "token": "mengeluarkan",
+     "startMs": 220,
+     "endMs": 780
+    },
+    {
+     "token": "bunyi",
+     "startMs": 780,
+     "endMs": 1260
+    },
+    {
+     "token": "sangat",
+     "startMs": 1260,
+     "endMs": 1640
+    },
+    {
+     "token": "tinggi",
+     "startMs": 1640,
+     "endMs": 2240
+    },
+    {
+     "token": "yang",
+     "startMs": 2320,
+     "endMs": 2520
+    },
+    {
+     "token": "tidak",
+     "startMs": 2520,
+     "endMs": 3000
+    },
+    {
+     "token": "terdengar",
+     "startMs": 3000,
+     "endMs": 3680
+    },
+    {
+     "token": "telinga",
+     "startMs": 3680,
+     "endMs": 4080
+    },
+    {
+     "token": "kita.",
+     "startMs": 4080,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Bunyi itu meluncur jauh, lalu menabrak batang pohon di depan.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Bunyi",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "itu",
+     "startMs": 460,
+     "endMs": 720
+    },
+    {
+     "token": "meluncur",
+     "startMs": 720,
+     "endMs": 1460
+    },
+    {
+     "token": "jauh,",
+     "startMs": 1460,
+     "endMs": 2200
+    },
+    {
+     "token": "lalu",
+     "startMs": 2340,
+     "endMs": 2680
+    },
+    {
+     "token": "menabrak",
+     "startMs": 2680,
+     "endMs": 3440
+    },
+    {
+     "token": "batang",
+     "startMs": 3440,
+     "endMs": 3920
+    },
+    {
+     "token": "pohon",
+     "startMs": 3920,
+     "endMs": 4280
+    },
+    {
+     "token": "di",
+     "startMs": 4280,
+     "endMs": 4440
+    },
+    {
+     "token": "depan.",
+     "startMs": 4440,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Gema bunyi kembali dan ditangkap telinga besar kelelawar itu.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Gema",
+     "startMs": 0,
+     "endMs": 450
+    },
+    {
+     "token": "bunyi",
+     "startMs": 450,
+     "endMs": 900
+    },
+    {
+     "token": "kembali",
+     "startMs": 900,
+     "endMs": 1480
+    },
+    {
+     "token": "dan",
+     "startMs": 1820,
+     "endMs": 1920
+    },
+    {
+     "token": "ditangkap",
+     "startMs": 1920,
+     "endMs": 2780
+    },
+    {
+     "token": "telinga",
+     "startMs": 2780,
+     "endMs": 3240
+    },
+    {
+     "token": "besar",
+     "startMs": 3240,
+     "endMs": 3540
+    },
+    {
+     "token": "kelelawar",
+     "startMs": 3540,
+     "endMs": 4260
+    },
+    {
+     "token": "itu.",
+     "startMs": 4260,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Dari gema, kelelawar tahu ada pohon dan harus berbelok.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Dari",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "gema,",
+     "startMs": 420,
+     "endMs": 1100
+    },
+    {
+     "token": "kelelawar",
+     "startMs": 1300,
+     "endMs": 1820
+    },
+    {
+     "token": "tahu",
+     "startMs": 1820,
+     "endMs": 2060
+    },
+    {
+     "token": "ada",
+     "startMs": 2060,
+     "endMs": 2320
+    },
+    {
+     "token": "pohon",
+     "startMs": 2320,
+     "endMs": 2840
+    },
+    {
+     "token": "dan",
+     "startMs": 2840,
+     "endMs": 3060
+    },
+    {
+     "token": "harus",
+     "startMs": 3060,
+     "endMs": 3560
+    },
+    {
+     "token": "berbelok.",
+     "startMs": 3560,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Bunyi berikutnya menabrak ngengat kecil yang terbang di udara.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Bunyi",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "berikutnya",
+     "startMs": 420,
+     "endMs": 1100
+    },
+    {
+     "token": "menabrak",
+     "startMs": 1100,
+     "endMs": 1880
+    },
+    {
+     "token": "ngengat",
+     "startMs": 1880,
+     "endMs": 2400
+    },
+    {
+     "token": "kecil",
+     "startMs": 2400,
+     "endMs": 2740
+    },
+    {
+     "token": "yang",
+     "startMs": 2740,
+     "endMs": 2960
+    },
+    {
+     "token": "terbang",
+     "startMs": 2960,
+     "endMs": 3520
+    },
+    {
+     "token": "di",
+     "startMs": 3520,
+     "endMs": 3720
+    },
+    {
+     "token": "udara.",
+     "startMs": 3720,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Gemanya kembali lebih cepat karena ngengat itu makin dekat.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Gemanya",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "kembali",
+     "startMs": 620,
+     "endMs": 1120
+    },
+    {
+     "token": "lebih",
+     "startMs": 1120,
+     "endMs": 1360
+    },
+    {
+     "token": "cepat",
+     "startMs": 1360,
+     "endMs": 1980
+    },
+    {
+     "token": "karena",
+     "startMs": 1980,
+     "endMs": 2300
+    },
+    {
+     "token": "ngengat",
+     "startMs": 2300,
+     "endMs": 2940
+    },
+    {
+     "token": "itu",
+     "startMs": 2940,
+     "endMs": 3220
+    },
+    {
+     "token": "makin",
+     "startMs": 3220,
+     "endMs": 3700
+    },
+    {
+     "token": "dekat.",
+     "startMs": 3700,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Kelelawar berbelok cekatan, menangkap ngengat, lalu terbang pergi lagi.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Kelelawar",
+     "startMs": 0,
+     "endMs": 820
+    },
+    {
+     "token": "berbelok",
+     "startMs": 820,
+     "endMs": 1460
+    },
+    {
+     "token": "cekatan,",
+     "startMs": 1460,
+     "endMs": 2120
+    },
+    {
+     "token": "menangkap",
+     "startMs": 2520,
+     "endMs": 2840
+    },
+    {
+     "token": "ngengat,",
+     "startMs": 2840,
+     "endMs": 3460
+    },
+    {
+     "token": "lalu",
+     "startMs": 3920,
+     "endMs": 4160
+    },
+    {
+     "token": "terbang",
+     "startMs": 4160,
+     "endMs": 4660
+    },
+    {
+     "token": "pergi",
+     "startMs": 4660,
+     "endMs": 4940
+    },
+    {
+     "token": "lagi.",
+     "startMs": 4940,
+     "endMs": 5320
+    }
+   ]
+  },
+  {
+   "text": "Menjelang pagi, kelelawar kembali beristirahat. Gema membantunya terbang dalam gelap.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Menjelang",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "pagi,",
+     "startMs": 440,
+     "endMs": 980
+    },
+    {
+     "token": "kelelawar",
+     "startMs": 1260,
+     "endMs": 1900
+    },
+    {
+     "token": "kembali",
+     "startMs": 1900,
+     "endMs": 2420
+    },
+    {
+     "token": "beristirahat.",
+     "startMs": 2420,
+     "endMs": 3300
+    },
+    {
+     "token": "Gema",
+     "startMs": 3800,
+     "endMs": 4120
+    },
+    {
+     "token": "membantunya",
+     "startMs": 4120,
+     "endMs": 4740
+    },
+    {
+     "token": "terbang",
+     "startMs": 4740,
+     "endMs": 5200
+    },
+    {
+     "token": "dalam",
+     "startMs": 5200,
+     "endMs": 5480
+    },
+    {
+     "token": "gelap.",
+     "startMs": 5480,
+     "endMs": 6020
+    }
+   ]
+  }
+ ]
+}

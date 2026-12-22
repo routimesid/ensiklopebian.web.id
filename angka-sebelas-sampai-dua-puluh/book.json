@@ -1,0 +1,574 @@
+{
+ "version": 1,
+ "id": "angka-sebelas-sampai-dua-puluh",
+ "title": "Angka Sebelas sampai Dua Puluh",
+ "locale": "id-ID",
+ "category": "calistung",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Galih membuka toples kelereng di teras rumah sore.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Galih",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "membuka",
+     "startMs": 460,
+     "endMs": 1140
+    },
+    {
+     "token": "toples",
+     "startMs": 1140,
+     "endMs": 1700
+    },
+    {
+     "token": "kelereng",
+     "startMs": 1700,
+     "endMs": 2140
+    },
+    {
+     "token": "di",
+     "startMs": 2140,
+     "endMs": 2520
+    },
+    {
+     "token": "teras",
+     "startMs": 2520,
+     "endMs": 3120
+    },
+    {
+     "token": "rumah",
+     "startMs": 3120,
+     "endMs": 3560
+    },
+    {
+     "token": "sore.",
+     "startMs": 3560,
+     "endMs": 4000
+    }
+   ]
+  },
+  {
+   "text": "Sebelas kelereng berbaris rapi di atas nampan kayu.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Sebelas",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "kelereng",
+     "startMs": 620,
+     "endMs": 1300
+    },
+    {
+     "token": "berbaris",
+     "startMs": 1300,
+     "endMs": 1960
+    },
+    {
+     "token": "rapi",
+     "startMs": 1960,
+     "endMs": 2780
+    },
+    {
+     "token": "di",
+     "startMs": 2780,
+     "endMs": 2980
+    },
+    {
+     "token": "atas",
+     "startMs": 2980,
+     "endMs": 3560
+    },
+    {
+     "token": "nampan",
+     "startMs": 3560,
+     "endMs": 4080
+    },
+    {
+     "token": "kayu.",
+     "startMs": 4080,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Dua belas kelereng berkilau diterpa cahaya matahari sore.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Dua",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "belas",
+     "startMs": 360,
+     "endMs": 760
+    },
+    {
+     "token": "kelereng",
+     "startMs": 760,
+     "endMs": 1180
+    },
+    {
+     "token": "berkilau",
+     "startMs": 1180,
+     "endMs": 2100
+    },
+    {
+     "token": "diterpa",
+     "startMs": 2100,
+     "endMs": 3020
+    },
+    {
+     "token": "cahaya",
+     "startMs": 3020,
+     "endMs": 3540
+    },
+    {
+     "token": "matahari",
+     "startMs": 3540,
+     "endMs": 4140
+    },
+    {
+     "token": "sore.",
+     "startMs": 4140,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Tiga belas kelereng Galih hitung sambil menunjuk perlahan.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Tiga",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "belas",
+     "startMs": 340,
+     "endMs": 660
+    },
+    {
+     "token": "kelereng",
+     "startMs": 660,
+     "endMs": 1220
+    },
+    {
+     "token": "Galih",
+     "startMs": 1540,
+     "endMs": 1800
+    },
+    {
+     "token": "hitung",
+     "startMs": 1800,
+     "endMs": 2220
+    },
+    {
+     "token": "sambil",
+     "startMs": 2220,
+     "endMs": 2980
+    },
+    {
+     "token": "menunjuk",
+     "startMs": 2980,
+     "endMs": 3660
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 3660,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Empat belas kelereng membentuk barisan yang makin panjang.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Empat",
+     "startMs": 0,
+     "endMs": 290
+    },
+    {
+     "token": "belas",
+     "startMs": 290,
+     "endMs": 580
+    },
+    {
+     "token": "kelereng",
+     "startMs": 580,
+     "endMs": 1340
+    },
+    {
+     "token": "membentuk",
+     "startMs": 1340,
+     "endMs": 1920
+    },
+    {
+     "token": "barisan",
+     "startMs": 1920,
+     "endMs": 2380
+    },
+    {
+     "token": "yang",
+     "startMs": 2380,
+     "endMs": 2700
+    },
+    {
+     "token": "makin",
+     "startMs": 2700,
+     "endMs": 3520
+    },
+    {
+     "token": "panjang.",
+     "startMs": 3520,
+     "endMs": 4060
+    }
+   ]
+  },
+  {
+   "text": "Lima belas kelereng tersusun tiga baris sama banyak.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Lima",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "belas",
+     "startMs": 260,
+     "endMs": 520
+    },
+    {
+     "token": "kelereng",
+     "startMs": 520,
+     "endMs": 1100
+    },
+    {
+     "token": "tersusun",
+     "startMs": 1380,
+     "endMs": 2020
+    },
+    {
+     "token": "tiga",
+     "startMs": 2020,
+     "endMs": 2440
+    },
+    {
+     "token": "baris",
+     "startMs": 2440,
+     "endMs": 3000
+    },
+    {
+     "token": "sama",
+     "startMs": 3000,
+     "endMs": 3440
+    },
+    {
+     "token": "banyak.",
+     "startMs": 3440,
+     "endMs": 3940
+    }
+   ]
+  },
+  {
+   "text": "Enam belas kelereng berwarna merah biru kuning hijau.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Enam",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "belas",
+     "startMs": 660,
+     "endMs": 1070
+    },
+    {
+     "token": "kelereng",
+     "startMs": 1070,
+     "endMs": 1480
+    },
+    {
+     "token": "berwarna",
+     "startMs": 1540,
+     "endMs": 2000
+    },
+    {
+     "token": "merah",
+     "startMs": 2000,
+     "endMs": 2580
+    },
+    {
+     "token": "biru",
+     "startMs": 2920,
+     "endMs": 3600
+    },
+    {
+     "token": "kuning",
+     "startMs": 3760,
+     "endMs": 4360
+    },
+    {
+     "token": "hijau.",
+     "startMs": 4560,
+     "endMs": 5120
+    }
+   ]
+  },
+  {
+   "text": "Tujuh belas kelereng tidak ada yang menggelinding pergi.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Tujuh",
+     "startMs": 0,
+     "endMs": 250
+    },
+    {
+     "token": "belas",
+     "startMs": 250,
+     "endMs": 500
+    },
+    {
+     "token": "kelereng",
+     "startMs": 500,
+     "endMs": 1420
+    },
+    {
+     "token": "tidak",
+     "startMs": 1540,
+     "endMs": 2020
+    },
+    {
+     "token": "ada",
+     "startMs": 2020,
+     "endMs": 2480
+    },
+    {
+     "token": "yang",
+     "startMs": 2480,
+     "endMs": 2880
+    },
+    {
+     "token": "menggelinding",
+     "startMs": 2880,
+     "endMs": 3920
+    },
+    {
+     "token": "pergi.",
+     "startMs": 3920,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Delapan belas kelereng Galih periksa sekali lagi pelan.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Delapan",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "belas",
+     "startMs": 640,
+     "endMs": 960
+    },
+    {
+     "token": "kelereng",
+     "startMs": 960,
+     "endMs": 1560
+    },
+    {
+     "token": "Galih",
+     "startMs": 1560,
+     "endMs": 2420
+    },
+    {
+     "token": "periksa",
+     "startMs": 2420,
+     "endMs": 3000
+    },
+    {
+     "token": "sekali",
+     "startMs": 3000,
+     "endMs": 4000
+    },
+    {
+     "token": "lagi",
+     "startMs": 4000,
+     "endMs": 4290
+    },
+    {
+     "token": "pelan.",
+     "startMs": 4290,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Sembilan belas kelereng hampir memenuhi nampan kayu besar.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Sembilan",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "belas",
+     "startMs": 600,
+     "endMs": 880
+    },
+    {
+     "token": "kelereng",
+     "startMs": 880,
+     "endMs": 1520
+    },
+    {
+     "token": "hampir",
+     "startMs": 1720,
+     "endMs": 2300
+    },
+    {
+     "token": "memenuhi",
+     "startMs": 2300,
+     "endMs": 2940
+    },
+    {
+     "token": "nampan",
+     "startMs": 2940,
+     "endMs": 3600
+    },
+    {
+     "token": "kayu",
+     "startMs": 3600,
+     "endMs": 3960
+    },
+    {
+     "token": "besar.",
+     "startMs": 3960,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Dua puluh kelereng tersusun empat baris sama banyak.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Dua",
+     "startMs": 0,
+     "endMs": 270
+    },
+    {
+     "token": "puluh",
+     "startMs": 270,
+     "endMs": 540
+    },
+    {
+     "token": "kelereng",
+     "startMs": 540,
+     "endMs": 1360
+    },
+    {
+     "token": "tersusun",
+     "startMs": 1560,
+     "endMs": 2260
+    },
+    {
+     "token": "empat",
+     "startMs": 2260,
+     "endMs": 2780
+    },
+    {
+     "token": "baris",
+     "startMs": 2780,
+     "endMs": 3420
+    },
+    {
+     "token": "sama",
+     "startMs": 3420,
+     "endMs": 4020
+    },
+    {
+     "token": "banyak.",
+     "startMs": 4020,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "Galih memasukkan semua kelereng kembali ke dalam toples.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Galih",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 500,
+     "endMs": 1300
+    },
+    {
+     "token": "semua",
+     "startMs": 1300,
+     "endMs": 1860
+    },
+    {
+     "token": "kelereng",
+     "startMs": 1860,
+     "endMs": 2520
+    },
+    {
+     "token": "kembali",
+     "startMs": 2520,
+     "endMs": 3340
+    },
+    {
+     "token": "ke",
+     "startMs": 3340,
+     "endMs": 3540
+    },
+    {
+     "token": "dalam",
+     "startMs": 3540,
+     "endMs": 3740
+    },
+    {
+     "token": "toples.",
+     "startMs": 3740,
+     "endMs": 4240
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,679 @@
+{
+ "version": 1,
+ "id": "huruf-awal-nama-hewan",
+ "title": "Huruf Awal Nama Hewan",
+ "locale": "id-ID",
+ "category": "calistung",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Kian membawa kartu huruf kosong ke kebun binatang mini.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Kian",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "membawa",
+     "startMs": 400,
+     "endMs": 960
+    },
+    {
+     "token": "kartu",
+     "startMs": 960,
+     "endMs": 1540
+    },
+    {
+     "token": "huruf",
+     "startMs": 1540,
+     "endMs": 1820
+    },
+    {
+     "token": "kosong",
+     "startMs": 1820,
+     "endMs": 2340
+    },
+    {
+     "token": "ke",
+     "startMs": 2340,
+     "endMs": 2640
+    },
+    {
+     "token": "kebun",
+     "startMs": 2640,
+     "endMs": 3140
+    },
+    {
+     "token": "binatang",
+     "startMs": 3140,
+     "endMs": 3600
+    },
+    {
+     "token": "mini.",
+     "startMs": 3600,
+     "endMs": 4020
+    }
+   ]
+  },
+  {
+   "text": "Ayam berkokok pagi ini. Huruf awal ayam adalah A.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ayam",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "berkokok",
+     "startMs": 500,
+     "endMs": 1000
+    },
+    {
+     "token": "pagi",
+     "startMs": 1000,
+     "endMs": 1520
+    },
+    {
+     "token": "ini.",
+     "startMs": 1520,
+     "endMs": 1760
+    },
+    {
+     "token": "Huruf",
+     "startMs": 2220,
+     "endMs": 2520
+    },
+    {
+     "token": "awal",
+     "startMs": 2520,
+     "endMs": 2940
+    },
+    {
+     "token": "ayam",
+     "startMs": 2940,
+     "endMs": 3620
+    },
+    {
+     "token": "adalah",
+     "startMs": 3620,
+     "endMs": 4020
+    },
+    {
+     "token": "A.",
+     "startMs": 4020,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Bebek berenang di kolam kecil. Huruf awal bebek adalah B.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Bebek",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "berenang",
+     "startMs": 500,
+     "endMs": 1040
+    },
+    {
+     "token": "di",
+     "startMs": 1040,
+     "endMs": 1320
+    },
+    {
+     "token": "kolam",
+     "startMs": 1320,
+     "endMs": 1760
+    },
+    {
+     "token": "kecil.",
+     "startMs": 1760,
+     "endMs": 2200
+    },
+    {
+     "token": "Huruf",
+     "startMs": 2700,
+     "endMs": 3060
+    },
+    {
+     "token": "awal",
+     "startMs": 3060,
+     "endMs": 3460
+    },
+    {
+     "token": "bebek",
+     "startMs": 3460,
+     "endMs": 4060
+    },
+    {
+     "token": "adalah",
+     "startMs": 4060,
+     "endMs": 4460
+    },
+    {
+     "token": "B.",
+     "startMs": 4460,
+     "endMs": 5040
+    }
+   ]
+  },
+  {
+   "text": "Cicak menempel di dinding kandang. Huruf awal cicak adalah C.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Cicak",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "menempel",
+     "startMs": 480,
+     "endMs": 1200
+    },
+    {
+     "token": "di",
+     "startMs": 1200,
+     "endMs": 1380
+    },
+    {
+     "token": "dinding",
+     "startMs": 1380,
+     "endMs": 1780
+    },
+    {
+     "token": "kandang.",
+     "startMs": 1780,
+     "endMs": 2380
+    },
+    {
+     "token": "Huruf",
+     "startMs": 2380,
+     "endMs": 3040
+    },
+    {
+     "token": "awal",
+     "startMs": 3040,
+     "endMs": 3420
+    },
+    {
+     "token": "cicak",
+     "startMs": 3420,
+     "endMs": 4100
+    },
+    {
+     "token": "adalah",
+     "startMs": 4100,
+     "endMs": 4500
+    },
+    {
+     "token": "C.",
+     "startMs": 4500,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Domba makan rumput hijau segar. Huruf awal domba adalah D.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Domba",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "makan",
+     "startMs": 600,
+     "endMs": 980
+    },
+    {
+     "token": "rumput",
+     "startMs": 980,
+     "endMs": 1580
+    },
+    {
+     "token": "hijau",
+     "startMs": 1580,
+     "endMs": 1900
+    },
+    {
+     "token": "segar.",
+     "startMs": 1900,
+     "endMs": 2280
+    },
+    {
+     "token": "Huruf",
+     "startMs": 2920,
+     "endMs": 3220
+    },
+    {
+     "token": "awal",
+     "startMs": 3220,
+     "endMs": 3620
+    },
+    {
+     "token": "domba",
+     "startMs": 3620,
+     "endMs": 4320
+    },
+    {
+     "token": "adalah",
+     "startMs": 4320,
+     "endMs": 4800
+    },
+    {
+     "token": "D.",
+     "startMs": 4800,
+     "endMs": 5500
+    }
+   ]
+  },
+  {
+   "text": "Elang terbang tinggi di langit. Huruf awal elang adalah E.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Elang",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "terbang",
+     "startMs": 500,
+     "endMs": 860
+    },
+    {
+     "token": "tinggi",
+     "startMs": 860,
+     "endMs": 1440
+    },
+    {
+     "token": "di",
+     "startMs": 1440,
+     "endMs": 1600
+    },
+    {
+     "token": "langit.",
+     "startMs": 1600,
+     "endMs": 2080
+    },
+    {
+     "token": "Huruf",
+     "startMs": 2360,
+     "endMs": 2720
+    },
+    {
+     "token": "awal",
+     "startMs": 2720,
+     "endMs": 3160
+    },
+    {
+     "token": "elang",
+     "startMs": 3160,
+     "endMs": 3740
+    },
+    {
+     "token": "adalah",
+     "startMs": 3740,
+     "endMs": 4120
+    },
+    {
+     "token": "E.",
+     "startMs": 4120,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Flamingo berdiri dengan satu kaki. Huruf awal flamingo adalah F.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Flamingo",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "berdiri",
+     "startMs": 640,
+     "endMs": 1080
+    },
+    {
+     "token": "dengan",
+     "startMs": 1080,
+     "endMs": 1380
+    },
+    {
+     "token": "satu",
+     "startMs": 1380,
+     "endMs": 1960
+    },
+    {
+     "token": "kaki.",
+     "startMs": 1960,
+     "endMs": 2380
+    },
+    {
+     "token": "Huruf",
+     "startMs": 2380,
+     "endMs": 3260
+    },
+    {
+     "token": "awal",
+     "startMs": 3260,
+     "endMs": 3660
+    },
+    {
+     "token": "flamingo",
+     "startMs": 3660,
+     "endMs": 4480
+    },
+    {
+     "token": "adalah",
+     "startMs": 4480,
+     "endMs": 4840
+    },
+    {
+     "token": "F.",
+     "startMs": 4840,
+     "endMs": 5560
+    }
+   ]
+  },
+  {
+   "text": "Gajah menyemprotkan air ke punggungnya. Huruf awal gajah adalah G.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Gajah",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "menyemprotkan",
+     "startMs": 520,
+     "endMs": 1360
+    },
+    {
+     "token": "air",
+     "startMs": 1360,
+     "endMs": 1740
+    },
+    {
+     "token": "ke",
+     "startMs": 1740,
+     "endMs": 1980
+    },
+    {
+     "token": "punggungnya.",
+     "startMs": 1980,
+     "endMs": 2620
+    },
+    {
+     "token": "Huruf",
+     "startMs": 3120,
+     "endMs": 3540
+    },
+    {
+     "token": "awal",
+     "startMs": 3540,
+     "endMs": 3820
+    },
+    {
+     "token": "gajah",
+     "startMs": 3820,
+     "endMs": 4360
+    },
+    {
+     "token": "adalah",
+     "startMs": 4360,
+     "endMs": 4840
+    },
+    {
+     "token": "G.",
+     "startMs": 4840,
+     "endMs": 5420
+    }
+   ]
+  },
+  {
+   "text": "Harimau berjalan pelan di rumput. Huruf awal harimau adalah H.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Harimau",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "berjalan",
+     "startMs": 600,
+     "endMs": 1140
+    },
+    {
+     "token": "pelan",
+     "startMs": 1140,
+     "endMs": 1800
+    },
+    {
+     "token": "di",
+     "startMs": 1800,
+     "endMs": 2020
+    },
+    {
+     "token": "rumput.",
+     "startMs": 2020,
+     "endMs": 2500
+    },
+    {
+     "token": "Huruf",
+     "startMs": 3100,
+     "endMs": 3420
+    },
+    {
+     "token": "awal",
+     "startMs": 3420,
+     "endMs": 3840
+    },
+    {
+     "token": "harimau",
+     "startMs": 3840,
+     "endMs": 4520
+    },
+    {
+     "token": "adalah",
+     "startMs": 4520,
+     "endMs": 4860
+    },
+    {
+     "token": "H.",
+     "startMs": 4860,
+     "endMs": 5380
+    }
+   ]
+  },
+  {
+   "text": "Ikan mas berenang mengelilingi batu. Huruf awal ikan adalah I.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ikan",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "mas",
+     "startMs": 360,
+     "endMs": 760
+    },
+    {
+     "token": "berenang",
+     "startMs": 760,
+     "endMs": 1380
+    },
+    {
+     "token": "mengelilingi",
+     "startMs": 1380,
+     "endMs": 2080
+    },
+    {
+     "token": "batu.",
+     "startMs": 2080,
+     "endMs": 2520
+    },
+    {
+     "token": "Huruf",
+     "startMs": 3080,
+     "endMs": 3480
+    },
+    {
+     "token": "awal",
+     "startMs": 3480,
+     "endMs": 3920
+    },
+    {
+     "token": "ikan",
+     "startMs": 3920,
+     "endMs": 4280
+    },
+    {
+     "token": "adalah",
+     "startMs": 4280,
+     "endMs": 4820
+    },
+    {
+     "token": "I.",
+     "startMs": 4820,
+     "endMs": 5420
+    }
+   ]
+  },
+  {
+   "text": "Jerapah makan daun dari pohon tinggi. Huruf awal jerapah adalah J.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Jerapah",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "makan",
+     "startMs": 680,
+     "endMs": 1000
+    },
+    {
+     "token": "daun",
+     "startMs": 1000,
+     "endMs": 1560
+    },
+    {
+     "token": "dari",
+     "startMs": 1560,
+     "endMs": 1920
+    },
+    {
+     "token": "pohon",
+     "startMs": 1920,
+     "endMs": 2340
+    },
+    {
+     "token": "tinggi.",
+     "startMs": 2340,
+     "endMs": 2760
+    },
+    {
+     "token": "Huruf",
+     "startMs": 3220,
+     "endMs": 3540
+    },
+    {
+     "token": "awal",
+     "startMs": 3540,
+     "endMs": 3900
+    },
+    {
+     "token": "jerapah",
+     "startMs": 3900,
+     "endMs": 4500
+    },
+    {
+     "token": "adalah",
+     "startMs": 4500,
+     "endMs": 4840
+    },
+    {
+     "token": "J.",
+     "startMs": 4840,
+     "endMs": 5500
+    }
+   ]
+  },
+  {
+   "text": "Sekarang giliranmu menebak huruf awal nama hewan kesayanganmu!",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Sekarang",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "giliranmu",
+     "startMs": 860,
+     "endMs": 1580
+    },
+    {
+     "token": "menebak",
+     "startMs": 1580,
+     "endMs": 2160
+    },
+    {
+     "token": "huruf",
+     "startMs": 2160,
+     "endMs": 2620
+    },
+    {
+     "token": "awal",
+     "startMs": 2620,
+     "endMs": 3180
+    },
+    {
+     "token": "nama",
+     "startMs": 3180,
+     "endMs": 3580
+    },
+    {
+     "token": "hewan",
+     "startMs": 3580,
+     "endMs": 4000
+    },
+    {
+     "token": "kesayanganmu!",
+     "startMs": 4000,
+     "endMs": 4960
+    }
+   ]
+  }
+ ]
+}

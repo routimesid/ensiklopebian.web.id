@@ -1,0 +1,550 @@
+{
+ "version": 1,
+ "id": "basmalah-setiap-hari",
+ "title": "Basmalah Setiap Hari",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Ibu mengajarkan Yusuf membaca basmalah sebelum memulai kegiatan baik.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "mengajarkan",
+     "startMs": 360,
+     "endMs": 940
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 940,
+     "endMs": 1560
+    },
+    {
+     "token": "membaca",
+     "startMs": 1560,
+     "endMs": 2060
+    },
+    {
+     "token": "basmalah",
+     "startMs": 2060,
+     "endMs": 2780
+    },
+    {
+     "token": "sebelum",
+     "startMs": 2780,
+     "endMs": 3520
+    },
+    {
+     "token": "memulai",
+     "startMs": 3520,
+     "endMs": 3940
+    },
+    {
+     "token": "kegiatan",
+     "startMs": 3940,
+     "endMs": 4440
+    },
+    {
+     "token": "baik.",
+     "startMs": 4440,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "\"Bismillahirrahmanirrahim,\" kata Yusuf sebelum menyuap nasi dengan tangan kanan.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "\"Bismillahirrahmanirrahim,\"",
+     "startMs": 0,
+     "endMs": 1340
+    },
+    {
+     "token": "kata",
+     "startMs": 1340,
+     "endMs": 2460
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 2460,
+     "endMs": 2980
+    },
+    {
+     "token": "sebelum",
+     "startMs": 2980,
+     "endMs": 3540
+    },
+    {
+     "token": "menyuap",
+     "startMs": 3540,
+     "endMs": 4020
+    },
+    {
+     "token": "nasi",
+     "startMs": 4020,
+     "endMs": 4380
+    },
+    {
+     "token": "dengan",
+     "startMs": 4380,
+     "endMs": 4580
+    },
+    {
+     "token": "tangan",
+     "startMs": 4580,
+     "endMs": 5060
+    },
+    {
+     "token": "kanan.",
+     "startMs": 5060,
+     "endMs": 5520
+    }
+   ]
+  },
+  {
+   "text": "Artinya: dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Artinya:",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "dengan",
+     "startMs": 1020,
+     "endMs": 1340
+    },
+    {
+     "token": "nama",
+     "startMs": 1340,
+     "endMs": 1720
+    },
+    {
+     "token": "Allah",
+     "startMs": 1720,
+     "endMs": 2160
+    },
+    {
+     "token": "Yang",
+     "startMs": 2160,
+     "endMs": 2560
+    },
+    {
+     "token": "Maha",
+     "startMs": 2560,
+     "endMs": 2920
+    },
+    {
+     "token": "Pengasih",
+     "startMs": 2920,
+     "endMs": 3640
+    },
+    {
+     "token": "lagi",
+     "startMs": 3640,
+     "endMs": 4040
+    },
+    {
+     "token": "Maha",
+     "startMs": 4040,
+     "endMs": 4540
+    },
+    {
+     "token": "Penyayang.",
+     "startMs": 4540,
+     "endMs": 5160
+    }
+   ]
+  },
+  {
+   "text": "Sebelum minum air putih, Yusuf membaca basmalah dengan suara pelan.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Sebelum",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "minum",
+     "startMs": 500,
+     "endMs": 800
+    },
+    {
+     "token": "air",
+     "startMs": 800,
+     "endMs": 940
+    },
+    {
+     "token": "putih,",
+     "startMs": 940,
+     "endMs": 1440
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 1980,
+     "endMs": 2320
+    },
+    {
+     "token": "membaca",
+     "startMs": 2320,
+     "endMs": 2780
+    },
+    {
+     "token": "basmalah",
+     "startMs": 2780,
+     "endMs": 3460
+    },
+    {
+     "token": "dengan",
+     "startMs": 3460,
+     "endMs": 3860
+    },
+    {
+     "token": "suara",
+     "startMs": 3860,
+     "endMs": 4400
+    },
+    {
+     "token": "pelan.",
+     "startMs": 4400,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Yusuf membuka buku cerita, lalu membaca basmalah sebelum halaman pertama.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Yusuf",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "membuka",
+     "startMs": 600,
+     "endMs": 1200
+    },
+    {
+     "token": "buku",
+     "startMs": 1200,
+     "endMs": 1560
+    },
+    {
+     "token": "cerita,",
+     "startMs": 1560,
+     "endMs": 2020
+    },
+    {
+     "token": "lalu",
+     "startMs": 2500,
+     "endMs": 2920
+    },
+    {
+     "token": "membaca",
+     "startMs": 2920,
+     "endMs": 3640
+    },
+    {
+     "token": "basmalah",
+     "startMs": 3640,
+     "endMs": 4300
+    },
+    {
+     "token": "sebelum",
+     "startMs": 4300,
+     "endMs": 5120
+    },
+    {
+     "token": "halaman",
+     "startMs": 5120,
+     "endMs": 5520
+    },
+    {
+     "token": "pertama.",
+     "startMs": 5520,
+     "endMs": 5940
+    }
+   ]
+  },
+  {
+   "text": "Sebelum menulis huruf di buku tulis, Yusuf membaca basmalah.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Sebelum",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "menulis",
+     "startMs": 480,
+     "endMs": 880
+    },
+    {
+     "token": "huruf",
+     "startMs": 880,
+     "endMs": 1280
+    },
+    {
+     "token": "di",
+     "startMs": 1280,
+     "endMs": 1420
+    },
+    {
+     "token": "buku",
+     "startMs": 1420,
+     "endMs": 1780
+    },
+    {
+     "token": "tulis,",
+     "startMs": 1780,
+     "endMs": 2320
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 2580,
+     "endMs": 3000
+    },
+    {
+     "token": "membaca",
+     "startMs": 3000,
+     "endMs": 3560
+    },
+    {
+     "token": "basmalah.",
+     "startMs": 3560,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Yusuf membaca basmalah, lalu menggambar rumah dan pohon mangga.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Yusuf",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "membaca",
+     "startMs": 640,
+     "endMs": 1160
+    },
+    {
+     "token": "basmalah,",
+     "startMs": 1160,
+     "endMs": 1860
+    },
+    {
+     "token": "lalu",
+     "startMs": 2340,
+     "endMs": 2760
+    },
+    {
+     "token": "menggambar",
+     "startMs": 2760,
+     "endMs": 3520
+    },
+    {
+     "token": "rumah",
+     "startMs": 3520,
+     "endMs": 3820
+    },
+    {
+     "token": "dan",
+     "startMs": 3820,
+     "endMs": 4280
+    },
+    {
+     "token": "pohon",
+     "startMs": 4280,
+     "endMs": 4720
+    },
+    {
+     "token": "mangga.",
+     "startMs": 4720,
+     "endMs": 5060
+    }
+   ]
+  },
+  {
+   "text": "Di halaman, Yusuf membaca basmalah sebelum menendang bola merah.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "halaman,",
+     "startMs": 260,
+     "endMs": 800
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 1320,
+     "endMs": 1740
+    },
+    {
+     "token": "membaca",
+     "startMs": 1740,
+     "endMs": 2200
+    },
+    {
+     "token": "basmalah",
+     "startMs": 2200,
+     "endMs": 2960
+    },
+    {
+     "token": "sebelum",
+     "startMs": 2960,
+     "endMs": 3680
+    },
+    {
+     "token": "menendang",
+     "startMs": 3680,
+     "endMs": 4180
+    },
+    {
+     "token": "bola",
+     "startMs": 4180,
+     "endMs": 4440
+    },
+    {
+     "token": "merah.",
+     "startMs": 4440,
+     "endMs": 4800
+    }
+   ]
+  },
+  {
+   "text": "Sebelum menyiram tanaman cabai, Yusuf membaca basmalah di halaman rumah.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Sebelum",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "menyiram",
+     "startMs": 520,
+     "endMs": 960
+    },
+    {
+     "token": "tanaman",
+     "startMs": 960,
+     "endMs": 1460
+    },
+    {
+     "token": "cabai,",
+     "startMs": 1460,
+     "endMs": 1880
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 2520,
+     "endMs": 2940
+    },
+    {
+     "token": "membaca",
+     "startMs": 2940,
+     "endMs": 3420
+    },
+    {
+     "token": "basmalah",
+     "startMs": 3420,
+     "endMs": 4200
+    },
+    {
+     "token": "di",
+     "startMs": 4200,
+     "endMs": 4560
+    },
+    {
+     "token": "halaman",
+     "startMs": 4560,
+     "endMs": 4980
+    },
+    {
+     "token": "rumah.",
+     "startMs": 4980,
+     "endMs": 5280
+    }
+   ]
+  },
+  {
+   "text": "Yusuf senang mengingat Allah sebelum makan, belajar, dan bermain.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Yusuf",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "senang",
+     "startMs": 580,
+     "endMs": 1140
+    },
+    {
+     "token": "mengingat",
+     "startMs": 1140,
+     "endMs": 1680
+    },
+    {
+     "token": "Allah",
+     "startMs": 1680,
+     "endMs": 2040
+    },
+    {
+     "token": "sebelum",
+     "startMs": 2040,
+     "endMs": 2600
+    },
+    {
+     "token": "makan,",
+     "startMs": 2600,
+     "endMs": 3020
+    },
+    {
+     "token": "belajar,",
+     "startMs": 3560,
+     "endMs": 4040
+    },
+    {
+     "token": "dan",
+     "startMs": 4380,
+     "endMs": 4620
+    },
+    {
+     "token": "bermain.",
+     "startMs": 4620,
+     "endMs": 5180
+    }
+   ]
+  }
+ ]
+}

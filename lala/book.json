@@ -1,0 +1,250 @@
+{
+  "version": 1,
+  "id": "lala",
+  "title": "Lala si Lebah",
+  "locale": "id-ID",
+  "category": "fakta",
+  "cover": "cover.webp",
+  "pages": [
+    {
+      "text": "Dengar dengung itu! Lala si lebah sedang mencari bunga.",
+      "image": "01.webp",
+      "audio": "01.mp3",
+      "words": [
+        {
+          "token": "Dengar",
+          "startMs": 100,
+          "endMs": 600
+        },
+        {
+          "token": "dengung",
+          "startMs": 600,
+          "endMs": 1008
+        },
+        {
+          "token": "itu!",
+          "startMs": 1008,
+          "endMs": 1626
+        },
+        {
+          "token": "Lala",
+          "startMs": 2511,
+          "endMs": 2918
+        },
+        {
+          "token": "si",
+          "startMs": 2918,
+          "endMs": 3089
+        },
+        {
+          "token": "lebah",
+          "startMs": 3089,
+          "endMs": 3497
+        },
+        {
+          "token": "sedang",
+          "startMs": 3497,
+          "endMs": 3879
+        },
+        {
+          "token": "mencari",
+          "startMs": 3879,
+          "endMs": 4392
+        },
+        {
+          "token": "bunga.",
+          "startMs": 4392,
+          "endMs": 4984
+        }
+      ]
+    },
+    {
+      "text": "Lala menemukan nektar. Cairan manis itu ada di dalam bunga.",
+      "image": "02.webp",
+      "audio": "02.mp3",
+      "words": [
+        {
+          "token": "Lala",
+          "startMs": 100,
+          "endMs": 547
+        },
+        {
+          "token": "menemukan",
+          "startMs": 547,
+          "endMs": 1218
+        },
+        {
+          "token": "nektar.",
+          "startMs": 1218,
+          "endMs": 1916
+        },
+        {
+          "token": "Cairan",
+          "startMs": 2800,
+          "endMs": 3313
+        },
+        {
+          "token": "manis",
+          "startMs": 3313,
+          "endMs": 3655
+        },
+        {
+          "token": "itu",
+          "startMs": 3655,
+          "endMs": 4103
+        },
+        {
+          "token": "ada",
+          "startMs": 4103,
+          "endMs": 4629
+        },
+        {
+          "token": "di",
+          "startMs": 4629,
+          "endMs": 4813
+        },
+        {
+          "token": "dalam",
+          "startMs": 4813,
+          "endMs": 5221
+        },
+        {
+          "token": "bunga.",
+          "startMs": 5221,
+          "endMs": 5800
+        }
+      ]
+    },
+    {
+      "text": "Saat Lala hinggap, serbuk sari menempel pada bulu halus di tubuhnya.",
+      "image": "03.webp",
+      "audio": "03.mp3",
+      "words": [
+        {
+          "token": "Saat",
+          "startMs": 100,
+          "endMs": 639
+        },
+        {
+          "token": "Lala",
+          "startMs": 639,
+          "endMs": 889
+        },
+        {
+          "token": "hinggap,",
+          "startMs": 889,
+          "endMs": 1468
+        },
+        {
+          "token": "serbuk",
+          "startMs": 1811,
+          "endMs": 2284
+        },
+        {
+          "token": "sari",
+          "startMs": 2284,
+          "endMs": 2626
+        },
+        {
+          "token": "menempel",
+          "startMs": 2626,
+          "endMs": 3218
+        },
+        {
+          "token": "pada",
+          "startMs": 3218,
+          "endMs": 3495
+        },
+        {
+          "token": "bulu",
+          "startMs": 3495,
+          "endMs": 3837
+        },
+        {
+          "token": "halus",
+          "startMs": 3837,
+          "endMs": 4389
+        },
+        {
+          "token": "di",
+          "startMs": 4389,
+          "endMs": 4521
+        },
+        {
+          "token": "tubuhnya.",
+          "startMs": 4521,
+          "endMs": 5324
+        }
+      ]
+    },
+    {
+      "text": "Lala terbang ke bunga lain. Serbuk sari ikut berpindah. Lala membantu penyerbukan!",
+      "image": "04.webp",
+      "audio": "04.mp3",
+      "words": [
+        {
+          "token": "Lala",
+          "startMs": 100,
+          "endMs": 495
+        },
+        {
+          "token": "terbang",
+          "startMs": 495,
+          "endMs": 1034
+        },
+        {
+          "token": "ke",
+          "startMs": 1034,
+          "endMs": 1179
+        },
+        {
+          "token": "bunga",
+          "startMs": 1179,
+          "endMs": 1574
+        },
+        {
+          "token": "lain.",
+          "startMs": 1574,
+          "endMs": 2179
+        },
+        {
+          "token": "Serbuk",
+          "startMs": 3063,
+          "endMs": 3616
+        },
+        {
+          "token": "sari",
+          "startMs": 3616,
+          "endMs": 3984
+        },
+        {
+          "token": "ikut",
+          "startMs": 3984,
+          "endMs": 4458
+        },
+        {
+          "token": "berpindah.",
+          "startMs": 4458,
+          "endMs": 5234
+        },
+        {
+          "token": "Lala",
+          "startMs": 6116,
+          "endMs": 6563
+        },
+        {
+          "token": "membantu",
+          "startMs": 6563,
+          "endMs": 7168
+        },
+        {
+          "token": "penyerbukan!",
+          "startMs": 7168,
+          "endMs": 8155
+        }
+      ]
+    }
+  ],
+  "urutan": 9,
+  "deskripsi": "Ikuti Lala dari satu bunga ke bunga lain dan temukan serbuk sari yang ikut menumpang."
+}

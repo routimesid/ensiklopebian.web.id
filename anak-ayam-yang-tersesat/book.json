@@ -1,0 +1,697 @@
+{
+ "version": 1,
+ "id": "anak-ayam-yang-tersesat",
+ "title": "Anak Ayam yang Tersesat",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi cerah, Mira menabur jagung di pekarangan rumah Nenek.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "cerah,",
+     "startMs": 300,
+     "endMs": 940
+    },
+    {
+     "token": "Mira",
+     "startMs": 1160,
+     "endMs": 1480
+    },
+    {
+     "token": "menabur",
+     "startMs": 1480,
+     "endMs": 2160
+    },
+    {
+     "token": "jagung",
+     "startMs": 2160,
+     "endMs": 2740
+    },
+    {
+     "token": "di",
+     "startMs": 2740,
+     "endMs": 3000
+    },
+    {
+     "token": "pekarangan",
+     "startMs": 3000,
+     "endMs": 3640
+    },
+    {
+     "token": "rumah",
+     "startMs": 3640,
+     "endMs": 3860
+    },
+    {
+     "token": "Nenek.",
+     "startMs": 3860,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Induk ayam cokelat mematuk jagung. Anaknya yang kuning berlari kecil di dekatnya.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Induk",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "ayam",
+     "startMs": 440,
+     "endMs": 700
+    },
+    {
+     "token": "cokelat",
+     "startMs": 700,
+     "endMs": 1060
+    },
+    {
+     "token": "mematuk",
+     "startMs": 1060,
+     "endMs": 1940
+    },
+    {
+     "token": "jagung.",
+     "startMs": 1940,
+     "endMs": 2500
+    },
+    {
+     "token": "Anaknya",
+     "startMs": 3080,
+     "endMs": 3480
+    },
+    {
+     "token": "yang",
+     "startMs": 3480,
+     "endMs": 3640
+    },
+    {
+     "token": "kuning",
+     "startMs": 3640,
+     "endMs": 4120
+    },
+    {
+     "token": "berlari",
+     "startMs": 4120,
+     "endMs": 4860
+    },
+    {
+     "token": "kecil",
+     "startMs": 4860,
+     "endMs": 5300
+    },
+    {
+     "token": "di",
+     "startMs": 5300,
+     "endMs": 5480
+    },
+    {
+     "token": "dekatnya.",
+     "startMs": 5480,
+     "endMs": 5980
+    }
+   ]
+  },
+  {
+   "text": "Seekor kupu-kupu putih terbang rendah. Anak ayam kuning mengejarnya melewati pot bunga.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Seekor",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "kupu-kupu",
+     "startMs": 680,
+     "endMs": 1240
+    },
+    {
+     "token": "putih",
+     "startMs": 1240,
+     "endMs": 1800
+    },
+    {
+     "token": "terbang",
+     "startMs": 1800,
+     "endMs": 2360
+    },
+    {
+     "token": "rendah.",
+     "startMs": 2360,
+     "endMs": 3060
+    },
+    {
+     "token": "Anak",
+     "startMs": 3740,
+     "endMs": 3840
+    },
+    {
+     "token": "ayam",
+     "startMs": 3840,
+     "endMs": 4160
+    },
+    {
+     "token": "kuning",
+     "startMs": 4160,
+     "endMs": 4540
+    },
+    {
+     "token": "mengejarnya",
+     "startMs": 4540,
+     "endMs": 5640
+    },
+    {
+     "token": "melewati",
+     "startMs": 5640,
+     "endMs": 6300
+    },
+    {
+     "token": "pot",
+     "startMs": 6300,
+     "endMs": 6680
+    },
+    {
+     "token": "bunga.",
+     "startMs": 6680,
+     "endMs": 7260
+    }
+   ]
+  },
+  {
+   "text": "Kupu-kupu terbang pergi. Anak ayam berhenti sendirian di balik pot tanah liat.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Kupu-kupu",
+     "startMs": 0,
+     "endMs": 760
+    },
+    {
+     "token": "terbang",
+     "startMs": 760,
+     "endMs": 1280
+    },
+    {
+     "token": "pergi.",
+     "startMs": 1280,
+     "endMs": 1720
+    },
+    {
+     "token": "Anak",
+     "startMs": 2320,
+     "endMs": 2420
+    },
+    {
+     "token": "ayam",
+     "startMs": 2420,
+     "endMs": 2940
+    },
+    {
+     "token": "berhenti",
+     "startMs": 2940,
+     "endMs": 3600
+    },
+    {
+     "token": "sendirian",
+     "startMs": 3600,
+     "endMs": 4280
+    },
+    {
+     "token": "di",
+     "startMs": 4280,
+     "endMs": 4500
+    },
+    {
+     "token": "balik",
+     "startMs": 4500,
+     "endMs": 5100
+    },
+    {
+     "token": "pot",
+     "startMs": 5100,
+     "endMs": 5680
+    },
+    {
+     "token": "tanah",
+     "startMs": 5680,
+     "endMs": 5990
+    },
+    {
+     "token": "liat.",
+     "startMs": 5990,
+     "endMs": 6300
+    }
+   ]
+  },
+  {
+   "text": "Ciap, ciap! Anak ayam memanggil induknya dengan suara kecil yang gemetar.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ciap,",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "ciap!",
+     "startMs": 560,
+     "endMs": 940
+    },
+    {
+     "token": "Anak",
+     "startMs": 1240,
+     "endMs": 1620
+    },
+    {
+     "token": "ayam",
+     "startMs": 1620,
+     "endMs": 1940
+    },
+    {
+     "token": "memanggil",
+     "startMs": 1940,
+     "endMs": 2480
+    },
+    {
+     "token": "induknya",
+     "startMs": 2480,
+     "endMs": 3000
+    },
+    {
+     "token": "dengan",
+     "startMs": 3000,
+     "endMs": 3320
+    },
+    {
+     "token": "suara",
+     "startMs": 3320,
+     "endMs": 3780
+    },
+    {
+     "token": "kecil",
+     "startMs": 3780,
+     "endMs": 4220
+    },
+    {
+     "token": "yang",
+     "startMs": 4220,
+     "endMs": 4420
+    },
+    {
+     "token": "gemetar.",
+     "startMs": 4420,
+     "endMs": 5000
+    }
+   ]
+  },
+  {
+   "text": "Mira mendengar ciap itu. Ia berjongkok pelan dan tidak mengejar anak ayam.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Mira",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "mendengar",
+     "startMs": 500,
+     "endMs": 1020
+    },
+    {
+     "token": "ciap",
+     "startMs": 1020,
+     "endMs": 1500
+    },
+    {
+     "token": "itu.",
+     "startMs": 1500,
+     "endMs": 1820
+    },
+    {
+     "token": "Ia",
+     "startMs": 2320,
+     "endMs": 2580
+    },
+    {
+     "token": "berjongkok",
+     "startMs": 2580,
+     "endMs": 3220
+    },
+    {
+     "token": "pelan",
+     "startMs": 3220,
+     "endMs": 3700
+    },
+    {
+     "token": "dan",
+     "startMs": 3700,
+     "endMs": 4040
+    },
+    {
+     "token": "tidak",
+     "startMs": 4040,
+     "endMs": 4600
+    },
+    {
+     "token": "mengejar",
+     "startMs": 4600,
+     "endMs": 5060
+    },
+    {
+     "token": "anak",
+     "startMs": 5060,
+     "endMs": 5360
+    },
+    {
+     "token": "ayam.",
+     "startMs": 5360,
+     "endMs": 5800
+    }
+   ]
+  },
+  {
+   "text": "Dari dekat kandang bambu, induk ayam berkotek memanggil anaknya pulang.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Dari",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "dekat",
+     "startMs": 440,
+     "endMs": 980
+    },
+    {
+     "token": "kandang",
+     "startMs": 980,
+     "endMs": 1380
+    },
+    {
+     "token": "bambu,",
+     "startMs": 1380,
+     "endMs": 1940
+    },
+    {
+     "token": "induk",
+     "startMs": 2280,
+     "endMs": 2620
+    },
+    {
+     "token": "ayam",
+     "startMs": 2620,
+     "endMs": 2960
+    },
+    {
+     "token": "berkotek",
+     "startMs": 2960,
+     "endMs": 3800
+    },
+    {
+     "token": "memanggil",
+     "startMs": 3800,
+     "endMs": 4460
+    },
+    {
+     "token": "anaknya",
+     "startMs": 4460,
+     "endMs": 5000
+    },
+    {
+     "token": "pulang.",
+     "startMs": 5000,
+     "endMs": 5500
+    }
+   ]
+  },
+  {
+   "text": "Mira membuka pintu pagar bambu kecil, lalu mundur memberi jalan yang lapang.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Mira",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "membuka",
+     "startMs": 420,
+     "endMs": 980
+    },
+    {
+     "token": "pintu",
+     "startMs": 980,
+     "endMs": 1540
+    },
+    {
+     "token": "pagar",
+     "startMs": 1540,
+     "endMs": 1900
+    },
+    {
+     "token": "bambu",
+     "startMs": 1900,
+     "endMs": 2240
+    },
+    {
+     "token": "kecil,",
+     "startMs": 2240,
+     "endMs": 2700
+    },
+    {
+     "token": "lalu",
+     "startMs": 3060,
+     "endMs": 3400
+    },
+    {
+     "token": "mundur",
+     "startMs": 3400,
+     "endMs": 4140
+    },
+    {
+     "token": "memberi",
+     "startMs": 4140,
+     "endMs": 4540
+    },
+    {
+     "token": "jalan",
+     "startMs": 4540,
+     "endMs": 4940
+    },
+    {
+     "token": "yang",
+     "startMs": 4940,
+     "endMs": 5140
+    },
+    {
+     "token": "lapang.",
+     "startMs": 5140,
+     "endMs": 5740
+    }
+   ]
+  },
+  {
+   "text": "Anak ayam kuning berlari mengikuti kotek induknya melewati pintu pagar.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Anak",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "ayam",
+     "startMs": 280,
+     "endMs": 680
+    },
+    {
+     "token": "kuning",
+     "startMs": 680,
+     "endMs": 1120
+    },
+    {
+     "token": "berlari",
+     "startMs": 1120,
+     "endMs": 1920
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 1920,
+     "endMs": 2440
+    },
+    {
+     "token": "kotek",
+     "startMs": 2440,
+     "endMs": 2880
+    },
+    {
+     "token": "induknya",
+     "startMs": 2880,
+     "endMs": 3480
+    },
+    {
+     "token": "melewati",
+     "startMs": 3480,
+     "endMs": 4220
+    },
+    {
+     "token": "pintu",
+     "startMs": 4220,
+     "endMs": 4680
+    },
+    {
+     "token": "pagar.",
+     "startMs": 4680,
+     "endMs": 5200
+    }
+   ]
+  },
+  {
+   "text": "Induk ayam membuka sayapnya. Anak ayam bersembunyi hangat di bawah sayap itu.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Induk",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "ayam",
+     "startMs": 360,
+     "endMs": 680
+    },
+    {
+     "token": "membuka",
+     "startMs": 680,
+     "endMs": 1040
+    },
+    {
+     "token": "sayapnya.",
+     "startMs": 1040,
+     "endMs": 1640
+    },
+    {
+     "token": "Anak",
+     "startMs": 2220,
+     "endMs": 2340
+    },
+    {
+     "token": "ayam",
+     "startMs": 2340,
+     "endMs": 2780
+    },
+    {
+     "token": "bersembunyi",
+     "startMs": 2780,
+     "endMs": 3680
+    },
+    {
+     "token": "hangat",
+     "startMs": 3680,
+     "endMs": 4220
+    },
+    {
+     "token": "di",
+     "startMs": 4220,
+     "endMs": 4380
+    },
+    {
+     "token": "bawah",
+     "startMs": 4380,
+     "endMs": 4760
+    },
+    {
+     "token": "sayap",
+     "startMs": 4760,
+     "endMs": 5140
+    },
+    {
+     "token": "itu.",
+     "startMs": 5140,
+     "endMs": 5360
+    }
+   ]
+  },
+  {
+   "text": "Mira tersenyum lega. Anak ayam sudah kembali dekat induknya lagi.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Mira",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 400,
+     "endMs": 1040
+    },
+    {
+     "token": "lega.",
+     "startMs": 1040,
+     "endMs": 1560
+    },
+    {
+     "token": "Anak",
+     "startMs": 1900,
+     "endMs": 2080
+    },
+    {
+     "token": "ayam",
+     "startMs": 2080,
+     "endMs": 2560
+    },
+    {
+     "token": "sudah",
+     "startMs": 2560,
+     "endMs": 2820
+    },
+    {
+     "token": "kembali",
+     "startMs": 2820,
+     "endMs": 3360
+    },
+    {
+     "token": "dekat",
+     "startMs": 3360,
+     "endMs": 3760
+    },
+    {
+     "token": "induknya",
+     "startMs": 3760,
+     "endMs": 4260
+    },
+    {
+     "token": "lagi.",
+     "startMs": 4260,
+     "endMs": 4620
+    }
+   ]
+  }
+ ]
+}

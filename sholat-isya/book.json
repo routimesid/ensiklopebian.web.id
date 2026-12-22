@@ -1,0 +1,787 @@
+{
+ "version": 1,
+ "id": "sholat-isya",
+ "title": "Sholat Isya",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Mega merah hilang, langit gelap, adzan Isya terdengar.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Mega",
+     "startMs": 0,
+     "endMs": 330
+    },
+    {
+     "token": "merah",
+     "startMs": 330,
+     "endMs": 660
+    },
+    {
+     "token": "hilang,",
+     "startMs": 660,
+     "endMs": 1420
+    },
+    {
+     "token": "langit",
+     "startMs": 1740,
+     "endMs": 2020
+    },
+    {
+     "token": "gelap,",
+     "startMs": 2020,
+     "endMs": 2560
+    },
+    {
+     "token": "adzan",
+     "startMs": 3060,
+     "endMs": 3420
+    },
+    {
+     "token": "Isya",
+     "startMs": 3420,
+     "endMs": 3780
+    },
+    {
+     "token": "terdengar.",
+     "startMs": 3780,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Yusuf berwudhu, lalu memakai peci putih dengan rapi.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Yusuf",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "berwudhu,",
+     "startMs": 560,
+     "endMs": 1300
+    },
+    {
+     "token": "lalu",
+     "startMs": 1540,
+     "endMs": 2000
+    },
+    {
+     "token": "memakai",
+     "startMs": 2000,
+     "endMs": 2620
+    },
+    {
+     "token": "peci",
+     "startMs": 2620,
+     "endMs": 3000
+    },
+    {
+     "token": "putih",
+     "startMs": 3000,
+     "endMs": 3540
+    },
+    {
+     "token": "dengan",
+     "startMs": 3540,
+     "endMs": 3780
+    },
+    {
+     "token": "rapi.",
+     "startMs": 3780,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Di rumah, Yusuf menggelar sajadah biru menghadap kiblat.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "rumah,",
+     "startMs": 280,
+     "endMs": 700
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 1200,
+     "endMs": 1600
+    },
+    {
+     "token": "menggelar",
+     "startMs": 1600,
+     "endMs": 2220
+    },
+    {
+     "token": "sajadah",
+     "startMs": 2220,
+     "endMs": 2700
+    },
+    {
+     "token": "biru",
+     "startMs": 2700,
+     "endMs": 3220
+    },
+    {
+     "token": "menghadap",
+     "startMs": 3220,
+     "endMs": 3900
+    },
+    {
+     "token": "kiblat.",
+     "startMs": 3900,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Ayah berdiri di depan, Yusuf dan Ibu di belakang.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ayah",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "berdiri",
+     "startMs": 400,
+     "endMs": 800
+    },
+    {
+     "token": "di",
+     "startMs": 800,
+     "endMs": 980
+    },
+    {
+     "token": "depan,",
+     "startMs": 980,
+     "endMs": 1440
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 1920,
+     "endMs": 2300
+    },
+    {
+     "token": "dan",
+     "startMs": 2300,
+     "endMs": 2540
+    },
+    {
+     "token": "Ibu",
+     "startMs": 2540,
+     "endMs": 2960
+    },
+    {
+     "token": "di",
+     "startMs": 2960,
+     "endMs": 3100
+    },
+    {
+     "token": "belakang.",
+     "startMs": 3100,
+     "endMs": 3540
+    }
+   ]
+  },
+  {
+   "text": "Niat di hati bersama takbir, Yusuf berkata, “Allahu Akbar.”",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Niat",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "di",
+     "startMs": 440,
+     "endMs": 600
+    },
+    {
+     "token": "hati",
+     "startMs": 600,
+     "endMs": 1040
+    },
+    {
+     "token": "bersama",
+     "startMs": 1040,
+     "endMs": 1560
+    },
+    {
+     "token": "takbir,",
+     "startMs": 1560,
+     "endMs": 2180
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 2540,
+     "endMs": 2880
+    },
+    {
+     "token": "berkata,",
+     "startMs": 2880,
+     "endMs": 3340
+    },
+    {
+     "token": "“Allahu",
+     "startMs": 3740,
+     "endMs": 4320
+    },
+    {
+     "token": "Akbar.”",
+     "startMs": 4320,
+     "endMs": 4640
+    }
+   ]
+  },
+  {
+   "text": "Rakaat pertama, Ayah membaca Al-Fatihah dan surah pendek nyaring.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Rakaat",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "pertama,",
+     "startMs": 560,
+     "endMs": 1080
+    },
+    {
+     "token": "Ayah",
+     "startMs": 1600,
+     "endMs": 1880
+    },
+    {
+     "token": "membaca",
+     "startMs": 1880,
+     "endMs": 2400
+    },
+    {
+     "token": "Al-Fatihah",
+     "startMs": 2400,
+     "endMs": 3500
+    },
+    {
+     "token": "dan",
+     "startMs": 3500,
+     "endMs": 3960
+    },
+    {
+     "token": "surah",
+     "startMs": 3960,
+     "endMs": 4480
+    },
+    {
+     "token": "pendek",
+     "startMs": 4480,
+     "endMs": 4940
+    },
+    {
+     "token": "nyaring.",
+     "startMs": 4940,
+     "endMs": 5380
+    }
+   ]
+  },
+  {
+   "text": "Lalu Yusuf rukuk, bangkit berdiri, dan sujud dua kali.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Lalu",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 720,
+     "endMs": 1040
+    },
+    {
+     "token": "rukuk,",
+     "startMs": 1040,
+     "endMs": 1500
+    },
+    {
+     "token": "bangkit",
+     "startMs": 2000,
+     "endMs": 2360
+    },
+    {
+     "token": "berdiri,",
+     "startMs": 2360,
+     "endMs": 2860
+    },
+    {
+     "token": "dan",
+     "startMs": 3300,
+     "endMs": 3420
+    },
+    {
+     "token": "sujud",
+     "startMs": 3420,
+     "endMs": 4060
+    },
+    {
+     "token": "dua",
+     "startMs": 4060,
+     "endMs": 4350
+    },
+    {
+     "token": "kali.",
+     "startMs": 4350,
+     "endMs": 4640
+    }
+   ]
+  },
+  {
+   "text": "Rakaat kedua sama, bacaan Ayah terdengar nyaring lagi.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Rakaat",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "kedua",
+     "startMs": 500,
+     "endMs": 860
+    },
+    {
+     "token": "sama,",
+     "startMs": 860,
+     "endMs": 1360
+    },
+    {
+     "token": "bacaan",
+     "startMs": 1860,
+     "endMs": 2260
+    },
+    {
+     "token": "Ayah",
+     "startMs": 2260,
+     "endMs": 2660
+    },
+    {
+     "token": "terdengar",
+     "startMs": 2660,
+     "endMs": 3340
+    },
+    {
+     "token": "nyaring",
+     "startMs": 3340,
+     "endMs": 4000
+    },
+    {
+     "token": "lagi.",
+     "startMs": 4000,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Setelah sujud rakaat kedua, Yusuf duduk tasyahud awal.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Setelah",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "sujud",
+     "startMs": 640,
+     "endMs": 1020
+    },
+    {
+     "token": "rakaat",
+     "startMs": 1020,
+     "endMs": 1580
+    },
+    {
+     "token": "kedua,",
+     "startMs": 1580,
+     "endMs": 1960
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 2700,
+     "endMs": 3100
+    },
+    {
+     "token": "duduk",
+     "startMs": 3100,
+     "endMs": 3540
+    },
+    {
+     "token": "tasyahud",
+     "startMs": 3540,
+     "endMs": 4160
+    },
+    {
+     "token": "awal.",
+     "startMs": 4160,
+     "endMs": 4640
+    }
+   ]
+  },
+  {
+   "text": "Berdiri lagi rakaat ketiga, Ayah membaca Al-Fatihah saja pelan.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Berdiri",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "lagi",
+     "startMs": 520,
+     "endMs": 940
+    },
+    {
+     "token": "rakaat",
+     "startMs": 1180,
+     "endMs": 1620
+    },
+    {
+     "token": "ketiga,",
+     "startMs": 1620,
+     "endMs": 2060
+    },
+    {
+     "token": "Ayah",
+     "startMs": 2740,
+     "endMs": 3020
+    },
+    {
+     "token": "membaca",
+     "startMs": 3020,
+     "endMs": 3480
+    },
+    {
+     "token": "Al-Fatihah",
+     "startMs": 3480,
+     "endMs": 4340
+    },
+    {
+     "token": "saja",
+     "startMs": 4340,
+     "endMs": 4880
+    },
+    {
+     "token": "pelan.",
+     "startMs": 4880,
+     "endMs": 5480
+    }
+   ]
+  },
+  {
+   "text": "Yusuf rukuk, bangkit, lalu sujud dua kali lagi.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Yusuf",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "rukuk,",
+     "startMs": 640,
+     "endMs": 1240
+    },
+    {
+     "token": "bangkit,",
+     "startMs": 1660,
+     "endMs": 2280
+    },
+    {
+     "token": "lalu",
+     "startMs": 2280,
+     "endMs": 2820
+    },
+    {
+     "token": "sujud",
+     "startMs": 2820,
+     "endMs": 3400
+    },
+    {
+     "token": "dua",
+     "startMs": 3400,
+     "endMs": 3780
+    },
+    {
+     "token": "kali",
+     "startMs": 3780,
+     "endMs": 4100
+    },
+    {
+     "token": "lagi.",
+     "startMs": 4100,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Rakaat keempat, Ayah membaca Al-Fatihah saja pelan lagi.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Rakaat",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "keempat,",
+     "startMs": 600,
+     "endMs": 980
+    },
+    {
+     "token": "Ayah",
+     "startMs": 980,
+     "endMs": 1900
+    },
+    {
+     "token": "membaca",
+     "startMs": 1900,
+     "endMs": 2320
+    },
+    {
+     "token": "Al-Fatihah",
+     "startMs": 2320,
+     "endMs": 3000
+    },
+    {
+     "token": "saja",
+     "startMs": 3000,
+     "endMs": 3580
+    },
+    {
+     "token": "pelan",
+     "startMs": 3580,
+     "endMs": 4460
+    },
+    {
+     "token": "lagi.",
+     "startMs": 4460,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Yusuf rukuk, bangkit, lalu sujud dua kali terakhir.",
+   "image": "13.webp",
+   "audio": "13.mp3",
+   "words": [
+    {
+     "token": "Yusuf",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "rukuk,",
+     "startMs": 560,
+     "endMs": 1120
+    },
+    {
+     "token": "bangkit,",
+     "startMs": 1420,
+     "endMs": 2020
+    },
+    {
+     "token": "lalu",
+     "startMs": 2240,
+     "endMs": 2540
+    },
+    {
+     "token": "sujud",
+     "startMs": 2540,
+     "endMs": 3280
+    },
+    {
+     "token": "dua",
+     "startMs": 3280,
+     "endMs": 3620
+    },
+    {
+     "token": "kali",
+     "startMs": 3620,
+     "endMs": 4070
+    },
+    {
+     "token": "terakhir.",
+     "startMs": 4070,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Duduk tasyahud akhir, Yusuf membaca sholawat dengan khusyuk.",
+   "image": "14.webp",
+   "audio": "14.mp3",
+   "words": [
+    {
+     "token": "Duduk",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "tasyahud",
+     "startMs": 480,
+     "endMs": 1080
+    },
+    {
+     "token": "akhir,",
+     "startMs": 1080,
+     "endMs": 1420
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 2140,
+     "endMs": 2560
+    },
+    {
+     "token": "membaca",
+     "startMs": 2560,
+     "endMs": 3000
+    },
+    {
+     "token": "sholawat",
+     "startMs": 3000,
+     "endMs": 3640
+    },
+    {
+     "token": "dengan",
+     "startMs": 3640,
+     "endMs": 3920
+    },
+    {
+     "token": "khusyuk.",
+     "startMs": 3920,
+     "endMs": 4800
+    }
+   ]
+  },
+  {
+   "text": "Yusuf mengucap salam, Sholat Isya empat rakaat selesai.",
+   "image": "15.webp",
+   "audio": "15.mp3",
+   "words": [
+    {
+     "token": "Yusuf",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "mengucap",
+     "startMs": 580,
+     "endMs": 1000
+    },
+    {
+     "token": "salam,",
+     "startMs": 1000,
+     "endMs": 1600
+    },
+    {
+     "token": "Sholat",
+     "startMs": 2000,
+     "endMs": 2320
+    },
+    {
+     "token": "Isya",
+     "startMs": 2320,
+     "endMs": 2740
+    },
+    {
+     "token": "empat",
+     "startMs": 3100,
+     "endMs": 3440
+    },
+    {
+     "token": "rakaat",
+     "startMs": 3440,
+     "endMs": 4080
+    },
+    {
+     "token": "selesai.",
+     "startMs": 4080,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Yusuf berdoa syukur, lalu tidur nyenyak malam ini.",
+   "image": "16.webp",
+   "audio": "16.mp3",
+   "words": [
+    {
+     "token": "Yusuf",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "berdoa",
+     "startMs": 560,
+     "endMs": 1040
+    },
+    {
+     "token": "syukur,",
+     "startMs": 1040,
+     "endMs": 1660
+    },
+    {
+     "token": "lalu",
+     "startMs": 2020,
+     "endMs": 2340
+    },
+    {
+     "token": "tidur",
+     "startMs": 2340,
+     "endMs": 3100
+    },
+    {
+     "token": "nyenyak",
+     "startMs": 3100,
+     "endMs": 3720
+    },
+    {
+     "token": "malam",
+     "startMs": 3720,
+     "endMs": 4060
+    },
+    {
+     "token": "ini.",
+     "startMs": 4060,
+     "endMs": 4280
+    }
+   ]
+  }
+ ]
+}

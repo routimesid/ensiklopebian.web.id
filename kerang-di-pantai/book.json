@@ -1,0 +1,575 @@
+{
+ "version": 1,
+ "id": "kerang-di-pantai",
+ "title": "Kerang di Pantai",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi yang cerah, Wulan membawa ember kuning ke pantai berpasir.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "yang",
+     "startMs": 360,
+     "endMs": 540
+    },
+    {
+     "token": "cerah,",
+     "startMs": 540,
+     "endMs": 1000
+    },
+    {
+     "token": "Wulan",
+     "startMs": 1340,
+     "endMs": 1600
+    },
+    {
+     "token": "membawa",
+     "startMs": 1600,
+     "endMs": 2040
+    },
+    {
+     "token": "ember",
+     "startMs": 2040,
+     "endMs": 2380
+    },
+    {
+     "token": "kuning",
+     "startMs": 2380,
+     "endMs": 2900
+    },
+    {
+     "token": "ke",
+     "startMs": 2900,
+     "endMs": 3120
+    },
+    {
+     "token": "pantai",
+     "startMs": 3120,
+     "endMs": 3680
+    },
+    {
+     "token": "berpasir.",
+     "startMs": 3680,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Di pasir basah, ia menemukan kerang putih berbentuk kipas indah.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "pasir",
+     "startMs": 300,
+     "endMs": 760
+    },
+    {
+     "token": "basah,",
+     "startMs": 760,
+     "endMs": 1340
+    },
+    {
+     "token": "ia",
+     "startMs": 1540,
+     "endMs": 1740
+    },
+    {
+     "token": "menemukan",
+     "startMs": 1740,
+     "endMs": 2320
+    },
+    {
+     "token": "kerang",
+     "startMs": 2320,
+     "endMs": 2780
+    },
+    {
+     "token": "putih",
+     "startMs": 2780,
+     "endMs": 3280
+    },
+    {
+     "token": "berbentuk",
+     "startMs": 3280,
+     "endMs": 3920
+    },
+    {
+     "token": "kipas",
+     "startMs": 3920,
+     "endMs": 4360
+    },
+    {
+     "token": "indah.",
+     "startMs": 4360,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Kerang putih itu masuk ke dalam ember kuning milik Wulan.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Kerang",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "putih",
+     "startMs": 400,
+     "endMs": 820
+    },
+    {
+     "token": "itu",
+     "startMs": 820,
+     "endMs": 1240
+    },
+    {
+     "token": "masuk",
+     "startMs": 1240,
+     "endMs": 1900
+    },
+    {
+     "token": "ke",
+     "startMs": 1900,
+     "endMs": 2140
+    },
+    {
+     "token": "dalam",
+     "startMs": 2140,
+     "endMs": 2440
+    },
+    {
+     "token": "ember",
+     "startMs": 2440,
+     "endMs": 3120
+    },
+    {
+     "token": "kuning",
+     "startMs": 3120,
+     "endMs": 3660
+    },
+    {
+     "token": "milik",
+     "startMs": 3660,
+     "endMs": 3980
+    },
+    {
+     "token": "Wulan.",
+     "startMs": 3980,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Lalu ia menemukan kerang merah muda dan kerang ungu kecil.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Lalu",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "ia",
+     "startMs": 800,
+     "endMs": 960
+    },
+    {
+     "token": "menemukan",
+     "startMs": 960,
+     "endMs": 1480
+    },
+    {
+     "token": "kerang",
+     "startMs": 1480,
+     "endMs": 2060
+    },
+    {
+     "token": "merah",
+     "startMs": 2060,
+     "endMs": 2400
+    },
+    {
+     "token": "muda",
+     "startMs": 2400,
+     "endMs": 3000
+    },
+    {
+     "token": "dan",
+     "startMs": 3000,
+     "endMs": 3240
+    },
+    {
+     "token": "kerang",
+     "startMs": 3240,
+     "endMs": 3760
+    },
+    {
+     "token": "ungu",
+     "startMs": 3760,
+     "endMs": 4020
+    },
+    {
+     "token": "kecil.",
+     "startMs": 4020,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Tiba-tiba, Wulan melihat bintang laut oranye terdampar di pasir kering.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Tiba-tiba,",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "Wulan",
+     "startMs": 1160,
+     "endMs": 1460
+    },
+    {
+     "token": "melihat",
+     "startMs": 1460,
+     "endMs": 1920
+    },
+    {
+     "token": "bintang",
+     "startMs": 1920,
+     "endMs": 2560
+    },
+    {
+     "token": "laut",
+     "startMs": 2560,
+     "endMs": 2800
+    },
+    {
+     "token": "oranye",
+     "startMs": 2800,
+     "endMs": 3460
+    },
+    {
+     "token": "terdampar",
+     "startMs": 3460,
+     "endMs": 4480
+    },
+    {
+     "token": "di",
+     "startMs": 4480,
+     "endMs": 4620
+    },
+    {
+     "token": "pasir",
+     "startMs": 4620,
+     "endMs": 5020
+    },
+    {
+     "token": "kering.",
+     "startMs": 5020,
+     "endMs": 5320
+    }
+   ]
+  },
+  {
+   "text": "Bintang laut itu masih hidup dan bergerak sangat pelan sekali.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Bintang",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "laut",
+     "startMs": 540,
+     "endMs": 740
+    },
+    {
+     "token": "itu",
+     "startMs": 740,
+     "endMs": 1140
+    },
+    {
+     "token": "masih",
+     "startMs": 1140,
+     "endMs": 1540
+    },
+    {
+     "token": "hidup",
+     "startMs": 1540,
+     "endMs": 2120
+    },
+    {
+     "token": "dan",
+     "startMs": 2120,
+     "endMs": 2360
+    },
+    {
+     "token": "bergerak",
+     "startMs": 2360,
+     "endMs": 3120
+    },
+    {
+     "token": "sangat",
+     "startMs": 3120,
+     "endMs": 3580
+    },
+    {
+     "token": "pelan",
+     "startMs": 3580,
+     "endMs": 4100
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4100,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Dengan tangan basah, Wulan mengangkatnya hati-hati memakai kedua tangan.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Dengan",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "tangan",
+     "startMs": 400,
+     "endMs": 1020
+    },
+    {
+     "token": "basah,",
+     "startMs": 1020,
+     "endMs": 1600
+    },
+    {
+     "token": "Wulan",
+     "startMs": 1980,
+     "endMs": 2380
+    },
+    {
+     "token": "mengangkatnya",
+     "startMs": 2380,
+     "endMs": 3220
+    },
+    {
+     "token": "hati-hati",
+     "startMs": 3220,
+     "endMs": 4140
+    },
+    {
+     "token": "memakai",
+     "startMs": 4140,
+     "endMs": 4620
+    },
+    {
+     "token": "kedua",
+     "startMs": 4620,
+     "endMs": 4880
+    },
+    {
+     "token": "tangan.",
+     "startMs": 4880,
+     "endMs": 5380
+    }
+   ]
+  },
+  {
+   "text": "Ia berjalan pelan menuju air laut dangkal yang jernih tenang.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "berjalan",
+     "startMs": 460,
+     "endMs": 800
+    },
+    {
+     "token": "pelan",
+     "startMs": 800,
+     "endMs": 1460
+    },
+    {
+     "token": "menuju",
+     "startMs": 1460,
+     "endMs": 1900
+    },
+    {
+     "token": "air",
+     "startMs": 1900,
+     "endMs": 2140
+    },
+    {
+     "token": "laut",
+     "startMs": 2140,
+     "endMs": 2400
+    },
+    {
+     "token": "dangkal",
+     "startMs": 2400,
+     "endMs": 3120
+    },
+    {
+     "token": "yang",
+     "startMs": 3120,
+     "endMs": 3280
+    },
+    {
+     "token": "jernih",
+     "startMs": 3280,
+     "endMs": 4120
+    },
+    {
+     "token": "tenang.",
+     "startMs": 4120,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Perlahan, Wulan meletakkan bintang laut itu kembali ke dalam air.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Perlahan,",
+     "startMs": 0,
+     "endMs": 820
+    },
+    {
+     "token": "Wulan",
+     "startMs": 1060,
+     "endMs": 1460
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 1460,
+     "endMs": 2400
+    },
+    {
+     "token": "bintang",
+     "startMs": 2400,
+     "endMs": 3000
+    },
+    {
+     "token": "laut",
+     "startMs": 3000,
+     "endMs": 3200
+    },
+    {
+     "token": "itu",
+     "startMs": 3200,
+     "endMs": 3680
+    },
+    {
+     "token": "kembali",
+     "startMs": 3680,
+     "endMs": 4200
+    },
+    {
+     "token": "ke",
+     "startMs": 4200,
+     "endMs": 4380
+    },
+    {
+     "token": "dalam",
+     "startMs": 4380,
+     "endMs": 4580
+    },
+    {
+     "token": "air.",
+     "startMs": 4580,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Ombak kecil datang menyapa. Bintang laut aman, Wulan pun tersenyum.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ombak",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "kecil",
+     "startMs": 400,
+     "endMs": 820
+    },
+    {
+     "token": "datang",
+     "startMs": 820,
+     "endMs": 1400
+    },
+    {
+     "token": "menyapa.",
+     "startMs": 1400,
+     "endMs": 2080
+    },
+    {
+     "token": "Bintang",
+     "startMs": 2460,
+     "endMs": 2740
+    },
+    {
+     "token": "laut",
+     "startMs": 2740,
+     "endMs": 2980
+    },
+    {
+     "token": "aman,",
+     "startMs": 2980,
+     "endMs": 3360
+    },
+    {
+     "token": "Wulan",
+     "startMs": 4000,
+     "endMs": 4200
+    },
+    {
+     "token": "pun",
+     "startMs": 4200,
+     "endMs": 4440
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 4440,
+     "endMs": 5100
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,490 @@
+{
+ "version": 1,
+ "id": "assalamualaikum-salam-damai",
+ "title": "Assalamualaikum, Salam Damai",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Yusuf memakai tas birunya, siap berangkat ke sekolah pagi.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Yusuf",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "memakai",
+     "startMs": 600,
+     "endMs": 1160
+    },
+    {
+     "token": "tas",
+     "startMs": 1160,
+     "endMs": 1440
+    },
+    {
+     "token": "birunya,",
+     "startMs": 1440,
+     "endMs": 2120
+    },
+    {
+     "token": "siap",
+     "startMs": 2120,
+     "endMs": 2900
+    },
+    {
+     "token": "berangkat",
+     "startMs": 2900,
+     "endMs": 3600
+    },
+    {
+     "token": "ke",
+     "startMs": 3600,
+     "endMs": 3720
+    },
+    {
+     "token": "sekolah",
+     "startMs": 3720,
+     "endMs": 4160
+    },
+    {
+     "token": "pagi.",
+     "startMs": 4160,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "“Assalamualaikum warahmatullahi wabarakatuh,” sapa Yusuf kepada Ibu Guru.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Assalamualaikum",
+     "startMs": 0,
+     "endMs": 1180
+    },
+    {
+     "token": "warahmatullahi",
+     "startMs": 1180,
+     "endMs": 2440
+    },
+    {
+     "token": "wabarakatuh,”",
+     "startMs": 2440,
+     "endMs": 3600
+    },
+    {
+     "token": "sapa",
+     "startMs": 3860,
+     "endMs": 4140
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 4140,
+     "endMs": 4660
+    },
+    {
+     "token": "kepada",
+     "startMs": 4660,
+     "endMs": 5020
+    },
+    {
+     "token": "Ibu",
+     "startMs": 5020,
+     "endMs": 5420
+    },
+    {
+     "token": "Guru.",
+     "startMs": 5420,
+     "endMs": 5740
+    }
+   ]
+  },
+  {
+   "text": "Ibu Guru menjawab, “Waalaikumussalam warahmatullahi wabarakatuh, Yusuf.” sambil tersenyum.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "Guru",
+     "startMs": 260,
+     "endMs": 700
+    },
+    {
+     "token": "menjawab,",
+     "startMs": 700,
+     "endMs": 1180
+    },
+    {
+     "token": "“Waalaikumussalam",
+     "startMs": 1560,
+     "endMs": 2700
+    },
+    {
+     "token": "warahmatullahi",
+     "startMs": 2780,
+     "endMs": 3560
+    },
+    {
+     "token": "wabarakatuh,",
+     "startMs": 3560,
+     "endMs": 4540
+    },
+    {
+     "token": "Yusuf.”",
+     "startMs": 4700,
+     "endMs": 5120
+    },
+    {
+     "token": "sambil",
+     "startMs": 5400,
+     "endMs": 5740
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 5740,
+     "endMs": 6380
+    }
+   ]
+  },
+  {
+   "text": "Salam berarti mendoakan keselamatan, rahmat, dan berkah Allah.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Salam",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "berarti",
+     "startMs": 640,
+     "endMs": 1280
+    },
+    {
+     "token": "mendoakan",
+     "startMs": 1280,
+     "endMs": 2040
+    },
+    {
+     "token": "keselamatan,",
+     "startMs": 2040,
+     "endMs": 2960
+    },
+    {
+     "token": "rahmat,",
+     "startMs": 3240,
+     "endMs": 3680
+    },
+    {
+     "token": "dan",
+     "startMs": 3680,
+     "endMs": 4000
+    },
+    {
+     "token": "berkah",
+     "startMs": 4000,
+     "endMs": 4600
+    },
+    {
+     "token": "Allah.",
+     "startMs": 4600,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Yusuf juga menyapa Dimas, teman sebangkunya, dengan lembut.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Yusuf",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "juga",
+     "startMs": 580,
+     "endMs": 920
+    },
+    {
+     "token": "menyapa",
+     "startMs": 920,
+     "endMs": 1520
+    },
+    {
+     "token": "Dimas,",
+     "startMs": 1520,
+     "endMs": 2160
+    },
+    {
+     "token": "teman",
+     "startMs": 2420,
+     "endMs": 2660
+    },
+    {
+     "token": "sebangkunya,",
+     "startMs": 2660,
+     "endMs": 3480
+    },
+    {
+     "token": "dengan",
+     "startMs": 3480,
+     "endMs": 4000
+    },
+    {
+     "token": "lembut.",
+     "startMs": 4000,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Dimas menjawab salam Yusuf, lalu mereka tertawa bersama.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Dimas",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "menjawab",
+     "startMs": 520,
+     "endMs": 1120
+    },
+    {
+     "token": "salam",
+     "startMs": 1120,
+     "endMs": 1480
+    },
+    {
+     "token": "Yusuf,",
+     "startMs": 1480,
+     "endMs": 2020
+    },
+    {
+     "token": "lalu",
+     "startMs": 2300,
+     "endMs": 2580
+    },
+    {
+     "token": "mereka",
+     "startMs": 2580,
+     "endMs": 2980
+    },
+    {
+     "token": "tertawa",
+     "startMs": 2980,
+     "endMs": 3800
+    },
+    {
+     "token": "bersama.",
+     "startMs": 3800,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Saat pulang, Yusuf mengucap salam sebelum masuk rumah.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "pulang,",
+     "startMs": 400,
+     "endMs": 900
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 1280,
+     "endMs": 1620
+    },
+    {
+     "token": "mengucap",
+     "startMs": 1620,
+     "endMs": 2080
+    },
+    {
+     "token": "salam",
+     "startMs": 2080,
+     "endMs": 2620
+    },
+    {
+     "token": "sebelum",
+     "startMs": 2620,
+     "endMs": 3300
+    },
+    {
+     "token": "masuk",
+     "startMs": 3300,
+     "endMs": 3520
+    },
+    {
+     "token": "rumah.",
+     "startMs": 3520,
+     "endMs": 3860
+    }
+   ]
+  },
+  {
+   "text": "Ibu menjawab salamnya dan menyambut Yusuf dengan pelukan.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "menjawab",
+     "startMs": 380,
+     "endMs": 940
+    },
+    {
+     "token": "salamnya",
+     "startMs": 940,
+     "endMs": 1520
+    },
+    {
+     "token": "dan",
+     "startMs": 1520,
+     "endMs": 1820
+    },
+    {
+     "token": "menyambut",
+     "startMs": 1820,
+     "endMs": 2580
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 2580,
+     "endMs": 3040
+    },
+    {
+     "token": "dengan",
+     "startMs": 3040,
+     "endMs": 3280
+    },
+    {
+     "token": "pelukan.",
+     "startMs": 3280,
+     "endMs": 3940
+    }
+   ]
+  },
+  {
+   "text": "Di masjid, Yusuf menyapa Kakek dengan suara sopan.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "masjid,",
+     "startMs": 280,
+     "endMs": 1000
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 1320,
+     "endMs": 1720
+    },
+    {
+     "token": "menyapa",
+     "startMs": 1720,
+     "endMs": 2180
+    },
+    {
+     "token": "Kakek",
+     "startMs": 2180,
+     "endMs": 2740
+    },
+    {
+     "token": "dengan",
+     "startMs": 2740,
+     "endMs": 2980
+    },
+    {
+     "token": "suara",
+     "startMs": 2980,
+     "endMs": 3600
+    },
+    {
+     "token": "sopan.",
+     "startMs": 3600,
+     "endMs": 4120
+    }
+   ]
+  },
+  {
+   "text": "Salam membuat hati damai dan teman bertambah sayang.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Salam",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "membuat",
+     "startMs": 660,
+     "endMs": 1000
+    },
+    {
+     "token": "hati",
+     "startMs": 1000,
+     "endMs": 1320
+    },
+    {
+     "token": "damai",
+     "startMs": 1320,
+     "endMs": 1960
+    },
+    {
+     "token": "dan",
+     "startMs": 1960,
+     "endMs": 2300
+    },
+    {
+     "token": "teman",
+     "startMs": 2300,
+     "endMs": 3020
+    },
+    {
+     "token": "bertambah",
+     "startMs": 3020,
+     "endMs": 3720
+    },
+    {
+     "token": "sayang.",
+     "startMs": 3720,
+     "endMs": 4260
+    }
+   ]
+  }
+ ]
+}

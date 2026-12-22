@@ -1,0 +1,639 @@
+{
+ "version": 1,
+ "id": "puasa-pertamaku",
+ "title": "Puasa Pertamaku",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Malam Ramadan tiba. Salma ingin belajar berpuasa seperti Ibu.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Malam",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "Ramadan",
+     "startMs": 480,
+     "endMs": 780
+    },
+    {
+     "token": "tiba.",
+     "startMs": 780,
+     "endMs": 1300
+    },
+    {
+     "token": "Salma",
+     "startMs": 1900,
+     "endMs": 2300
+    },
+    {
+     "token": "ingin",
+     "startMs": 2300,
+     "endMs": 2920
+    },
+    {
+     "token": "belajar",
+     "startMs": 2920,
+     "endMs": 3400
+    },
+    {
+     "token": "berpuasa",
+     "startMs": 3400,
+     "endMs": 4100
+    },
+    {
+     "token": "seperti",
+     "startMs": 4100,
+     "endMs": 4560
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 4560,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "“Anak belum wajib puasa. Kita berlatih semampumu saja,” kata Ibu.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Anak",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "belum",
+     "startMs": 380,
+     "endMs": 600
+    },
+    {
+     "token": "wajib",
+     "startMs": 600,
+     "endMs": 1200
+    },
+    {
+     "token": "puasa.",
+     "startMs": 1200,
+     "endMs": 1600
+    },
+    {
+     "token": "Kita",
+     "startMs": 2140,
+     "endMs": 2380
+    },
+    {
+     "token": "berlatih",
+     "startMs": 2380,
+     "endMs": 3060
+    },
+    {
+     "token": "semampumu",
+     "startMs": 3060,
+     "endMs": 3560
+    },
+    {
+     "token": "saja,”",
+     "startMs": 3560,
+     "endMs": 4060
+    },
+    {
+     "token": "kata",
+     "startMs": 4060,
+     "endMs": 4520
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 4520,
+     "endMs": 4800
+    }
+   ]
+  },
+  {
+   "text": "Sebelum tidur, Salma berniat dalam hati untuk berpuasa esok hari.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Sebelum",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "tidur,",
+     "startMs": 400,
+     "endMs": 880
+    },
+    {
+     "token": "Salma",
+     "startMs": 1220,
+     "endMs": 1580
+    },
+    {
+     "token": "berniat",
+     "startMs": 1580,
+     "endMs": 2180
+    },
+    {
+     "token": "dalam",
+     "startMs": 2180,
+     "endMs": 2540
+    },
+    {
+     "token": "hati",
+     "startMs": 2540,
+     "endMs": 2920
+    },
+    {
+     "token": "untuk",
+     "startMs": 2920,
+     "endMs": 3220
+    },
+    {
+     "token": "berpuasa",
+     "startMs": 3220,
+     "endMs": 4220
+    },
+    {
+     "token": "esok",
+     "startMs": 4220,
+     "endMs": 4640
+    },
+    {
+     "token": "hari.",
+     "startMs": 4640,
+     "endMs": 4940
+    }
+   ]
+  },
+  {
+   "text": "Dini hari, Salma sahur bersama Ibu sebelum fajar tiba.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Dini",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "hari,",
+     "startMs": 360,
+     "endMs": 720
+    },
+    {
+     "token": "Salma",
+     "startMs": 1180,
+     "endMs": 1540
+    },
+    {
+     "token": "sahur",
+     "startMs": 1540,
+     "endMs": 2200
+    },
+    {
+     "token": "bersama",
+     "startMs": 2200,
+     "endMs": 2600
+    },
+    {
+     "token": "Ibu",
+     "startMs": 2600,
+     "endMs": 2980
+    },
+    {
+     "token": "sebelum",
+     "startMs": 2980,
+     "endMs": 3660
+    },
+    {
+     "token": "fajar",
+     "startMs": 3660,
+     "endMs": 4160
+    },
+    {
+     "token": "tiba.",
+     "startMs": 4160,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Saat fajar tiba, Salma mulai menahan makan dan minum.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "fajar",
+     "startMs": 440,
+     "endMs": 800
+    },
+    {
+     "token": "tiba,",
+     "startMs": 800,
+     "endMs": 1160
+    },
+    {
+     "token": "Salma",
+     "startMs": 1680,
+     "endMs": 2040
+    },
+    {
+     "token": "mulai",
+     "startMs": 2040,
+     "endMs": 2540
+    },
+    {
+     "token": "menahan",
+     "startMs": 2540,
+     "endMs": 2960
+    },
+    {
+     "token": "makan",
+     "startMs": 2960,
+     "endMs": 3440
+    },
+    {
+     "token": "dan",
+     "startMs": 3440,
+     "endMs": 3780
+    },
+    {
+     "token": "minum.",
+     "startMs": 3780,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Pagi hari, Salma bermain balok agar tetap semangat berlatih.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "hari,",
+     "startMs": 300,
+     "endMs": 680
+    },
+    {
+     "token": "Salma",
+     "startMs": 1100,
+     "endMs": 1500
+    },
+    {
+     "token": "bermain",
+     "startMs": 1500,
+     "endMs": 1940
+    },
+    {
+     "token": "balok",
+     "startMs": 1940,
+     "endMs": 2460
+    },
+    {
+     "token": "agar",
+     "startMs": 2460,
+     "endMs": 3060
+    },
+    {
+     "token": "tetap",
+     "startMs": 3060,
+     "endMs": 3420
+    },
+    {
+     "token": "semangat",
+     "startMs": 3420,
+     "endMs": 3900
+    },
+    {
+     "token": "berlatih.",
+     "startMs": 3900,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Menjelang siang, Salma haus dan jujur bercerita kepada Ibu.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Menjelang",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "siang,",
+     "startMs": 540,
+     "endMs": 1080
+    },
+    {
+     "token": "Salma",
+     "startMs": 1420,
+     "endMs": 1780
+    },
+    {
+     "token": "haus",
+     "startMs": 1780,
+     "endMs": 2420
+    },
+    {
+     "token": "dan",
+     "startMs": 2420,
+     "endMs": 2700
+    },
+    {
+     "token": "jujur",
+     "startMs": 2700,
+     "endMs": 3480
+    },
+    {
+     "token": "bercerita",
+     "startMs": 3480,
+     "endMs": 4120
+    },
+    {
+     "token": "kepada",
+     "startMs": 4120,
+     "endMs": 4380
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 4380,
+     "endMs": 4800
+    }
+   ]
+  },
+  {
+   "text": "Waktu Dzuhur tiba. Latihan setengah hari Salma selesai hari ini.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Waktu",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "Dzuhur",
+     "startMs": 460,
+     "endMs": 910
+    },
+    {
+     "token": "tiba.",
+     "startMs": 910,
+     "endMs": 1360
+    },
+    {
+     "token": "Latihan",
+     "startMs": 2080,
+     "endMs": 2480
+    },
+    {
+     "token": "setengah",
+     "startMs": 2480,
+     "endMs": 3020
+    },
+    {
+     "token": "hari",
+     "startMs": 3020,
+     "endMs": 3320
+    },
+    {
+     "token": "Salma",
+     "startMs": 3320,
+     "endMs": 4000
+    },
+    {
+     "token": "selesai",
+     "startMs": 4000,
+     "endMs": 4580
+    },
+    {
+     "token": "hari",
+     "startMs": 4580,
+     "endMs": 4780
+    },
+    {
+     "token": "ini.",
+     "startMs": 4780,
+     "endMs": 5040
+    }
+   ]
+  },
+  {
+   "text": "Salma makan dan minum secukupnya, lalu bersyukur kepada Allah.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Salma",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "makan",
+     "startMs": 1040,
+     "endMs": 1100
+    },
+    {
+     "token": "dan",
+     "startMs": 1100,
+     "endMs": 1380
+    },
+    {
+     "token": "minum",
+     "startMs": 1380,
+     "endMs": 1740
+    },
+    {
+     "token": "secukupnya,",
+     "startMs": 1740,
+     "endMs": 2460
+    },
+    {
+     "token": "lalu",
+     "startMs": 2880,
+     "endMs": 3200
+    },
+    {
+     "token": "bersyukur",
+     "startMs": 3200,
+     "endMs": 3980
+    },
+    {
+     "token": "kepada",
+     "startMs": 3980,
+     "endMs": 4200
+    },
+    {
+     "token": "Allah.",
+     "startMs": 4200,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Sore hari, Salma membantu Ibu menyiapkan kurma untuk berbuka.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Sore",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "hari,",
+     "startMs": 360,
+     "endMs": 700
+    },
+    {
+     "token": "Salma",
+     "startMs": 1100,
+     "endMs": 1540
+    },
+    {
+     "token": "membantu",
+     "startMs": 1540,
+     "endMs": 2120
+    },
+    {
+     "token": "Ibu",
+     "startMs": 2120,
+     "endMs": 2460
+    },
+    {
+     "token": "menyiapkan",
+     "startMs": 2460,
+     "endMs": 3100
+    },
+    {
+     "token": "kurma",
+     "startMs": 3100,
+     "endMs": 3580
+    },
+    {
+     "token": "untuk",
+     "startMs": 3580,
+     "endMs": 3900
+    },
+    {
+     "token": "berbuka.",
+     "startMs": 3900,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Saat Maghrib tiba, keluarga berbuka bersama dengan gembira.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "Maghrib",
+     "startMs": 440,
+     "endMs": 760
+    },
+    {
+     "token": "tiba,",
+     "startMs": 760,
+     "endMs": 1180
+    },
+    {
+     "token": "keluarga",
+     "startMs": 1680,
+     "endMs": 2180
+    },
+    {
+     "token": "berbuka",
+     "startMs": 2180,
+     "endMs": 2740
+    },
+    {
+     "token": "bersama",
+     "startMs": 2740,
+     "endMs": 3320
+    },
+    {
+     "token": "dengan",
+     "startMs": 3320,
+     "endMs": 3620
+    },
+    {
+     "token": "gembira.",
+     "startMs": 3620,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Salma tersenyum. Besok ia akan berlatih lagi semampunya.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Salma",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 440,
+     "endMs": 1040
+    },
+    {
+     "token": "Besok",
+     "startMs": 1620,
+     "endMs": 2120
+    },
+    {
+     "token": "ia",
+     "startMs": 2120,
+     "endMs": 2440
+    },
+    {
+     "token": "akan",
+     "startMs": 2440,
+     "endMs": 2760
+    },
+    {
+     "token": "berlatih",
+     "startMs": 2760,
+     "endMs": 3400
+    },
+    {
+     "token": "lagi",
+     "startMs": 3400,
+     "endMs": 3700
+    },
+    {
+     "token": "semampunya.",
+     "startMs": 3700,
+     "endMs": 4760
+    }
+   ]
+  }
+ ]
+}

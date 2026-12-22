@@ -1,0 +1,619 @@
+{
+ "version": 1,
+ "id": "kisah-nabi-nuh-dan-kapal-besar",
+ "title": "Kisah Nabi Nuh dan Kapal Besar",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Dahulu, Nabi Nuh mengajak kaumnya menyembah Allah saja.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Dahulu,",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "Nabi",
+     "startMs": 820,
+     "endMs": 1140
+    },
+    {
+     "token": "Nuh",
+     "startMs": 1140,
+     "endMs": 1460
+    },
+    {
+     "token": "mengajak",
+     "startMs": 1460,
+     "endMs": 2140
+    },
+    {
+     "token": "kaumnya",
+     "startMs": 2140,
+     "endMs": 2640
+    },
+    {
+     "token": "menyembah",
+     "startMs": 2640,
+     "endMs": 3600
+    },
+    {
+     "token": "Allah",
+     "startMs": 3600,
+     "endMs": 3960
+    },
+    {
+     "token": "saja.",
+     "startMs": 3960,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Banyak orang menolak ajakan itu, tetapi Nabi Nuh tetap sabar.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Banyak",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "orang",
+     "startMs": 400,
+     "endMs": 680
+    },
+    {
+     "token": "menolak",
+     "startMs": 680,
+     "endMs": 1440
+    },
+    {
+     "token": "ajakan",
+     "startMs": 1440,
+     "endMs": 1840
+    },
+    {
+     "token": "itu,",
+     "startMs": 1840,
+     "endMs": 2180
+    },
+    {
+     "token": "tetapi",
+     "startMs": 2400,
+     "endMs": 2840
+    },
+    {
+     "token": "Nabi",
+     "startMs": 2840,
+     "endMs": 3250
+    },
+    {
+     "token": "Nuh",
+     "startMs": 3250,
+     "endMs": 3660
+    },
+    {
+     "token": "tetap",
+     "startMs": 3660,
+     "endMs": 4280
+    },
+    {
+     "token": "sabar.",
+     "startMs": 4280,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Allah memerintahkan Nabi Nuh membuat sebuah kapal yang besar.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Allah",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "memerintahkan",
+     "startMs": 380,
+     "endMs": 1300
+    },
+    {
+     "token": "Nabi",
+     "startMs": 1300,
+     "endMs": 1620
+    },
+    {
+     "token": "Nuh",
+     "startMs": 1620,
+     "endMs": 1940
+    },
+    {
+     "token": "membuat",
+     "startMs": 1940,
+     "endMs": 2560
+    },
+    {
+     "token": "sebuah",
+     "startMs": 2560,
+     "endMs": 3160
+    },
+    {
+     "token": "kapal",
+     "startMs": 3160,
+     "endMs": 3720
+    },
+    {
+     "token": "yang",
+     "startMs": 3720,
+     "endMs": 3900
+    },
+    {
+     "token": "besar.",
+     "startMs": 3900,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Nabi Nuh membangun kapal kayu itu dengan petunjuk Allah.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Nabi",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "Nuh",
+     "startMs": 360,
+     "endMs": 720
+    },
+    {
+     "token": "membangun",
+     "startMs": 720,
+     "endMs": 1360
+    },
+    {
+     "token": "kapal",
+     "startMs": 1360,
+     "endMs": 1880
+    },
+    {
+     "token": "kayu",
+     "startMs": 1880,
+     "endMs": 2220
+    },
+    {
+     "token": "itu",
+     "startMs": 2220,
+     "endMs": 2500
+    },
+    {
+     "token": "dengan",
+     "startMs": 2500,
+     "endMs": 2840
+    },
+    {
+     "token": "petunjuk",
+     "startMs": 2840,
+     "endMs": 3620
+    },
+    {
+     "token": "Allah.",
+     "startMs": 3620,
+     "endMs": 3960
+    }
+   ]
+  },
+  {
+   "text": "Meski diejek orang, Nabi Nuh terus bekerja dengan sabar.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Meski",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "diejek",
+     "startMs": 460,
+     "endMs": 1140
+    },
+    {
+     "token": "orang,",
+     "startMs": 1140,
+     "endMs": 1560
+    },
+    {
+     "token": "Nabi",
+     "startMs": 2040,
+     "endMs": 2240
+    },
+    {
+     "token": "Nuh",
+     "startMs": 2240,
+     "endMs": 2440
+    },
+    {
+     "token": "terus",
+     "startMs": 2440,
+     "endMs": 2880
+    },
+    {
+     "token": "bekerja",
+     "startMs": 2880,
+     "endMs": 3420
+    },
+    {
+     "token": "dengan",
+     "startMs": 3420,
+     "endMs": 3660
+    },
+    {
+     "token": "sabar.",
+     "startMs": 3660,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Kemudian, atas perintah Allah, hewan-hewan naik berpasang-pasangan ke kapal.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Kemudian,",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "atas",
+     "startMs": 840,
+     "endMs": 1180
+    },
+    {
+     "token": "perintah",
+     "startMs": 1180,
+     "endMs": 1640
+    },
+    {
+     "token": "Allah,",
+     "startMs": 1640,
+     "endMs": 2000
+    },
+    {
+     "token": "hewan-hewan",
+     "startMs": 2660,
+     "endMs": 3140
+    },
+    {
+     "token": "naik",
+     "startMs": 3140,
+     "endMs": 3600
+    },
+    {
+     "token": "berpasang-pasangan",
+     "startMs": 3600,
+     "endMs": 4680
+    },
+    {
+     "token": "ke",
+     "startMs": 4680,
+     "endMs": 4900
+    },
+    {
+     "token": "kapal.",
+     "startMs": 4900,
+     "endMs": 5360
+    }
+   ]
+  },
+  {
+   "text": "Orang-orang beriman yang sedikit juga ikut naik ke kapal.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Orang-orang",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "beriman",
+     "startMs": 580,
+     "endMs": 1180
+    },
+    {
+     "token": "yang",
+     "startMs": 1180,
+     "endMs": 1500
+    },
+    {
+     "token": "sedikit",
+     "startMs": 1500,
+     "endMs": 2180
+    },
+    {
+     "token": "juga",
+     "startMs": 2180,
+     "endMs": 2840
+    },
+    {
+     "token": "ikut",
+     "startMs": 2840,
+     "endMs": 3420
+    },
+    {
+     "token": "naik",
+     "startMs": 3420,
+     "endMs": 3760
+    },
+    {
+     "token": "ke",
+     "startMs": 3760,
+     "endMs": 3840
+    },
+    {
+     "token": "kapal.",
+     "startMs": 3840,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Air turun dari langit dan memancar dari bumi.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Air",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "turun",
+     "startMs": 460,
+     "endMs": 1100
+    },
+    {
+     "token": "dari",
+     "startMs": 1100,
+     "endMs": 1300
+    },
+    {
+     "token": "langit",
+     "startMs": 1300,
+     "endMs": 1940
+    },
+    {
+     "token": "dan",
+     "startMs": 1940,
+     "endMs": 2340
+    },
+    {
+     "token": "memancar",
+     "startMs": 2340,
+     "endMs": 3360
+    },
+    {
+     "token": "dari",
+     "startMs": 3360,
+     "endMs": 3620
+    },
+    {
+     "token": "bumi.",
+     "startMs": 3620,
+     "endMs": 4060
+    }
+   ]
+  },
+  {
+   "text": "Kapal besar itu berlayar di atas gelombang yang tinggi.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Kapal",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "besar",
+     "startMs": 480,
+     "endMs": 740
+    },
+    {
+     "token": "itu",
+     "startMs": 740,
+     "endMs": 1280
+    },
+    {
+     "token": "berlayar",
+     "startMs": 1280,
+     "endMs": 2300
+    },
+    {
+     "token": "di",
+     "startMs": 2300,
+     "endMs": 2440
+    },
+    {
+     "token": "atas",
+     "startMs": 2440,
+     "endMs": 3000
+    },
+    {
+     "token": "gelombang",
+     "startMs": 3000,
+     "endMs": 3720
+    },
+    {
+     "token": "yang",
+     "startMs": 3720,
+     "endMs": 3860
+    },
+    {
+     "token": "tinggi.",
+     "startMs": 3860,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Akhirnya air surut dan kapal berhenti di Gunung Judi.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Akhirnya",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "air",
+     "startMs": 940,
+     "endMs": 1140
+    },
+    {
+     "token": "surut",
+     "startMs": 1140,
+     "endMs": 1760
+    },
+    {
+     "token": "dan",
+     "startMs": 1760,
+     "endMs": 2040
+    },
+    {
+     "token": "kapal",
+     "startMs": 2040,
+     "endMs": 2720
+    },
+    {
+     "token": "berhenti",
+     "startMs": 2720,
+     "endMs": 3180
+    },
+    {
+     "token": "di",
+     "startMs": 3180,
+     "endMs": 3440
+    },
+    {
+     "token": "Gunung",
+     "startMs": 3440,
+     "endMs": 3920
+    },
+    {
+     "token": "Judi.",
+     "startMs": 3920,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Nabi Nuh dan pengikutnya selamat karena pertolongan Allah.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Nabi",
+     "startMs": 0,
+     "endMs": 350
+    },
+    {
+     "token": "Nuh",
+     "startMs": 350,
+     "endMs": 700
+    },
+    {
+     "token": "dan",
+     "startMs": 700,
+     "endMs": 1020
+    },
+    {
+     "token": "pengikutnya",
+     "startMs": 1020,
+     "endMs": 1960
+    },
+    {
+     "token": "selamat",
+     "startMs": 1960,
+     "endMs": 2720
+    },
+    {
+     "token": "karena",
+     "startMs": 2720,
+     "endMs": 3160
+    },
+    {
+     "token": "pertolongan",
+     "startMs": 3160,
+     "endMs": 4040
+    },
+    {
+     "token": "Allah.",
+     "startMs": 4040,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Kita belajar sabar, taat, dan percaya kepada Allah.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Kita",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "belajar",
+     "startMs": 280,
+     "endMs": 700
+    },
+    {
+     "token": "sabar,",
+     "startMs": 700,
+     "endMs": 1540
+    },
+    {
+     "token": "taat,",
+     "startMs": 1800,
+     "endMs": 2400
+    },
+    {
+     "token": "dan",
+     "startMs": 2400,
+     "endMs": 2700
+    },
+    {
+     "token": "percaya",
+     "startMs": 2700,
+     "endMs": 3600
+    },
+    {
+     "token": "kepada",
+     "startMs": 3600,
+     "endMs": 3880
+    },
+    {
+     "token": "Allah.",
+     "startMs": 3880,
+     "endMs": 4320
+    }
+   ]
+  }
+ ]
+}

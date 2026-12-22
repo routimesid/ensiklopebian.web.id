@@ -1,0 +1,537 @@
+{
+ "version": 1,
+ "id": "warna-warna-pelangi",
+ "title": "Warna-Warna Pelangi",
+ "locale": "id-ID",
+ "category": "calistung",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi ini Anindya membuka kotak krayon di meja kelasnya.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "ini",
+     "startMs": 280,
+     "endMs": 780
+    },
+    {
+     "token": "Anindya",
+     "startMs": 1080,
+     "endMs": 1640
+    },
+    {
+     "token": "membuka",
+     "startMs": 1640,
+     "endMs": 2160
+    },
+    {
+     "token": "kotak",
+     "startMs": 2160,
+     "endMs": 2480
+    },
+    {
+     "token": "krayon",
+     "startMs": 2480,
+     "endMs": 3140
+    },
+    {
+     "token": "di",
+     "startMs": 3140,
+     "endMs": 3360
+    },
+    {
+     "token": "meja",
+     "startMs": 3360,
+     "endMs": 3780
+    },
+    {
+     "token": "kelasnya.",
+     "startMs": 3780,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Krayon merah mewarnai apel besar yang segar di kertasnya.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Krayon",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "merah",
+     "startMs": 460,
+     "endMs": 780
+    },
+    {
+     "token": "mewarnai",
+     "startMs": 780,
+     "endMs": 1720
+    },
+    {
+     "token": "apel",
+     "startMs": 1720,
+     "endMs": 2220
+    },
+    {
+     "token": "besar",
+     "startMs": 2220,
+     "endMs": 2620
+    },
+    {
+     "token": "yang",
+     "startMs": 2620,
+     "endMs": 2900
+    },
+    {
+     "token": "segar",
+     "startMs": 2900,
+     "endMs": 3460
+    },
+    {
+     "token": "di",
+     "startMs": 3460,
+     "endMs": 3740
+    },
+    {
+     "token": "kertasnya.",
+     "startMs": 3740,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Krayon jingga mewarnai jeruk bulat di samping apel.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Krayon",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "jingga",
+     "startMs": 500,
+     "endMs": 1000
+    },
+    {
+     "token": "mewarnai",
+     "startMs": 1000,
+     "endMs": 1960
+    },
+    {
+     "token": "jeruk",
+     "startMs": 1960,
+     "endMs": 2420
+    },
+    {
+     "token": "bulat",
+     "startMs": 2420,
+     "endMs": 2980
+    },
+    {
+     "token": "di",
+     "startMs": 2980,
+     "endMs": 3200
+    },
+    {
+     "token": "samping",
+     "startMs": 3200,
+     "endMs": 3740
+    },
+    {
+     "token": "apel.",
+     "startMs": 3740,
+     "endMs": 4060
+    }
+   ]
+  },
+  {
+   "text": "Krayon kuning mewarnai pisang matang yang melengkung manis.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Krayon",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "kuning",
+     "startMs": 500,
+     "endMs": 1020
+    },
+    {
+     "token": "mewarnai",
+     "startMs": 1020,
+     "endMs": 1840
+    },
+    {
+     "token": "pisang",
+     "startMs": 1840,
+     "endMs": 2480
+    },
+    {
+     "token": "matang",
+     "startMs": 2480,
+     "endMs": 3120
+    },
+    {
+     "token": "yang",
+     "startMs": 3120,
+     "endMs": 3300
+    },
+    {
+     "token": "melengkung",
+     "startMs": 3300,
+     "endMs": 4040
+    },
+    {
+     "token": "manis.",
+     "startMs": 4040,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Krayon hijau mewarnai daun lebar di pohon kecil.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Krayon",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "hijau",
+     "startMs": 460,
+     "endMs": 1060
+    },
+    {
+     "token": "mewarnai",
+     "startMs": 1060,
+     "endMs": 1780
+    },
+    {
+     "token": "daun",
+     "startMs": 1780,
+     "endMs": 2200
+    },
+    {
+     "token": "lebar",
+     "startMs": 2200,
+     "endMs": 2840
+    },
+    {
+     "token": "di",
+     "startMs": 2840,
+     "endMs": 3220
+    },
+    {
+     "token": "pohon",
+     "startMs": 3220,
+     "endMs": 3640
+    },
+    {
+     "token": "kecil.",
+     "startMs": 3640,
+     "endMs": 4040
+    }
+   ]
+  },
+  {
+   "text": "Krayon biru mewarnai langit cerah di atas pohon.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Krayon",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "biru",
+     "startMs": 480,
+     "endMs": 1100
+    },
+    {
+     "token": "mewarnai",
+     "startMs": 1100,
+     "endMs": 1880
+    },
+    {
+     "token": "langit",
+     "startMs": 1880,
+     "endMs": 2460
+    },
+    {
+     "token": "cerah",
+     "startMs": 2460,
+     "endMs": 2960
+    },
+    {
+     "token": "di",
+     "startMs": 2960,
+     "endMs": 3180
+    },
+    {
+     "token": "atas",
+     "startMs": 3180,
+     "endMs": 3500
+    },
+    {
+     "token": "pohon.",
+     "startMs": 3500,
+     "endMs": 3960
+    }
+   ]
+  },
+  {
+   "text": "Krayon nila mewarnai bunga kecil di dekat pagar.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Krayon",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "nila",
+     "startMs": 480,
+     "endMs": 880
+    },
+    {
+     "token": "mewarnai",
+     "startMs": 880,
+     "endMs": 1880
+    },
+    {
+     "token": "bunga",
+     "startMs": 1880,
+     "endMs": 2360
+    },
+    {
+     "token": "kecil",
+     "startMs": 2360,
+     "endMs": 2860
+    },
+    {
+     "token": "di",
+     "startMs": 2860,
+     "endMs": 3160
+    },
+    {
+     "token": "dekat",
+     "startMs": 3160,
+     "endMs": 3620
+    },
+    {
+     "token": "pagar.",
+     "startMs": 3620,
+     "endMs": 4020
+    }
+   ]
+  },
+  {
+   "text": "Krayon ungu mewarnai anggur bulat yang bergerombol rapat.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Krayon",
+     "startMs": 0,
+     "endMs": 450
+    },
+    {
+     "token": "ungu",
+     "startMs": 450,
+     "endMs": 900
+    },
+    {
+     "token": "mewarnai",
+     "startMs": 900,
+     "endMs": 1660
+    },
+    {
+     "token": "anggur",
+     "startMs": 1660,
+     "endMs": 2080
+    },
+    {
+     "token": "bulat",
+     "startMs": 2080,
+     "endMs": 2620
+    },
+    {
+     "token": "yang",
+     "startMs": 2620,
+     "endMs": 2820
+    },
+    {
+     "token": "bergerombol",
+     "startMs": 2820,
+     "endMs": 3800
+    },
+    {
+     "token": "rapat.",
+     "startMs": 3800,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Anindya menyusun krayon berurutan seperti lengkung pelangi di mejanya.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Anindya",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "menyusun",
+     "startMs": 620,
+     "endMs": 1320
+    },
+    {
+     "token": "krayon",
+     "startMs": 1320,
+     "endMs": 1940
+    },
+    {
+     "token": "berurutan",
+     "startMs": 1940,
+     "endMs": 2740
+    },
+    {
+     "token": "seperti",
+     "startMs": 2740,
+     "endMs": 3280
+    },
+    {
+     "token": "lengkung",
+     "startMs": 3280,
+     "endMs": 4120
+    },
+    {
+     "token": "pelangi",
+     "startMs": 4120,
+     "endMs": 4680
+    },
+    {
+     "token": "di",
+     "startMs": 4680,
+     "endMs": 4880
+    },
+    {
+     "token": "mejanya.",
+     "startMs": 4880,
+     "endMs": 5460
+    }
+   ]
+  },
+  {
+   "text": "Merah, jingga, kuning, hijau, biru, nila, ungu!",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Merah,",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "jingga,",
+     "startMs": 480,
+     "endMs": 1360
+    },
+    {
+     "token": "kuning,",
+     "startMs": 1360,
+     "endMs": 2040
+    },
+    {
+     "token": "hijau,",
+     "startMs": 2040,
+     "endMs": 2780
+    },
+    {
+     "token": "biru,",
+     "startMs": 2780,
+     "endMs": 3580
+    },
+    {
+     "token": "nila,",
+     "startMs": 3580,
+     "endMs": 4120
+    },
+    {
+     "token": "ungu!",
+     "startMs": 4120,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Gambar pelangi Anindya kini cerah dan penuh warna.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Gambar",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "pelangi",
+     "startMs": 520,
+     "endMs": 1000
+    },
+    {
+     "token": "Anindya",
+     "startMs": 1000,
+     "endMs": 1720
+    },
+    {
+     "token": "kini",
+     "startMs": 2040,
+     "endMs": 2280
+    },
+    {
+     "token": "cerah",
+     "startMs": 2280,
+     "endMs": 3020
+    },
+    {
+     "token": "dan",
+     "startMs": 3020,
+     "endMs": 3260
+    },
+    {
+     "token": "penuh",
+     "startMs": 3260,
+     "endMs": 3960
+    },
+    {
+     "token": "warna.",
+     "startMs": 3960,
+     "endMs": 4420
+    }
+   ]
+  }
+ ]
+}

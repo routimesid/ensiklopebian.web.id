@@ -1,0 +1,547 @@
+{
+ "version": 1,
+ "id": "menyiram-tanaman",
+ "title": "Menyiram Tanaman",
+ "locale": "id-ID",
+ "category": "aktivitas",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi cerah, Dara melihat tiga pot di teras rumah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "cerah,",
+     "startMs": 300,
+     "endMs": 1000
+    },
+    {
+     "token": "Dara",
+     "startMs": 1240,
+     "endMs": 1700
+    },
+    {
+     "token": "melihat",
+     "startMs": 1700,
+     "endMs": 2080
+    },
+    {
+     "token": "tiga",
+     "startMs": 2080,
+     "endMs": 2580
+    },
+    {
+     "token": "pot",
+     "startMs": 2580,
+     "endMs": 2920
+    },
+    {
+     "token": "di",
+     "startMs": 2920,
+     "endMs": 3260
+    },
+    {
+     "token": "teras",
+     "startMs": 3260,
+     "endMs": 3780
+    },
+    {
+     "token": "rumah.",
+     "startMs": 3780,
+     "endMs": 4040
+    }
+   ]
+  },
+  {
+   "text": "Tanah di pot terakota terasa kering di jari Dara.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Tanah",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "di",
+     "startMs": 400,
+     "endMs": 680
+    },
+    {
+     "token": "pot",
+     "startMs": 680,
+     "endMs": 1200
+    },
+    {
+     "token": "terakota",
+     "startMs": 1200,
+     "endMs": 1720
+    },
+    {
+     "token": "terasa",
+     "startMs": 1720,
+     "endMs": 2520
+    },
+    {
+     "token": "kering",
+     "startMs": 2520,
+     "endMs": 2820
+    },
+    {
+     "token": "di",
+     "startMs": 2820,
+     "endMs": 3180
+    },
+    {
+     "token": "jari",
+     "startMs": 3180,
+     "endMs": 3640
+    },
+    {
+     "token": "Dara.",
+     "startMs": 3640,
+     "endMs": 4040
+    }
+   ]
+  },
+  {
+   "text": "Dara mengambil gembor biru di dekat keran air.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Dara",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "mengambil",
+     "startMs": 460,
+     "endMs": 1220
+    },
+    {
+     "token": "gembor",
+     "startMs": 1220,
+     "endMs": 1760
+    },
+    {
+     "token": "biru",
+     "startMs": 1760,
+     "endMs": 2300
+    },
+    {
+     "token": "di",
+     "startMs": 2300,
+     "endMs": 2520
+    },
+    {
+     "token": "dekat",
+     "startMs": 2520,
+     "endMs": 3160
+    },
+    {
+     "token": "keran",
+     "startMs": 3160,
+     "endMs": 3560
+    },
+    {
+     "token": "air.",
+     "startMs": 3560,
+     "endMs": 3920
+    }
+   ]
+  },
+  {
+   "text": "Ia mengisi gembor itu sampai setengah saja, tidak penuh.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "mengisi",
+     "startMs": 340,
+     "endMs": 980
+    },
+    {
+     "token": "gembor",
+     "startMs": 980,
+     "endMs": 1480
+    },
+    {
+     "token": "itu",
+     "startMs": 1480,
+     "endMs": 1760
+    },
+    {
+     "token": "sampai",
+     "startMs": 1760,
+     "endMs": 2220
+    },
+    {
+     "token": "setengah",
+     "startMs": 2220,
+     "endMs": 3020
+    },
+    {
+     "token": "saja,",
+     "startMs": 3020,
+     "endMs": 3380
+    },
+    {
+     "token": "tidak",
+     "startMs": 3660,
+     "endMs": 3960
+    },
+    {
+     "token": "penuh.",
+     "startMs": 3960,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Dara menyiram tanah pot terakota perlahan-lahan, tidak terburu-buru.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Dara",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "menyiram",
+     "startMs": 460,
+     "endMs": 1040
+    },
+    {
+     "token": "tanah",
+     "startMs": 1040,
+     "endMs": 1580
+    },
+    {
+     "token": "pot",
+     "startMs": 1580,
+     "endMs": 2010
+    },
+    {
+     "token": "terakota",
+     "startMs": 2010,
+     "endMs": 2440
+    },
+    {
+     "token": "perlahan-lahan,",
+     "startMs": 2440,
+     "endMs": 3700
+    },
+    {
+     "token": "tidak",
+     "startMs": 3960,
+     "endMs": 4240
+    },
+    {
+     "token": "terburu-buru.",
+     "startMs": 4240,
+     "endMs": 5040
+    }
+   ]
+  },
+  {
+   "text": "Air meresap, tanah berubah cokelat gelap dan lembap.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Air",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "meresap,",
+     "startMs": 400,
+     "endMs": 1180
+    },
+    {
+     "token": "tanah",
+     "startMs": 1480,
+     "endMs": 1820
+    },
+    {
+     "token": "berubah",
+     "startMs": 1820,
+     "endMs": 2240
+    },
+    {
+     "token": "cokelat",
+     "startMs": 2240,
+     "endMs": 2720
+    },
+    {
+     "token": "gelap",
+     "startMs": 2720,
+     "endMs": 3260
+    },
+    {
+     "token": "dan",
+     "startMs": 3260,
+     "endMs": 3600
+    },
+    {
+     "token": "lembap.",
+     "startMs": 3600,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Lalu Dara menyiram pot kuning dan pot hijau.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Lalu",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "Dara",
+     "startMs": 860,
+     "endMs": 1320
+    },
+    {
+     "token": "menyiram",
+     "startMs": 1320,
+     "endMs": 1700
+    },
+    {
+     "token": "pot",
+     "startMs": 1700,
+     "endMs": 2060
+    },
+    {
+     "token": "kuning",
+     "startMs": 2060,
+     "endMs": 2720
+    },
+    {
+     "token": "dan",
+     "startMs": 2720,
+     "endMs": 2980
+    },
+    {
+     "token": "pot",
+     "startMs": 2980,
+     "endMs": 3460
+    },
+    {
+     "token": "hijau.",
+     "startMs": 3460,
+     "endMs": 3980
+    }
+   ]
+  },
+  {
+   "text": "Ia berhenti sebelum air menggenang di alas pot.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 240
+    },
+    {
+     "token": "berhenti",
+     "startMs": 240,
+     "endMs": 820
+    },
+    {
+     "token": "sebelum",
+     "startMs": 820,
+     "endMs": 1480
+    },
+    {
+     "token": "air",
+     "startMs": 1480,
+     "endMs": 1760
+    },
+    {
+     "token": "menggenang",
+     "startMs": 1760,
+     "endMs": 2420
+    },
+    {
+     "token": "di",
+     "startMs": 2420,
+     "endMs": 2660
+    },
+    {
+     "token": "alas",
+     "startMs": 2660,
+     "endMs": 3080
+    },
+    {
+     "token": "pot.",
+     "startMs": 3080,
+     "endMs": 3300
+    }
+   ]
+  },
+  {
+   "text": "Daun-daun tampak segar, Dara tersenyum bangga sekali hari ini.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Daun-daun",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "tampak",
+     "startMs": 720,
+     "endMs": 1100
+    },
+    {
+     "token": "segar,",
+     "startMs": 1100,
+     "endMs": 1580
+    },
+    {
+     "token": "Dara",
+     "startMs": 1920,
+     "endMs": 2340
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 2340,
+     "endMs": 2960
+    },
+    {
+     "token": "bangga",
+     "startMs": 2960,
+     "endMs": 3600
+    },
+    {
+     "token": "sekali",
+     "startMs": 3600,
+     "endMs": 3860
+    },
+    {
+     "token": "hari",
+     "startMs": 3860,
+     "endMs": 4260
+    },
+    {
+     "token": "ini.",
+     "startMs": 4260,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Dara meletakkan gembor biru kembali di dekat keran.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Dara",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 640,
+     "endMs": 1480
+    },
+    {
+     "token": "gembor",
+     "startMs": 1480,
+     "endMs": 1960
+    },
+    {
+     "token": "biru",
+     "startMs": 1960,
+     "endMs": 2440
+    },
+    {
+     "token": "kembali",
+     "startMs": 2440,
+     "endMs": 3000
+    },
+    {
+     "token": "di",
+     "startMs": 3000,
+     "endMs": 3340
+    },
+    {
+     "token": "dekat",
+     "startMs": 3340,
+     "endMs": 3740
+    },
+    {
+     "token": "keran.",
+     "startMs": 3740,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "“Cukup ya, tanaman. Tumbuh sehat!” kata Dara gembira.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "“Cukup",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "ya,",
+     "startMs": 460,
+     "endMs": 600
+    },
+    {
+     "token": "tanaman.",
+     "startMs": 920,
+     "endMs": 1300
+    },
+    {
+     "token": "Tumbuh",
+     "startMs": 2020,
+     "endMs": 2400
+    },
+    {
+     "token": "sehat!”",
+     "startMs": 2400,
+     "endMs": 2920
+    },
+    {
+     "token": "kata",
+     "startMs": 2920,
+     "endMs": 3580
+    },
+    {
+     "token": "Dara",
+     "startMs": 3580,
+     "endMs": 4220
+    },
+    {
+     "token": "gembira.",
+     "startMs": 4220,
+     "endMs": 4660
+    }
+   ]
+  }
+ ]
+}

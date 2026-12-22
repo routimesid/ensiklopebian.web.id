@@ -1,0 +1,547 @@
+{
+ "version": 1,
+ "id": "kupu-kupu-berubah-rupa",
+ "title": "Kupu-Kupu Berubah Rupa",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Dimas menemukan telur kecil di bawah daun jeruk.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Dimas",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "menemukan",
+     "startMs": 640,
+     "endMs": 1220
+    },
+    {
+     "token": "telur",
+     "startMs": 1220,
+     "endMs": 1840
+    },
+    {
+     "token": "kecil",
+     "startMs": 1840,
+     "endMs": 2320
+    },
+    {
+     "token": "di",
+     "startMs": 2320,
+     "endMs": 2640
+    },
+    {
+     "token": "bawah",
+     "startMs": 2640,
+     "endMs": 3280
+    },
+    {
+     "token": "daun",
+     "startMs": 3280,
+     "endMs": 3600
+    },
+    {
+     "token": "jeruk.",
+     "startMs": 3600,
+     "endMs": 4120
+    }
+   ]
+  },
+  {
+   "text": "Beberapa hari kemudian, ulat hijau kecil menetas perlahan.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Beberapa",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "hari",
+     "startMs": 580,
+     "endMs": 920
+    },
+    {
+     "token": "kemudian,",
+     "startMs": 920,
+     "endMs": 1500
+    },
+    {
+     "token": "ulat",
+     "startMs": 1940,
+     "endMs": 2220
+    },
+    {
+     "token": "hijau",
+     "startMs": 2220,
+     "endMs": 2580
+    },
+    {
+     "token": "kecil",
+     "startMs": 2580,
+     "endMs": 3020
+    },
+    {
+     "token": "menetas",
+     "startMs": 3020,
+     "endMs": 3920
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 3920,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "Ulat itu makan daun jeruk dengan lahap sekali.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ulat",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "itu",
+     "startMs": 340,
+     "endMs": 680
+    },
+    {
+     "token": "makan",
+     "startMs": 680,
+     "endMs": 1220
+    },
+    {
+     "token": "daun",
+     "startMs": 1220,
+     "endMs": 1680
+    },
+    {
+     "token": "jeruk",
+     "startMs": 1680,
+     "endMs": 2000
+    },
+    {
+     "token": "dengan",
+     "startMs": 2000,
+     "endMs": 2260
+    },
+    {
+     "token": "lahap",
+     "startMs": 2260,
+     "endMs": 3080
+    },
+    {
+     "token": "sekali.",
+     "startMs": 3080,
+     "endMs": 3440
+    }
+   ]
+  },
+  {
+   "text": "Tubuhnya membesar, lalu kulit lamanya terlepas berganti baru.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Tubuhnya",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "membesar,",
+     "startMs": 560,
+     "endMs": 1360
+    },
+    {
+     "token": "lalu",
+     "startMs": 1720,
+     "endMs": 2000
+    },
+    {
+     "token": "kulit",
+     "startMs": 2000,
+     "endMs": 2400
+    },
+    {
+     "token": "lamanya",
+     "startMs": 2400,
+     "endMs": 2840
+    },
+    {
+     "token": "terlepas",
+     "startMs": 2840,
+     "endMs": 3420
+    },
+    {
+     "token": "berganti",
+     "startMs": 3420,
+     "endMs": 4140
+    },
+    {
+     "token": "baru.",
+     "startMs": 4140,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Kini ulat berhenti makan dan menempel di ranting.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Kini",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "ulat",
+     "startMs": 380,
+     "endMs": 1020
+    },
+    {
+     "token": "berhenti",
+     "startMs": 1020,
+     "endMs": 1460
+    },
+    {
+     "token": "makan",
+     "startMs": 1460,
+     "endMs": 1820
+    },
+    {
+     "token": "dan",
+     "startMs": 1820,
+     "endMs": 2240
+    },
+    {
+     "token": "menempel",
+     "startMs": 2240,
+     "endMs": 3020
+    },
+    {
+     "token": "di",
+     "startMs": 3020,
+     "endMs": 3160
+    },
+    {
+     "token": "ranting.",
+     "startMs": 3160,
+     "endMs": 3580
+    }
+   ]
+  },
+  {
+   "text": "Kulit terakhirnya berubah menjadi kepompong hijau yang diam tenang.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Kulit",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "terakhirnya",
+     "startMs": 380,
+     "endMs": 1080
+    },
+    {
+     "token": "berubah",
+     "startMs": 1080,
+     "endMs": 1660
+    },
+    {
+     "token": "menjadi",
+     "startMs": 1660,
+     "endMs": 2000
+    },
+    {
+     "token": "kepompong",
+     "startMs": 2000,
+     "endMs": 2900
+    },
+    {
+     "token": "hijau",
+     "startMs": 2900,
+     "endMs": 3520
+    },
+    {
+     "token": "yang",
+     "startMs": 3520,
+     "endMs": 3760
+    },
+    {
+     "token": "diam",
+     "startMs": 3760,
+     "endMs": 4260
+    },
+    {
+     "token": "tenang.",
+     "startMs": 4260,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Di dalam kepompong, tubuh ulat berubah perlahan menjadi kupu-kupu.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "dalam",
+     "startMs": 300,
+     "endMs": 680
+    },
+    {
+     "token": "kepompong,",
+     "startMs": 680,
+     "endMs": 1480
+    },
+    {
+     "token": "tubuh",
+     "startMs": 1700,
+     "endMs": 2140
+    },
+    {
+     "token": "ulat",
+     "startMs": 2140,
+     "endMs": 2500
+    },
+    {
+     "token": "berubah",
+     "startMs": 2500,
+     "endMs": 3000
+    },
+    {
+     "token": "perlahan",
+     "startMs": 3000,
+     "endMs": 3640
+    },
+    {
+     "token": "menjadi",
+     "startMs": 3640,
+     "endMs": 4080
+    },
+    {
+     "token": "kupu-kupu.",
+     "startMs": 4080,
+     "endMs": 5000
+    }
+   ]
+  },
+  {
+   "text": "Suatu pagi cerah, kepompong terbuka, kupu-kupu pun keluar.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Suatu",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "pagi",
+     "startMs": 560,
+     "endMs": 1000
+    },
+    {
+     "token": "cerah,",
+     "startMs": 1000,
+     "endMs": 1520
+    },
+    {
+     "token": "kepompong",
+     "startMs": 1520,
+     "endMs": 2360
+    },
+    {
+     "token": "terbuka,",
+     "startMs": 2360,
+     "endMs": 3000
+    },
+    {
+     "token": "kupu-kupu",
+     "startMs": 3580,
+     "endMs": 3950
+    },
+    {
+     "token": "pun",
+     "startMs": 3950,
+     "endMs": 4320
+    },
+    {
+     "token": "keluar.",
+     "startMs": 4320,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Sayap oranyenya masih basah dan lemas, belum bisa terbang.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Sayap",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "oranyenya",
+     "startMs": 360,
+     "endMs": 880
+    },
+    {
+     "token": "masih",
+     "startMs": 880,
+     "endMs": 1620
+    },
+    {
+     "token": "basah",
+     "startMs": 1620,
+     "endMs": 2420
+    },
+    {
+     "token": "dan",
+     "startMs": 2420,
+     "endMs": 2560
+    },
+    {
+     "token": "lemas,",
+     "startMs": 2560,
+     "endMs": 3200
+    },
+    {
+     "token": "belum",
+     "startMs": 3200,
+     "endMs": 3700
+    },
+    {
+     "token": "bisa",
+     "startMs": 3700,
+     "endMs": 3960
+    },
+    {
+     "token": "terbang.",
+     "startMs": 3960,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Setelah sayapnya kering dan kuat, kupu-kupu membentangkannya lebar-lebar sekali.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Setelah",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "sayapnya",
+     "startMs": 600,
+     "endMs": 1180
+    },
+    {
+     "token": "kering",
+     "startMs": 1180,
+     "endMs": 1560
+    },
+    {
+     "token": "dan",
+     "startMs": 1560,
+     "endMs": 1840
+    },
+    {
+     "token": "kuat,",
+     "startMs": 1840,
+     "endMs": 2380
+    },
+    {
+     "token": "kupu-kupu",
+     "startMs": 2960,
+     "endMs": 3220
+    },
+    {
+     "token": "membentangkannya",
+     "startMs": 3220,
+     "endMs": 4500
+    },
+    {
+     "token": "lebar-lebar",
+     "startMs": 4500,
+     "endMs": 5520
+    },
+    {
+     "token": "sekali.",
+     "startMs": 5520,
+     "endMs": 6000
+    }
+   ]
+  },
+  {
+   "text": "Kupu-kupu terbang mengisap nektar bunga, Dimas melambai gembira.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Kupu-kupu",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "terbang",
+     "startMs": 720,
+     "endMs": 1280
+    },
+    {
+     "token": "mengisap",
+     "startMs": 1280,
+     "endMs": 2100
+    },
+    {
+     "token": "nektar",
+     "startMs": 2100,
+     "endMs": 2540
+    },
+    {
+     "token": "bunga,",
+     "startMs": 2540,
+     "endMs": 3280
+    },
+    {
+     "token": "Dimas",
+     "startMs": 3280,
+     "endMs": 3820
+    },
+    {
+     "token": "melambai",
+     "startMs": 3820,
+     "endMs": 4520
+    },
+    {
+     "token": "gembira.",
+     "startMs": 4520,
+     "endMs": 5080
+    }
+   ]
+  }
+ ]
+}

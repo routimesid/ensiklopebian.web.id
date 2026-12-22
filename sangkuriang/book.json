@@ -1,0 +1,537 @@
+{
+ "version": 1,
+ "id": "sangkuriang",
+ "title": "Sangkuriang",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di desa hutan Jawa Barat, hiduplah pemuda kuat Sangkuriang.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "desa",
+     "startMs": 340,
+     "endMs": 720
+    },
+    {
+     "token": "hutan",
+     "startMs": 720,
+     "endMs": 1100
+    },
+    {
+     "token": "Jawa",
+     "startMs": 1100,
+     "endMs": 1570
+    },
+    {
+     "token": "Barat,",
+     "startMs": 1570,
+     "endMs": 2040
+    },
+    {
+     "token": "hiduplah",
+     "startMs": 2400,
+     "endMs": 2960
+    },
+    {
+     "token": "pemuda",
+     "startMs": 2960,
+     "endMs": 3460
+    },
+    {
+     "token": "kuat",
+     "startMs": 3460,
+     "endMs": 4060
+    },
+    {
+     "token": "Sangkuriang.",
+     "startMs": 4060,
+     "endMs": 4980
+    }
+   ]
+  },
+  {
+   "text": "Ia suka menolong warga mengangkat kayu dan batu.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 240
+    },
+    {
+     "token": "suka",
+     "startMs": 240,
+     "endMs": 540
+    },
+    {
+     "token": "menolong",
+     "startMs": 540,
+     "endMs": 1060
+    },
+    {
+     "token": "warga",
+     "startMs": 1060,
+     "endMs": 1540
+    },
+    {
+     "token": "mengangkat",
+     "startMs": 1540,
+     "endMs": 2260
+    },
+    {
+     "token": "kayu",
+     "startMs": 2260,
+     "endMs": 2860
+    },
+    {
+     "token": "dan",
+     "startMs": 2860,
+     "endMs": 3000
+    },
+    {
+     "token": "batu.",
+     "startMs": 3000,
+     "endMs": 3660
+    }
+   ]
+  },
+  {
+   "text": "Suatu hari, Sangkuriang bertemu Dayang Sumbi yang baik.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Suatu",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "hari,",
+     "startMs": 420,
+     "endMs": 780
+    },
+    {
+     "token": "Sangkuriang",
+     "startMs": 1220,
+     "endMs": 2000
+    },
+    {
+     "token": "bertemu",
+     "startMs": 2000,
+     "endMs": 2700
+    },
+    {
+     "token": "Dayang",
+     "startMs": 2700,
+     "endMs": 3480
+    },
+    {
+     "token": "Sumbi",
+     "startMs": 3480,
+     "endMs": 3860
+    },
+    {
+     "token": "yang",
+     "startMs": 3860,
+     "endMs": 4160
+    },
+    {
+     "token": "baik.",
+     "startMs": 4160,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Dayang Sumbi meminta danau dan perahu besar semalam.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Dayang",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "Sumbi",
+     "startMs": 480,
+     "endMs": 960
+    },
+    {
+     "token": "meminta",
+     "startMs": 960,
+     "endMs": 1560
+    },
+    {
+     "token": "danau",
+     "startMs": 1560,
+     "endMs": 2320
+    },
+    {
+     "token": "dan",
+     "startMs": 2320,
+     "endMs": 2640
+    },
+    {
+     "token": "perahu",
+     "startMs": 2640,
+     "endMs": 3200
+    },
+    {
+     "token": "besar",
+     "startMs": 3200,
+     "endMs": 3580
+    },
+    {
+     "token": "semalam.",
+     "startMs": 3580,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Sebelum matahari terbit, semuanya harus selesai, katanya lembut.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Sebelum",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "matahari",
+     "startMs": 540,
+     "endMs": 960
+    },
+    {
+     "token": "terbit,",
+     "startMs": 960,
+     "endMs": 1440
+    },
+    {
+     "token": "semuanya",
+     "startMs": 1860,
+     "endMs": 2460
+    },
+    {
+     "token": "harus",
+     "startMs": 2460,
+     "endMs": 2800
+    },
+    {
+     "token": "selesai,",
+     "startMs": 2800,
+     "endMs": 3460
+    },
+    {
+     "token": "katanya",
+     "startMs": 3860,
+     "endMs": 4220
+    },
+    {
+     "token": "lembut.",
+     "startMs": 4220,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Malam tiba, Sangkuriang memanggil sahabat-sahabat ajaib dari hutan.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Malam",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "tiba,",
+     "startMs": 460,
+     "endMs": 780
+    },
+    {
+     "token": "Sangkuriang",
+     "startMs": 1300,
+     "endMs": 1920
+    },
+    {
+     "token": "memanggil",
+     "startMs": 1920,
+     "endMs": 2520
+    },
+    {
+     "token": "sahabat-sahabat",
+     "startMs": 2520,
+     "endMs": 3600
+    },
+    {
+     "token": "ajaib",
+     "startMs": 3600,
+     "endMs": 4180
+    },
+    {
+     "token": "dari",
+     "startMs": 4180,
+     "endMs": 4360
+    },
+    {
+     "token": "hutan.",
+     "startMs": 4360,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Mereka menggali tanah dan membendung sungai menjadi danau.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Mereka",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "menggali",
+     "startMs": 380,
+     "endMs": 980
+    },
+    {
+     "token": "tanah",
+     "startMs": 980,
+     "endMs": 1580
+    },
+    {
+     "token": "dan",
+     "startMs": 1580,
+     "endMs": 2060
+    },
+    {
+     "token": "membendung",
+     "startMs": 2060,
+     "endMs": 2920
+    },
+    {
+     "token": "sungai",
+     "startMs": 2920,
+     "endMs": 3380
+    },
+    {
+     "token": "menjadi",
+     "startMs": 3380,
+     "endMs": 3680
+    },
+    {
+     "token": "danau.",
+     "startMs": 3680,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Kayu-kayu besar disusun menjadi perahu yang sangat besar.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Kayu-kayu",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "besar",
+     "startMs": 620,
+     "endMs": 1100
+    },
+    {
+     "token": "disusun",
+     "startMs": 1440,
+     "endMs": 2060
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2060,
+     "endMs": 2380
+    },
+    {
+     "token": "perahu",
+     "startMs": 2380,
+     "endMs": 3060
+    },
+    {
+     "token": "yang",
+     "startMs": 3060,
+     "endMs": 3280
+    },
+    {
+     "token": "sangat",
+     "startMs": 3280,
+     "endMs": 3860
+    },
+    {
+     "token": "besar.",
+     "startMs": 3860,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Dayang Sumbi membentangkan kain merah di ufuk timur.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Dayang",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "Sumbi",
+     "startMs": 500,
+     "endMs": 960
+    },
+    {
+     "token": "membentangkan",
+     "startMs": 960,
+     "endMs": 1980
+    },
+    {
+     "token": "kain",
+     "startMs": 1980,
+     "endMs": 2380
+    },
+    {
+     "token": "merah",
+     "startMs": 2380,
+     "endMs": 2820
+    },
+    {
+     "token": "di",
+     "startMs": 2820,
+     "endMs": 3040
+    },
+    {
+     "token": "ufuk",
+     "startMs": 3040,
+     "endMs": 3560
+    },
+    {
+     "token": "timur.",
+     "startMs": 3560,
+     "endMs": 4020
+    }
+   ]
+  },
+  {
+   "text": "Ayam berkokok, langit terang, dan pekerjaan pun berhenti.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ayam",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "berkokok,",
+     "startMs": 440,
+     "endMs": 1260
+    },
+    {
+     "token": "langit",
+     "startMs": 1440,
+     "endMs": 1860
+    },
+    {
+     "token": "terang,",
+     "startMs": 1860,
+     "endMs": 2460
+    },
+    {
+     "token": "dan",
+     "startMs": 2600,
+     "endMs": 2860
+    },
+    {
+     "token": "pekerjaan",
+     "startMs": 2860,
+     "endMs": 3720
+    },
+    {
+     "token": "pun",
+     "startMs": 3720,
+     "endMs": 3880
+    },
+    {
+     "token": "berhenti.",
+     "startMs": 3880,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Perahu terbalik itu menjadi Gunung Tangkuban Perahu yang terkenal.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Perahu",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "terbalik",
+     "startMs": 520,
+     "endMs": 1160
+    },
+    {
+     "token": "itu",
+     "startMs": 1160,
+     "endMs": 1540
+    },
+    {
+     "token": "menjadi",
+     "startMs": 1540,
+     "endMs": 2000
+    },
+    {
+     "token": "Gunung",
+     "startMs": 2000,
+     "endMs": 2940
+    },
+    {
+     "token": "Tangkuban",
+     "startMs": 2940,
+     "endMs": 3540
+    },
+    {
+     "token": "Perahu",
+     "startMs": 3540,
+     "endMs": 4020
+    },
+    {
+     "token": "yang",
+     "startMs": 4020,
+     "endMs": 4220
+    },
+    {
+     "token": "terkenal.",
+     "startMs": 4220,
+     "endMs": 4900
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+{
+ "version": 1,
+ "id": "malin-kundang",
+ "title": "Malin Kundang",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Malin kecil tinggal bersama Ibu di pantai Sumatra Barat.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Malin",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "kecil",
+     "startMs": 420,
+     "endMs": 880
+    },
+    {
+     "token": "tinggal",
+     "startMs": 880,
+     "endMs": 1400
+    },
+    {
+     "token": "bersama",
+     "startMs": 1400,
+     "endMs": 1900
+    },
+    {
+     "token": "Ibu",
+     "startMs": 1900,
+     "endMs": 2340
+    },
+    {
+     "token": "di",
+     "startMs": 2340,
+     "endMs": 2680
+    },
+    {
+     "token": "pantai",
+     "startMs": 2680,
+     "endMs": 3360
+    },
+    {
+     "token": "Sumatra",
+     "startMs": 3360,
+     "endMs": 3780
+    },
+    {
+     "token": "Barat.",
+     "startMs": 3780,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Setiap pagi, Ibu memasak dan Malin membantu membawa ikan.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Setiap",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "pagi,",
+     "startMs": 500,
+     "endMs": 1040
+    },
+    {
+     "token": "Ibu",
+     "startMs": 1040,
+     "endMs": 1600
+    },
+    {
+     "token": "memasak",
+     "startMs": 1600,
+     "endMs": 2440
+    },
+    {
+     "token": "dan",
+     "startMs": 2440,
+     "endMs": 2840
+    },
+    {
+     "token": "Malin",
+     "startMs": 2840,
+     "endMs": 3660
+    },
+    {
+     "token": "membantu",
+     "startMs": 3660,
+     "endMs": 4160
+    },
+    {
+     "token": "membawa",
+     "startMs": 4160,
+     "endMs": 4580
+    },
+    {
+     "token": "ikan.",
+     "startMs": 4580,
+     "endMs": 4980
+    }
+   ]
+  },
+  {
+   "text": "Malin ingin berlayar jauh untuk mencari rezeki dan belajar.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Malin",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "ingin",
+     "startMs": 540,
+     "endMs": 1060
+    },
+    {
+     "token": "berlayar",
+     "startMs": 1060,
+     "endMs": 1600
+    },
+    {
+     "token": "jauh",
+     "startMs": 1600,
+     "endMs": 2260
+    },
+    {
+     "token": "untuk",
+     "startMs": 2260,
+     "endMs": 2500
+    },
+    {
+     "token": "mencari",
+     "startMs": 2500,
+     "endMs": 3240
+    },
+    {
+     "token": "rezeki",
+     "startMs": 3240,
+     "endMs": 3840
+    },
+    {
+     "token": "dan",
+     "startMs": 3840,
+     "endMs": 4180
+    },
+    {
+     "token": "belajar.",
+     "startMs": 4180,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Ibu memeluk Malin dan berpesan agar selalu ingat pulang.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "memeluk",
+     "startMs": 400,
+     "endMs": 880
+    },
+    {
+     "token": "Malin",
+     "startMs": 880,
+     "endMs": 1440
+    },
+    {
+     "token": "dan",
+     "startMs": 1440,
+     "endMs": 1680
+    },
+    {
+     "token": "berpesan",
+     "startMs": 1680,
+     "endMs": 2520
+    },
+    {
+     "token": "agar",
+     "startMs": 2520,
+     "endMs": 3100
+    },
+    {
+     "token": "selalu",
+     "startMs": 3100,
+     "endMs": 3720
+    },
+    {
+     "token": "ingat",
+     "startMs": 3720,
+     "endMs": 4120
+    },
+    {
+     "token": "pulang.",
+     "startMs": 4120,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Kapal kayu berlayar, Malin melambai dari geladak kapal.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Kapal",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "kayu",
+     "startMs": 480,
+     "endMs": 880
+    },
+    {
+     "token": "berlayar,",
+     "startMs": 880,
+     "endMs": 1600
+    },
+    {
+     "token": "Malin",
+     "startMs": 1920,
+     "endMs": 2440
+    },
+    {
+     "token": "melambai",
+     "startMs": 2440,
+     "endMs": 3160
+    },
+    {
+     "token": "dari",
+     "startMs": 3160,
+     "endMs": 3480
+    },
+    {
+     "token": "geladak",
+     "startMs": 3480,
+     "endMs": 3940
+    },
+    {
+     "token": "kapal.",
+     "startMs": 3940,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Bertahun kemudian, Malin pulang dengan kapal besar dan pakaian bagus.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Bertahun",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "kemudian,",
+     "startMs": 520,
+     "endMs": 1200
+    },
+    {
+     "token": "Malin",
+     "startMs": 1480,
+     "endMs": 1800
+    },
+    {
+     "token": "pulang",
+     "startMs": 1800,
+     "endMs": 2260
+    },
+    {
+     "token": "dengan",
+     "startMs": 2260,
+     "endMs": 2460
+    },
+    {
+     "token": "kapal",
+     "startMs": 2460,
+     "endMs": 2940
+    },
+    {
+     "token": "besar",
+     "startMs": 2940,
+     "endMs": 3340
+    },
+    {
+     "token": "dan",
+     "startMs": 3340,
+     "endMs": 3720
+    },
+    {
+     "token": "pakaian",
+     "startMs": 3720,
+     "endMs": 4240
+    },
+    {
+     "token": "bagus.",
+     "startMs": 4240,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "Ibu berlari menyambut, tetapi Malin malu mengakui ibunya.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "berlari",
+     "startMs": 360,
+     "endMs": 1000
+    },
+    {
+     "token": "menyambut,",
+     "startMs": 1000,
+     "endMs": 1660
+    },
+    {
+     "token": "tetapi",
+     "startMs": 1900,
+     "endMs": 2380
+    },
+    {
+     "token": "Malin",
+     "startMs": 2380,
+     "endMs": 3160
+    },
+    {
+     "token": "malu",
+     "startMs": 3160,
+     "endMs": 3660
+    },
+    {
+     "token": "mengakui",
+     "startMs": 3660,
+     "endMs": 4080
+    },
+    {
+     "token": "ibunya.",
+     "startMs": 4080,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Wajah Ibu sedih, Malin menunduk dan hatinya gelisah.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Wajah",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "Ibu",
+     "startMs": 500,
+     "endMs": 740
+    },
+    {
+     "token": "sedih,",
+     "startMs": 740,
+     "endMs": 1280
+    },
+    {
+     "token": "Malin",
+     "startMs": 1800,
+     "endMs": 2160
+    },
+    {
+     "token": "menunduk",
+     "startMs": 2160,
+     "endMs": 3020
+    },
+    {
+     "token": "dan",
+     "startMs": 3020,
+     "endMs": 3440
+    },
+    {
+     "token": "hatinya",
+     "startMs": 3440,
+     "endMs": 4100
+    },
+    {
+     "token": "gelisah.",
+     "startMs": 4100,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Malin berlutut memeluk Ibu dan meminta maaf dengan tulus.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Malin",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "berlutut",
+     "startMs": 460,
+     "endMs": 1220
+    },
+    {
+     "token": "memeluk",
+     "startMs": 1220,
+     "endMs": 1800
+    },
+    {
+     "token": "Ibu",
+     "startMs": 1800,
+     "endMs": 2180
+    },
+    {
+     "token": "dan",
+     "startMs": 2180,
+     "endMs": 2460
+    },
+    {
+     "token": "meminta",
+     "startMs": 2460,
+     "endMs": 3180
+    },
+    {
+     "token": "maaf",
+     "startMs": 3180,
+     "endMs": 3700
+    },
+    {
+     "token": "dengan",
+     "startMs": 3700,
+     "endMs": 3900
+    },
+    {
+     "token": "tulus.",
+     "startMs": 3900,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Ibu memaafkan Malin, mereka pulang bersama sambil bergandengan tangan.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "memaafkan",
+     "startMs": 380,
+     "endMs": 1120
+    },
+    {
+     "token": "Malin,",
+     "startMs": 1120,
+     "endMs": 1640
+    },
+    {
+     "token": "mereka",
+     "startMs": 2000,
+     "endMs": 2240
+    },
+    {
+     "token": "pulang",
+     "startMs": 2240,
+     "endMs": 2900
+    },
+    {
+     "token": "bersama",
+     "startMs": 2900,
+     "endMs": 3440
+    },
+    {
+     "token": "sambil",
+     "startMs": 3440,
+     "endMs": 4040
+    },
+    {
+     "token": "bergandengan",
+     "startMs": 4040,
+     "endMs": 4600
+    },
+    {
+     "token": "tangan.",
+     "startMs": 4600,
+     "endMs": 5100
+    }
+   ]
+  }
+ ]
+}

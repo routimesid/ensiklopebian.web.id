@@ -1,0 +1,527 @@
+{
+ "version": 1,
+ "id": "kenapa-daun-berwarna-hijau",
+ "title": "Kenapa Daun Berwarna Hijau?",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Rani memegang daun mangga hijau di kebun sekolah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Rani",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "memegang",
+     "startMs": 440,
+     "endMs": 1040
+    },
+    {
+     "token": "daun",
+     "startMs": 1040,
+     "endMs": 1420
+    },
+    {
+     "token": "mangga",
+     "startMs": 1420,
+     "endMs": 1760
+    },
+    {
+     "token": "hijau",
+     "startMs": 1760,
+     "endMs": 2240
+    },
+    {
+     "token": "di",
+     "startMs": 2240,
+     "endMs": 2460
+    },
+    {
+     "token": "kebun",
+     "startMs": 2460,
+     "endMs": 2840
+    },
+    {
+     "token": "sekolah.",
+     "startMs": 2840,
+     "endMs": 3340
+    }
+   ]
+  },
+  {
+   "text": "“Kenapa daun ini berwarna hijau?” tanya Rani kepada Ibu Guru.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Kenapa",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "daun",
+     "startMs": 500,
+     "endMs": 1180
+    },
+    {
+     "token": "ini",
+     "startMs": 1180,
+     "endMs": 1540
+    },
+    {
+     "token": "berwarna",
+     "startMs": 1540,
+     "endMs": 2100
+    },
+    {
+     "token": "hijau?”",
+     "startMs": 2100,
+     "endMs": 2800
+    },
+    {
+     "token": "tanya",
+     "startMs": 3120,
+     "endMs": 3440
+    },
+    {
+     "token": "Rani",
+     "startMs": 3440,
+     "endMs": 4180
+    },
+    {
+     "token": "kepada",
+     "startMs": 4180,
+     "endMs": 4520
+    },
+    {
+     "token": "Ibu",
+     "startMs": 4520,
+     "endMs": 5000
+    },
+    {
+     "token": "Guru.",
+     "startMs": 5000,
+     "endMs": 5340
+    }
+   ]
+  },
+  {
+   "text": "Di dalam daun ada zat hijau bernama klorofil.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 240
+    },
+    {
+     "token": "dalam",
+     "startMs": 240,
+     "endMs": 500
+    },
+    {
+     "token": "daun",
+     "startMs": 500,
+     "endMs": 1120
+    },
+    {
+     "token": "ada",
+     "startMs": 1120,
+     "endMs": 1460
+    },
+    {
+     "token": "zat",
+     "startMs": 1460,
+     "endMs": 1880
+    },
+    {
+     "token": "hijau",
+     "startMs": 1880,
+     "endMs": 2380
+    },
+    {
+     "token": "bernama",
+     "startMs": 2380,
+     "endMs": 2860
+    },
+    {
+     "token": "klorofil.",
+     "startMs": 2860,
+     "endMs": 3680
+    }
+   ]
+  },
+  {
+   "text": "Klorofil menangkap cahaya matahari untuk membuat makanan tumbuhan.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Klorofil",
+     "startMs": 0,
+     "endMs": 740
+    },
+    {
+     "token": "menangkap",
+     "startMs": 740,
+     "endMs": 1240
+    },
+    {
+     "token": "cahaya",
+     "startMs": 1240,
+     "endMs": 1620
+    },
+    {
+     "token": "matahari",
+     "startMs": 1620,
+     "endMs": 2240
+    },
+    {
+     "token": "untuk",
+     "startMs": 2240,
+     "endMs": 2620
+    },
+    {
+     "token": "membuat",
+     "startMs": 2620,
+     "endMs": 3120
+    },
+    {
+     "token": "makanan",
+     "startMs": 3120,
+     "endMs": 3680
+    },
+    {
+     "token": "tumbuhan.",
+     "startMs": 3680,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Cahaya hijau dipantulkan daun sampai ke mata kita.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Cahaya",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "hijau",
+     "startMs": 420,
+     "endMs": 900
+    },
+    {
+     "token": "dipantulkan",
+     "startMs": 900,
+     "endMs": 1100
+    },
+    {
+     "token": "daun",
+     "startMs": 1100,
+     "endMs": 2160
+    },
+    {
+     "token": "sampai",
+     "startMs": 2160,
+     "endMs": 2600
+    },
+    {
+     "token": "ke",
+     "startMs": 2600,
+     "endMs": 2920
+    },
+    {
+     "token": "mata",
+     "startMs": 2920,
+     "endMs": 3240
+    },
+    {
+     "token": "kita.",
+     "startMs": 3240,
+     "endMs": 3580
+    }
+   ]
+  },
+  {
+   "text": "Karena pantulan itu, daun tampak berwarna hijau.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Karena",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "pantulan",
+     "startMs": 340,
+     "endMs": 880
+    },
+    {
+     "token": "itu,",
+     "startMs": 880,
+     "endMs": 1360
+    },
+    {
+     "token": "daun",
+     "startMs": 1660,
+     "endMs": 2080
+    },
+    {
+     "token": "tampak",
+     "startMs": 2080,
+     "endMs": 2540
+    },
+    {
+     "token": "berwarna",
+     "startMs": 2540,
+     "endMs": 2940
+    },
+    {
+     "token": "hijau.",
+     "startMs": 2940,
+     "endMs": 3400
+    }
+   ]
+  },
+  {
+   "text": "Daun juga menerima air dari akar tumbuhan.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Daun",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "juga",
+     "startMs": 480,
+     "endMs": 800
+    },
+    {
+     "token": "menerima",
+     "startMs": 800,
+     "endMs": 1360
+    },
+    {
+     "token": "air",
+     "startMs": 1360,
+     "endMs": 1720
+    },
+    {
+     "token": "dari",
+     "startMs": 1720,
+     "endMs": 2120
+    },
+    {
+     "token": "akar",
+     "startMs": 2120,
+     "endMs": 2860
+    },
+    {
+     "token": "tumbuhan.",
+     "startMs": 2860,
+     "endMs": 3420
+    }
+   ]
+  },
+  {
+   "text": "Daun mengambil udara lewat lubang yang sangat kecil.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Daun",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "mengambil",
+     "startMs": 480,
+     "endMs": 980
+    },
+    {
+     "token": "udara",
+     "startMs": 980,
+     "endMs": 1440
+    },
+    {
+     "token": "lewat",
+     "startMs": 1440,
+     "endMs": 1860
+    },
+    {
+     "token": "lubang",
+     "startMs": 1860,
+     "endMs": 2300
+    },
+    {
+     "token": "yang",
+     "startMs": 2300,
+     "endMs": 2460
+    },
+    {
+     "token": "sangat",
+     "startMs": 2460,
+     "endMs": 3080
+    },
+    {
+     "token": "kecil.",
+     "startMs": 3080,
+     "endMs": 3560
+    }
+   ]
+  },
+  {
+   "text": "Dengan cahaya, air, dan udara, daun membuat makanan.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Dengan",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "cahaya,",
+     "startMs": 520,
+     "endMs": 1160
+    },
+    {
+     "token": "air,",
+     "startMs": 1640,
+     "endMs": 1960
+    },
+    {
+     "token": "dan",
+     "startMs": 1960,
+     "endMs": 2300
+    },
+    {
+     "token": "udara,",
+     "startMs": 2300,
+     "endMs": 2780
+    },
+    {
+     "token": "daun",
+     "startMs": 3440,
+     "endMs": 3640
+    },
+    {
+     "token": "membuat",
+     "startMs": 3640,
+     "endMs": 4100
+    },
+    {
+     "token": "makanan.",
+     "startMs": 4100,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Saat membuat makanan, daun melepaskan oksigen ke udara.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "membuat",
+     "startMs": 340,
+     "endMs": 860
+    },
+    {
+     "token": "makanan,",
+     "startMs": 860,
+     "endMs": 1400
+    },
+    {
+     "token": "daun",
+     "startMs": 2000,
+     "endMs": 2220
+    },
+    {
+     "token": "melepaskan",
+     "startMs": 2220,
+     "endMs": 3080
+    },
+    {
+     "token": "oksigen",
+     "startMs": 3080,
+     "endMs": 3600
+    },
+    {
+     "token": "ke",
+     "startMs": 3600,
+     "endMs": 4020
+    },
+    {
+     "token": "udara.",
+     "startMs": 4020,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Rani tersenyum. “Terima kasih, daun hijau yang hebat!”",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Rani",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 420,
+     "endMs": 1060
+    },
+    {
+     "token": "“Terima",
+     "startMs": 1620,
+     "endMs": 1990
+    },
+    {
+     "token": "kasih,",
+     "startMs": 1990,
+     "endMs": 2360
+    },
+    {
+     "token": "daun",
+     "startMs": 2360,
+     "endMs": 2860
+    },
+    {
+     "token": "hijau",
+     "startMs": 2860,
+     "endMs": 3400
+    },
+    {
+     "token": "yang",
+     "startMs": 3400,
+     "endMs": 3580
+    },
+    {
+     "token": "hebat!”",
+     "startMs": 3580,
+     "endMs": 4200
+    }
+   ]
+  }
+ ]
+}

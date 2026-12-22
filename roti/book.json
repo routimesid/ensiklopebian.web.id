@@ -1,0 +1,275 @@
+{
+  "version": 1,
+  "id": "roti",
+  "title": "Roti untuk Rani",
+  "locale": "id-ID",
+  "category": "akhlak",
+  "cover": "cover.webp",
+  "pages": [
+    {
+      "text": "Di dalam keranjang Nisa tinggal satu roti. Harumnya sampai ke ujung hidung!",
+      "image": "01.webp",
+      "audio": "01.mp3",
+      "words": [
+        {
+          "token": "Di",
+          "startMs": 100,
+          "endMs": 297
+        },
+        {
+          "token": "dalam",
+          "startMs": 297,
+          "endMs": 639
+        },
+        {
+          "token": "keranjang",
+          "startMs": 639,
+          "endMs": 1153
+        },
+        {
+          "token": "Nisa",
+          "startMs": 1153,
+          "endMs": 1560
+        },
+        {
+          "token": "tinggal",
+          "startMs": 1561,
+          "endMs": 2100
+        },
+        {
+          "token": "satu",
+          "startMs": 2100,
+          "endMs": 2547
+        },
+        {
+          "token": "roti.",
+          "startMs": 2547,
+          "endMs": 3100
+        },
+        {
+          "token": "Harumnya",
+          "startMs": 3984,
+          "endMs": 4774
+        },
+        {
+          "token": "sampai",
+          "startMs": 4774,
+          "endMs": 5234
+        },
+        {
+          "token": "ke",
+          "startMs": 5234,
+          "endMs": 5392
+        },
+        {
+          "token": "ujung",
+          "startMs": 5392,
+          "endMs": 5800
+        },
+        {
+          "token": "hidung!",
+          "startMs": 5800,
+          "endMs": 6471
+        }
+      ]
+    },
+    {
+      "text": "Rani datang dan duduk di samping Nisa. “Aku lupa membawa bekal,” bisiknya.",
+      "image": "02.webp",
+      "audio": "02.mp3",
+      "words": [
+        {
+          "token": "Rani",
+          "startMs": 100,
+          "endMs": 534
+        },
+        {
+          "token": "datang",
+          "startMs": 534,
+          "endMs": 1047
+        },
+        {
+          "token": "dan",
+          "startMs": 1047,
+          "endMs": 1258
+        },
+        {
+          "token": "duduk",
+          "startMs": 1258,
+          "endMs": 1810
+        },
+        {
+          "token": "di",
+          "startMs": 1811,
+          "endMs": 1982
+        },
+        {
+          "token": "samping",
+          "startMs": 1982,
+          "endMs": 2495
+        },
+        {
+          "token": "Nisa.",
+          "startMs": 2495,
+          "endMs": 3047
+        },
+        {
+          "token": "“Aku",
+          "startMs": 3932,
+          "endMs": 4353
+        },
+        {
+          "token": "lupa",
+          "startMs": 4353,
+          "endMs": 4760
+        },
+        {
+          "token": "membawa",
+          "startMs": 4761,
+          "endMs": 5168
+        },
+        {
+          "token": "bekal,”",
+          "startMs": 5168,
+          "endMs": 5761
+        },
+        {
+          "token": "bisiknya.",
+          "startMs": 6076,
+          "endMs": 6971
+        }
+      ]
+    },
+    {
+      "text": "Nisa membagi roti sama besar. “Separuh untukmu, Rani. Separuh untukku.”",
+      "image": "03.webp",
+      "audio": "03.mp3",
+      "words": [
+        {
+          "token": "Nisa",
+          "startMs": 100,
+          "endMs": 574
+        },
+        {
+          "token": "membagi",
+          "startMs": 574,
+          "endMs": 1034
+        },
+        {
+          "token": "roti",
+          "startMs": 1034,
+          "endMs": 1521
+        },
+        {
+          "token": "sama",
+          "startMs": 1521,
+          "endMs": 1942
+        },
+        {
+          "token": "besar.",
+          "startMs": 1942,
+          "endMs": 2561
+        },
+        {
+          "token": "“Separuh",
+          "startMs": 3445,
+          "endMs": 4129
+        },
+        {
+          "token": "untukmu,",
+          "startMs": 4129,
+          "endMs": 5037
+        },
+        {
+          "token": "Rani.",
+          "startMs": 5353,
+          "endMs": 6089
+        },
+        {
+          "token": "Separuh",
+          "startMs": 6971,
+          "endMs": 7708
+        },
+        {
+          "token": "untukku.”",
+          "startMs": 7708,
+          "endMs": 8576
+        }
+      ]
+    },
+    {
+      "text": "“Terima kasih, Nisa!” Roti itu cepat habis. Tawa mereka masih terdengar sampai sore.",
+      "image": "04.webp",
+      "audio": "04.mp3",
+      "words": [
+        {
+          "token": "“Terima",
+          "startMs": 100,
+          "endMs": 482
+        },
+        {
+          "token": "kasih,",
+          "startMs": 482,
+          "endMs": 1126
+        },
+        {
+          "token": "Nisa!”",
+          "startMs": 1495,
+          "endMs": 2126
+        },
+        {
+          "token": "Roti",
+          "startMs": 3116,
+          "endMs": 3589
+        },
+        {
+          "token": "itu",
+          "startMs": 3589,
+          "endMs": 3997
+        },
+        {
+          "token": "cepat",
+          "startMs": 3997,
+          "endMs": 4445
+        },
+        {
+          "token": "habis.",
+          "startMs": 4445,
+          "endMs": 5287
+        },
+        {
+          "token": "Tawa",
+          "startMs": 6168,
+          "endMs": 6524
+        },
+        {
+          "token": "mereka",
+          "startMs": 6524,
+          "endMs": 6971
+        },
+        {
+          "token": "masih",
+          "startMs": 6971,
+          "endMs": 7326
+        },
+        {
+          "token": "terdengar",
+          "startMs": 7326,
+          "endMs": 7932
+        },
+        {
+          "token": "sampai",
+          "startMs": 7932,
+          "endMs": 8471
+        },
+        {
+          "token": "sore.",
+          "startMs": 8471,
+          "endMs": 9076
+        }
+      ]
+    }
+  ],
+  "urutan": 8,
+  "deskripsi": "Nisa punya satu roti dan Rani lupa membawa bekal. Apa yang bisa mereka lakukan agar keduanya bisa makan?"
+}

@@ -1,0 +1,595 @@
+{
+ "version": 1,
+ "id": "kata-ajaib-sinta",
+ "title": "Kata Ajaib Sinta",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Sinta ingin membuat menara, tetapi balok warna-warni sedang dipakai Rani.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "ingin",
+     "startMs": 460,
+     "endMs": 820
+    },
+    {
+     "token": "membuat",
+     "startMs": 820,
+     "endMs": 1100
+    },
+    {
+     "token": "menara,",
+     "startMs": 1100,
+     "endMs": 1620
+    },
+    {
+     "token": "tetapi",
+     "startMs": 1940,
+     "endMs": 2420
+    },
+    {
+     "token": "balok",
+     "startMs": 2420,
+     "endMs": 3180
+    },
+    {
+     "token": "warna-warni",
+     "startMs": 3180,
+     "endMs": 4040
+    },
+    {
+     "token": "sedang",
+     "startMs": 4040,
+     "endMs": 4540
+    },
+    {
+     "token": "dipakai",
+     "startMs": 4540,
+     "endMs": 5020
+    },
+    {
+     "token": "Rani.",
+     "startMs": 5020,
+     "endMs": 5420
+    }
+   ]
+  },
+  {
+   "text": "“Tolong, bolehkah aku memakai balok biru itu?” tanya Sinta dengan lembut.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Tolong,",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "bolehkah",
+     "startMs": 860,
+     "endMs": 1380
+    },
+    {
+     "token": "aku",
+     "startMs": 1380,
+     "endMs": 1660
+    },
+    {
+     "token": "memakai",
+     "startMs": 1660,
+     "endMs": 2280
+    },
+    {
+     "token": "balok",
+     "startMs": 2280,
+     "endMs": 2780
+    },
+    {
+     "token": "biru",
+     "startMs": 2780,
+     "endMs": 3160
+    },
+    {
+     "token": "itu?”",
+     "startMs": 3160,
+     "endMs": 3440
+    },
+    {
+     "token": "tanya",
+     "startMs": 3720,
+     "endMs": 4040
+    },
+    {
+     "token": "Sinta",
+     "startMs": 4040,
+     "endMs": 4620
+    },
+    {
+     "token": "dengan",
+     "startMs": 4620,
+     "endMs": 4880
+    },
+    {
+     "token": "lembut.",
+     "startMs": 4880,
+     "endMs": 5420
+    }
+   ]
+  },
+  {
+   "text": "Rani tersenyum lalu menyerahkan balok biru kepada Sinta dengan senang hati.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Rani",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 420,
+     "endMs": 1120
+    },
+    {
+     "token": "lalu",
+     "startMs": 1120,
+     "endMs": 1580
+    },
+    {
+     "token": "menyerahkan",
+     "startMs": 1580,
+     "endMs": 2400
+    },
+    {
+     "token": "balok",
+     "startMs": 2400,
+     "endMs": 2800
+    },
+    {
+     "token": "biru",
+     "startMs": 2800,
+     "endMs": 3200
+    },
+    {
+     "token": "kepada",
+     "startMs": 3200,
+     "endMs": 3420
+    },
+    {
+     "token": "Sinta",
+     "startMs": 3420,
+     "endMs": 3900
+    },
+    {
+     "token": "dengan",
+     "startMs": 3900,
+     "endMs": 4180
+    },
+    {
+     "token": "senang",
+     "startMs": 4180,
+     "endMs": 4700
+    },
+    {
+     "token": "hati.",
+     "startMs": 4700,
+     "endMs": 5100
+    }
+   ]
+  },
+  {
+   "text": "“Terima kasih, Rani!” kata Sinta. Mereka membuat menara tinggi bersama-sama.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "“Terima",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "kasih,",
+     "startMs": 280,
+     "endMs": 700
+    },
+    {
+     "token": "Rani!”",
+     "startMs": 700,
+     "endMs": 1140
+    },
+    {
+     "token": "kata",
+     "startMs": 1580,
+     "endMs": 1780
+    },
+    {
+     "token": "Sinta.",
+     "startMs": 1780,
+     "endMs": 2200
+    },
+    {
+     "token": "Mereka",
+     "startMs": 2960,
+     "endMs": 3220
+    },
+    {
+     "token": "membuat",
+     "startMs": 3220,
+     "endMs": 3860
+    },
+    {
+     "token": "menara",
+     "startMs": 3860,
+     "endMs": 4260
+    },
+    {
+     "token": "tinggi",
+     "startMs": 4260,
+     "endMs": 4900
+    },
+    {
+     "token": "bersama-sama.",
+     "startMs": 4900,
+     "endMs": 5780
+    }
+   ]
+  },
+  {
+   "text": "Ups! Sinta tidak sengaja menyenggol menara. Balok-balok jatuh berserakan di lantai.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ups!",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "Sinta",
+     "startMs": 940,
+     "endMs": 1400
+    },
+    {
+     "token": "tidak",
+     "startMs": 1400,
+     "endMs": 1680
+    },
+    {
+     "token": "sengaja",
+     "startMs": 1680,
+     "endMs": 2220
+    },
+    {
+     "token": "menyenggol",
+     "startMs": 2220,
+     "endMs": 2840
+    },
+    {
+     "token": "menara.",
+     "startMs": 2840,
+     "endMs": 3300
+    },
+    {
+     "token": "Balok-balok",
+     "startMs": 4000,
+     "endMs": 4480
+    },
+    {
+     "token": "jatuh",
+     "startMs": 4480,
+     "endMs": 5020
+    },
+    {
+     "token": "berserakan",
+     "startMs": 5020,
+     "endMs": 5720
+    },
+    {
+     "token": "di",
+     "startMs": 5720,
+     "endMs": 6050
+    },
+    {
+     "token": "lantai.",
+     "startMs": 6050,
+     "endMs": 6380
+    }
+   ]
+  },
+  {
+   "text": "“Maaf, Rani. Aku tidak sengaja,” kata Sinta sambil menunduk sedih.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "“Maaf,",
+     "startMs": 0,
+     "endMs": 780
+    },
+    {
+     "token": "Rani.",
+     "startMs": 780,
+     "endMs": 1120
+    },
+    {
+     "token": "Aku",
+     "startMs": 1740,
+     "endMs": 1980
+    },
+    {
+     "token": "tidak",
+     "startMs": 1980,
+     "endMs": 2400
+    },
+    {
+     "token": "sengaja,”",
+     "startMs": 2400,
+     "endMs": 3060
+    },
+    {
+     "token": "kata",
+     "startMs": 3600,
+     "endMs": 3820
+    },
+    {
+     "token": "Sinta",
+     "startMs": 3820,
+     "endMs": 4280
+    },
+    {
+     "token": "sambil",
+     "startMs": 4280,
+     "endMs": 4880
+    },
+    {
+     "token": "menunduk",
+     "startMs": 4880,
+     "endMs": 5500
+    },
+    {
+     "token": "sedih.",
+     "startMs": 5500,
+     "endMs": 5960
+    }
+   ]
+  },
+  {
+   "text": "“Tidak apa-apa. Ayo kita susun lagi,” jawab Rani sambil tersenyum.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "“Tidak",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "apa-apa.",
+     "startMs": 360,
+     "endMs": 980
+    },
+    {
+     "token": "Ayo",
+     "startMs": 1380,
+     "endMs": 1580
+    },
+    {
+     "token": "kita",
+     "startMs": 1580,
+     "endMs": 1940
+    },
+    {
+     "token": "susun",
+     "startMs": 1940,
+     "endMs": 2460
+    },
+    {
+     "token": "lagi,”",
+     "startMs": 2460,
+     "endMs": 2740
+    },
+    {
+     "token": "jawab",
+     "startMs": 2740,
+     "endMs": 3440
+    },
+    {
+     "token": "Rani",
+     "startMs": 3440,
+     "endMs": 3800
+    },
+    {
+     "token": "sambil",
+     "startMs": 3800,
+     "endMs": 4220
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 4220,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "Sinta dan Rani menyusun balok satu per satu dengan hati-hati.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "dan",
+     "startMs": 500,
+     "endMs": 820
+    },
+    {
+     "token": "Rani",
+     "startMs": 820,
+     "endMs": 1420
+    },
+    {
+     "token": "menyusun",
+     "startMs": 1420,
+     "endMs": 2060
+    },
+    {
+     "token": "balok",
+     "startMs": 2060,
+     "endMs": 2520
+    },
+    {
+     "token": "satu",
+     "startMs": 2520,
+     "endMs": 2940
+    },
+    {
+     "token": "per",
+     "startMs": 2940,
+     "endMs": 3260
+    },
+    {
+     "token": "satu",
+     "startMs": 3260,
+     "endMs": 3580
+    },
+    {
+     "token": "dengan",
+     "startMs": 3580,
+     "endMs": 3900
+    },
+    {
+     "token": "hati-hati.",
+     "startMs": 3900,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Menara mereka berdiri lagi, lebih tinggi dan berwarna-warni seperti pelangi.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Menara",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "mereka",
+     "startMs": 440,
+     "endMs": 860
+    },
+    {
+     "token": "berdiri",
+     "startMs": 860,
+     "endMs": 1520
+    },
+    {
+     "token": "lagi,",
+     "startMs": 1520,
+     "endMs": 1960
+    },
+    {
+     "token": "lebih",
+     "startMs": 2400,
+     "endMs": 2600
+    },
+    {
+     "token": "tinggi",
+     "startMs": 2600,
+     "endMs": 3200
+    },
+    {
+     "token": "dan",
+     "startMs": 3200,
+     "endMs": 3480
+    },
+    {
+     "token": "berwarna-warni",
+     "startMs": 3480,
+     "endMs": 4660
+    },
+    {
+     "token": "seperti",
+     "startMs": 4660,
+     "endMs": 5020
+    },
+    {
+     "token": "pelangi.",
+     "startMs": 5020,
+     "endMs": 5560
+    }
+   ]
+  },
+  {
+   "text": "Tolong, terima kasih, dan maaf membuat hati teman terasa hangat.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Tolong,",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "terima",
+     "startMs": 880,
+     "endMs": 1060
+    },
+    {
+     "token": "kasih,",
+     "startMs": 1060,
+     "endMs": 1480
+    },
+    {
+     "token": "dan",
+     "startMs": 1820,
+     "endMs": 1940
+    },
+    {
+     "token": "maaf",
+     "startMs": 1940,
+     "endMs": 2680
+    },
+    {
+     "token": "membuat",
+     "startMs": 2680,
+     "endMs": 3140
+    },
+    {
+     "token": "hati",
+     "startMs": 3140,
+     "endMs": 3600
+    },
+    {
+     "token": "teman",
+     "startMs": 3600,
+     "endMs": 3860
+    },
+    {
+     "token": "terasa",
+     "startMs": 3860,
+     "endMs": 4220
+    },
+    {
+     "token": "hangat.",
+     "startMs": 4220,
+     "endMs": 4780
+    }
+   ]
+  }
+ ]
+}

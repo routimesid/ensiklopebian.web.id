@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "id": "mangga",
+  "title": "Tiga Mangga",
+  "locale": "id-ID",
+  "category": "calistung",
+  "cover": "cover.webp",
+  "pages": [
+    {
+      "text": "Mari hitung mangga di pohon. Satu, dua, tiga!",
+      "image": "01.webp",
+      "audio": "01.mp3",
+      "words": [
+        {
+          "token": "Mari",
+          "startMs": 100,
+          "endMs": 495
+        },
+        {
+          "token": "hitung",
+          "startMs": 495,
+          "endMs": 929
+        },
+        {
+          "token": "mangga",
+          "startMs": 929,
+          "endMs": 1468
+        },
+        {
+          "token": "di",
+          "startMs": 1468,
+          "endMs": 1666
+        },
+        {
+          "token": "pohon.",
+          "startMs": 1666,
+          "endMs": 2376
+        },
+        {
+          "token": "Satu,",
+          "startMs": 3261,
+          "endMs": 4103
+        },
+        {
+          "token": "dua,",
+          "startMs": 4524,
+          "endMs": 5155
+        },
+        {
+          "token": "tiga!",
+          "startMs": 5471,
+          "endMs": 6195
+        }
+      ]
+    },
+    {
+      "text": "Ali memetik satu mangga. Berapa buah yang masih tergantung?",
+      "image": "02.webp",
+      "audio": "02.mp3",
+      "words": [
+        {
+          "token": "Ali",
+          "startMs": 100,
+          "endMs": 482
+        },
+        {
+          "token": "memetik",
+          "startMs": 482,
+          "endMs": 1047
+        },
+        {
+          "token": "satu",
+          "startMs": 1047,
+          "endMs": 1508
+        },
+        {
+          "token": "mangga.",
+          "startMs": 1508,
+          "endMs": 2166
+        },
+        {
+          "token": "Berapa",
+          "startMs": 3050,
+          "endMs": 3511
+        },
+        {
+          "token": "buah",
+          "startMs": 3511,
+          "endMs": 3945
+        },
+        {
+          "token": "yang",
+          "startMs": 3945,
+          "endMs": 4155
+        },
+        {
+          "token": "masih",
+          "startMs": 4155,
+          "endMs": 4563
+        },
+        {
+          "token": "tergantung?",
+          "startMs": 4563,
+          "endMs": 5405
+        }
+      ]
+    },
+    {
+      "text": "Masih ada dua! Ayo, gambar angka dua di udara dengan telunjukmu.",
+      "image": "03.webp",
+      "audio": "03.mp3",
+      "words": [
+        {
+          "token": "Masih",
+          "startMs": 100,
+          "endMs": 666
+        },
+        {
+          "token": "ada",
+          "startMs": 666,
+          "endMs": 1061
+        },
+        {
+          "token": "dua!",
+          "startMs": 1061,
+          "endMs": 1653
+        },
+        {
+          "token": "Ayo,",
+          "startMs": 2537,
+          "endMs": 3195
+        },
+        {
+          "token": "gambar",
+          "startMs": 3642,
+          "endMs": 4103
+        },
+        {
+          "token": "angka",
+          "startMs": 4103,
+          "endMs": 4510
+        },
+        {
+          "token": "dua",
+          "startMs": 4511,
+          "endMs": 4839
+        },
+        {
+          "token": "di",
+          "startMs": 4839,
+          "endMs": 4958
+        },
+        {
+          "token": "udara",
+          "startMs": 4958,
+          "endMs": 5484
+        },
+        {
+          "token": "dengan",
+          "startMs": 5484,
+          "endMs": 5918
+        },
+        {
+          "token": "telunjukmu.",
+          "startMs": 5918,
+          "endMs": 6905
+        }
+      ]
+    },
+    {
+      "text": "Satu ditambah dua menjadi tiga. Mari baca bersama. Tiga mangga!",
+      "image": "04.webp",
+      "audio": "04.mp3",
+      "words": [
+        {
+          "token": "Satu",
+          "startMs": 100,
+          "endMs": 718
+        },
+        {
+          "token": "ditambah",
+          "startMs": 718,
+          "endMs": 1363
+        },
+        {
+          "token": "dua",
+          "startMs": 1363,
+          "endMs": 1758
+        },
+        {
+          "token": "menjadi",
+          "startMs": 1758,
+          "endMs": 2376
+        },
+        {
+          "token": "tiga.",
+          "startMs": 2376,
+          "endMs": 3034
+        },
+        {
+          "token": "Mari",
+          "startMs": 3918,
+          "endMs": 4339
+        },
+        {
+          "token": "baca",
+          "startMs": 4339,
+          "endMs": 4839
+        },
+        {
+          "token": "bersama.",
+          "startMs": 4839,
+          "endMs": 5668
+        },
+        {
+          "token": "Tiga",
+          "startMs": 6550,
+          "endMs": 6997
+        },
+        {
+          "token": "mangga!",
+          "startMs": 6997,
+          "endMs": 7708
+        }
+      ]
+    }
+  ],
+  "urutan": 7,
+  "deskripsi": "Satu mangga dipetik, dua masih di pohon. Ajak anak menghitung buah bersama Ali."
+}

@@ -1,0 +1,535 @@
+{
+ "version": 1,
+ "id": "membuat-roti-isi-sehat",
+ "title": "Membuat Roti Isi Sehat",
+ "locale": "id-ID",
+ "category": "aktivitas",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Citra ingin membuat roti isi sehat bersama Ibu di dapur.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Citra",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "ingin",
+     "startMs": 520,
+     "endMs": 1040
+    },
+    {
+     "token": "membuat",
+     "startMs": 1040,
+     "endMs": 1440
+    },
+    {
+     "token": "roti",
+     "startMs": 1440,
+     "endMs": 2060
+    },
+    {
+     "token": "isi",
+     "startMs": 2060,
+     "endMs": 2360
+    },
+    {
+     "token": "sehat",
+     "startMs": 2360,
+     "endMs": 2920
+    },
+    {
+     "token": "bersama",
+     "startMs": 2920,
+     "endMs": 3520
+    },
+    {
+     "token": "Ibu",
+     "startMs": 3520,
+     "endMs": 3840
+    },
+    {
+     "token": "di",
+     "startMs": 3840,
+     "endMs": 4080
+    },
+    {
+     "token": "dapur.",
+     "startMs": 4080,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Citra mencuci tangan dengan sabun sampai bersih, lalu mengeringkannya.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Citra",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "mencuci",
+     "startMs": 500,
+     "endMs": 930
+    },
+    {
+     "token": "tangan",
+     "startMs": 930,
+     "endMs": 1360
+    },
+    {
+     "token": "dengan",
+     "startMs": 1360,
+     "endMs": 1660
+    },
+    {
+     "token": "sabun",
+     "startMs": 1660,
+     "endMs": 2240
+    },
+    {
+     "token": "sampai",
+     "startMs": 2240,
+     "endMs": 2540
+    },
+    {
+     "token": "bersih,",
+     "startMs": 2540,
+     "endMs": 3240
+    },
+    {
+     "token": "lalu",
+     "startMs": 3400,
+     "endMs": 3820
+    },
+    {
+     "token": "mengeringkannya.",
+     "startMs": 3820,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "Ibu meletakkan dua lembar roti gandum di piring biru.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 440,
+     "endMs": 1520
+    },
+    {
+     "token": "dua",
+     "startMs": 1520,
+     "endMs": 2020
+    },
+    {
+     "token": "lembar",
+     "startMs": 2020,
+     "endMs": 2560
+    },
+    {
+     "token": "roti",
+     "startMs": 2560,
+     "endMs": 2980
+    },
+    {
+     "token": "gandum",
+     "startMs": 2980,
+     "endMs": 3520
+    },
+    {
+     "token": "di",
+     "startMs": 3520,
+     "endMs": 3880
+    },
+    {
+     "token": "piring",
+     "startMs": 3880,
+     "endMs": 4360
+    },
+    {
+     "token": "biru.",
+     "startMs": 4360,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Citra mengambil selai stroberi merah dengan sendok kecil bersih.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Citra",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "mengambil",
+     "startMs": 440,
+     "endMs": 1100
+    },
+    {
+     "token": "selai",
+     "startMs": 1100,
+     "endMs": 1600
+    },
+    {
+     "token": "stroberi",
+     "startMs": 1600,
+     "endMs": 2100
+    },
+    {
+     "token": "merah",
+     "startMs": 2100,
+     "endMs": 2620
+    },
+    {
+     "token": "dengan",
+     "startMs": 2620,
+     "endMs": 2940
+    },
+    {
+     "token": "sendok",
+     "startMs": 2940,
+     "endMs": 3820
+    },
+    {
+     "token": "kecil",
+     "startMs": 3820,
+     "endMs": 4220
+    },
+    {
+     "token": "bersih.",
+     "startMs": 4220,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Citra mengoles selai stroberi perlahan sampai menutup satu roti.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Citra",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "mengoles",
+     "startMs": 520,
+     "endMs": 1240
+    },
+    {
+     "token": "selai",
+     "startMs": 1240,
+     "endMs": 1710
+    },
+    {
+     "token": "stroberi",
+     "startMs": 1710,
+     "endMs": 2180
+    },
+    {
+     "token": "perlahan",
+     "startMs": 2180,
+     "endMs": 3000
+    },
+    {
+     "token": "sampai",
+     "startMs": 3000,
+     "endMs": 3420
+    },
+    {
+     "token": "menutup",
+     "startMs": 3420,
+     "endMs": 4100
+    },
+    {
+     "token": "satu",
+     "startMs": 4100,
+     "endMs": 4560
+    },
+    {
+     "token": "roti.",
+     "startMs": 4560,
+     "endMs": 5000
+    }
+   ]
+  },
+  {
+   "text": "Ibu mengiris pisang kuning, lalu Citra menata irisannya rapi.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "mengiris",
+     "startMs": 440,
+     "endMs": 1060
+    },
+    {
+     "token": "pisang",
+     "startMs": 1060,
+     "endMs": 1480
+    },
+    {
+     "token": "kuning,",
+     "startMs": 1480,
+     "endMs": 2020
+    },
+    {
+     "token": "lalu",
+     "startMs": 2400,
+     "endMs": 2920
+    },
+    {
+     "token": "Citra",
+     "startMs": 2920,
+     "endMs": 3660
+    },
+    {
+     "token": "menata",
+     "startMs": 3660,
+     "endMs": 4180
+    },
+    {
+     "token": "irisannya",
+     "startMs": 4180,
+     "endMs": 4820
+    },
+    {
+     "token": "rapi.",
+     "startMs": 4820,
+     "endMs": 5400
+    }
+   ]
+  },
+  {
+   "text": "Citra menutup roti isi dengan lembar roti kedua perlahan.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Citra",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "menutup",
+     "startMs": 500,
+     "endMs": 1160
+    },
+    {
+     "token": "roti",
+     "startMs": 1160,
+     "endMs": 1580
+    },
+    {
+     "token": "isi",
+     "startMs": 1580,
+     "endMs": 2080
+    },
+    {
+     "token": "dengan",
+     "startMs": 2080,
+     "endMs": 2380
+    },
+    {
+     "token": "lembar",
+     "startMs": 2380,
+     "endMs": 3100
+    },
+    {
+     "token": "roti",
+     "startMs": 3100,
+     "endMs": 3520
+    },
+    {
+     "token": "kedua",
+     "startMs": 3520,
+     "endMs": 3960
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 3960,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Ibu memotong roti isi menjadi dua segitiga sama besar.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "memotong",
+     "startMs": 400,
+     "endMs": 1020
+    },
+    {
+     "token": "roti",
+     "startMs": 1020,
+     "endMs": 1440
+    },
+    {
+     "token": "isi",
+     "startMs": 1440,
+     "endMs": 2000
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2000,
+     "endMs": 2360
+    },
+    {
+     "token": "dua",
+     "startMs": 2360,
+     "endMs": 3060
+    },
+    {
+     "token": "segitiga",
+     "startMs": 3060,
+     "endMs": 3600
+    },
+    {
+     "token": "sama",
+     "startMs": 3600,
+     "endMs": 4220
+    },
+    {
+     "token": "besar.",
+     "startMs": 4220,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Citra memberi satu segitiga roti kepada Ibu dengan senyum.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Citra",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "memberi",
+     "startMs": 500,
+     "endMs": 1140
+    },
+    {
+     "token": "satu",
+     "startMs": 1140,
+     "endMs": 1620
+    },
+    {
+     "token": "segitiga",
+     "startMs": 1620,
+     "endMs": 2140
+    },
+    {
+     "token": "roti",
+     "startMs": 2140,
+     "endMs": 2660
+    },
+    {
+     "token": "kepada",
+     "startMs": 2660,
+     "endMs": 3000
+    },
+    {
+     "token": "Ibu",
+     "startMs": 3000,
+     "endMs": 3500
+    },
+    {
+     "token": "dengan",
+     "startMs": 3500,
+     "endMs": 3880
+    },
+    {
+     "token": "senyum.",
+     "startMs": 3880,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Roti isi sehat buatan Citra terasa manis dan lezat!",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Roti",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "isi",
+     "startMs": 420,
+     "endMs": 760
+    },
+    {
+     "token": "sehat",
+     "startMs": 760,
+     "endMs": 1180
+    },
+    {
+     "token": "buatan",
+     "startMs": 1180,
+     "endMs": 1640
+    },
+    {
+     "token": "Citra",
+     "startMs": 1640,
+     "endMs": 2080
+    },
+    {
+     "token": "terasa",
+     "startMs": 2080,
+     "endMs": 2760
+    },
+    {
+     "token": "manis",
+     "startMs": 2760,
+     "endMs": 3680
+    },
+    {
+     "token": "dan",
+     "startMs": 3680,
+     "endMs": 3920
+    },
+    {
+     "token": "lezat!",
+     "startMs": 3920,
+     "endMs": 4780
+    }
+   ]
+  }
+ ]
+}

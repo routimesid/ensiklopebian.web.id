@@ -1,0 +1,624 @@
+{
+ "version": 1,
+ "id": "legenda-danau-toba",
+ "title": "Legenda Danau Toba",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di lembah hijau Sumatra Utara, hiduplah petani bernama Toba.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "lembah",
+     "startMs": 360,
+     "endMs": 760
+    },
+    {
+     "token": "hijau",
+     "startMs": 760,
+     "endMs": 1260
+    },
+    {
+     "token": "Sumatra",
+     "startMs": 1260,
+     "endMs": 1700
+    },
+    {
+     "token": "Utara,",
+     "startMs": 1700,
+     "endMs": 2240
+    },
+    {
+     "token": "hiduplah",
+     "startMs": 2680,
+     "endMs": 3120
+    },
+    {
+     "token": "petani",
+     "startMs": 3120,
+     "endMs": 3640
+    },
+    {
+     "token": "bernama",
+     "startMs": 3640,
+     "endMs": 4160
+    },
+    {
+     "token": "Toba.",
+     "startMs": 4160,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Suatu pagi, Toba menangkap ikan mas berwarna keemasan.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Suatu",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "pagi,",
+     "startMs": 340,
+     "endMs": 940
+    },
+    {
+     "token": "Toba",
+     "startMs": 1160,
+     "endMs": 1620
+    },
+    {
+     "token": "menangkap",
+     "startMs": 1620,
+     "endMs": 2300
+    },
+    {
+     "token": "ikan",
+     "startMs": 2300,
+     "endMs": 2700
+    },
+    {
+     "token": "mas",
+     "startMs": 2700,
+     "endMs": 2940
+    },
+    {
+     "token": "berwarna",
+     "startMs": 2940,
+     "endMs": 3740
+    },
+    {
+     "token": "keemasan.",
+     "startMs": 3740,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Ikan itu berubah menjadi perempuan baik bernama Putri.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ikan",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "itu",
+     "startMs": 340,
+     "endMs": 760
+    },
+    {
+     "token": "berubah",
+     "startMs": 760,
+     "endMs": 1440
+    },
+    {
+     "token": "menjadi",
+     "startMs": 1440,
+     "endMs": 1820
+    },
+    {
+     "token": "perempuan",
+     "startMs": 1820,
+     "endMs": 2520
+    },
+    {
+     "token": "baik",
+     "startMs": 2520,
+     "endMs": 2860
+    },
+    {
+     "token": "bernama",
+     "startMs": 3240,
+     "endMs": 3680
+    },
+    {
+     "token": "Putri.",
+     "startMs": 3680,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "“Aku mau menjadi keluargamu, tetapi rahasiaku jangan diceritakan,” kata Putri.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "“Aku",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "mau",
+     "startMs": 340,
+     "endMs": 680
+    },
+    {
+     "token": "menjadi",
+     "startMs": 680,
+     "endMs": 980
+    },
+    {
+     "token": "keluargamu,",
+     "startMs": 980,
+     "endMs": 1900
+    },
+    {
+     "token": "tetapi",
+     "startMs": 2120,
+     "endMs": 2580
+    },
+    {
+     "token": "rahasiaku",
+     "startMs": 2580,
+     "endMs": 3700
+    },
+    {
+     "token": "jangan",
+     "startMs": 3700,
+     "endMs": 4200
+    },
+    {
+     "token": "diceritakan,”",
+     "startMs": 4200,
+     "endMs": 5100
+    },
+    {
+     "token": "kata",
+     "startMs": 5100,
+     "endMs": 5600
+    },
+    {
+     "token": "Putri.",
+     "startMs": 5600,
+     "endMs": 6040
+    }
+   ]
+  },
+  {
+   "text": "Toba berjanji menjaga rahasia itu dengan sepenuh hati.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Toba",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "berjanji",
+     "startMs": 360,
+     "endMs": 1100
+    },
+    {
+     "token": "menjaga",
+     "startMs": 1100,
+     "endMs": 1760
+    },
+    {
+     "token": "rahasia",
+     "startMs": 1760,
+     "endMs": 2260
+    },
+    {
+     "token": "itu",
+     "startMs": 2260,
+     "endMs": 2600
+    },
+    {
+     "token": "dengan",
+     "startMs": 2600,
+     "endMs": 2960
+    },
+    {
+     "token": "sepenuh",
+     "startMs": 2960,
+     "endMs": 3880
+    },
+    {
+     "token": "hati.",
+     "startMs": 3880,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Mereka tinggal di rumah kayu dan mempunyai anak bernama Samosir.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Mereka",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "tinggal",
+     "startMs": 340,
+     "endMs": 1000
+    },
+    {
+     "token": "di",
+     "startMs": 1000,
+     "endMs": 1240
+    },
+    {
+     "token": "rumah",
+     "startMs": 1240,
+     "endMs": 1520
+    },
+    {
+     "token": "kayu",
+     "startMs": 1520,
+     "endMs": 2000
+    },
+    {
+     "token": "dan",
+     "startMs": 2000,
+     "endMs": 2300
+    },
+    {
+     "token": "mempunyai",
+     "startMs": 2300,
+     "endMs": 3180
+    },
+    {
+     "token": "anak",
+     "startMs": 3180,
+     "endMs": 3500
+    },
+    {
+     "token": "bernama",
+     "startMs": 3500,
+     "endMs": 4060
+    },
+    {
+     "token": "Samosir.",
+     "startMs": 4060,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Samosir suka bermain dan membantu Ibu di ladang.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Samosir",
+     "startMs": 0,
+     "endMs": 700
+    },
+    {
+     "token": "suka",
+     "startMs": 700,
+     "endMs": 1020
+    },
+    {
+     "token": "bermain",
+     "startMs": 1020,
+     "endMs": 1700
+    },
+    {
+     "token": "dan",
+     "startMs": 1700,
+     "endMs": 2040
+    },
+    {
+     "token": "membantu",
+     "startMs": 2040,
+     "endMs": 2800
+    },
+    {
+     "token": "Ibu",
+     "startMs": 2800,
+     "endMs": 3220
+    },
+    {
+     "token": "di",
+     "startMs": 3220,
+     "endMs": 3520
+    },
+    {
+     "token": "ladang.",
+     "startMs": 3520,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Suatu siang, Samosir menghabiskan bekal Ayah karena sangat lapar.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Suatu",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "siang,",
+     "startMs": 420,
+     "endMs": 980
+    },
+    {
+     "token": "Samosir",
+     "startMs": 1220,
+     "endMs": 1980
+    },
+    {
+     "token": "menghabiskan",
+     "startMs": 1980,
+     "endMs": 3000
+    },
+    {
+     "token": "bekal",
+     "startMs": 3000,
+     "endMs": 3500
+    },
+    {
+     "token": "Ayah",
+     "startMs": 3500,
+     "endMs": 3960
+    },
+    {
+     "token": "karena",
+     "startMs": 3960,
+     "endMs": 4260
+    },
+    {
+     "token": "sangat",
+     "startMs": 4260,
+     "endMs": 4900
+    },
+    {
+     "token": "lapar.",
+     "startMs": 4900,
+     "endMs": 5600
+    }
+   ]
+  },
+  {
+   "text": "Toba marah dan menyebut rahasia Putri dengan suara keras.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Toba",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "marah",
+     "startMs": 340,
+     "endMs": 940
+    },
+    {
+     "token": "dan",
+     "startMs": 940,
+     "endMs": 1220
+    },
+    {
+     "token": "menyebut",
+     "startMs": 1220,
+     "endMs": 1800
+    },
+    {
+     "token": "rahasia",
+     "startMs": 1800,
+     "endMs": 2300
+    },
+    {
+     "token": "Putri",
+     "startMs": 2300,
+     "endMs": 2740
+    },
+    {
+     "token": "dengan",
+     "startMs": 2740,
+     "endMs": 3000
+    },
+    {
+     "token": "suara",
+     "startMs": 3000,
+     "endMs": 3520
+    },
+    {
+     "token": "keras.",
+     "startMs": 3520,
+     "endMs": 4060
+    }
+   ]
+  },
+  {
+   "text": "Awan gelap datang, hujan deras mengisi lembah menjadi danau.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Awan",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "gelap",
+     "startMs": 480,
+     "endMs": 800
+    },
+    {
+     "token": "datang,",
+     "startMs": 800,
+     "endMs": 1420
+    },
+    {
+     "token": "hujan",
+     "startMs": 1780,
+     "endMs": 2060
+    },
+    {
+     "token": "deras",
+     "startMs": 2060,
+     "endMs": 2520
+    },
+    {
+     "token": "mengisi",
+     "startMs": 2520,
+     "endMs": 2880
+    },
+    {
+     "token": "lembah",
+     "startMs": 2880,
+     "endMs": 3420
+    },
+    {
+     "token": "menjadi",
+     "startMs": 3420,
+     "endMs": 3740
+    },
+    {
+     "token": "danau.",
+     "startMs": 3740,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Dari bukit, mereka melihat Pulau Samosir di tengah danau.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Dari",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "bukit,",
+     "startMs": 400,
+     "endMs": 1060
+    },
+    {
+     "token": "mereka",
+     "startMs": 1400,
+     "endMs": 1600
+    },
+    {
+     "token": "melihat",
+     "startMs": 1600,
+     "endMs": 2180
+    },
+    {
+     "token": "Pulau",
+     "startMs": 2180,
+     "endMs": 2640
+    },
+    {
+     "token": "Samosir",
+     "startMs": 2640,
+     "endMs": 3240
+    },
+    {
+     "token": "di",
+     "startMs": 3240,
+     "endMs": 3560
+    },
+    {
+     "token": "tengah",
+     "startMs": 3560,
+     "endMs": 3980
+    },
+    {
+     "token": "danau.",
+     "startMs": 3980,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Toba meminta maaf dan belajar menjaga janji serta kata-kata.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Toba",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "meminta",
+     "startMs": 340,
+     "endMs": 800
+    },
+    {
+     "token": "maaf",
+     "startMs": 800,
+     "endMs": 1500
+    },
+    {
+     "token": "dan",
+     "startMs": 1500,
+     "endMs": 1980
+    },
+    {
+     "token": "belajar",
+     "startMs": 1980,
+     "endMs": 2580
+    },
+    {
+     "token": "menjaga",
+     "startMs": 2580,
+     "endMs": 2940
+    },
+    {
+     "token": "janji",
+     "startMs": 2940,
+     "endMs": 3600
+    },
+    {
+     "token": "serta",
+     "startMs": 3600,
+     "endMs": 4100
+    },
+    {
+     "token": "kata-kata.",
+     "startMs": 4100,
+     "endMs": 4880
+    }
+   ]
+  }
+ ]
+}

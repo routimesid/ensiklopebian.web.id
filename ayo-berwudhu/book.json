@@ -1,0 +1,709 @@
+{
+ "version": 1,
+ "id": "ayo-berwudhu",
+ "title": "Ayo Berwudhu",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Azan berkumandang. Yusuf tersenyum. “Ayo berwudhu dulu sebelum Sholat!” ajaknya.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Azan",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "berkumandang.",
+     "startMs": 500,
+     "endMs": 1060
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 1720,
+     "endMs": 2040
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 2040,
+     "endMs": 2600
+    },
+    {
+     "token": "“Ayo",
+     "startMs": 3100,
+     "endMs": 3500
+    },
+    {
+     "token": "berwudhu",
+     "startMs": 3760,
+     "endMs": 4160
+    },
+    {
+     "token": "dulu",
+     "startMs": 4160,
+     "endMs": 4460
+    },
+    {
+     "token": "sebelum",
+     "startMs": 4460,
+     "endMs": 4940
+    },
+    {
+     "token": "Sholat!”",
+     "startMs": 4940,
+     "endMs": 5460
+    },
+    {
+     "token": "ajaknya.",
+     "startMs": 5720,
+     "endMs": 6180
+    }
+   ]
+  },
+  {
+   "text": "Yusuf membaca basmalah, lalu membasuh kedua telapak tangannya sampai pergelangan.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Yusuf",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "membaca",
+     "startMs": 640,
+     "endMs": 1160
+    },
+    {
+     "token": "basmalah,",
+     "startMs": 1160,
+     "endMs": 1880
+    },
+    {
+     "token": "lalu",
+     "startMs": 2240,
+     "endMs": 2740
+    },
+    {
+     "token": "membasuh",
+     "startMs": 2740,
+     "endMs": 3640
+    },
+    {
+     "token": "kedua",
+     "startMs": 3640,
+     "endMs": 4140
+    },
+    {
+     "token": "telapak",
+     "startMs": 4140,
+     "endMs": 4580
+    },
+    {
+     "token": "tangannya",
+     "startMs": 4580,
+     "endMs": 5100
+    },
+    {
+     "token": "sampai",
+     "startMs": 5100,
+     "endMs": 5720
+    },
+    {
+     "token": "pergelangan.",
+     "startMs": 5720,
+     "endMs": 6560
+    }
+   ]
+  },
+  {
+   "text": "Ia berkumur-kumur dengan air bersih tiga kali. Mulutnya terasa segar.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "berkumur-kumur",
+     "startMs": 600,
+     "endMs": 1500
+    },
+    {
+     "token": "dengan",
+     "startMs": 1500,
+     "endMs": 1820
+    },
+    {
+     "token": "air",
+     "startMs": 1820,
+     "endMs": 2340
+    },
+    {
+     "token": "bersih",
+     "startMs": 2340,
+     "endMs": 2780
+    },
+    {
+     "token": "tiga",
+     "startMs": 2780,
+     "endMs": 3220
+    },
+    {
+     "token": "kali.",
+     "startMs": 3220,
+     "endMs": 3680
+    },
+    {
+     "token": "Mulutnya",
+     "startMs": 4180,
+     "endMs": 4560
+    },
+    {
+     "token": "terasa",
+     "startMs": 4560,
+     "endMs": 5000
+    },
+    {
+     "token": "segar.",
+     "startMs": 5000,
+     "endMs": 5860
+    }
+   ]
+  },
+  {
+   "text": "Lalu Yusuf membersihkan hidungnya dengan air tiga kali, pelan-pelan.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Lalu",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 940,
+     "endMs": 1420
+    },
+    {
+     "token": "membersihkan",
+     "startMs": 1420,
+     "endMs": 2120
+    },
+    {
+     "token": "hidungnya",
+     "startMs": 2120,
+     "endMs": 2660
+    },
+    {
+     "token": "dengan",
+     "startMs": 2660,
+     "endMs": 2960
+    },
+    {
+     "token": "air",
+     "startMs": 2960,
+     "endMs": 3540
+    },
+    {
+     "token": "tiga",
+     "startMs": 3540,
+     "endMs": 4000
+    },
+    {
+     "token": "kali,",
+     "startMs": 4000,
+     "endMs": 4400
+    },
+    {
+     "token": "pelan-pelan.",
+     "startMs": 4800,
+     "endMs": 5220
+    }
+   ]
+  },
+  {
+   "text": "Yusuf berniat wudhu di hati, lalu membasuh wajahnya tiga kali.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Yusuf",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "berniat",
+     "startMs": 560,
+     "endMs": 1080
+    },
+    {
+     "token": "wudhu",
+     "startMs": 1080,
+     "endMs": 1540
+    },
+    {
+     "token": "di",
+     "startMs": 1540,
+     "endMs": 1680
+    },
+    {
+     "token": "hati,",
+     "startMs": 1680,
+     "endMs": 2300
+    },
+    {
+     "token": "lalu",
+     "startMs": 2540,
+     "endMs": 2960
+    },
+    {
+     "token": "membasuh",
+     "startMs": 2960,
+     "endMs": 3800
+    },
+    {
+     "token": "wajahnya",
+     "startMs": 3800,
+     "endMs": 4380
+    },
+    {
+     "token": "tiga",
+     "startMs": 4380,
+     "endMs": 4860
+    },
+    {
+     "token": "kali.",
+     "startMs": 4860,
+     "endMs": 5280
+    }
+   ]
+  },
+  {
+   "text": "Ia membasuh tangan kanannya sampai siku tiga kali dengan rata.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "membasuh",
+     "startMs": 420,
+     "endMs": 840
+    },
+    {
+     "token": "tangan",
+     "startMs": 840,
+     "endMs": 1220
+    },
+    {
+     "token": "kanannya",
+     "startMs": 1220,
+     "endMs": 1700
+    },
+    {
+     "token": "sampai",
+     "startMs": 1700,
+     "endMs": 2100
+    },
+    {
+     "token": "siku",
+     "startMs": 2100,
+     "endMs": 2660
+    },
+    {
+     "token": "tiga",
+     "startMs": 2660,
+     "endMs": 3380
+    },
+    {
+     "token": "kali",
+     "startMs": 3380,
+     "endMs": 3760
+    },
+    {
+     "token": "dengan",
+     "startMs": 3760,
+     "endMs": 4060
+    },
+    {
+     "token": "rata.",
+     "startMs": 4060,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Ia membasuh tangan kirinya sampai siku tiga kali dengan rata.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "membasuh",
+     "startMs": 480,
+     "endMs": 980
+    },
+    {
+     "token": "tangan",
+     "startMs": 980,
+     "endMs": 1380
+    },
+    {
+     "token": "kirinya",
+     "startMs": 1380,
+     "endMs": 1860
+    },
+    {
+     "token": "sampai",
+     "startMs": 1860,
+     "endMs": 2280
+    },
+    {
+     "token": "siku",
+     "startMs": 2280,
+     "endMs": 2820
+    },
+    {
+     "token": "tiga",
+     "startMs": 2820,
+     "endMs": 3420
+    },
+    {
+     "token": "kali",
+     "startMs": 3420,
+     "endMs": 3860
+    },
+    {
+     "token": "dengan",
+     "startMs": 3860,
+     "endMs": 4180
+    },
+    {
+     "token": "rata.",
+     "startMs": 4180,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Yusuf mengusap kepalanya dengan tangan basah tiga kali, dari depan ke belakang.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Yusuf",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "mengusap",
+     "startMs": 600,
+     "endMs": 1180
+    },
+    {
+     "token": "kepalanya",
+     "startMs": 1180,
+     "endMs": 1800
+    },
+    {
+     "token": "dengan",
+     "startMs": 1800,
+     "endMs": 2120
+    },
+    {
+     "token": "tangan",
+     "startMs": 2120,
+     "endMs": 2720
+    },
+    {
+     "token": "basah",
+     "startMs": 2720,
+     "endMs": 3220
+    },
+    {
+     "token": "tiga",
+     "startMs": 3220,
+     "endMs": 3560
+    },
+    {
+     "token": "kali,",
+     "startMs": 3560,
+     "endMs": 4080
+    },
+    {
+     "token": "dari",
+     "startMs": 4080,
+     "endMs": 4500
+    },
+    {
+     "token": "depan",
+     "startMs": 4500,
+     "endMs": 5100
+    },
+    {
+     "token": "ke",
+     "startMs": 5100,
+     "endMs": 5400
+    },
+    {
+     "token": "belakang.",
+     "startMs": 5400,
+     "endMs": 5920
+    }
+   ]
+  },
+  {
+   "text": "Ia mengusap kedua telinganya dengan jari basah tiga kali.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "mengusap",
+     "startMs": 320,
+     "endMs": 1040
+    },
+    {
+     "token": "kedua",
+     "startMs": 1040,
+     "endMs": 1500
+    },
+    {
+     "token": "telinganya",
+     "startMs": 1500,
+     "endMs": 2140
+    },
+    {
+     "token": "dengan",
+     "startMs": 2140,
+     "endMs": 2420
+    },
+    {
+     "token": "jari",
+     "startMs": 2420,
+     "endMs": 2940
+    },
+    {
+     "token": "basah",
+     "startMs": 2940,
+     "endMs": 3540
+    },
+    {
+     "token": "tiga",
+     "startMs": 3540,
+     "endMs": 3940
+    },
+    {
+     "token": "kali.",
+     "startMs": 3940,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Yusuf membasuh kaki kanan lalu kaki kiri sampai mata kaki, masing-masing tiga kali.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Yusuf",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "membasuh",
+     "startMs": 660,
+     "endMs": 1280
+    },
+    {
+     "token": "kaki",
+     "startMs": 1280,
+     "endMs": 1660
+    },
+    {
+     "token": "kanan",
+     "startMs": 1660,
+     "endMs": 2220
+    },
+    {
+     "token": "lalu",
+     "startMs": 2520,
+     "endMs": 2820
+    },
+    {
+     "token": "kaki",
+     "startMs": 2820,
+     "endMs": 3280
+    },
+    {
+     "token": "kiri",
+     "startMs": 3280,
+     "endMs": 3680
+    },
+    {
+     "token": "sampai",
+     "startMs": 3680,
+     "endMs": 4160
+    },
+    {
+     "token": "mata",
+     "startMs": 4160,
+     "endMs": 4560
+    },
+    {
+     "token": "kaki,",
+     "startMs": 4560,
+     "endMs": 5040
+    },
+    {
+     "token": "masing-masing",
+     "startMs": 5440,
+     "endMs": 6060
+    },
+    {
+     "token": "tiga",
+     "startMs": 6060,
+     "endMs": 6700
+    },
+    {
+     "token": "kali.",
+     "startMs": 6700,
+     "endMs": 7100
+    }
+   ]
+  },
+  {
+   "text": "Selesai berwudhu, Yusuf mengangkat tangan dan membaca doa dengan tenang.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Selesai",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "berwudhu,",
+     "startMs": 580,
+     "endMs": 1260
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 1640,
+     "endMs": 2020
+    },
+    {
+     "token": "mengangkat",
+     "startMs": 2020,
+     "endMs": 2560
+    },
+    {
+     "token": "tangan",
+     "startMs": 2560,
+     "endMs": 3180
+    },
+    {
+     "token": "dan",
+     "startMs": 3180,
+     "endMs": 3440
+    },
+    {
+     "token": "membaca",
+     "startMs": 3440,
+     "endMs": 4140
+    },
+    {
+     "token": "doa",
+     "startMs": 4140,
+     "endMs": 4600
+    },
+    {
+     "token": "dengan",
+     "startMs": 4600,
+     "endMs": 4880
+    },
+    {
+     "token": "tenang.",
+     "startMs": 4880,
+     "endMs": 5660
+    }
+   ]
+  },
+  {
+   "text": "Wajah Yusuf segar, hatinya tenang. Ia siap Sholat bersama teman-teman.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Wajah",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "Yusuf",
+     "startMs": 460,
+     "endMs": 860
+    },
+    {
+     "token": "segar,",
+     "startMs": 860,
+     "endMs": 1300
+    },
+    {
+     "token": "hatinya",
+     "startMs": 1780,
+     "endMs": 2100
+    },
+    {
+     "token": "tenang.",
+     "startMs": 2100,
+     "endMs": 2740
+    },
+    {
+     "token": "Ia",
+     "startMs": 3240,
+     "endMs": 3520
+    },
+    {
+     "token": "siap",
+     "startMs": 3520,
+     "endMs": 3970
+    },
+    {
+     "token": "Sholat",
+     "startMs": 3970,
+     "endMs": 4420
+    },
+    {
+     "token": "bersama",
+     "startMs": 4420,
+     "endMs": 4920
+    },
+    {
+     "token": "teman-teman.",
+     "startMs": 4920,
+     "endMs": 5500
+    }
+   ]
+  }
+ ]
+}

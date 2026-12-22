@@ -1,0 +1,674 @@
+{
+ "version": 1,
+ "id": "idul-adha-berbagi-daging",
+ "title": "Idul Adha, Berbagi Daging",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Besok Idul Adha, keluarga Zahira menyiapkan kambing kurban yang sehat.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Besok",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "Idul",
+     "startMs": 620,
+     "endMs": 1000
+    },
+    {
+     "token": "Adha,",
+     "startMs": 1000,
+     "endMs": 1380
+    },
+    {
+     "token": "keluarga",
+     "startMs": 1780,
+     "endMs": 2280
+    },
+    {
+     "token": "Zahira",
+     "startMs": 2280,
+     "endMs": 2820
+    },
+    {
+     "token": "menyiapkan",
+     "startMs": 2820,
+     "endMs": 3520
+    },
+    {
+     "token": "kambing",
+     "startMs": 3520,
+     "endMs": 4180
+    },
+    {
+     "token": "kurban",
+     "startMs": 4180,
+     "endMs": 4540
+    },
+    {
+     "token": "yang",
+     "startMs": 4540,
+     "endMs": 4840
+    },
+    {
+     "token": "sehat.",
+     "startMs": 4840,
+     "endMs": 5560
+    }
+   ]
+  },
+  {
+   "text": "Zahira memberi kambing itu rumput hijau dan air bersih.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Zahira",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "memberi",
+     "startMs": 560,
+     "endMs": 1160
+    },
+    {
+     "token": "kambing",
+     "startMs": 1160,
+     "endMs": 1640
+    },
+    {
+     "token": "itu",
+     "startMs": 1640,
+     "endMs": 1980
+    },
+    {
+     "token": "rumput",
+     "startMs": 1980,
+     "endMs": 2600
+    },
+    {
+     "token": "hijau",
+     "startMs": 2600,
+     "endMs": 3200
+    },
+    {
+     "token": "dan",
+     "startMs": 3200,
+     "endMs": 3520
+    },
+    {
+     "token": "air",
+     "startMs": 3520,
+     "endMs": 4000
+    },
+    {
+     "token": "bersih.",
+     "startMs": 4000,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "“Kurban itu sunnah yang sangat dianjurkan bagi yang mampu,” kata Ayah.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Kurban",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "itu",
+     "startMs": 360,
+     "endMs": 720
+    },
+    {
+     "token": "sunnah",
+     "startMs": 720,
+     "endMs": 1380
+    },
+    {
+     "token": "yang",
+     "startMs": 1380,
+     "endMs": 1580
+    },
+    {
+     "token": "sangat",
+     "startMs": 1580,
+     "endMs": 2220
+    },
+    {
+     "token": "dianjurkan",
+     "startMs": 2220,
+     "endMs": 2920
+    },
+    {
+     "token": "bagi",
+     "startMs": 2920,
+     "endMs": 3320
+    },
+    {
+     "token": "yang",
+     "startMs": 3320,
+     "endMs": 3480
+    },
+    {
+     "token": "mampu,”",
+     "startMs": 3480,
+     "endMs": 4120
+    },
+    {
+     "token": "kata",
+     "startMs": 4200,
+     "endMs": 4480
+    },
+    {
+     "token": "Ayah.",
+     "startMs": 4480,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Pagi harinya, Zahira berangkat Sholat Id bersama Ayah dan Ibu.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "harinya,",
+     "startMs": 300,
+     "endMs": 800
+    },
+    {
+     "token": "Zahira",
+     "startMs": 1200,
+     "endMs": 1620
+    },
+    {
+     "token": "berangkat",
+     "startMs": 1620,
+     "endMs": 2200
+    },
+    {
+     "token": "Sholat",
+     "startMs": 2200,
+     "endMs": 2640
+    },
+    {
+     "token": "Id",
+     "startMs": 2640,
+     "endMs": 2820
+    },
+    {
+     "token": "bersama",
+     "startMs": 2820,
+     "endMs": 3560
+    },
+    {
+     "token": "Ayah",
+     "startMs": 3560,
+     "endMs": 4120
+    },
+    {
+     "token": "dan",
+     "startMs": 4120,
+     "endMs": 4300
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 4300,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Sholat Id dua rakaat, lalu jamaah mendengarkan khutbah dengan tenang.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Sholat",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "Id",
+     "startMs": 480,
+     "endMs": 820
+    },
+    {
+     "token": "dua",
+     "startMs": 820,
+     "endMs": 1220
+    },
+    {
+     "token": "rakaat,",
+     "startMs": 1220,
+     "endMs": 2060
+    },
+    {
+     "token": "lalu",
+     "startMs": 2320,
+     "endMs": 2820
+    },
+    {
+     "token": "jamaah",
+     "startMs": 2820,
+     "endMs": 3500
+    },
+    {
+     "token": "mendengarkan",
+     "startMs": 3500,
+     "endMs": 4060
+    },
+    {
+     "token": "khutbah",
+     "startMs": 4060,
+     "endMs": 4540
+    },
+    {
+     "token": "dengan",
+     "startMs": 4540,
+     "endMs": 4900
+    },
+    {
+     "token": "tenang.",
+     "startMs": 4900,
+     "endMs": 5600
+    }
+   ]
+  },
+  {
+   "text": "Sesudah Sholat, orang dewasa mengurus kurban di tempat khusus.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Sesudah",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "Sholat,",
+     "startMs": 720,
+     "endMs": 1340
+    },
+    {
+     "token": "orang",
+     "startMs": 1640,
+     "endMs": 1840
+    },
+    {
+     "token": "dewasa",
+     "startMs": 1840,
+     "endMs": 2580
+    },
+    {
+     "token": "mengurus",
+     "startMs": 2580,
+     "endMs": 3020
+    },
+    {
+     "token": "kurban",
+     "startMs": 3020,
+     "endMs": 3480
+    },
+    {
+     "token": "di",
+     "startMs": 3480,
+     "endMs": 3860
+    },
+    {
+     "token": "tempat",
+     "startMs": 3860,
+     "endMs": 4320
+    },
+    {
+     "token": "khusus.",
+     "startMs": 4320,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Zahira menunggu di rumah sambil menyiapkan kantong kertas cokelat.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Zahira",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "menunggu",
+     "startMs": 540,
+     "endMs": 980
+    },
+    {
+     "token": "di",
+     "startMs": 980,
+     "endMs": 1200
+    },
+    {
+     "token": "rumah",
+     "startMs": 1200,
+     "endMs": 1420
+    },
+    {
+     "token": "sambil",
+     "startMs": 1420,
+     "endMs": 2200
+    },
+    {
+     "token": "menyiapkan",
+     "startMs": 2200,
+     "endMs": 2920
+    },
+    {
+     "token": "kantong",
+     "startMs": 2920,
+     "endMs": 3500
+    },
+    {
+     "token": "kertas",
+     "startMs": 3500,
+     "endMs": 3780
+    },
+    {
+     "token": "cokelat.",
+     "startMs": 3780,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Daging kurban datang sudah terbungkus rapi dalam kantong-kantong bersih.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Daging",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "kurban",
+     "startMs": 360,
+     "endMs": 820
+    },
+    {
+     "token": "datang",
+     "startMs": 820,
+     "endMs": 1560
+    },
+    {
+     "token": "sudah",
+     "startMs": 1560,
+     "endMs": 1880
+    },
+    {
+     "token": "terbungkus",
+     "startMs": 1880,
+     "endMs": 2620
+    },
+    {
+     "token": "rapi",
+     "startMs": 2620,
+     "endMs": 3200
+    },
+    {
+     "token": "dalam",
+     "startMs": 3200,
+     "endMs": 3480
+    },
+    {
+     "token": "kantong-kantong",
+     "startMs": 3480,
+     "endMs": 4420
+    },
+    {
+     "token": "bersih.",
+     "startMs": 4420,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Sebagian daging disedekahkan kepada fakir miskin yang membutuhkan, dengan senyum.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Sebagian",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "daging",
+     "startMs": 520,
+     "endMs": 1060
+    },
+    {
+     "token": "disedekahkan",
+     "startMs": 1060,
+     "endMs": 2200
+    },
+    {
+     "token": "kepada",
+     "startMs": 2200,
+     "endMs": 2600
+    },
+    {
+     "token": "fakir",
+     "startMs": 2600,
+     "endMs": 3260
+    },
+    {
+     "token": "miskin",
+     "startMs": 3260,
+     "endMs": 3700
+    },
+    {
+     "token": "yang",
+     "startMs": 3700,
+     "endMs": 3900
+    },
+    {
+     "token": "membutuhkan,",
+     "startMs": 3900,
+     "endMs": 4920
+    },
+    {
+     "token": "dengan",
+     "startMs": 4920,
+     "endMs": 5320
+    },
+    {
+     "token": "senyum.",
+     "startMs": 5320,
+     "endMs": 6040
+    }
+   ]
+  },
+  {
+   "text": "Sebagian lagi dihadiahkan kepada tetangga dan kerabat dekat, dengan ramah.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Sebagian",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "lagi",
+     "startMs": 520,
+     "endMs": 880
+    },
+    {
+     "token": "dihadiahkan",
+     "startMs": 880,
+     "endMs": 1740
+    },
+    {
+     "token": "kepada",
+     "startMs": 1740,
+     "endMs": 2140
+    },
+    {
+     "token": "tetangga",
+     "startMs": 2140,
+     "endMs": 3060
+    },
+    {
+     "token": "dan",
+     "startMs": 3060,
+     "endMs": 3320
+    },
+    {
+     "token": "kerabat",
+     "startMs": 3320,
+     "endMs": 3820
+    },
+    {
+     "token": "dekat,",
+     "startMs": 3820,
+     "endMs": 4240
+    },
+    {
+     "token": "dengan",
+     "startMs": 4240,
+     "endMs": 4560
+    },
+    {
+     "token": "ramah.",
+     "startMs": 4560,
+     "endMs": 5160
+    }
+   ]
+  },
+  {
+   "text": "Keluarga Zahira juga memasak sebagian daging untuk dimakan bersama.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Keluarga",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "Zahira",
+     "startMs": 580,
+     "endMs": 1280
+    },
+    {
+     "token": "juga",
+     "startMs": 1280,
+     "endMs": 1800
+    },
+    {
+     "token": "memasak",
+     "startMs": 1800,
+     "endMs": 2500
+    },
+    {
+     "token": "sebagian",
+     "startMs": 2500,
+     "endMs": 3000
+    },
+    {
+     "token": "daging",
+     "startMs": 3000,
+     "endMs": 3520
+    },
+    {
+     "token": "untuk",
+     "startMs": 3520,
+     "endMs": 3840
+    },
+    {
+     "token": "dimakan",
+     "startMs": 3840,
+     "endMs": 4360
+    },
+    {
+     "token": "bersama.",
+     "startMs": 4360,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Berbagi daging membuat Idul Adha terasa hangat dan penuh syukur.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Berbagi",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "daging",
+     "startMs": 580,
+     "endMs": 1060
+    },
+    {
+     "token": "membuat",
+     "startMs": 1060,
+     "endMs": 1560
+    },
+    {
+     "token": "Idul",
+     "startMs": 1560,
+     "endMs": 2140
+    },
+    {
+     "token": "Adha",
+     "startMs": 2140,
+     "endMs": 2520
+    },
+    {
+     "token": "terasa",
+     "startMs": 2520,
+     "endMs": 2840
+    },
+    {
+     "token": "hangat",
+     "startMs": 2840,
+     "endMs": 3600
+    },
+    {
+     "token": "dan",
+     "startMs": 3600,
+     "endMs": 3820
+    },
+    {
+     "token": "penuh",
+     "startMs": 3820,
+     "endMs": 4420
+    },
+    {
+     "token": "syukur.",
+     "startMs": 4420,
+     "endMs": 4960
+    }
+   ]
+  }
+ ]
+}

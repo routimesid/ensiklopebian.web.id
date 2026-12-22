@@ -1,0 +1,537 @@
+{
+ "version": 1,
+ "id": "ayo-ke-masjid",
+ "title": "Ayo ke Masjid",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Adzan Maghrib terdengar, Faris memakai baju koko bersih.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Adzan",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "Maghrib",
+     "startMs": 480,
+     "endMs": 1080
+    },
+    {
+     "token": "terdengar,",
+     "startMs": 1080,
+     "endMs": 1640
+    },
+    {
+     "token": "Faris",
+     "startMs": 2100,
+     "endMs": 2540
+    },
+    {
+     "token": "memakai",
+     "startMs": 2540,
+     "endMs": 3080
+    },
+    {
+     "token": "baju",
+     "startMs": 3080,
+     "endMs": 3500
+    },
+    {
+     "token": "koko",
+     "startMs": 3500,
+     "endMs": 3780
+    },
+    {
+     "token": "bersih.",
+     "startMs": 3780,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Faris sudah berwudhu, lalu berjalan tenang bersama Ayah.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Faris",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "sudah",
+     "startMs": 520,
+     "endMs": 800
+    },
+    {
+     "token": "berwudhu,",
+     "startMs": 800,
+     "endMs": 1680
+    },
+    {
+     "token": "lalu",
+     "startMs": 1880,
+     "endMs": 2240
+    },
+    {
+     "token": "berjalan",
+     "startMs": 2240,
+     "endMs": 2800
+    },
+    {
+     "token": "tenang",
+     "startMs": 2800,
+     "endMs": 3360
+    },
+    {
+     "token": "bersama",
+     "startMs": 3360,
+     "endMs": 3840
+    },
+    {
+     "token": "Ayah.",
+     "startMs": 3840,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Di jalan, Faris tidak berlari dan tidak berteriak.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "jalan,",
+     "startMs": 280,
+     "endMs": 840
+    },
+    {
+     "token": "Faris",
+     "startMs": 1280,
+     "endMs": 1620
+    },
+    {
+     "token": "tidak",
+     "startMs": 1620,
+     "endMs": 2020
+    },
+    {
+     "token": "berlari",
+     "startMs": 2020,
+     "endMs": 2740
+    },
+    {
+     "token": "dan",
+     "startMs": 2740,
+     "endMs": 2960
+    },
+    {
+     "token": "tidak",
+     "startMs": 2960,
+     "endMs": 3540
+    },
+    {
+     "token": "berteriak.",
+     "startMs": 3540,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Sampai di masjid, ia melepas sandal dengan rapi.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Sampai",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "di",
+     "startMs": 480,
+     "endMs": 580
+    },
+    {
+     "token": "masjid,",
+     "startMs": 580,
+     "endMs": 1080
+    },
+    {
+     "token": "ia",
+     "startMs": 1460,
+     "endMs": 1580
+    },
+    {
+     "token": "melepas",
+     "startMs": 1580,
+     "endMs": 2140
+    },
+    {
+     "token": "sandal",
+     "startMs": 2140,
+     "endMs": 2680
+    },
+    {
+     "token": "dengan",
+     "startMs": 2680,
+     "endMs": 2880
+    },
+    {
+     "token": "rapi.",
+     "startMs": 2880,
+     "endMs": 3640
+    }
+   ]
+  },
+  {
+   "text": "Faris melangkah masuk dengan kaki kanan terlebih dahulu.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Faris",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "melangkah",
+     "startMs": 460,
+     "endMs": 920
+    },
+    {
+     "token": "masuk",
+     "startMs": 920,
+     "endMs": 1280
+    },
+    {
+     "token": "dengan",
+     "startMs": 1280,
+     "endMs": 1640
+    },
+    {
+     "token": "kaki",
+     "startMs": 1640,
+     "endMs": 2180
+    },
+    {
+     "token": "kanan",
+     "startMs": 2180,
+     "endMs": 2660
+    },
+    {
+     "token": "terlebih",
+     "startMs": 2660,
+     "endMs": 3140
+    },
+    {
+     "token": "dahulu.",
+     "startMs": 3140,
+     "endMs": 3460
+    }
+   ]
+  },
+  {
+   "text": "Ia membaca doa, memohon dibukakan pintu rahmat Allah.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "membaca",
+     "startMs": 320,
+     "endMs": 820
+    },
+    {
+     "token": "doa,",
+     "startMs": 820,
+     "endMs": 1480
+    },
+    {
+     "token": "memohon",
+     "startMs": 1780,
+     "endMs": 2420
+    },
+    {
+     "token": "dibukakan",
+     "startMs": 2420,
+     "endMs": 3220
+    },
+    {
+     "token": "pintu",
+     "startMs": 3220,
+     "endMs": 3820
+    },
+    {
+     "token": "rahmat",
+     "startMs": 3820,
+     "endMs": 4160
+    },
+    {
+     "token": "Allah.",
+     "startMs": 4160,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Di dalam masjid, suaranya pelan dan langkahnya tenang.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "dalam",
+     "startMs": 320,
+     "endMs": 680
+    },
+    {
+     "token": "masjid,",
+     "startMs": 680,
+     "endMs": 1340
+    },
+    {
+     "token": "suaranya",
+     "startMs": 1740,
+     "endMs": 2160
+    },
+    {
+     "token": "pelan",
+     "startMs": 2160,
+     "endMs": 2880
+    },
+    {
+     "token": "dan",
+     "startMs": 2880,
+     "endMs": 3240
+    },
+    {
+     "token": "langkahnya",
+     "startMs": 3240,
+     "endMs": 4180
+    },
+    {
+     "token": "tenang.",
+     "startMs": 4180,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Faris berdiri di samping Ayah dalam saf yang rapi.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Faris",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "berdiri",
+     "startMs": 500,
+     "endMs": 1100
+    },
+    {
+     "token": "di",
+     "startMs": 1100,
+     "endMs": 1360
+    },
+    {
+     "token": "samping",
+     "startMs": 1360,
+     "endMs": 1860
+    },
+    {
+     "token": "Ayah",
+     "startMs": 1860,
+     "endMs": 2400
+    },
+    {
+     "token": "dalam",
+     "startMs": 2400,
+     "endMs": 2680
+    },
+    {
+     "token": "saf",
+     "startMs": 2680,
+     "endMs": 3160
+    },
+    {
+     "token": "yang",
+     "startMs": 3160,
+     "endMs": 3440
+    },
+    {
+     "token": "rapi.",
+     "startMs": 3440,
+     "endMs": 4000
+    }
+   ]
+  },
+  {
+   "text": "Selesai Sholat, Faris duduk tenang sambil berdoa bersama Ayah.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Selesai",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "Sholat,",
+     "startMs": 560,
+     "endMs": 1240
+    },
+    {
+     "token": "Faris",
+     "startMs": 1640,
+     "endMs": 2040
+    },
+    {
+     "token": "duduk",
+     "startMs": 2040,
+     "endMs": 2420
+    },
+    {
+     "token": "tenang",
+     "startMs": 2420,
+     "endMs": 2960
+    },
+    {
+     "token": "sambil",
+     "startMs": 2960,
+     "endMs": 3560
+    },
+    {
+     "token": "berdoa",
+     "startMs": 3560,
+     "endMs": 4100
+    },
+    {
+     "token": "bersama",
+     "startMs": 4100,
+     "endMs": 4520
+    },
+    {
+     "token": "Ayah.",
+     "startMs": 4520,
+     "endMs": 4940
+    }
+   ]
+  },
+  {
+   "text": "Ia membaca doa memohon karunia baik dari Allah.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "membaca",
+     "startMs": 560,
+     "endMs": 920
+    },
+    {
+     "token": "doa",
+     "startMs": 920,
+     "endMs": 1540
+    },
+    {
+     "token": "memohon",
+     "startMs": 1900,
+     "endMs": 2420
+    },
+    {
+     "token": "karunia",
+     "startMs": 2420,
+     "endMs": 2980
+    },
+    {
+     "token": "baik",
+     "startMs": 2980,
+     "endMs": 3280
+    },
+    {
+     "token": "dari",
+     "startMs": 3280,
+     "endMs": 3560
+    },
+    {
+     "token": "Allah.",
+     "startMs": 3560,
+     "endMs": 3940
+    }
+   ]
+  },
+  {
+   "text": "Faris keluar dengan kaki kiri, hati terasa damai.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Faris",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "keluar",
+     "startMs": 500,
+     "endMs": 1020
+    },
+    {
+     "token": "dengan",
+     "startMs": 1020,
+     "endMs": 1300
+    },
+    {
+     "token": "kaki",
+     "startMs": 1300,
+     "endMs": 1820
+    },
+    {
+     "token": "kiri,",
+     "startMs": 1820,
+     "endMs": 2260
+    },
+    {
+     "token": "hati",
+     "startMs": 2660,
+     "endMs": 3140
+    },
+    {
+     "token": "terasa",
+     "startMs": 3140,
+     "endMs": 3660
+    },
+    {
+     "token": "damai.",
+     "startMs": 3660,
+     "endMs": 4480
+    }
+   ]
+  }
+ ]
+}

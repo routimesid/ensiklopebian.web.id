@@ -1,0 +1,547 @@
+{
+ "version": 1,
+ "id": "bangun-pagi-dengan-semangat",
+ "title": "Bangun Pagi dengan Semangat",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Kring! Alarm kuning berbunyi, Shakila membuka mata perlahan.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Kring!",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "Alarm",
+     "startMs": 820,
+     "endMs": 1340
+    },
+    {
+     "token": "kuning",
+     "startMs": 1340,
+     "endMs": 1660
+    },
+    {
+     "token": "berbunyi,",
+     "startMs": 1660,
+     "endMs": 2300
+    },
+    {
+     "token": "Shakila",
+     "startMs": 2600,
+     "endMs": 3040
+    },
+    {
+     "token": "membuka",
+     "startMs": 3040,
+     "endMs": 3640
+    },
+    {
+     "token": "mata",
+     "startMs": 3640,
+     "endMs": 4040
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 4040,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Shakila duduk, mengangkat tangan, lalu meregangkan badannya dengan senyum.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Shakila",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "duduk,",
+     "startMs": 520,
+     "endMs": 1180
+    },
+    {
+     "token": "mengangkat",
+     "startMs": 1340,
+     "endMs": 1860
+    },
+    {
+     "token": "tangan,",
+     "startMs": 1860,
+     "endMs": 2560
+    },
+    {
+     "token": "lalu",
+     "startMs": 2780,
+     "endMs": 3220
+    },
+    {
+     "token": "meregangkan",
+     "startMs": 3220,
+     "endMs": 4340
+    },
+    {
+     "token": "badannya",
+     "startMs": 4340,
+     "endMs": 4880
+    },
+    {
+     "token": "dengan",
+     "startMs": 4880,
+     "endMs": 5140
+    },
+    {
+     "token": "senyum.",
+     "startMs": 5140,
+     "endMs": 5700
+    }
+   ]
+  },
+  {
+   "text": "Ia merapikan selimut biru dan bantal putihnya sendiri.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "merapikan",
+     "startMs": 400,
+     "endMs": 1400
+    },
+    {
+     "token": "selimut",
+     "startMs": 1400,
+     "endMs": 2220
+    },
+    {
+     "token": "biru",
+     "startMs": 2220,
+     "endMs": 2760
+    },
+    {
+     "token": "dan",
+     "startMs": 2760,
+     "endMs": 3060
+    },
+    {
+     "token": "bantal",
+     "startMs": 3060,
+     "endMs": 3700
+    },
+    {
+     "token": "putihnya",
+     "startMs": 3700,
+     "endMs": 4240
+    },
+    {
+     "token": "sendiri.",
+     "startMs": 4240,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Tempat tidur Shakila kini rapi dan hangat matahari pagi.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Tempat",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "tidur",
+     "startMs": 460,
+     "endMs": 860
+    },
+    {
+     "token": "Shakila",
+     "startMs": 860,
+     "endMs": 1440
+    },
+    {
+     "token": "kini",
+     "startMs": 1780,
+     "endMs": 1940
+    },
+    {
+     "token": "rapi",
+     "startMs": 1940,
+     "endMs": 2760
+    },
+    {
+     "token": "dan",
+     "startMs": 2760,
+     "endMs": 2920
+    },
+    {
+     "token": "hangat",
+     "startMs": 2920,
+     "endMs": 3680
+    },
+    {
+     "token": "matahari",
+     "startMs": 3680,
+     "endMs": 4200
+    },
+    {
+     "token": "pagi.",
+     "startMs": 4200,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Shakila mencuci muka dan menyikat gigi sampai bersih.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Shakila",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "mencuci",
+     "startMs": 560,
+     "endMs": 1200
+    },
+    {
+     "token": "muka",
+     "startMs": 1200,
+     "endMs": 1540
+    },
+    {
+     "token": "dan",
+     "startMs": 1540,
+     "endMs": 1980
+    },
+    {
+     "token": "menyikat",
+     "startMs": 1980,
+     "endMs": 2700
+    },
+    {
+     "token": "gigi",
+     "startMs": 2700,
+     "endMs": 3100
+    },
+    {
+     "token": "sampai",
+     "startMs": 3100,
+     "endMs": 3520
+    },
+    {
+     "token": "bersih.",
+     "startMs": 3520,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Ia memakai seragam putih merah dan hijab abu perak.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "memakai",
+     "startMs": 460,
+     "endMs": 980
+    },
+    {
+     "token": "seragam",
+     "startMs": 980,
+     "endMs": 1640
+    },
+    {
+     "token": "putih",
+     "startMs": 1640,
+     "endMs": 1960
+    },
+    {
+     "token": "merah",
+     "startMs": 1960,
+     "endMs": 2440
+    },
+    {
+     "token": "dan",
+     "startMs": 2440,
+     "endMs": 2980
+    },
+    {
+     "token": "hijab",
+     "startMs": 2980,
+     "endMs": 3660
+    },
+    {
+     "token": "abu",
+     "startMs": 3660,
+     "endMs": 4000
+    },
+    {
+     "token": "perak.",
+     "startMs": 4000,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Di meja makan, Shakila sarapan nasi dan telur.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "meja",
+     "startMs": 300,
+     "endMs": 710
+    },
+    {
+     "token": "makan,",
+     "startMs": 710,
+     "endMs": 1120
+    },
+    {
+     "token": "Shakila",
+     "startMs": 1460,
+     "endMs": 2000
+    },
+    {
+     "token": "sarapan",
+     "startMs": 2320,
+     "endMs": 2680
+    },
+    {
+     "token": "nasi",
+     "startMs": 2680,
+     "endMs": 3260
+    },
+    {
+     "token": "dan",
+     "startMs": 3260,
+     "endMs": 3660
+    },
+    {
+     "token": "telur.",
+     "startMs": 3660,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Ia memeriksa tas hijau: buku, pensil, dan botol minum.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "memeriksa",
+     "startMs": 300,
+     "endMs": 840
+    },
+    {
+     "token": "tas",
+     "startMs": 840,
+     "endMs": 1140
+    },
+    {
+     "token": "hijau:",
+     "startMs": 1140,
+     "endMs": 1660
+    },
+    {
+     "token": "buku,",
+     "startMs": 2140,
+     "endMs": 2560
+    },
+    {
+     "token": "pensil,",
+     "startMs": 2880,
+     "endMs": 3500
+    },
+    {
+     "token": "dan",
+     "startMs": 3500,
+     "endMs": 3840
+    },
+    {
+     "token": "botol",
+     "startMs": 3840,
+     "endMs": 4340
+    },
+    {
+     "token": "minum.",
+     "startMs": 4340,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Shakila berpamitan dan mencium tangan Ibu dengan sopan.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Shakila",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "berpamitan",
+     "startMs": 580,
+     "endMs": 1360
+    },
+    {
+     "token": "dan",
+     "startMs": 1360,
+     "endMs": 1840
+    },
+    {
+     "token": "mencium",
+     "startMs": 1840,
+     "endMs": 2520
+    },
+    {
+     "token": "tangan",
+     "startMs": 2520,
+     "endMs": 2920
+    },
+    {
+     "token": "Ibu",
+     "startMs": 2920,
+     "endMs": 3220
+    },
+    {
+     "token": "dengan",
+     "startMs": 3220,
+     "endMs": 3480
+    },
+    {
+     "token": "sopan.",
+     "startMs": 3480,
+     "endMs": 4000
+    }
+   ]
+  },
+  {
+   "text": "Ia berjalan ke sekolah sambil melambaikan tangan ceria.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "berjalan",
+     "startMs": 500,
+     "endMs": 900
+    },
+    {
+     "token": "ke",
+     "startMs": 900,
+     "endMs": 1080
+    },
+    {
+     "token": "sekolah",
+     "startMs": 1080,
+     "endMs": 1720
+    },
+    {
+     "token": "sambil",
+     "startMs": 1720,
+     "endMs": 2420
+    },
+    {
+     "token": "melambaikan",
+     "startMs": 2420,
+     "endMs": 3080
+    },
+    {
+     "token": "tangan",
+     "startMs": 3080,
+     "endMs": 3680
+    },
+    {
+     "token": "ceria.",
+     "startMs": 3680,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Bangun pagi membuat Shakila siap belajar dengan semangat.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Bangun",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "pagi",
+     "startMs": 420,
+     "endMs": 960
+    },
+    {
+     "token": "membuat",
+     "startMs": 960,
+     "endMs": 1520
+    },
+    {
+     "token": "Shakila",
+     "startMs": 1520,
+     "endMs": 2220
+    },
+    {
+     "token": "siap",
+     "startMs": 2220,
+     "endMs": 2720
+    },
+    {
+     "token": "belajar",
+     "startMs": 2720,
+     "endMs": 3140
+    },
+    {
+     "token": "dengan",
+     "startMs": 3140,
+     "endMs": 3480
+    },
+    {
+     "token": "semangat.",
+     "startMs": 3480,
+     "endMs": 4360
+    }
+   ]
+  }
+ ]
+}

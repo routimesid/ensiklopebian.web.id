@@ -1,0 +1,755 @@
+{
+  "version": 1,
+  "id": "kenapa-kapal-mengapung",
+  "title": "Kenapa Kapal Mengapung?",
+  "locale": "id-ID",
+  "category": "fakta",
+  "cover": "cover.webp",
+  "pages": [
+    {
+      "text": "Bimo menatap kapal besi besar di pelabuhan. “Kenapa kapal seberat itu bisa mengapung?” tanyanya.",
+      "image": "01.webp",
+      "audio": "01.mp3",
+      "words": [
+        {
+          "token": "Bimo",
+          "startMs": 0,
+          "endMs": 460
+        },
+        {
+          "token": "menatap",
+          "startMs": 460,
+          "endMs": 880
+        },
+        {
+          "token": "kapal",
+          "startMs": 880,
+          "endMs": 1320
+        },
+        {
+          "token": "besi",
+          "startMs": 1320,
+          "endMs": 1640
+        },
+        {
+          "token": "besar",
+          "startMs": 1640,
+          "endMs": 1960
+        },
+        {
+          "token": "di",
+          "startMs": 1960,
+          "endMs": 2160
+        },
+        {
+          "token": "pelabuhan.",
+          "startMs": 2160,
+          "endMs": 2720
+        },
+        {
+          "token": "“Kenapa",
+          "startMs": 3320,
+          "endMs": 3720
+        },
+        {
+          "token": "kapal",
+          "startMs": 3720,
+          "endMs": 4140
+        },
+        {
+          "token": "seberat",
+          "startMs": 4140,
+          "endMs": 4540
+        },
+        {
+          "token": "itu",
+          "startMs": 4540,
+          "endMs": 4780
+        },
+        {
+          "token": "bisa",
+          "startMs": 4780,
+          "endMs": 5040
+        },
+        {
+          "token": "mengapung?”",
+          "startMs": 5040,
+          "endMs": 5680
+        },
+        {
+          "token": "tanyanya.",
+          "startMs": 5960,
+          "endMs": 6460
+        }
+      ]
+    },
+    {
+      "text": "Kakek menjatuhkan batu kecil ke baskom air. Plung! Batu itu langsung tenggelam ke dasar.",
+      "image": "02.webp",
+      "audio": "02.mp3",
+      "words": [
+        {
+          "token": "Kakek",
+          "startMs": 0,
+          "endMs": 340
+        },
+        {
+          "token": "menjatuhkan",
+          "startMs": 340,
+          "endMs": 1040
+        },
+        {
+          "token": "batu",
+          "startMs": 1040,
+          "endMs": 1320
+        },
+        {
+          "token": "kecil",
+          "startMs": 1320,
+          "endMs": 1660
+        },
+        {
+          "token": "ke",
+          "startMs": 1660,
+          "endMs": 1940
+        },
+        {
+          "token": "baskom",
+          "startMs": 1940,
+          "endMs": 2360
+        },
+        {
+          "token": "air.",
+          "startMs": 2360,
+          "endMs": 2820
+        },
+        {
+          "token": "Plung!",
+          "startMs": 3320,
+          "endMs": 3560
+        },
+        {
+          "token": "Batu",
+          "startMs": 4040,
+          "endMs": 4380
+        },
+        {
+          "token": "itu",
+          "startMs": 4380,
+          "endMs": 4580
+        },
+        {
+          "token": "langsung",
+          "startMs": 4580,
+          "endMs": 5160
+        },
+        {
+          "token": "tenggelam",
+          "startMs": 5160,
+          "endMs": 5640
+        },
+        {
+          "token": "ke",
+          "startMs": 5640,
+          "endMs": 5780
+        },
+        {
+          "token": "dasar.",
+          "startMs": 5780,
+          "endMs": 6340
+        }
+      ]
+    },
+    {
+      "text": "Lalu Bimo meletakkan perahu mainan berongga di air. Perahu itu bergoyang, tetapi tetap mengapung.",
+      "image": "03.webp",
+      "audio": "03.mp3",
+      "words": [
+        {
+          "token": "Lalu",
+          "startMs": 0,
+          "endMs": 440
+        },
+        {
+          "token": "Bimo",
+          "startMs": 660,
+          "endMs": 920
+        },
+        {
+          "token": "meletakkan",
+          "startMs": 920,
+          "endMs": 1520
+        },
+        {
+          "token": "perahu",
+          "startMs": 1520,
+          "endMs": 1880
+        },
+        {
+          "token": "mainan",
+          "startMs": 1880,
+          "endMs": 2240
+        },
+        {
+          "token": "berongga",
+          "startMs": 2240,
+          "endMs": 2620
+        },
+        {
+          "token": "di",
+          "startMs": 2620,
+          "endMs": 2760
+        },
+        {
+          "token": "air.",
+          "startMs": 2760,
+          "endMs": 3100
+        },
+        {
+          "token": "Perahu",
+          "startMs": 3620,
+          "endMs": 3980
+        },
+        {
+          "token": "itu",
+          "startMs": 3980,
+          "endMs": 4140
+        },
+        {
+          "token": "bergoyang,",
+          "startMs": 4140,
+          "endMs": 4940
+        },
+        {
+          "token": "tetapi",
+          "startMs": 5180,
+          "endMs": 5560
+        },
+        {
+          "token": "tetap",
+          "startMs": 5560,
+          "endMs": 6340
+        },
+        {
+          "token": "mengapung.",
+          "startMs": 6340,
+          "endMs": 6920
+        }
+      ]
+    },
+    {
+      "text": "“Lihat,” kata Kakek. “Perahu mendorong air ke samping dan ke bawah saat masuk.”",
+      "image": "04.webp",
+      "audio": "04.mp3",
+      "words": [
+        {
+          "token": "“Lihat,”",
+          "startMs": 0,
+          "endMs": 480
+        },
+        {
+          "token": "kata",
+          "startMs": 480,
+          "endMs": 960
+        },
+        {
+          "token": "Kakek.",
+          "startMs": 960,
+          "endMs": 1300
+        },
+        {
+          "token": "“Perahu",
+          "startMs": 1820,
+          "endMs": 2340
+        },
+        {
+          "token": "mendorong",
+          "startMs": 2340,
+          "endMs": 2860
+        },
+        {
+          "token": "air",
+          "startMs": 2860,
+          "endMs": 3140
+        },
+        {
+          "token": "ke",
+          "startMs": 3140,
+          "endMs": 3360
+        },
+        {
+          "token": "samping",
+          "startMs": 3360,
+          "endMs": 4060
+        },
+        {
+          "token": "dan",
+          "startMs": 4060,
+          "endMs": 4280
+        },
+        {
+          "token": "ke",
+          "startMs": 4280,
+          "endMs": 4460
+        },
+        {
+          "token": "bawah",
+          "startMs": 4460,
+          "endMs": 4980
+        },
+        {
+          "token": "saat",
+          "startMs": 4980,
+          "endMs": 5220
+        },
+        {
+          "token": "masuk.”",
+          "startMs": 5220,
+          "endMs": 5680
+        }
+      ]
+    },
+    {
+      "text": "Air yang terdorong mendorong balik perahu ke atas. Dorongan itulah yang menahan perahu.",
+      "image": "05.webp",
+      "audio": "05.mp3",
+      "words": [
+        {
+          "token": "Air",
+          "startMs": 0,
+          "endMs": 400
+        },
+        {
+          "token": "yang",
+          "startMs": 400,
+          "endMs": 580
+        },
+        {
+          "token": "terdorong",
+          "startMs": 580,
+          "endMs": 1260
+        },
+        {
+          "token": "mendorong",
+          "startMs": 1380,
+          "endMs": 1800
+        },
+        {
+          "token": "balik",
+          "startMs": 1800,
+          "endMs": 2240
+        },
+        {
+          "token": "perahu",
+          "startMs": 2240,
+          "endMs": 2580
+        },
+        {
+          "token": "ke",
+          "startMs": 2580,
+          "endMs": 2720
+        },
+        {
+          "token": "atas.",
+          "startMs": 2720,
+          "endMs": 3220
+        },
+        {
+          "token": "Dorongan",
+          "startMs": 3580,
+          "endMs": 4020
+        },
+        {
+          "token": "itulah",
+          "startMs": 4020,
+          "endMs": 4500
+        },
+        {
+          "token": "yang",
+          "startMs": 4500,
+          "endMs": 4760
+        },
+        {
+          "token": "menahan",
+          "startMs": 4760,
+          "endMs": 5280
+        },
+        {
+          "token": "perahu.",
+          "startMs": 5280,
+          "endMs": 5940
+        }
+      ]
+    },
+    {
+      "text": "Lambung kapal lebar dan berongga seperti mangkuk raksasa, sehingga dapat memindahkan banyak sekali air.",
+      "image": "06.webp",
+      "audio": "06.mp3",
+      "words": [
+        {
+          "token": "Lambung",
+          "startMs": 0,
+          "endMs": 420
+        },
+        {
+          "token": "kapal",
+          "startMs": 420,
+          "endMs": 740
+        },
+        {
+          "token": "lebar",
+          "startMs": 740,
+          "endMs": 1080
+        },
+        {
+          "token": "dan",
+          "startMs": 1080,
+          "endMs": 1360
+        },
+        {
+          "token": "berongga",
+          "startMs": 1360,
+          "endMs": 1940
+        },
+        {
+          "token": "seperti",
+          "startMs": 1940,
+          "endMs": 2280
+        },
+        {
+          "token": "mangkuk",
+          "startMs": 2280,
+          "endMs": 2860
+        },
+        {
+          "token": "raksasa,",
+          "startMs": 2860,
+          "endMs": 3620
+        },
+        {
+          "token": "sehingga",
+          "startMs": 4000,
+          "endMs": 4220
+        },
+        {
+          "token": "dapat",
+          "startMs": 4220,
+          "endMs": 4440
+        },
+        {
+          "token": "memindahkan",
+          "startMs": 4440,
+          "endMs": 5100
+        },
+        {
+          "token": "banyak",
+          "startMs": 5100,
+          "endMs": 5540
+        },
+        {
+          "token": "sekali",
+          "startMs": 5540,
+          "endMs": 5960
+        },
+        {
+          "token": "air.",
+          "startMs": 5960,
+          "endMs": 6360
+        }
+      ]
+    },
+    {
+      "text": "Ketika dorongan air ke atas seimbang dengan berat kapal, kapal pun tetap mengapung.",
+      "image": "07.webp",
+      "audio": "07.mp3",
+      "words": [
+        {
+          "token": "Ketika",
+          "startMs": 0,
+          "endMs": 460
+        },
+        {
+          "token": "dorongan",
+          "startMs": 460,
+          "endMs": 1080
+        },
+        {
+          "token": "air",
+          "startMs": 1080,
+          "endMs": 1280
+        },
+        {
+          "token": "ke",
+          "startMs": 1280,
+          "endMs": 1460
+        },
+        {
+          "token": "atas",
+          "startMs": 1460,
+          "endMs": 1940
+        },
+        {
+          "token": "seimbang",
+          "startMs": 1940,
+          "endMs": 2540
+        },
+        {
+          "token": "dengan",
+          "startMs": 2540,
+          "endMs": 2780
+        },
+        {
+          "token": "berat",
+          "startMs": 2780,
+          "endMs": 3120
+        },
+        {
+          "token": "kapal,",
+          "startMs": 3120,
+          "endMs": 3600
+        },
+        {
+          "token": "kapal",
+          "startMs": 3720,
+          "endMs": 4180
+        },
+        {
+          "token": "pun",
+          "startMs": 4180,
+          "endMs": 4400
+        },
+        {
+          "token": "tetap",
+          "startMs": 4400,
+          "endMs": 4980
+        },
+        {
+          "token": "mengapung.",
+          "startMs": 4980,
+          "endMs": 5540
+        }
+      ]
+    },
+    {
+      "text": "Saat peti-peti dimuat, kapal duduk lebih rendah. Air harus dipindahkan lebih banyak lagi.",
+      "image": "08.webp",
+      "audio": "08.mp3",
+      "words": [
+        {
+          "token": "Saat",
+          "startMs": 0,
+          "endMs": 440
+        },
+        {
+          "token": "peti-peti",
+          "startMs": 440,
+          "endMs": 940
+        },
+        {
+          "token": "dimuat,",
+          "startMs": 940,
+          "endMs": 1500
+        },
+        {
+          "token": "kapal",
+          "startMs": 1920,
+          "endMs": 2180
+        },
+        {
+          "token": "duduk",
+          "startMs": 2180,
+          "endMs": 2480
+        },
+        {
+          "token": "lebih",
+          "startMs": 2480,
+          "endMs": 2680
+        },
+        {
+          "token": "rendah.",
+          "startMs": 2680,
+          "endMs": 3240
+        },
+        {
+          "token": "Air",
+          "startMs": 3740,
+          "endMs": 4000
+        },
+        {
+          "token": "harus",
+          "startMs": 4000,
+          "endMs": 4260
+        },
+        {
+          "token": "dipindahkan",
+          "startMs": 4260,
+          "endMs": 4900
+        },
+        {
+          "token": "lebih",
+          "startMs": 4900,
+          "endMs": 5240
+        },
+        {
+          "token": "banyak",
+          "startMs": 5240,
+          "endMs": 5660
+        },
+        {
+          "token": "lagi.",
+          "startMs": 5660,
+          "endMs": 6060
+        }
+      ]
+    },
+    {
+      "text": "Di dermaga, Bimo berjalan pelan dekat Kakek. Saat naik perahu, ia memakai pelampung.",
+      "image": "09.webp",
+      "audio": "09.mp3",
+      "words": [
+        {
+          "token": "Di",
+          "startMs": 0,
+          "endMs": 450
+        },
+        {
+          "token": "dermaga,",
+          "startMs": 450,
+          "endMs": 900
+        },
+        {
+          "token": "Bimo",
+          "startMs": 1140,
+          "endMs": 1380
+        },
+        {
+          "token": "berjalan",
+          "startMs": 1380,
+          "endMs": 1820
+        },
+        {
+          "token": "pelan",
+          "startMs": 1820,
+          "endMs": 2380
+        },
+        {
+          "token": "dekat",
+          "startMs": 2380,
+          "endMs": 2660
+        },
+        {
+          "token": "Kakek.",
+          "startMs": 2660,
+          "endMs": 3160
+        },
+        {
+          "token": "Saat",
+          "startMs": 3560,
+          "endMs": 3920
+        },
+        {
+          "token": "naik",
+          "startMs": 3920,
+          "endMs": 4100
+        },
+        {
+          "token": "perahu,",
+          "startMs": 4100,
+          "endMs": 4560
+        },
+        {
+          "token": "ia",
+          "startMs": 4840,
+          "endMs": 5020
+        },
+        {
+          "token": "memakai",
+          "startMs": 5020,
+          "endMs": 5520
+        },
+        {
+          "token": "pelampung.",
+          "startMs": 5520,
+          "endMs": 6180
+        }
+      ]
+    },
+    {
+      "text": "Batu kecil tenggelam, tetapi kapal besar mengapung. Bentuk lambung dan air yang dipindahkan rahasianya!",
+      "image": "10.webp",
+      "audio": "10.mp3",
+      "words": [
+        {
+          "token": "Batu",
+          "startMs": 0,
+          "endMs": 400
+        },
+        {
+          "token": "kecil",
+          "startMs": 400,
+          "endMs": 660
+        },
+        {
+          "token": "tenggelam,",
+          "startMs": 660,
+          "endMs": 1300
+        },
+        {
+          "token": "tetapi",
+          "startMs": 1480,
+          "endMs": 1900
+        },
+        {
+          "token": "kapal",
+          "startMs": 1900,
+          "endMs": 2380
+        },
+        {
+          "token": "besar",
+          "startMs": 2380,
+          "endMs": 2660
+        },
+        {
+          "token": "mengapung.",
+          "startMs": 2660,
+          "endMs": 3340
+        },
+        {
+          "token": "Bentuk",
+          "startMs": 3820,
+          "endMs": 4120
+        },
+        {
+          "token": "lambung",
+          "startMs": 4120,
+          "endMs": 4700
+        },
+        {
+          "token": "dan",
+          "startMs": 4700,
+          "endMs": 4860
+        },
+        {
+          "token": "air",
+          "startMs": 4860,
+          "endMs": 5220
+        },
+        {
+          "token": "yang",
+          "startMs": 5220,
+          "endMs": 5420
+        },
+        {
+          "token": "dipindahkan",
+          "startMs": 5420,
+          "endMs": 6160
+        },
+        {
+          "token": "rahasianya!",
+          "startMs": 6160,
+          "endMs": 7480
+        }
+      ]
+    }
+  ]
+}

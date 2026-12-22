@@ -1,0 +1,572 @@
+{
+ "version": 1,
+ "id": "suku-kata-ba-bi-bu",
+ "title": "Suku Kata Ba Bi Bu",
+ "locale": "id-ID",
+ "category": "calistung",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Amara membuka kotak kartu suku kata di teras rumah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Amara",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "membuka",
+     "startMs": 540,
+     "endMs": 1280
+    },
+    {
+     "token": "kotak",
+     "startMs": 1280,
+     "endMs": 1880
+    },
+    {
+     "token": "kartu",
+     "startMs": 1880,
+     "endMs": 2480
+    },
+    {
+     "token": "suku",
+     "startMs": 2480,
+     "endMs": 2830
+    },
+    {
+     "token": "kata",
+     "startMs": 2830,
+     "endMs": 3180
+    },
+    {
+     "token": "di",
+     "startMs": 3180,
+     "endMs": 3520
+    },
+    {
+     "token": "teras",
+     "startMs": 3520,
+     "endMs": 4040
+    },
+    {
+     "token": "rumah.",
+     "startMs": 4040,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "“Ba,” baca Amara. “Ba untuk baju merah di jemuran.”",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Ba,”",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "baca",
+     "startMs": 780,
+     "endMs": 1220
+    },
+    {
+     "token": "Amara.",
+     "startMs": 1220,
+     "endMs": 1740
+    },
+    {
+     "token": "“Ba",
+     "startMs": 2260,
+     "endMs": 2560
+    },
+    {
+     "token": "untuk",
+     "startMs": 2560,
+     "endMs": 2980
+    },
+    {
+     "token": "baju",
+     "startMs": 2980,
+     "endMs": 3560
+    },
+    {
+     "token": "merah",
+     "startMs": 3560,
+     "endMs": 3920
+    },
+    {
+     "token": "di",
+     "startMs": 3920,
+     "endMs": 4120
+    },
+    {
+     "token": "jemuran.”",
+     "startMs": 4120,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "“Bi,” baca Amara. “Bi untuk bintang kuning di langit.”",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Bi,”",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "baca",
+     "startMs": 760,
+     "endMs": 1040
+    },
+    {
+     "token": "Amara.",
+     "startMs": 1040,
+     "endMs": 1520
+    },
+    {
+     "token": "“Bi",
+     "startMs": 2180,
+     "endMs": 2320
+    },
+    {
+     "token": "untuk",
+     "startMs": 2320,
+     "endMs": 2700
+    },
+    {
+     "token": "bintang",
+     "startMs": 2700,
+     "endMs": 3340
+    },
+    {
+     "token": "kuning",
+     "startMs": 3340,
+     "endMs": 3780
+    },
+    {
+     "token": "di",
+     "startMs": 3780,
+     "endMs": 4110
+    },
+    {
+     "token": "langit.”",
+     "startMs": 4110,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "“Bu,” baca Amara. “Bu untuk buku cerita bergambar gajah.”",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "“Bu,”",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "baca",
+     "startMs": 740,
+     "endMs": 1100
+    },
+    {
+     "token": "Amara.",
+     "startMs": 1100,
+     "endMs": 1660
+    },
+    {
+     "token": "“Bu",
+     "startMs": 2340,
+     "endMs": 2520
+    },
+    {
+     "token": "untuk",
+     "startMs": 2520,
+     "endMs": 2940
+    },
+    {
+     "token": "buku",
+     "startMs": 2940,
+     "endMs": 3560
+    },
+    {
+     "token": "cerita",
+     "startMs": 3560,
+     "endMs": 3960
+    },
+    {
+     "token": "bergambar",
+     "startMs": 3960,
+     "endMs": 4520
+    },
+    {
+     "token": "gajah.”",
+     "startMs": 4520,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "“Be,” baca Amara. “Be untuk bebek putih di kolam.”",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "“Be,”",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "baca",
+     "startMs": 720,
+     "endMs": 1060
+    },
+    {
+     "token": "Amara.",
+     "startMs": 1060,
+     "endMs": 1500
+    },
+    {
+     "token": "“Be",
+     "startMs": 2000,
+     "endMs": 2220
+    },
+    {
+     "token": "untuk",
+     "startMs": 2220,
+     "endMs": 2740
+    },
+    {
+     "token": "bebek",
+     "startMs": 2740,
+     "endMs": 3220
+    },
+    {
+     "token": "putih",
+     "startMs": 3220,
+     "endMs": 3680
+    },
+    {
+     "token": "di",
+     "startMs": 3680,
+     "endMs": 3800
+    },
+    {
+     "token": "kolam.”",
+     "startMs": 3800,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "“Bo,” baca Amara. “Bo untuk bola bergaris merah putih.”",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "“Bo,”",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "baca",
+     "startMs": 600,
+     "endMs": 920
+    },
+    {
+     "token": "Amara.",
+     "startMs": 920,
+     "endMs": 1340
+    },
+    {
+     "token": "“Bo",
+     "startMs": 1740,
+     "endMs": 1980
+    },
+    {
+     "token": "untuk",
+     "startMs": 1980,
+     "endMs": 2400
+    },
+    {
+     "token": "bola",
+     "startMs": 2400,
+     "endMs": 2920
+    },
+    {
+     "token": "bergaris",
+     "startMs": 2920,
+     "endMs": 3640
+    },
+    {
+     "token": "merah",
+     "startMs": 3640,
+     "endMs": 4060
+    },
+    {
+     "token": "putih.”",
+     "startMs": 4060,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Amara menunjuk kartu ba, bi, bu, be, lalu bo.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Amara",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "menunjuk",
+     "startMs": 500,
+     "endMs": 960
+    },
+    {
+     "token": "kartu",
+     "startMs": 960,
+     "endMs": 1540
+    },
+    {
+     "token": "ba,",
+     "startMs": 1540,
+     "endMs": 1800
+    },
+    {
+     "token": "bi,",
+     "startMs": 2220,
+     "endMs": 2600
+    },
+    {
+     "token": "bu,",
+     "startMs": 2920,
+     "endMs": 3130
+    },
+    {
+     "token": "be,",
+     "startMs": 3130,
+     "endMs": 3340
+    },
+    {
+     "token": "lalu",
+     "startMs": 3340,
+     "endMs": 4240
+    },
+    {
+     "token": "bo.",
+     "startMs": 4420,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Suku kata pertama pada kata bebek itu apa, ya?",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Suku",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "kata",
+     "startMs": 480,
+     "endMs": 820
+    },
+    {
+     "token": "pertama",
+     "startMs": 820,
+     "endMs": 1360
+    },
+    {
+     "token": "pada",
+     "startMs": 1360,
+     "endMs": 1880
+    },
+    {
+     "token": "kata",
+     "startMs": 1880,
+     "endMs": 2460
+    },
+    {
+     "token": "bebek",
+     "startMs": 2460,
+     "endMs": 3160
+    },
+    {
+     "token": "itu",
+     "startMs": 3160,
+     "endMs": 3500
+    },
+    {
+     "token": "apa,",
+     "startMs": 3500,
+     "endMs": 4140
+    },
+    {
+     "token": "ya?",
+     "startMs": 4140,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "“Be!” jawab Amara sambil menunjuk bebek putih itu.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "“Be!”",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "jawab",
+     "startMs": 760,
+     "endMs": 1200
+    },
+    {
+     "token": "Amara",
+     "startMs": 1200,
+     "endMs": 1580
+    },
+    {
+     "token": "sambil",
+     "startMs": 1580,
+     "endMs": 2060
+    },
+    {
+     "token": "menunjuk",
+     "startMs": 2060,
+     "endMs": 2540
+    },
+    {
+     "token": "bebek",
+     "startMs": 2540,
+     "endMs": 2880
+    },
+    {
+     "token": "putih",
+     "startMs": 2880,
+     "endMs": 3300
+    },
+    {
+     "token": "itu.",
+     "startMs": 3300,
+     "endMs": 3560
+    }
+   ]
+  },
+  {
+   "text": "Di rumah, Amara menemukan baju, buku, dan bola lagi.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 220
+    },
+    {
+     "token": "rumah,",
+     "startMs": 220,
+     "endMs": 500
+    },
+    {
+     "token": "Amara",
+     "startMs": 1000,
+     "endMs": 1400
+    },
+    {
+     "token": "menemukan",
+     "startMs": 1400,
+     "endMs": 1940
+    },
+    {
+     "token": "baju,",
+     "startMs": 1940,
+     "endMs": 2720
+    },
+    {
+     "token": "buku,",
+     "startMs": 3020,
+     "endMs": 3320
+    },
+    {
+     "token": "dan",
+     "startMs": 3320,
+     "endMs": 3840
+    },
+    {
+     "token": "bola",
+     "startMs": 3840,
+     "endMs": 4440
+    },
+    {
+     "token": "lagi.",
+     "startMs": 4440,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Amara tersenyum. “Besok kita membaca suku kata lainnya!”",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Amara",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 440,
+     "endMs": 1200
+    },
+    {
+     "token": "“Besok",
+     "startMs": 1660,
+     "endMs": 2320
+    },
+    {
+     "token": "kita",
+     "startMs": 2320,
+     "endMs": 2620
+    },
+    {
+     "token": "membaca",
+     "startMs": 2620,
+     "endMs": 3160
+    },
+    {
+     "token": "suku",
+     "startMs": 3160,
+     "endMs": 3680
+    },
+    {
+     "token": "kata",
+     "startMs": 3680,
+     "endMs": 4040
+    },
+    {
+     "token": "lainnya!”",
+     "startMs": 4040,
+     "endMs": 4760
+    }
+   ]
+  }
+ ]
+}

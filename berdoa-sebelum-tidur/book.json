@@ -1,0 +1,542 @@
+{
+ "version": 1,
+ "id": "berdoa-sebelum-tidur",
+ "title": "Berdoa Sebelum Tidur",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Malam tiba, Rafa menguap di kamar yang hangat.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Malam",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "tiba,",
+     "startMs": 480,
+     "endMs": 880
+    },
+    {
+     "token": "Rafa",
+     "startMs": 1460,
+     "endMs": 1780
+    },
+    {
+     "token": "menguap",
+     "startMs": 1780,
+     "endMs": 2500
+    },
+    {
+     "token": "di",
+     "startMs": 2500,
+     "endMs": 2740
+    },
+    {
+     "token": "kamar",
+     "startMs": 2740,
+     "endMs": 3360
+    },
+    {
+     "token": "yang",
+     "startMs": 3360,
+     "endMs": 3540
+    },
+    {
+     "token": "hangat.",
+     "startMs": 3540,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Rafa berwudhu seperti hendak Sholat, mengikuti sunnah Nabi.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Rafa",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "berwudhu",
+     "startMs": 480,
+     "endMs": 1220
+    },
+    {
+     "token": "seperti",
+     "startMs": 1220,
+     "endMs": 1520
+    },
+    {
+     "token": "hendak",
+     "startMs": 1520,
+     "endMs": 2280
+    },
+    {
+     "token": "Sholat,",
+     "startMs": 2280,
+     "endMs": 2860
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 3120,
+     "endMs": 3660
+    },
+    {
+     "token": "sunnah",
+     "startMs": 3660,
+     "endMs": 4200
+    },
+    {
+     "token": "Nabi.",
+     "startMs": 4200,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Ibu mengibaskan kasur sambil membaca bismillah dengan lembut.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "mengibaskan",
+     "startMs": 400,
+     "endMs": 1120
+    },
+    {
+     "token": "kasur",
+     "startMs": 1120,
+     "endMs": 1760
+    },
+    {
+     "token": "sambil",
+     "startMs": 1760,
+     "endMs": 2380
+    },
+    {
+     "token": "membaca",
+     "startMs": 2380,
+     "endMs": 2920
+    },
+    {
+     "token": "bismillah",
+     "startMs": 2920,
+     "endMs": 3740
+    },
+    {
+     "token": "dengan",
+     "startMs": 3740,
+     "endMs": 4140
+    },
+    {
+     "token": "lembut.",
+     "startMs": 4140,
+     "endMs": 4640
+    }
+   ]
+  },
+  {
+   "text": "Rafa naik ke kasur dan menarik selimut biru berbintang.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Rafa",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "naik",
+     "startMs": 480,
+     "endMs": 1160
+    },
+    {
+     "token": "ke",
+     "startMs": 1160,
+     "endMs": 1320
+    },
+    {
+     "token": "kasur",
+     "startMs": 1320,
+     "endMs": 1920
+    },
+    {
+     "token": "dan",
+     "startMs": 1920,
+     "endMs": 2440
+    },
+    {
+     "token": "menarik",
+     "startMs": 2440,
+     "endMs": 3220
+    },
+    {
+     "token": "selimut",
+     "startMs": 3220,
+     "endMs": 3680
+    },
+    {
+     "token": "biru",
+     "startMs": 3680,
+     "endMs": 4080
+    },
+    {
+     "token": "berbintang.",
+     "startMs": 4080,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Ia berbaring miring ke sisi kanan dengan tenang.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "berbaring",
+     "startMs": 340,
+     "endMs": 1180
+    },
+    {
+     "token": "miring",
+     "startMs": 1180,
+     "endMs": 1780
+    },
+    {
+     "token": "ke",
+     "startMs": 1780,
+     "endMs": 1960
+    },
+    {
+     "token": "sisi",
+     "startMs": 1960,
+     "endMs": 2320
+    },
+    {
+     "token": "kanan",
+     "startMs": 2320,
+     "endMs": 3120
+    },
+    {
+     "token": "dengan",
+     "startMs": 3120,
+     "endMs": 3440
+    },
+    {
+     "token": "tenang.",
+     "startMs": 3440,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Tangan kanan Rafa diletakkan lembut di bawah pipinya.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Tangan",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "kanan",
+     "startMs": 340,
+     "endMs": 900
+    },
+    {
+     "token": "Rafa",
+     "startMs": 900,
+     "endMs": 1360
+    },
+    {
+     "token": "diletakkan",
+     "startMs": 1360,
+     "endMs": 2480
+    },
+    {
+     "token": "lembut",
+     "startMs": 2480,
+     "endMs": 3080
+    },
+    {
+     "token": "di",
+     "startMs": 3080,
+     "endMs": 3400
+    },
+    {
+     "token": "bawah",
+     "startMs": 3400,
+     "endMs": 3800
+    },
+    {
+     "token": "pipinya.",
+     "startMs": 3800,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Ibu duduk menemani, “Ayo berdoa sebelum tidur, Rafa.”",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "duduk",
+     "startMs": 360,
+     "endMs": 740
+    },
+    {
+     "token": "menemani,",
+     "startMs": 740,
+     "endMs": 1260
+    },
+    {
+     "token": "“Ayo",
+     "startMs": 1760,
+     "endMs": 2220
+    },
+    {
+     "token": "berdoa",
+     "startMs": 2220,
+     "endMs": 2840
+    },
+    {
+     "token": "sebelum",
+     "startMs": 2840,
+     "endMs": 3200
+    },
+    {
+     "token": "tidur,",
+     "startMs": 3200,
+     "endMs": 3540
+    },
+    {
+     "token": "Rafa.”",
+     "startMs": 3540,
+     "endMs": 3840
+    }
+   ]
+  },
+  {
+   "text": "Rafa membaca, “Bismikallahumma amuutu wa ahyaa.” dengan khusyuk.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Rafa",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "membaca,",
+     "startMs": 520,
+     "endMs": 1060
+    },
+    {
+     "token": "“Bismikallahumma",
+     "startMs": 1740,
+     "endMs": 3100
+    },
+    {
+     "token": "amuutu",
+     "startMs": 3100,
+     "endMs": 4020
+    },
+    {
+     "token": "wa",
+     "startMs": 4020,
+     "endMs": 4180
+    },
+    {
+     "token": "ahyaa.”",
+     "startMs": 4180,
+     "endMs": 5040
+    },
+    {
+     "token": "dengan",
+     "startMs": 5040,
+     "endMs": 5540
+    },
+    {
+     "token": "khusyuk.",
+     "startMs": 5540,
+     "endMs": 6480
+    }
+   ]
+  },
+  {
+   "text": "Artinya: dengan nama-Mu, ya Allah, aku mati dan aku hidup.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Artinya:",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "dengan",
+     "startMs": 1320,
+     "endMs": 1660
+    },
+    {
+     "token": "nama-Mu,",
+     "startMs": 1660,
+     "endMs": 2700
+    },
+    {
+     "token": "ya",
+     "startMs": 2760,
+     "endMs": 2860
+    },
+    {
+     "token": "Allah,",
+     "startMs": 2860,
+     "endMs": 3260
+    },
+    {
+     "token": "aku",
+     "startMs": 3840,
+     "endMs": 4200
+    },
+    {
+     "token": "mati",
+     "startMs": 4200,
+     "endMs": 4560
+    },
+    {
+     "token": "dan",
+     "startMs": 4560,
+     "endMs": 4980
+    },
+    {
+     "token": "aku",
+     "startMs": 4980,
+     "endMs": 5520
+    },
+    {
+     "token": "hidup.",
+     "startMs": 5520,
+     "endMs": 5980
+    }
+   ]
+  },
+  {
+   "text": "Ibu meredupkan lampu tidur kuning di meja kecil.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "meredupkan",
+     "startMs": 400,
+     "endMs": 1080
+    },
+    {
+     "token": "lampu",
+     "startMs": 1080,
+     "endMs": 1460
+    },
+    {
+     "token": "tidur",
+     "startMs": 1460,
+     "endMs": 1740
+    },
+    {
+     "token": "kuning",
+     "startMs": 1740,
+     "endMs": 2240
+    },
+    {
+     "token": "di",
+     "startMs": 2240,
+     "endMs": 2440
+    },
+    {
+     "token": "meja",
+     "startMs": 2440,
+     "endMs": 2900
+    },
+    {
+     "token": "kecil.",
+     "startMs": 2900,
+     "endMs": 3320
+    }
+   ]
+  },
+  {
+   "text": "Rafa memejamkan mata dan tidur nyenyak sampai pagi.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Rafa",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "memejamkan",
+     "startMs": 500,
+     "endMs": 1300
+    },
+    {
+     "token": "mata",
+     "startMs": 1300,
+     "endMs": 1700
+    },
+    {
+     "token": "dan",
+     "startMs": 1700,
+     "endMs": 2360
+    },
+    {
+     "token": "tidur",
+     "startMs": 2360,
+     "endMs": 3200
+    },
+    {
+     "token": "nyenyak",
+     "startMs": 3200,
+     "endMs": 3560
+    },
+    {
+     "token": "sampai",
+     "startMs": 3560,
+     "endMs": 3860
+    },
+    {
+     "token": "pagi.",
+     "startMs": 3860,
+     "endMs": 4380
+    }
+   ]
+  }
+ ]
+}

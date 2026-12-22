@@ -1,0 +1,537 @@
+{
+ "version": 1,
+ "id": "kenapa-langit-biru",
+ "title": "Kenapa Langit Biru?",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Bimo menatap langit biru cerah dari teras pesisir.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Bimo",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "menatap",
+     "startMs": 500,
+     "endMs": 1180
+    },
+    {
+     "token": "langit",
+     "startMs": 1180,
+     "endMs": 1720
+    },
+    {
+     "token": "biru",
+     "startMs": 1720,
+     "endMs": 2100
+    },
+    {
+     "token": "cerah",
+     "startMs": 2100,
+     "endMs": 2620
+    },
+    {
+     "token": "dari",
+     "startMs": 2620,
+     "endMs": 2960
+    },
+    {
+     "token": "teras",
+     "startMs": 2960,
+     "endMs": 3560
+    },
+    {
+     "token": "pesisir.",
+     "startMs": 3560,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "“Kenapa langit biru siang ini, Kek?” tanya Bimo penasaran.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Kenapa",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "langit",
+     "startMs": 580,
+     "endMs": 1220
+    },
+    {
+     "token": "biru",
+     "startMs": 1220,
+     "endMs": 1740
+    },
+    {
+     "token": "siang",
+     "startMs": 1740,
+     "endMs": 2100
+    },
+    {
+     "token": "ini,",
+     "startMs": 2100,
+     "endMs": 2420
+    },
+    {
+     "token": "Kek?”",
+     "startMs": 2420,
+     "endMs": 2900
+    },
+    {
+     "token": "tanya",
+     "startMs": 3360,
+     "endMs": 3660
+    },
+    {
+     "token": "Bimo",
+     "startMs": 3660,
+     "endMs": 4260
+    },
+    {
+     "token": "penasaran.",
+     "startMs": 4260,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Kakek tersenyum lalu menunjuk cahaya Matahari yang hangat.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Kakek",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 380,
+     "endMs": 1280
+    },
+    {
+     "token": "lalu",
+     "startMs": 1280,
+     "endMs": 1840
+    },
+    {
+     "token": "menunjuk",
+     "startMs": 1840,
+     "endMs": 2580
+    },
+    {
+     "token": "cahaya",
+     "startMs": 2580,
+     "endMs": 3100
+    },
+    {
+     "token": "Matahari",
+     "startMs": 3100,
+     "endMs": 3680
+    },
+    {
+     "token": "yang",
+     "startMs": 3680,
+     "endMs": 3860
+    },
+    {
+     "token": "hangat.",
+     "startMs": 3860,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Cahaya Matahari tampak putih, tetapi berisi banyak warna.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Cahaya",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "Matahari",
+     "startMs": 440,
+     "endMs": 1020
+    },
+    {
+     "token": "tampak",
+     "startMs": 1020,
+     "endMs": 1640
+    },
+    {
+     "token": "putih,",
+     "startMs": 1640,
+     "endMs": 2300
+    },
+    {
+     "token": "tetapi",
+     "startMs": 2300,
+     "endMs": 2980
+    },
+    {
+     "token": "berisi",
+     "startMs": 2980,
+     "endMs": 3580
+    },
+    {
+     "token": "banyak",
+     "startMs": 3580,
+     "endMs": 4200
+    },
+    {
+     "token": "warna.",
+     "startMs": 4200,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Warna-warna itu berjalan sebagai gelombang yang berbeda panjangnya.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Warna-warna",
+     "startMs": 0,
+     "endMs": 740
+    },
+    {
+     "token": "itu",
+     "startMs": 740,
+     "endMs": 1040
+    },
+    {
+     "token": "berjalan",
+     "startMs": 1040,
+     "endMs": 1600
+    },
+    {
+     "token": "sebagai",
+     "startMs": 1600,
+     "endMs": 2000
+    },
+    {
+     "token": "gelombang",
+     "startMs": 2000,
+     "endMs": 2780
+    },
+    {
+     "token": "yang",
+     "startMs": 2780,
+     "endMs": 2980
+    },
+    {
+     "token": "berbeda",
+     "startMs": 2980,
+     "endMs": 3740
+    },
+    {
+     "token": "panjangnya.",
+     "startMs": 3740,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Gelombang biru lebih pendek daripada gelombang merah yang panjang.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Gelombang",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "biru",
+     "startMs": 640,
+     "endMs": 1240
+    },
+    {
+     "token": "lebih",
+     "startMs": 1240,
+     "endMs": 1600
+    },
+    {
+     "token": "pendek",
+     "startMs": 1600,
+     "endMs": 2460
+    },
+    {
+     "token": "daripada",
+     "startMs": 2460,
+     "endMs": 3120
+    },
+    {
+     "token": "gelombang",
+     "startMs": 3120,
+     "endMs": 3760
+    },
+    {
+     "token": "merah",
+     "startMs": 3760,
+     "endMs": 4200
+    },
+    {
+     "token": "yang",
+     "startMs": 4200,
+     "endMs": 4340
+    },
+    {
+     "token": "panjang.",
+     "startMs": 4340,
+     "endMs": 4940
+    }
+   ]
+  },
+  {
+   "text": "Udara penuh partikel sangat kecil yang tak terlihat.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Udara",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "penuh",
+     "startMs": 560,
+     "endMs": 1160
+    },
+    {
+     "token": "partikel",
+     "startMs": 1160,
+     "endMs": 1540
+    },
+    {
+     "token": "sangat",
+     "startMs": 1540,
+     "endMs": 2180
+    },
+    {
+     "token": "kecil",
+     "startMs": 2180,
+     "endMs": 2560
+    },
+    {
+     "token": "yang",
+     "startMs": 2560,
+     "endMs": 2800
+    },
+    {
+     "token": "tak",
+     "startMs": 2800,
+     "endMs": 3140
+    },
+    {
+     "token": "terlihat.",
+     "startMs": 3140,
+     "endMs": 3680
+    }
+   ]
+  },
+  {
+   "text": "Partikel udara menyebarkan cahaya biru ke segala arah.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Partikel",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "udara",
+     "startMs": 500,
+     "endMs": 1000
+    },
+    {
+     "token": "menyebarkan",
+     "startMs": 1000,
+     "endMs": 1840
+    },
+    {
+     "token": "cahaya",
+     "startMs": 1840,
+     "endMs": 2280
+    },
+    {
+     "token": "biru",
+     "startMs": 2280,
+     "endMs": 2840
+    },
+    {
+     "token": "ke",
+     "startMs": 2840,
+     "endMs": 3040
+    },
+    {
+     "token": "segala",
+     "startMs": 3040,
+     "endMs": 3640
+    },
+    {
+     "token": "arah.",
+     "startMs": 3640,
+     "endMs": 4080
+    }
+   ]
+  },
+  {
+   "text": "Cahaya biru yang menyebar sampai ke mata kita.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Cahaya",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "biru",
+     "startMs": 380,
+     "endMs": 880
+    },
+    {
+     "token": "yang",
+     "startMs": 880,
+     "endMs": 1040
+    },
+    {
+     "token": "menyebar",
+     "startMs": 1040,
+     "endMs": 1800
+    },
+    {
+     "token": "sampai",
+     "startMs": 1800,
+     "endMs": 2460
+    },
+    {
+     "token": "ke",
+     "startMs": 2460,
+     "endMs": 2720
+    },
+    {
+     "token": "mata",
+     "startMs": 2720,
+     "endMs": 2940
+    },
+    {
+     "token": "kita.",
+     "startMs": 2940,
+     "endMs": 3320
+    }
+   ]
+  },
+  {
+   "text": "Saat Matahari rendah, langit bisa tampak oranye kemerahan.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "Matahari",
+     "startMs": 540,
+     "endMs": 1100
+    },
+    {
+     "token": "rendah,",
+     "startMs": 1100,
+     "endMs": 1740
+    },
+    {
+     "token": "langit",
+     "startMs": 2060,
+     "endMs": 2340
+    },
+    {
+     "token": "bisa",
+     "startMs": 2340,
+     "endMs": 2580
+    },
+    {
+     "token": "tampak",
+     "startMs": 2580,
+     "endMs": 3320
+    },
+    {
+     "token": "oranye",
+     "startMs": 3320,
+     "endMs": 3820
+    },
+    {
+     "token": "kemerahan.",
+     "startMs": 3820,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Karena cahaya biru menyebar, langit siang tampak biru.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Karena",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "cahaya",
+     "startMs": 380,
+     "endMs": 1060
+    },
+    {
+     "token": "biru",
+     "startMs": 1060,
+     "endMs": 1400
+    },
+    {
+     "token": "menyebar,",
+     "startMs": 1400,
+     "endMs": 2020
+    },
+    {
+     "token": "langit",
+     "startMs": 2020,
+     "endMs": 2900
+    },
+    {
+     "token": "siang",
+     "startMs": 2900,
+     "endMs": 3260
+    },
+    {
+     "token": "tampak",
+     "startMs": 3260,
+     "endMs": 3820
+    },
+    {
+     "token": "biru.",
+     "startMs": 3820,
+     "endMs": 4220
+    }
+   ]
+  }
+ ]
+}

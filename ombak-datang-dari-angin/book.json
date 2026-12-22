@@ -1,0 +1,624 @@
+{
+ "version": 1,
+ "id": "ombak-datang-dari-angin",
+ "title": "Ombak Datang dari Angin",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Ayu berdiri di dermaga kayu sambil memandang laut biru.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Ayu",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "berdiri",
+     "startMs": 480,
+     "endMs": 960
+    },
+    {
+     "token": "di",
+     "startMs": 960,
+     "endMs": 1260
+    },
+    {
+     "token": "dermaga",
+     "startMs": 1260,
+     "endMs": 1900
+    },
+    {
+     "token": "kayu",
+     "startMs": 1900,
+     "endMs": 2400
+    },
+    {
+     "token": "sambil",
+     "startMs": 2400,
+     "endMs": 3020
+    },
+    {
+     "token": "memandang",
+     "startMs": 3020,
+     "endMs": 3740
+    },
+    {
+     "token": "laut",
+     "startMs": 3740,
+     "endMs": 4000
+    },
+    {
+     "token": "biru.",
+     "startMs": 4000,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Bendera merah di perahu Pak Darma berkibar tertiup angin.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Bendera",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "merah",
+     "startMs": 600,
+     "endMs": 1060
+    },
+    {
+     "token": "di",
+     "startMs": 1060,
+     "endMs": 1280
+    },
+    {
+     "token": "perahu",
+     "startMs": 1280,
+     "endMs": 1680
+    },
+    {
+     "token": "Pak",
+     "startMs": 1680,
+     "endMs": 2080
+    },
+    {
+     "token": "Darma",
+     "startMs": 2080,
+     "endMs": 2520
+    },
+    {
+     "token": "berkibar",
+     "startMs": 2520,
+     "endMs": 3640
+    },
+    {
+     "token": "tertiup",
+     "startMs": 3640,
+     "endMs": 4120
+    },
+    {
+     "token": "angin.",
+     "startMs": 4120,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "“Kenapa ombak datang bergulung-gulung?” tanya Ayu kepada Pak Darma penasaran.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Kenapa",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "ombak",
+     "startMs": 560,
+     "endMs": 1080
+    },
+    {
+     "token": "datang",
+     "startMs": 1080,
+     "endMs": 1560
+    },
+    {
+     "token": "bergulung-gulung?”",
+     "startMs": 1560,
+     "endMs": 2700
+    },
+    {
+     "token": "tanya",
+     "startMs": 3020,
+     "endMs": 3340
+    },
+    {
+     "token": "Ayu",
+     "startMs": 3340,
+     "endMs": 3980
+    },
+    {
+     "token": "kepada",
+     "startMs": 3980,
+     "endMs": 4220
+    },
+    {
+     "token": "Pak",
+     "startMs": 4220,
+     "endMs": 4680
+    },
+    {
+     "token": "Darma",
+     "startMs": 4680,
+     "endMs": 5080
+    },
+    {
+     "token": "penasaran.",
+     "startMs": 5080,
+     "endMs": 5800
+    }
+   ]
+  },
+  {
+   "text": "Angin bertiup menyapu permukaan laut yang luas sekali.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Angin",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "bertiup",
+     "startMs": 480,
+     "endMs": 1200
+    },
+    {
+     "token": "menyapu",
+     "startMs": 1200,
+     "endMs": 1780
+    },
+    {
+     "token": "permukaan",
+     "startMs": 1780,
+     "endMs": 2360
+    },
+    {
+     "token": "laut",
+     "startMs": 2360,
+     "endMs": 2640
+    },
+    {
+     "token": "yang",
+     "startMs": 2640,
+     "endMs": 2880
+    },
+    {
+     "token": "luas",
+     "startMs": 2880,
+     "endMs": 3740
+    },
+    {
+     "token": "sekali.",
+     "startMs": 3740,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Tiupan angin mendorong air hingga muncul riak-riak kecil.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Tiupan",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "angin",
+     "startMs": 460,
+     "endMs": 1000
+    },
+    {
+     "token": "mendorong",
+     "startMs": 1000,
+     "endMs": 1500
+    },
+    {
+     "token": "air",
+     "startMs": 1500,
+     "endMs": 1840
+    },
+    {
+     "token": "hingga",
+     "startMs": 1840,
+     "endMs": 2440
+    },
+    {
+     "token": "muncul",
+     "startMs": 2440,
+     "endMs": 3100
+    },
+    {
+     "token": "riak-riak",
+     "startMs": 3100,
+     "endMs": 3880
+    },
+    {
+     "token": "kecil.",
+     "startMs": 3880,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Angin kuat dan lama membuat riak tumbuh menjadi ombak.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Angin",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "kuat",
+     "startMs": 440,
+     "endMs": 1000
+    },
+    {
+     "token": "dan",
+     "startMs": 1000,
+     "endMs": 1160
+    },
+    {
+     "token": "lama",
+     "startMs": 1160,
+     "endMs": 1700
+    },
+    {
+     "token": "membuat",
+     "startMs": 1700,
+     "endMs": 2400
+    },
+    {
+     "token": "riak",
+     "startMs": 2400,
+     "endMs": 3060
+    },
+    {
+     "token": "tumbuh",
+     "startMs": 3060,
+     "endMs": 3620
+    },
+    {
+     "token": "menjadi",
+     "startMs": 3620,
+     "endMs": 3900
+    },
+    {
+     "token": "ombak.",
+     "startMs": 3900,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Bentuk ombak berjalan menuju pantai, airnya naik dan turun.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Bentuk",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "ombak",
+     "startMs": 460,
+     "endMs": 840
+    },
+    {
+     "token": "berjalan",
+     "startMs": 840,
+     "endMs": 1380
+    },
+    {
+     "token": "menuju",
+     "startMs": 1380,
+     "endMs": 1780
+    },
+    {
+     "token": "pantai,",
+     "startMs": 1780,
+     "endMs": 2520
+    },
+    {
+     "token": "airnya",
+     "startMs": 2840,
+     "endMs": 3200
+    },
+    {
+     "token": "naik",
+     "startMs": 3200,
+     "endMs": 3740
+    },
+    {
+     "token": "dan",
+     "startMs": 3840,
+     "endMs": 3900
+    },
+    {
+     "token": "turun.",
+     "startMs": 3900,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Perahu hijau Pak Darma terangkat, lalu turun mengikuti ombak.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Perahu",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "hijau",
+     "startMs": 500,
+     "endMs": 1020
+    },
+    {
+     "token": "Pak",
+     "startMs": 1020,
+     "endMs": 1240
+    },
+    {
+     "token": "Darma",
+     "startMs": 1240,
+     "endMs": 1620
+    },
+    {
+     "token": "terangkat,",
+     "startMs": 1620,
+     "endMs": 2520
+    },
+    {
+     "token": "lalu",
+     "startMs": 2760,
+     "endMs": 3260
+    },
+    {
+     "token": "turun",
+     "startMs": 3260,
+     "endMs": 3960
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 3960,
+     "endMs": 4500
+    },
+    {
+     "token": "ombak.",
+     "startMs": 4500,
+     "endMs": 5060
+    }
+   ]
+  },
+  {
+   "text": "Mendekati pantai, ombak melambat dan puncaknya makin tinggi.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Mendekati",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "pantai,",
+     "startMs": 600,
+     "endMs": 1220
+    },
+    {
+     "token": "ombak",
+     "startMs": 1600,
+     "endMs": 1860
+    },
+    {
+     "token": "melambat",
+     "startMs": 1860,
+     "endMs": 2540
+    },
+    {
+     "token": "dan",
+     "startMs": 2540,
+     "endMs": 2920
+    },
+    {
+     "token": "puncaknya",
+     "startMs": 2920,
+     "endMs": 3680
+    },
+    {
+     "token": "makin",
+     "startMs": 3680,
+     "endMs": 4020
+    },
+    {
+     "token": "tinggi.",
+     "startMs": 4020,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Lalu puncak ombak pecah menjadi buih putih yang berdesir.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Lalu",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "puncak",
+     "startMs": 500,
+     "endMs": 1000
+    },
+    {
+     "token": "ombak",
+     "startMs": 1000,
+     "endMs": 1360
+    },
+    {
+     "token": "pecah",
+     "startMs": 1360,
+     "endMs": 1940
+    },
+    {
+     "token": "menjadi",
+     "startMs": 1940,
+     "endMs": 2200
+    },
+    {
+     "token": "buih",
+     "startMs": 2200,
+     "endMs": 2900
+    },
+    {
+     "token": "putih",
+     "startMs": 2900,
+     "endMs": 3420
+    },
+    {
+     "token": "yang",
+     "startMs": 3420,
+     "endMs": 3600
+    },
+    {
+     "token": "berdesir.",
+     "startMs": 3600,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Ombak besar berbahaya, jadi Pak Darma menunggu di dermaga.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Ombak",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "besar",
+     "startMs": 400,
+     "endMs": 840
+    },
+    {
+     "token": "berbahaya,",
+     "startMs": 840,
+     "endMs": 1820
+    },
+    {
+     "token": "jadi",
+     "startMs": 2120,
+     "endMs": 2400
+    },
+    {
+     "token": "Pak",
+     "startMs": 2400,
+     "endMs": 2860
+    },
+    {
+     "token": "Darma",
+     "startMs": 2860,
+     "endMs": 3560
+    },
+    {
+     "token": "menunggu",
+     "startMs": 3560,
+     "endMs": 4080
+    },
+    {
+     "token": "di",
+     "startMs": 4080,
+     "endMs": 4300
+    },
+    {
+     "token": "dermaga.",
+     "startMs": 4300,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Angin reda, laut tenang, perahu pun berlayar dengan aman.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Angin",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "reda,",
+     "startMs": 340,
+     "endMs": 940
+    },
+    {
+     "token": "laut",
+     "startMs": 1000,
+     "endMs": 1480
+    },
+    {
+     "token": "tenang,",
+     "startMs": 1500,
+     "endMs": 2180
+    },
+    {
+     "token": "perahu",
+     "startMs": 2760,
+     "endMs": 3100
+    },
+    {
+     "token": "pun",
+     "startMs": 3100,
+     "endMs": 3440
+    },
+    {
+     "token": "berlayar",
+     "startMs": 3440,
+     "endMs": 4140
+    },
+    {
+     "token": "dengan",
+     "startMs": 4140,
+     "endMs": 4400
+    },
+    {
+     "token": "aman.",
+     "startMs": 4400,
+     "endMs": 4800
+    }
+   ]
+  }
+ ]
+}

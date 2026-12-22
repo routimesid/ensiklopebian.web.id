@@ -1,0 +1,480 @@
+{
+ "version": 1,
+ "id": "menolong-teman-yang-jatuh",
+ "title": "Menolong Teman yang Jatuh",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Sinta berlari kecil menuju taman sekolah yang cerah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "berlari",
+     "startMs": 480,
+     "endMs": 1020
+    },
+    {
+     "token": "kecil",
+     "startMs": 1020,
+     "endMs": 1380
+    },
+    {
+     "token": "menuju",
+     "startMs": 1380,
+     "endMs": 1880
+    },
+    {
+     "token": "taman",
+     "startMs": 1880,
+     "endMs": 2220
+    },
+    {
+     "token": "sekolah",
+     "startMs": 2220,
+     "endMs": 2720
+    },
+    {
+     "token": "yang",
+     "startMs": 2720,
+     "endMs": 2880
+    },
+    {
+     "token": "cerah.",
+     "startMs": 2880,
+     "endMs": 3400
+    }
+   ]
+  },
+  {
+   "text": "Temannya, Dimas, terjatuh saat mengejar bola merah mereka.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Temannya,",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "Dimas,",
+     "startMs": 840,
+     "endMs": 1520
+    },
+    {
+     "token": "terjatuh",
+     "startMs": 1800,
+     "endMs": 2460
+    },
+    {
+     "token": "saat",
+     "startMs": 2460,
+     "endMs": 2740
+    },
+    {
+     "token": "mengejar",
+     "startMs": 2740,
+     "endMs": 3480
+    },
+    {
+     "token": "bola",
+     "startMs": 3480,
+     "endMs": 3700
+    },
+    {
+     "token": "merah",
+     "startMs": 3700,
+     "endMs": 4180
+    },
+    {
+     "token": "mereka.",
+     "startMs": 4180,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Lutut Dimas lecet dan matanya mulai berkaca-kaca sedih.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Lutut",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "Dimas",
+     "startMs": 460,
+     "endMs": 780
+    },
+    {
+     "token": "lecet",
+     "startMs": 780,
+     "endMs": 1400
+    },
+    {
+     "token": "dan",
+     "startMs": 1400,
+     "endMs": 1720
+    },
+    {
+     "token": "matanya",
+     "startMs": 1720,
+     "endMs": 2460
+    },
+    {
+     "token": "mulai",
+     "startMs": 2460,
+     "endMs": 2880
+    },
+    {
+     "token": "berkaca-kaca",
+     "startMs": 2880,
+     "endMs": 3880
+    },
+    {
+     "token": "sedih.",
+     "startMs": 3880,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Sinta segera berhenti dan berjongkok di samping Dimas.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "segera",
+     "startMs": 420,
+     "endMs": 820
+    },
+    {
+     "token": "berhenti",
+     "startMs": 820,
+     "endMs": 1400
+    },
+    {
+     "token": "dan",
+     "startMs": 1400,
+     "endMs": 1800
+    },
+    {
+     "token": "berjongkok",
+     "startMs": 1800,
+     "endMs": 2520
+    },
+    {
+     "token": "di",
+     "startMs": 2520,
+     "endMs": 2780
+    },
+    {
+     "token": "samping",
+     "startMs": 2780,
+     "endMs": 3280
+    },
+    {
+     "token": "Dimas.",
+     "startMs": 3280,
+     "endMs": 3700
+    }
+   ]
+  },
+  {
+   "text": "Kamu tidak apa-apa, Dimas? tanya Sinta dengan lembut.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Kamu",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "tidak",
+     "startMs": 440,
+     "endMs": 840
+    },
+    {
+     "token": "apa-apa,",
+     "startMs": 840,
+     "endMs": 1440
+    },
+    {
+     "token": "Dimas?",
+     "startMs": 1440,
+     "endMs": 2120
+    },
+    {
+     "token": "tanya",
+     "startMs": 2660,
+     "endMs": 3060
+    },
+    {
+     "token": "Sinta",
+     "startMs": 3060,
+     "endMs": 3720
+    },
+    {
+     "token": "dengan",
+     "startMs": 3720,
+     "endMs": 3980
+    },
+    {
+     "token": "lembut.",
+     "startMs": 3980,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Sinta membantu Dimas berdiri perlahan sambil memegang tangannya.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "membantu",
+     "startMs": 460,
+     "endMs": 1020
+    },
+    {
+     "token": "Dimas",
+     "startMs": 1020,
+     "endMs": 1560
+    },
+    {
+     "token": "berdiri",
+     "startMs": 1560,
+     "endMs": 2180
+    },
+    {
+     "token": "perlahan",
+     "startMs": 2180,
+     "endMs": 2940
+    },
+    {
+     "token": "sambil",
+     "startMs": 2940,
+     "endMs": 3540
+    },
+    {
+     "token": "memegang",
+     "startMs": 3540,
+     "endMs": 4020
+    },
+    {
+     "token": "tangannya.",
+     "startMs": 4020,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Mereka berjalan pelan menuju ruang guru di sekolah.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Mereka",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "berjalan",
+     "startMs": 420,
+     "endMs": 1060
+    },
+    {
+     "token": "pelan",
+     "startMs": 1060,
+     "endMs": 1820
+    },
+    {
+     "token": "menuju",
+     "startMs": 1820,
+     "endMs": 2440
+    },
+    {
+     "token": "ruang",
+     "startMs": 2440,
+     "endMs": 2980
+    },
+    {
+     "token": "guru",
+     "startMs": 2980,
+     "endMs": 3280
+    },
+    {
+     "token": "di",
+     "startMs": 3280,
+     "endMs": 3640
+    },
+    {
+     "token": "sekolah.",
+     "startMs": 3640,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Bu Guru membersihkan luka Dimas dengan air bersih.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Bu",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "Guru",
+     "startMs": 300,
+     "endMs": 600
+    },
+    {
+     "token": "membersihkan",
+     "startMs": 600,
+     "endMs": 1480
+    },
+    {
+     "token": "luka",
+     "startMs": 1480,
+     "endMs": 1800
+    },
+    {
+     "token": "Dimas",
+     "startMs": 1800,
+     "endMs": 2340
+    },
+    {
+     "token": "dengan",
+     "startMs": 2340,
+     "endMs": 2660
+    },
+    {
+     "token": "air",
+     "startMs": 2660,
+     "endMs": 3180
+    },
+    {
+     "token": "bersih.",
+     "startMs": 3180,
+     "endMs": 3700
+    }
+   ]
+  },
+  {
+   "text": "Dimas tersenyum lalu berterima kasih kepada Sinta, temannya.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Dimas",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 680,
+     "endMs": 1200
+    },
+    {
+     "token": "lalu",
+     "startMs": 1200,
+     "endMs": 1720
+    },
+    {
+     "token": "berterima",
+     "startMs": 1720,
+     "endMs": 2220
+    },
+    {
+     "token": "kasih",
+     "startMs": 2220,
+     "endMs": 2720
+    },
+    {
+     "token": "kepada",
+     "startMs": 2720,
+     "endMs": 3060
+    },
+    {
+     "token": "Sinta,",
+     "startMs": 3060,
+     "endMs": 3720
+    },
+    {
+     "token": "temannya.",
+     "startMs": 3720,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Menolong teman yang jatuh membuat hati terasa hangat.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Menolong",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "teman",
+     "startMs": 680,
+     "endMs": 1020
+    },
+    {
+     "token": "yang",
+     "startMs": 1020,
+     "endMs": 1180
+    },
+    {
+     "token": "jatuh",
+     "startMs": 1180,
+     "endMs": 1880
+    },
+    {
+     "token": "membuat",
+     "startMs": 1880,
+     "endMs": 2440
+    },
+    {
+     "token": "hati",
+     "startMs": 2440,
+     "endMs": 3060
+    },
+    {
+     "token": "terasa",
+     "startMs": 3060,
+     "endMs": 3640
+    },
+    {
+     "token": "hangat.",
+     "startMs": 3640,
+     "endMs": 4400
+    }
+   ]
+  }
+ ]
+}

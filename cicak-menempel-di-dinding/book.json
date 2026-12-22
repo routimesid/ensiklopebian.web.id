@@ -1,0 +1,609 @@
+{
+ "version": 1,
+ "id": "cicak-menempel-di-dinding",
+ "title": "Cicak Menempel di Dinding",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Malam hari, Omar melihat seekor cicak di dinding dapur.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Malam",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "hari,",
+     "startMs": 440,
+     "endMs": 860
+    },
+    {
+     "token": "Omar",
+     "startMs": 1300,
+     "endMs": 1560
+    },
+    {
+     "token": "melihat",
+     "startMs": 1560,
+     "endMs": 2160
+    },
+    {
+     "token": "seekor",
+     "startMs": 2160,
+     "endMs": 2820
+    },
+    {
+     "token": "cicak",
+     "startMs": 2820,
+     "endMs": 3520
+    },
+    {
+     "token": "di",
+     "startMs": 3520,
+     "endMs": 3800
+    },
+    {
+     "token": "dinding",
+     "startMs": 3800,
+     "endMs": 4260
+    },
+    {
+     "token": "dapur.",
+     "startMs": 4260,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Cicak itu diam dekat lampu, menunggu serangga kecil lewat.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Cicak",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "itu",
+     "startMs": 440,
+     "endMs": 820
+    },
+    {
+     "token": "diam",
+     "startMs": 820,
+     "endMs": 1300
+    },
+    {
+     "token": "dekat",
+     "startMs": 1300,
+     "endMs": 1760
+    },
+    {
+     "token": "lampu,",
+     "startMs": 1760,
+     "endMs": 2280
+    },
+    {
+     "token": "menunggu",
+     "startMs": 2580,
+     "endMs": 3040
+    },
+    {
+     "token": "serangga",
+     "startMs": 3040,
+     "endMs": 3700
+    },
+    {
+     "token": "kecil",
+     "startMs": 3700,
+     "endMs": 4080
+    },
+    {
+     "token": "lewat.",
+     "startMs": 4080,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "“Kenapa cicak tidak jatuh?” tanya Omar kepada Kak Salwa.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Kenapa",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "cicak",
+     "startMs": 540,
+     "endMs": 1180
+    },
+    {
+     "token": "tidak",
+     "startMs": 1180,
+     "endMs": 1420
+    },
+    {
+     "token": "jatuh?”",
+     "startMs": 1420,
+     "endMs": 2100
+    },
+    {
+     "token": "tanya",
+     "startMs": 2520,
+     "endMs": 2780
+    },
+    {
+     "token": "Omar",
+     "startMs": 2780,
+     "endMs": 3400
+    },
+    {
+     "token": "kepada",
+     "startMs": 3400,
+     "endMs": 3760
+    },
+    {
+     "token": "Kak",
+     "startMs": 3760,
+     "endMs": 4180
+    },
+    {
+     "token": "Salwa.",
+     "startMs": 4180,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Kaki cicak mempunyai bantalan jari yang lebar dan halus.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Kaki",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "cicak",
+     "startMs": 360,
+     "endMs": 1000
+    },
+    {
+     "token": "mempunyai",
+     "startMs": 1000,
+     "endMs": 1700
+    },
+    {
+     "token": "bantalan",
+     "startMs": 1700,
+     "endMs": 2360
+    },
+    {
+     "token": "jari",
+     "startMs": 2360,
+     "endMs": 2920
+    },
+    {
+     "token": "yang",
+     "startMs": 2920,
+     "endMs": 3180
+    },
+    {
+     "token": "lebar",
+     "startMs": 3180,
+     "endMs": 3840
+    },
+    {
+     "token": "dan",
+     "startMs": 3840,
+     "endMs": 4180
+    },
+    {
+     "token": "halus.",
+     "startMs": 4180,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Di bantalan itu ada rambut sangat kecil yang banyak.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "bantalan",
+     "startMs": 300,
+     "endMs": 840
+    },
+    {
+     "token": "itu",
+     "startMs": 840,
+     "endMs": 1260
+    },
+    {
+     "token": "ada",
+     "startMs": 1440,
+     "endMs": 1680
+    },
+    {
+     "token": "rambut",
+     "startMs": 1680,
+     "endMs": 2400
+    },
+    {
+     "token": "sangat",
+     "startMs": 2400,
+     "endMs": 2780
+    },
+    {
+     "token": "kecil",
+     "startMs": 2780,
+     "endMs": 3180
+    },
+    {
+     "token": "yang",
+     "startMs": 3180,
+     "endMs": 3400
+    },
+    {
+     "token": "banyak.",
+     "startMs": 3400,
+     "endMs": 3940
+    }
+   ]
+  },
+  {
+   "text": "Rambut kecil itu menempel kuat pada permukaan dinding.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Rambut",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "kecil",
+     "startMs": 580,
+     "endMs": 960
+    },
+    {
+     "token": "itu",
+     "startMs": 960,
+     "endMs": 1360
+    },
+    {
+     "token": "menempel",
+     "startMs": 1360,
+     "endMs": 2260
+    },
+    {
+     "token": "kuat",
+     "startMs": 2260,
+     "endMs": 2840
+    },
+    {
+     "token": "pada",
+     "startMs": 2840,
+     "endMs": 3240
+    },
+    {
+     "token": "permukaan",
+     "startMs": 3240,
+     "endMs": 3940
+    },
+    {
+     "token": "dinding.",
+     "startMs": 3940,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Karena itu, cicak dapat berjalan di dinding dan langit-langit.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Karena",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "itu,",
+     "startMs": 320,
+     "endMs": 760
+    },
+    {
+     "token": "cicak",
+     "startMs": 1120,
+     "endMs": 1580
+    },
+    {
+     "token": "dapat",
+     "startMs": 1580,
+     "endMs": 1760
+    },
+    {
+     "token": "berjalan",
+     "startMs": 1760,
+     "endMs": 2340
+    },
+    {
+     "token": "di",
+     "startMs": 2340,
+     "endMs": 2560
+    },
+    {
+     "token": "dinding",
+     "startMs": 2560,
+     "endMs": 2980
+    },
+    {
+     "token": "dan",
+     "startMs": 2980,
+     "endMs": 3400
+    },
+    {
+     "token": "langit-langit.",
+     "startMs": 3400,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Cicak bergerak pelan, lalu berhenti dan mengintai nyamuk.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Cicak",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "bergerak",
+     "startMs": 500,
+     "endMs": 1000
+    },
+    {
+     "token": "pelan,",
+     "startMs": 1000,
+     "endMs": 1560
+    },
+    {
+     "token": "lalu",
+     "startMs": 1940,
+     "endMs": 2220
+    },
+    {
+     "token": "berhenti",
+     "startMs": 2220,
+     "endMs": 2840
+    },
+    {
+     "token": "dan",
+     "startMs": 2840,
+     "endMs": 3400
+    },
+    {
+     "token": "mengintai",
+     "startMs": 3400,
+     "endMs": 4260
+    },
+    {
+     "token": "nyamuk.",
+     "startMs": 4260,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Lidahnya menjulur cepat untuk menangkap serangga kecil itu.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Lidahnya",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "menjulur",
+     "startMs": 620,
+     "endMs": 1280
+    },
+    {
+     "token": "cepat",
+     "startMs": 1280,
+     "endMs": 1880
+    },
+    {
+     "token": "untuk",
+     "startMs": 1880,
+     "endMs": 2160
+    },
+    {
+     "token": "menangkap",
+     "startMs": 2160,
+     "endMs": 2780
+    },
+    {
+     "token": "serangga",
+     "startMs": 2780,
+     "endMs": 3280
+    },
+    {
+     "token": "kecil",
+     "startMs": 3280,
+     "endMs": 3620
+    },
+    {
+     "token": "itu.",
+     "startMs": 3620,
+     "endMs": 3920
+    }
+   ]
+  },
+  {
+   "text": "Cicak membantu kita dengan memakan nyamuk di rumah.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Cicak",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "membantu",
+     "startMs": 540,
+     "endMs": 1000
+    },
+    {
+     "token": "kita",
+     "startMs": 1000,
+     "endMs": 1360
+    },
+    {
+     "token": "dengan",
+     "startMs": 1360,
+     "endMs": 1740
+    },
+    {
+     "token": "memakan",
+     "startMs": 1740,
+     "endMs": 2380
+    },
+    {
+     "token": "nyamuk",
+     "startMs": 2380,
+     "endMs": 2820
+    },
+    {
+     "token": "di",
+     "startMs": 2820,
+     "endMs": 2980
+    },
+    {
+     "token": "rumah.",
+     "startMs": 2980,
+     "endMs": 3220
+    }
+   ]
+  },
+  {
+   "text": "Jika terancam, cicak dapat melepaskan ekornya untuk melarikan diri.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Jika",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "terancam,",
+     "startMs": 480,
+     "endMs": 1300
+    },
+    {
+     "token": "cicak",
+     "startMs": 1600,
+     "endMs": 2000
+    },
+    {
+     "token": "dapat",
+     "startMs": 2000,
+     "endMs": 2240
+    },
+    {
+     "token": "melepaskan",
+     "startMs": 2240,
+     "endMs": 3040
+    },
+    {
+     "token": "ekornya",
+     "startMs": 3040,
+     "endMs": 3640
+    },
+    {
+     "token": "untuk",
+     "startMs": 3640,
+     "endMs": 3920
+    },
+    {
+     "token": "melarikan",
+     "startMs": 3920,
+     "endMs": 4520
+    },
+    {
+     "token": "diri.",
+     "startMs": 4520,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Omar tersenyum, kini ia tahu rahasia kaki cicak.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Omar",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 500,
+     "endMs": 1360
+    },
+    {
+     "token": "kini",
+     "startMs": 1620,
+     "endMs": 1980
+    },
+    {
+     "token": "ia",
+     "startMs": 1980,
+     "endMs": 2500
+    },
+    {
+     "token": "tahu",
+     "startMs": 2500,
+     "endMs": 2940
+    },
+    {
+     "token": "rahasia",
+     "startMs": 2940,
+     "endMs": 3540
+    },
+    {
+     "token": "kaki",
+     "startMs": 3540,
+     "endMs": 4040
+    },
+    {
+     "token": "cicak.",
+     "startMs": 4040,
+     "endMs": 4640
+    }
+   ]
+  }
+ ]
+}

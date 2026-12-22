@@ -1,0 +1,574 @@
+{
+ "version": 1,
+ "id": "membantu-ibu-di-dapur",
+ "title": "Membantu Ibu di Dapur",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Ibu memasak sup sayur di dapur pagi ini.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "memasak",
+     "startMs": 320,
+     "endMs": 900
+    },
+    {
+     "token": "sup",
+     "startMs": 900,
+     "endMs": 1140
+    },
+    {
+     "token": "sayur",
+     "startMs": 1140,
+     "endMs": 1720
+    },
+    {
+     "token": "di",
+     "startMs": 1720,
+     "endMs": 1960
+    },
+    {
+     "token": "dapur",
+     "startMs": 1960,
+     "endMs": 2580
+    },
+    {
+     "token": "pagi",
+     "startMs": 2580,
+     "endMs": 2960
+    },
+    {
+     "token": "ini.",
+     "startMs": 2960,
+     "endMs": 3200
+    }
+   ]
+  },
+  {
+   "text": "Kania ingin membantu Ibu menyiapkan makan siang keluarga.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Kania",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "ingin",
+     "startMs": 460,
+     "endMs": 840
+    },
+    {
+     "token": "membantu",
+     "startMs": 840,
+     "endMs": 1240
+    },
+    {
+     "token": "Ibu",
+     "startMs": 1240,
+     "endMs": 1640
+    },
+    {
+     "token": "menyiapkan",
+     "startMs": 1640,
+     "endMs": 2300
+    },
+    {
+     "token": "makan",
+     "startMs": 2300,
+     "endMs": 2520
+    },
+    {
+     "token": "siang",
+     "startMs": 2520,
+     "endMs": 2900
+    },
+    {
+     "token": "keluarga.",
+     "startMs": 2900,
+     "endMs": 3500
+    }
+   ]
+  },
+  {
+   "text": "“Boleh aku mencuci bayam ini, Bu?” tanya Kania.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Boleh",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "aku",
+     "startMs": 620,
+     "endMs": 880
+    },
+    {
+     "token": "mencuci",
+     "startMs": 880,
+     "endMs": 1600
+    },
+    {
+     "token": "bayam",
+     "startMs": 1600,
+     "endMs": 2040
+    },
+    {
+     "token": "ini,",
+     "startMs": 2040,
+     "endMs": 2370
+    },
+    {
+     "token": "Bu?”",
+     "startMs": 2370,
+     "endMs": 2700
+    },
+    {
+     "token": "tanya",
+     "startMs": 3020,
+     "endMs": 3420
+    },
+    {
+     "token": "Kania.",
+     "startMs": 3420,
+     "endMs": 3940
+    }
+   ]
+  },
+  {
+   "text": "“Boleh. Cuci tangan dulu ya,” kata Ibu lembut.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "“Boleh.",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "Cuci",
+     "startMs": 1100,
+     "endMs": 1400
+    },
+    {
+     "token": "tangan",
+     "startMs": 1400,
+     "endMs": 1700
+    },
+    {
+     "token": "dulu",
+     "startMs": 1700,
+     "endMs": 1900
+    },
+    {
+     "token": "ya,”",
+     "startMs": 1900,
+     "endMs": 2120
+    },
+    {
+     "token": "kata",
+     "startMs": 2360,
+     "endMs": 2660
+    },
+    {
+     "token": "Ibu",
+     "startMs": 2660,
+     "endMs": 3080
+    },
+    {
+     "token": "lembut.",
+     "startMs": 3080,
+     "endMs": 3560
+    }
+   ]
+  },
+  {
+   "text": "Kania mencuci tangan dengan sabun sampai bersih berbusa.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Kania",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "mencuci",
+     "startMs": 580,
+     "endMs": 1060
+    },
+    {
+     "token": "tangan",
+     "startMs": 1060,
+     "endMs": 1540
+    },
+    {
+     "token": "dengan",
+     "startMs": 1540,
+     "endMs": 1820
+    },
+    {
+     "token": "sabun",
+     "startMs": 1820,
+     "endMs": 2500
+    },
+    {
+     "token": "sampai",
+     "startMs": 2500,
+     "endMs": 2960
+    },
+    {
+     "token": "bersih",
+     "startMs": 2960,
+     "endMs": 3740
+    },
+    {
+     "token": "berbusa.",
+     "startMs": 3740,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Ibu memberi baskom biru berisi bayam hijau segar.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "memberi",
+     "startMs": 440,
+     "endMs": 980
+    },
+    {
+     "token": "baskom",
+     "startMs": 980,
+     "endMs": 1240
+    },
+    {
+     "token": "biru",
+     "startMs": 1240,
+     "endMs": 2040
+    },
+    {
+     "token": "berisi",
+     "startMs": 2040,
+     "endMs": 2600
+    },
+    {
+     "token": "bayam",
+     "startMs": 2600,
+     "endMs": 3300
+    },
+    {
+     "token": "hijau",
+     "startMs": 3300,
+     "endMs": 3680
+    },
+    {
+     "token": "segar.",
+     "startMs": 3680,
+     "endMs": 4120
+    }
+   ]
+  },
+  {
+   "text": "Kania mencuci bayam perlahan di bawah air keran.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Kania",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "mencuci",
+     "startMs": 640,
+     "endMs": 1340
+    },
+    {
+     "token": "bayam",
+     "startMs": 1340,
+     "endMs": 1900
+    },
+    {
+     "token": "perlahan",
+     "startMs": 1900,
+     "endMs": 2880
+    },
+    {
+     "token": "di",
+     "startMs": 2880,
+     "endMs": 3100
+    },
+    {
+     "token": "bawah",
+     "startMs": 3100,
+     "endMs": 3740
+    },
+    {
+     "token": "air",
+     "startMs": 3740,
+     "endMs": 3940
+    },
+    {
+     "token": "keran.",
+     "startMs": 3940,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Air kotor dibuang, bayam bersih ditiriskan di saringan.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Air",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "kotor",
+     "startMs": 260,
+     "endMs": 740
+    },
+    {
+     "token": "dibuang,",
+     "startMs": 740,
+     "endMs": 1420
+    },
+    {
+     "token": "bayam",
+     "startMs": 1660,
+     "endMs": 2020
+    },
+    {
+     "token": "bersih",
+     "startMs": 2020,
+     "endMs": 2580
+    },
+    {
+     "token": "ditiriskan",
+     "startMs": 2580,
+     "endMs": 3500
+    },
+    {
+     "token": "di",
+     "startMs": 3500,
+     "endMs": 3720
+    },
+    {
+     "token": "saringan.",
+     "startMs": 3720,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Kania menata tiga piring putih di atas meja.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Kania",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "menata",
+     "startMs": 520,
+     "endMs": 1040
+    },
+    {
+     "token": "tiga",
+     "startMs": 1040,
+     "endMs": 1600
+    },
+    {
+     "token": "piring",
+     "startMs": 1600,
+     "endMs": 2000
+    },
+    {
+     "token": "putih",
+     "startMs": 2000,
+     "endMs": 2480
+    },
+    {
+     "token": "di",
+     "startMs": 2480,
+     "endMs": 2620
+    },
+    {
+     "token": "atas",
+     "startMs": 2620,
+     "endMs": 2920
+    },
+    {
+     "token": "meja.",
+     "startMs": 2920,
+     "endMs": 3340
+    }
+   ]
+  },
+  {
+   "text": "Ia meletakkan sendok di samping setiap piring rapi.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 340,
+     "endMs": 1200
+    },
+    {
+     "token": "sendok",
+     "startMs": 1200,
+     "endMs": 1680
+    },
+    {
+     "token": "di",
+     "startMs": 1680,
+     "endMs": 1900
+    },
+    {
+     "token": "samping",
+     "startMs": 1900,
+     "endMs": 2500
+    },
+    {
+     "token": "setiap",
+     "startMs": 2500,
+     "endMs": 3200
+    },
+    {
+     "token": "piring",
+     "startMs": 3200,
+     "endMs": 3500
+    },
+    {
+     "token": "rapi.",
+     "startMs": 3500,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Ibu mengangkat panci sup panas dengan lap tebal.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "mengangkat",
+     "startMs": 380,
+     "endMs": 1000
+    },
+    {
+     "token": "panci",
+     "startMs": 1000,
+     "endMs": 1400
+    },
+    {
+     "token": "sup",
+     "startMs": 1400,
+     "endMs": 1740
+    },
+    {
+     "token": "panas",
+     "startMs": 1740,
+     "endMs": 2080
+    },
+    {
+     "token": "dengan",
+     "startMs": 2080,
+     "endMs": 2440
+    },
+    {
+     "token": "lap",
+     "startMs": 2440,
+     "endMs": 3020
+    },
+    {
+     "token": "tebal.",
+     "startMs": 3020,
+     "endMs": 3600
+    }
+   ]
+  },
+  {
+   "text": "“Terima kasih, Kania. Bantuanmu membuat Ibu senang sekali.”",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "“Terima",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "kasih,",
+     "startMs": 340,
+     "endMs": 720
+    },
+    {
+     "token": "Kania.",
+     "startMs": 1080,
+     "endMs": 1260
+    },
+    {
+     "token": "Bantuanmu",
+     "startMs": 2080,
+     "endMs": 2820
+    },
+    {
+     "token": "membuat",
+     "startMs": 2820,
+     "endMs": 3400
+    },
+    {
+     "token": "Ibu",
+     "startMs": 3400,
+     "endMs": 3760
+    },
+    {
+     "token": "senang",
+     "startMs": 3760,
+     "endMs": 4500
+    },
+    {
+     "token": "sekali.”",
+     "startMs": 4500,
+     "endMs": 4900
+    }
+   ]
+  }
+ ]
+}

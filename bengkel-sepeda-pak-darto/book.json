@@ -1,0 +1,639 @@
+{
+ "version": 1,
+ "id": "bengkel-sepeda-pak-darto",
+ "title": "Bengkel Sepeda Pak Darto",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Nino menuntun sepeda kuningnya, rantai lepas menjuntai dekat roda belakang.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Nino",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "menuntun",
+     "startMs": 440,
+     "endMs": 1160
+    },
+    {
+     "token": "sepeda",
+     "startMs": 1160,
+     "endMs": 1500
+    },
+    {
+     "token": "kuningnya,",
+     "startMs": 1500,
+     "endMs": 2100
+    },
+    {
+     "token": "rantai",
+     "startMs": 2500,
+     "endMs": 2860
+    },
+    {
+     "token": "lepas",
+     "startMs": 2860,
+     "endMs": 3300
+    },
+    {
+     "token": "menjuntai",
+     "startMs": 3300,
+     "endMs": 4360
+    },
+    {
+     "token": "dekat",
+     "startMs": 4360,
+     "endMs": 4640
+    },
+    {
+     "token": "roda",
+     "startMs": 4640,
+     "endMs": 4940
+    },
+    {
+     "token": "belakang.",
+     "startMs": 4940,
+     "endMs": 5480
+    }
+   ]
+  },
+  {
+   "text": "Sinta menemani Nino menuju bengkel sepeda kecil Pak Darto.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "menemani",
+     "startMs": 500,
+     "endMs": 1000
+    },
+    {
+     "token": "Nino",
+     "startMs": 1000,
+     "endMs": 1520
+    },
+    {
+     "token": "menuju",
+     "startMs": 1780,
+     "endMs": 2200
+    },
+    {
+     "token": "bengkel",
+     "startMs": 2200,
+     "endMs": 2780
+    },
+    {
+     "token": "sepeda",
+     "startMs": 2780,
+     "endMs": 3260
+    },
+    {
+     "token": "kecil",
+     "startMs": 3260,
+     "endMs": 3620
+    },
+    {
+     "token": "Pak",
+     "startMs": 3620,
+     "endMs": 3960
+    },
+    {
+     "token": "Darto.",
+     "startMs": 3960,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Pak Darto tersenyum, lalu memeriksa rantai dan gir sepeda.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Pak",
+     "startMs": 0,
+     "endMs": 200
+    },
+    {
+     "token": "Darto",
+     "startMs": 200,
+     "endMs": 740
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 780,
+     "endMs": 1540
+    },
+    {
+     "token": "lalu",
+     "startMs": 1820,
+     "endMs": 2160
+    },
+    {
+     "token": "memeriksa",
+     "startMs": 2160,
+     "endMs": 2700
+    },
+    {
+     "token": "rantai",
+     "startMs": 2700,
+     "endMs": 3440
+    },
+    {
+     "token": "dan",
+     "startMs": 3440,
+     "endMs": 3720
+    },
+    {
+     "token": "gir",
+     "startMs": 3720,
+     "endMs": 4200
+    },
+    {
+     "token": "sepeda.",
+     "startMs": 4200,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Ia membersihkan rantai yang kotor dengan lap cokelat lembut.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "membersihkan",
+     "startMs": 600,
+     "endMs": 1300
+    },
+    {
+     "token": "rantai",
+     "startMs": 1300,
+     "endMs": 1880
+    },
+    {
+     "token": "yang",
+     "startMs": 1880,
+     "endMs": 2020
+    },
+    {
+     "token": "kotor",
+     "startMs": 2020,
+     "endMs": 2680
+    },
+    {
+     "token": "dengan",
+     "startMs": 2680,
+     "endMs": 3040
+    },
+    {
+     "token": "lap",
+     "startMs": 3040,
+     "endMs": 3620
+    },
+    {
+     "token": "cokelat",
+     "startMs": 3620,
+     "endMs": 4080
+    },
+    {
+     "token": "lembut.",
+     "startMs": 4080,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Pak Darto mengaitkan rantai pada gir belakang sepeda kuning.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Pak",
+     "startMs": 0,
+     "endMs": 200
+    },
+    {
+     "token": "Darto",
+     "startMs": 200,
+     "endMs": 740
+    },
+    {
+     "token": "mengaitkan",
+     "startMs": 740,
+     "endMs": 1520
+    },
+    {
+     "token": "rantai",
+     "startMs": 1520,
+     "endMs": 2220
+    },
+    {
+     "token": "pada",
+     "startMs": 2220,
+     "endMs": 2540
+    },
+    {
+     "token": "gir",
+     "startMs": 2540,
+     "endMs": 3240
+    },
+    {
+     "token": "belakang",
+     "startMs": 3240,
+     "endMs": 3780
+    },
+    {
+     "token": "sepeda",
+     "startMs": 3780,
+     "endMs": 4200
+    },
+    {
+     "token": "kuning.",
+     "startMs": 4200,
+     "endMs": 4640
+    }
+   ]
+  },
+  {
+   "text": "Lalu ia memasang rantai pada gir depan dekat pedal.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Lalu",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "ia",
+     "startMs": 660,
+     "endMs": 820
+    },
+    {
+     "token": "memasang",
+     "startMs": 820,
+     "endMs": 1340
+    },
+    {
+     "token": "rantai",
+     "startMs": 1340,
+     "endMs": 1920
+    },
+    {
+     "token": "pada",
+     "startMs": 1920,
+     "endMs": 2160
+    },
+    {
+     "token": "gir",
+     "startMs": 2160,
+     "endMs": 2680
+    },
+    {
+     "token": "depan",
+     "startMs": 2680,
+     "endMs": 3220
+    },
+    {
+     "token": "dekat",
+     "startMs": 3220,
+     "endMs": 3680
+    },
+    {
+     "token": "pedal.",
+     "startMs": 3680,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Nino memutar pedal perlahan, Sinta memegang sadel cokelat erat.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Nino",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "memutar",
+     "startMs": 420,
+     "endMs": 940
+    },
+    {
+     "token": "pedal",
+     "startMs": 940,
+     "endMs": 1340
+    },
+    {
+     "token": "perlahan,",
+     "startMs": 1340,
+     "endMs": 2020
+    },
+    {
+     "token": "Sinta",
+     "startMs": 2400,
+     "endMs": 2800
+    },
+    {
+     "token": "memegang",
+     "startMs": 2800,
+     "endMs": 3440
+    },
+    {
+     "token": "sadel",
+     "startMs": 3440,
+     "endMs": 3920
+    },
+    {
+     "token": "cokelat",
+     "startMs": 3920,
+     "endMs": 4280
+    },
+    {
+     "token": "erat.",
+     "startMs": 4280,
+     "endMs": 4980
+    }
+   ]
+  },
+  {
+   "text": "Klik, klik! Rantai berputar mulus mengelilingi kedua gir sepeda.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Klik,",
+     "startMs": 0,
+     "endMs": 220
+    },
+    {
+     "token": "klik!",
+     "startMs": 220,
+     "endMs": 600
+    },
+    {
+     "token": "Rantai",
+     "startMs": 1000,
+     "endMs": 1640
+    },
+    {
+     "token": "berputar",
+     "startMs": 1640,
+     "endMs": 2120
+    },
+    {
+     "token": "mulus",
+     "startMs": 2120,
+     "endMs": 2660
+    },
+    {
+     "token": "mengelilingi",
+     "startMs": 2660,
+     "endMs": 3440
+    },
+    {
+     "token": "kedua",
+     "startMs": 3440,
+     "endMs": 4000
+    },
+    {
+     "token": "gir",
+     "startMs": 4000,
+     "endMs": 4300
+    },
+    {
+     "token": "sepeda.",
+     "startMs": 4300,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Pak Darto meneteskan sedikit pelumas pada mata rantai sepeda.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Pak",
+     "startMs": 0,
+     "endMs": 200
+    },
+    {
+     "token": "Darto",
+     "startMs": 200,
+     "endMs": 760
+    },
+    {
+     "token": "meneteskan",
+     "startMs": 760,
+     "endMs": 1720
+    },
+    {
+     "token": "sedikit",
+     "startMs": 1720,
+     "endMs": 2180
+    },
+    {
+     "token": "pelumas",
+     "startMs": 2180,
+     "endMs": 2860
+    },
+    {
+     "token": "pada",
+     "startMs": 2860,
+     "endMs": 3240
+    },
+    {
+     "token": "mata",
+     "startMs": 3240,
+     "endMs": 3700
+    },
+    {
+     "token": "rantai",
+     "startMs": 3700,
+     "endMs": 4220
+    },
+    {
+     "token": "sepeda.",
+     "startMs": 4220,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Ia juga memeriksa rem tangan dan membunyikan bel sepeda.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "juga",
+     "startMs": 260,
+     "endMs": 540
+    },
+    {
+     "token": "memeriksa",
+     "startMs": 780,
+     "endMs": 1060
+    },
+    {
+     "token": "rem",
+     "startMs": 1060,
+     "endMs": 1400
+    },
+    {
+     "token": "tangan",
+     "startMs": 1400,
+     "endMs": 2080
+    },
+    {
+     "token": "dan",
+     "startMs": 2080,
+     "endMs": 2400
+    },
+    {
+     "token": "membunyikan",
+     "startMs": 2400,
+     "endMs": 3420
+    },
+    {
+     "token": "bel",
+     "startMs": 3420,
+     "endMs": 3740
+    },
+    {
+     "token": "sepeda.",
+     "startMs": 3740,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Nino mencoba mengayuh pelan di halaman depan bengkel kecil.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Nino",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "mencoba",
+     "startMs": 540,
+     "endMs": 1180
+    },
+    {
+     "token": "mengayuh",
+     "startMs": 1180,
+     "endMs": 1820
+    },
+    {
+     "token": "pelan",
+     "startMs": 1820,
+     "endMs": 2440
+    },
+    {
+     "token": "di",
+     "startMs": 2440,
+     "endMs": 2740
+    },
+    {
+     "token": "halaman",
+     "startMs": 2740,
+     "endMs": 3260
+    },
+    {
+     "token": "depan",
+     "startMs": 3260,
+     "endMs": 3840
+    },
+    {
+     "token": "bengkel",
+     "startMs": 3840,
+     "endMs": 4360
+    },
+    {
+     "token": "kecil.",
+     "startMs": 4360,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Sepeda kuning melaju lagi, Nino melambai sambil berterima kasih.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Sepeda",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "kuning",
+     "startMs": 500,
+     "endMs": 880
+    },
+    {
+     "token": "melaju",
+     "startMs": 880,
+     "endMs": 1300
+    },
+    {
+     "token": "lagi,",
+     "startMs": 1300,
+     "endMs": 1700
+    },
+    {
+     "token": "Nino",
+     "startMs": 2220,
+     "endMs": 2560
+    },
+    {
+     "token": "melambai",
+     "startMs": 2560,
+     "endMs": 3440
+    },
+    {
+     "token": "sambil",
+     "startMs": 3440,
+     "endMs": 3960
+    },
+    {
+     "token": "berterima",
+     "startMs": 3960,
+     "endMs": 4400
+    },
+    {
+     "token": "kasih.",
+     "startMs": 4400,
+     "endMs": 4840
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,604 @@
+{
+ "version": 1,
+ "id": "kenapa-ada-petir-dan-guntur",
+ "title": "Kenapa Ada Petir dan Guntur?",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Hujan deras turun, langit gelap, Bimo menonton dari dalam rumah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Hujan",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "deras",
+     "startMs": 420,
+     "endMs": 800
+    },
+    {
+     "token": "turun,",
+     "startMs": 800,
+     "endMs": 1340
+    },
+    {
+     "token": "langit",
+     "startMs": 1700,
+     "endMs": 1960
+    },
+    {
+     "token": "gelap,",
+     "startMs": 1960,
+     "endMs": 2500
+    },
+    {
+     "token": "Bimo",
+     "startMs": 3100,
+     "endMs": 3380
+    },
+    {
+     "token": "menonton",
+     "startMs": 3380,
+     "endMs": 3860
+    },
+    {
+     "token": "dari",
+     "startMs": 3860,
+     "endMs": 4260
+    },
+    {
+     "token": "dalam",
+     "startMs": 4260,
+     "endMs": 4540
+    },
+    {
+     "token": "rumah.",
+     "startMs": 4540,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Tiba-tiba kilat menyala terang, lalu guntur bergemuruh keras.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Tiba-tiba",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "kilat",
+     "startMs": 1000,
+     "endMs": 1360
+    },
+    {
+     "token": "menyala",
+     "startMs": 1360,
+     "endMs": 1860
+    },
+    {
+     "token": "terang,",
+     "startMs": 1860,
+     "endMs": 2300
+    },
+    {
+     "token": "lalu",
+     "startMs": 2540,
+     "endMs": 2920
+    },
+    {
+     "token": "guntur",
+     "startMs": 2920,
+     "endMs": 3660
+    },
+    {
+     "token": "bergemuruh",
+     "startMs": 3660,
+     "endMs": 4360
+    },
+    {
+     "token": "keras.",
+     "startMs": 4360,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "“Kenapa kilat terlihat dulu?” tanya Bimo kepada Ibu.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Kenapa",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "kilat",
+     "startMs": 480,
+     "endMs": 960
+    },
+    {
+     "token": "terlihat",
+     "startMs": 960,
+     "endMs": 1560
+    },
+    {
+     "token": "dulu?”",
+     "startMs": 1560,
+     "endMs": 1860
+    },
+    {
+     "token": "tanya",
+     "startMs": 1860,
+     "endMs": 2560
+    },
+    {
+     "token": "Bimo",
+     "startMs": 2560,
+     "endMs": 3180
+    },
+    {
+     "token": "kepada",
+     "startMs": 3180,
+     "endMs": 3500
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 3500,
+     "endMs": 3900
+    }
+   ]
+  },
+  {
+   "text": "Di awan badai, muatan listrik berkumpul sangat banyak.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "awan",
+     "startMs": 320,
+     "endMs": 660
+    },
+    {
+     "token": "badai,",
+     "startMs": 660,
+     "endMs": 1220
+    },
+    {
+     "token": "muatan",
+     "startMs": 1540,
+     "endMs": 1940
+    },
+    {
+     "token": "listrik",
+     "startMs": 1940,
+     "endMs": 2300
+    },
+    {
+     "token": "berkumpul",
+     "startMs": 2300,
+     "endMs": 3000
+    },
+    {
+     "token": "sangat",
+     "startMs": 3000,
+     "endMs": 3620
+    },
+    {
+     "token": "banyak.",
+     "startMs": 3620,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Saat muatan terlalu besar, listrik melompat menjadi petir.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "muatan",
+     "startMs": 480,
+     "endMs": 960
+    },
+    {
+     "token": "terlalu",
+     "startMs": 960,
+     "endMs": 1420
+    },
+    {
+     "token": "besar,",
+     "startMs": 1420,
+     "endMs": 1860
+    },
+    {
+     "token": "listrik",
+     "startMs": 2400,
+     "endMs": 2780
+    },
+    {
+     "token": "melompat",
+     "startMs": 2780,
+     "endMs": 3440
+    },
+    {
+     "token": "menjadi",
+     "startMs": 3440,
+     "endMs": 3680
+    },
+    {
+     "token": "petir.",
+     "startMs": 3680,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Lompatan listrik itu memanaskan udara dengan sangat cepat.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Lompatan",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "listrik",
+     "startMs": 560,
+     "endMs": 1000
+    },
+    {
+     "token": "itu",
+     "startMs": 1000,
+     "endMs": 1440
+    },
+    {
+     "token": "memanaskan",
+     "startMs": 1440,
+     "endMs": 2440
+    },
+    {
+     "token": "udara",
+     "startMs": 2440,
+     "endMs": 2900
+    },
+    {
+     "token": "dengan",
+     "startMs": 2900,
+     "endMs": 3180
+    },
+    {
+     "token": "sangat",
+     "startMs": 3180,
+     "endMs": 3880
+    },
+    {
+     "token": "cepat.",
+     "startMs": 3880,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Udara panas mengembang mendadak, lalu terdengarlah suara guntur.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Udara",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "panas",
+     "startMs": 420,
+     "endMs": 940
+    },
+    {
+     "token": "mengembang",
+     "startMs": 940,
+     "endMs": 1480
+    },
+    {
+     "token": "mendadak,",
+     "startMs": 1480,
+     "endMs": 2320
+    },
+    {
+     "token": "lalu",
+     "startMs": 2460,
+     "endMs": 2900
+    },
+    {
+     "token": "terdengarlah",
+     "startMs": 2900,
+     "endMs": 3920
+    },
+    {
+     "token": "suara",
+     "startMs": 3920,
+     "endMs": 4280
+    },
+    {
+     "token": "guntur.",
+     "startMs": 4280,
+     "endMs": 4980
+    }
+   ]
+  },
+  {
+   "text": "Cahaya kilat berlari lebih cepat daripada suara guntur.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Cahaya",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "kilat",
+     "startMs": 460,
+     "endMs": 960
+    },
+    {
+     "token": "berlari",
+     "startMs": 960,
+     "endMs": 1560
+    },
+    {
+     "token": "lebih",
+     "startMs": 1560,
+     "endMs": 2040
+    },
+    {
+     "token": "cepat",
+     "startMs": 2040,
+     "endMs": 2680
+    },
+    {
+     "token": "daripada",
+     "startMs": 2680,
+     "endMs": 3220
+    },
+    {
+     "token": "suara",
+     "startMs": 3220,
+     "endMs": 3720
+    },
+    {
+     "token": "guntur.",
+     "startMs": 3720,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Karena itu, mata melihat kilat sebelum telinga mendengar guntur.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Karena",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "itu,",
+     "startMs": 440,
+     "endMs": 780
+    },
+    {
+     "token": "mata",
+     "startMs": 1180,
+     "endMs": 1720
+    },
+    {
+     "token": "melihat",
+     "startMs": 1720,
+     "endMs": 2060
+    },
+    {
+     "token": "kilat",
+     "startMs": 2060,
+     "endMs": 2640
+    },
+    {
+     "token": "sebelum",
+     "startMs": 2640,
+     "endMs": 3200
+    },
+    {
+     "token": "telinga",
+     "startMs": 3200,
+     "endMs": 3800
+    },
+    {
+     "token": "mendengar",
+     "startMs": 3800,
+     "endMs": 4300
+    },
+    {
+     "token": "guntur.",
+     "startMs": 4300,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Saat guntur terdengar, tetaplah di dalam, jauh dari jendela.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "guntur",
+     "startMs": 420,
+     "endMs": 860
+    },
+    {
+     "token": "terdengar,",
+     "startMs": 860,
+     "endMs": 1560
+    },
+    {
+     "token": "tetaplah",
+     "startMs": 1900,
+     "endMs": 2480
+    },
+    {
+     "token": "di",
+     "startMs": 2480,
+     "endMs": 2620
+    },
+    {
+     "token": "dalam,",
+     "startMs": 2620,
+     "endMs": 2900
+    },
+    {
+     "token": "jauh",
+     "startMs": 3420,
+     "endMs": 3920
+    },
+    {
+     "token": "dari",
+     "startMs": 3920,
+     "endMs": 4100
+    },
+    {
+     "token": "jendela.",
+     "startMs": 4100,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Tunggu sampai guntur lama berhenti, baru bermain di luar lagi.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Tunggu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "sampai",
+     "startMs": 380,
+     "endMs": 780
+    },
+    {
+     "token": "guntur",
+     "startMs": 780,
+     "endMs": 1480
+    },
+    {
+     "token": "lama",
+     "startMs": 1480,
+     "endMs": 1740
+    },
+    {
+     "token": "berhenti,",
+     "startMs": 1740,
+     "endMs": 2320
+    },
+    {
+     "token": "baru",
+     "startMs": 2780,
+     "endMs": 3120
+    },
+    {
+     "token": "bermain",
+     "startMs": 3120,
+     "endMs": 3620
+    },
+    {
+     "token": "di",
+     "startMs": 3620,
+     "endMs": 3780
+    },
+    {
+     "token": "luar",
+     "startMs": 3780,
+     "endMs": 4080
+    },
+    {
+     "token": "lagi.",
+     "startMs": 4080,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Hujan reda, langit cerah, Bimo tersenyum bersama Ibu.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Hujan",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "reda,",
+     "startMs": 440,
+     "endMs": 780
+    },
+    {
+     "token": "langit",
+     "startMs": 1360,
+     "endMs": 1640
+    },
+    {
+     "token": "cerah,",
+     "startMs": 1640,
+     "endMs": 1940
+    },
+    {
+     "token": "Bimo",
+     "startMs": 2680,
+     "endMs": 3100
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 3100,
+     "endMs": 3760
+    },
+    {
+     "token": "bersama",
+     "startMs": 3760,
+     "endMs": 4340
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 4340,
+     "endMs": 4620
+    }
+   ]
+  }
+ ]
+}

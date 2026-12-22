@@ -1,0 +1,527 @@
+{
+ "version": 1,
+ "id": "jaring-laba-laba-yang-kuat",
+ "title": "Jaring Laba-Laba yang Kuat",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Dika melihat jaring berkilau di pagar bambu kebun.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Dika",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "melihat",
+     "startMs": 460,
+     "endMs": 940
+    },
+    {
+     "token": "jaring",
+     "startMs": 940,
+     "endMs": 1460
+    },
+    {
+     "token": "berkilau",
+     "startMs": 1460,
+     "endMs": 2280
+    },
+    {
+     "token": "di",
+     "startMs": 2280,
+     "endMs": 2500
+    },
+    {
+     "token": "pagar",
+     "startMs": 2500,
+     "endMs": 3140
+    },
+    {
+     "token": "bambu",
+     "startMs": 3140,
+     "endMs": 3580
+    },
+    {
+     "token": "kebun.",
+     "startMs": 3580,
+     "endMs": 3980
+    }
+   ]
+  },
+  {
+   "text": "Seekor laba-laba cokelat duduk diam di tengah jaring.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Seekor",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "laba-laba",
+     "startMs": 580,
+     "endMs": 1100
+    },
+    {
+     "token": "cokelat",
+     "startMs": 1100,
+     "endMs": 1680
+    },
+    {
+     "token": "duduk",
+     "startMs": 2020,
+     "endMs": 2400
+    },
+    {
+     "token": "diam",
+     "startMs": 2400,
+     "endMs": 2820
+    },
+    {
+     "token": "di",
+     "startMs": 2820,
+     "endMs": 3200
+    },
+    {
+     "token": "tengah",
+     "startMs": 3200,
+     "endMs": 3780
+    },
+    {
+     "token": "jaring.",
+     "startMs": 3780,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Benang halus keluar dari ujung perut laba-laba kecil.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Benang",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "halus",
+     "startMs": 520,
+     "endMs": 1080
+    },
+    {
+     "token": "keluar",
+     "startMs": 1080,
+     "endMs": 1540
+    },
+    {
+     "token": "dari",
+     "startMs": 1540,
+     "endMs": 1960
+    },
+    {
+     "token": "ujung",
+     "startMs": 1960,
+     "endMs": 2560
+    },
+    {
+     "token": "perut",
+     "startMs": 2560,
+     "endMs": 3140
+    },
+    {
+     "token": "laba-laba",
+     "startMs": 3140,
+     "endMs": 3620
+    },
+    {
+     "token": "kecil.",
+     "startMs": 3620,
+     "endMs": 4100
+    }
+   ]
+  },
+  {
+   "text": "Ia membuat benang rangka dari daun ke bambu.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "membuat",
+     "startMs": 460,
+     "endMs": 760
+    },
+    {
+     "token": "benang",
+     "startMs": 760,
+     "endMs": 1220
+    },
+    {
+     "token": "rangka",
+     "startMs": 1220,
+     "endMs": 1740
+    },
+    {
+     "token": "dari",
+     "startMs": 1740,
+     "endMs": 2140
+    },
+    {
+     "token": "daun",
+     "startMs": 2140,
+     "endMs": 2720
+    },
+    {
+     "token": "ke",
+     "startMs": 2720,
+     "endMs": 3030
+    },
+    {
+     "token": "bambu.",
+     "startMs": 3030,
+     "endMs": 3340
+    }
+   ]
+  },
+  {
+   "text": "Lalu benang jari-jari menyebar seperti roda sepeda besar.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Lalu",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "benang",
+     "startMs": 500,
+     "endMs": 1080
+    },
+    {
+     "token": "jari-jari",
+     "startMs": 1080,
+     "endMs": 1760
+    },
+    {
+     "token": "menyebar",
+     "startMs": 1760,
+     "endMs": 2420
+    },
+    {
+     "token": "seperti",
+     "startMs": 2420,
+     "endMs": 2940
+    },
+    {
+     "token": "roda",
+     "startMs": 2940,
+     "endMs": 3600
+    },
+    {
+     "token": "sepeda",
+     "startMs": 3600,
+     "endMs": 4080
+    },
+    {
+     "token": "besar.",
+     "startMs": 4080,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Benang melingkar yang lengket dipasang memutar perlahan sekali.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Benang",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "melingkar",
+     "startMs": 540,
+     "endMs": 1100
+    },
+    {
+     "token": "yang",
+     "startMs": 1100,
+     "endMs": 1320
+    },
+    {
+     "token": "lengket",
+     "startMs": 1320,
+     "endMs": 2060
+    },
+    {
+     "token": "dipasang",
+     "startMs": 2060,
+     "endMs": 2940
+    },
+    {
+     "token": "memutar",
+     "startMs": 2940,
+     "endMs": 3600
+    },
+    {
+     "token": "perlahan",
+     "startMs": 3600,
+     "endMs": 4500
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4500,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Jaring tipis ini kuat dan lentur ditiup angin.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Jaring",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "tipis",
+     "startMs": 400,
+     "endMs": 860
+    },
+    {
+     "token": "ini",
+     "startMs": 860,
+     "endMs": 1140
+    },
+    {
+     "token": "kuat",
+     "startMs": 1140,
+     "endMs": 1920
+    },
+    {
+     "token": "dan",
+     "startMs": 1920,
+     "endMs": 2180
+    },
+    {
+     "token": "lentur",
+     "startMs": 2180,
+     "endMs": 3060
+    },
+    {
+     "token": "ditiup",
+     "startMs": 3060,
+     "endMs": 3600
+    },
+    {
+     "token": "angin.",
+     "startMs": 3600,
+     "endMs": 3940
+    }
+   ]
+  },
+  {
+   "text": "Embun pagi membuat setiap benang berkilau seperti manik.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Embun",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "pagi",
+     "startMs": 360,
+     "endMs": 840
+    },
+    {
+     "token": "membuat",
+     "startMs": 840,
+     "endMs": 1280
+    },
+    {
+     "token": "setiap",
+     "startMs": 1280,
+     "endMs": 2080
+    },
+    {
+     "token": "benang",
+     "startMs": 2080,
+     "endMs": 2500
+    },
+    {
+     "token": "berkilau",
+     "startMs": 2500,
+     "endMs": 3260
+    },
+    {
+     "token": "seperti",
+     "startMs": 3260,
+     "endMs": 3560
+    },
+    {
+     "token": "manik.",
+     "startMs": 3560,
+     "endMs": 4080
+    }
+   ]
+  },
+  {
+   "text": "Seekor nyamuk kecil tersangkut pada benang lengket itu.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Seekor",
+     "startMs": 0,
+     "endMs": 860
+    },
+    {
+     "token": "nyamuk",
+     "startMs": 860,
+     "endMs": 1180
+    },
+    {
+     "token": "kecil",
+     "startMs": 1180,
+     "endMs": 1660
+    },
+    {
+     "token": "tersangkut",
+     "startMs": 1800,
+     "endMs": 2560
+    },
+    {
+     "token": "pada",
+     "startMs": 2560,
+     "endMs": 2860
+    },
+    {
+     "token": "benang",
+     "startMs": 2860,
+     "endMs": 3420
+    },
+    {
+     "token": "lengket",
+     "startMs": 3420,
+     "endMs": 3860
+    },
+    {
+     "token": "itu.",
+     "startMs": 3860,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Laba-laba merasakan getaran benang lalu mendekat hati-hati sekali.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Laba-laba",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "merasakan",
+     "startMs": 660,
+     "endMs": 1280
+    },
+    {
+     "token": "getaran",
+     "startMs": 1280,
+     "endMs": 1760
+    },
+    {
+     "token": "benang",
+     "startMs": 1760,
+     "endMs": 2340
+    },
+    {
+     "token": "lalu",
+     "startMs": 2500,
+     "endMs": 2900
+    },
+    {
+     "token": "mendekat",
+     "startMs": 2900,
+     "endMs": 3720
+    },
+    {
+     "token": "hati-hati",
+     "startMs": 3720,
+     "endMs": 4400
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4400,
+     "endMs": 4800
+    }
+   ]
+  },
+  {
+   "text": "Dika tersenyum, jaring kecil itu karya hebat sekali.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Dika",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 380,
+     "endMs": 860
+    },
+    {
+     "token": "jaring",
+     "startMs": 1420,
+     "endMs": 1660
+    },
+    {
+     "token": "kecil",
+     "startMs": 1660,
+     "endMs": 2020
+    },
+    {
+     "token": "itu",
+     "startMs": 2020,
+     "endMs": 2420
+    },
+    {
+     "token": "karya",
+     "startMs": 2420,
+     "endMs": 3060
+    },
+    {
+     "token": "hebat",
+     "startMs": 3060,
+     "endMs": 3800
+    },
+    {
+     "token": "sekali.",
+     "startMs": 3800,
+     "endMs": 4180
+    }
+   ]
+  }
+ ]
+}

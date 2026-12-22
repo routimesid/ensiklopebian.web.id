@@ -1,0 +1,542 @@
+{
+ "version": 1,
+ "id": "komodo-naga-dari-indonesia",
+ "title": "Komodo, Naga dari Indonesia",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Laras berjalan bersama pemandu di Pulau Rinca yang cerah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Laras",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "berjalan",
+     "startMs": 560,
+     "endMs": 1060
+    },
+    {
+     "token": "bersama",
+     "startMs": 1060,
+     "endMs": 1660
+    },
+    {
+     "token": "pemandu",
+     "startMs": 1660,
+     "endMs": 2380
+    },
+    {
+     "token": "di",
+     "startMs": 2380,
+     "endMs": 2600
+    },
+    {
+     "token": "Pulau",
+     "startMs": 2600,
+     "endMs": 3100
+    },
+    {
+     "token": "Rinca",
+     "startMs": 3100,
+     "endMs": 3560
+    },
+    {
+     "token": "yang",
+     "startMs": 3560,
+     "endMs": 3800
+    },
+    {
+     "token": "cerah.",
+     "startMs": 3800,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Dari jauh, mereka melihat seekor komodo besar beristirahat.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Dari",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "jauh,",
+     "startMs": 320,
+     "endMs": 1100
+    },
+    {
+     "token": "mereka",
+     "startMs": 1100,
+     "endMs": 1300
+    },
+    {
+     "token": "melihat",
+     "startMs": 1300,
+     "endMs": 1760
+    },
+    {
+     "token": "seekor",
+     "startMs": 1760,
+     "endMs": 2300
+    },
+    {
+     "token": "komodo",
+     "startMs": 2300,
+     "endMs": 2800
+    },
+    {
+     "token": "besar",
+     "startMs": 2800,
+     "endMs": 3340
+    },
+    {
+     "token": "beristirahat.",
+     "startMs": 3340,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Komodo adalah kadal terbesar yang masih hidup di dunia.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Komodo",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "adalah",
+     "startMs": 500,
+     "endMs": 1020
+    },
+    {
+     "token": "kadal",
+     "startMs": 1020,
+     "endMs": 1840
+    },
+    {
+     "token": "terbesar",
+     "startMs": 1840,
+     "endMs": 2640
+    },
+    {
+     "token": "yang",
+     "startMs": 2640,
+     "endMs": 2800
+    },
+    {
+     "token": "masih",
+     "startMs": 2800,
+     "endMs": 3280
+    },
+    {
+     "token": "hidup",
+     "startMs": 3280,
+     "endMs": 3780
+    },
+    {
+     "token": "di",
+     "startMs": 3780,
+     "endMs": 3920
+    },
+    {
+     "token": "dunia.",
+     "startMs": 3920,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Ia hanya hidup liar di beberapa pulau Indonesia timur.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "hanya",
+     "startMs": 300,
+     "endMs": 680
+    },
+    {
+     "token": "hidup",
+     "startMs": 680,
+     "endMs": 1200
+    },
+    {
+     "token": "liar",
+     "startMs": 1200,
+     "endMs": 1660
+    },
+    {
+     "token": "di",
+     "startMs": 1660,
+     "endMs": 1940
+    },
+    {
+     "token": "beberapa",
+     "startMs": 1940,
+     "endMs": 2480
+    },
+    {
+     "token": "pulau",
+     "startMs": 2480,
+     "endMs": 3040
+    },
+    {
+     "token": "Indonesia",
+     "startMs": 3040,
+     "endMs": 3540
+    },
+    {
+     "token": "timur.",
+     "startMs": 3540,
+     "endMs": 4100
+    }
+   ]
+  },
+  {
+   "text": "Tubuhnya panjang, ekornya kuat, kulitnya kasar bersisik cokelat.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Tubuhnya",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "panjang,",
+     "startMs": 480,
+     "endMs": 1100
+    },
+    {
+     "token": "ekornya",
+     "startMs": 1680,
+     "endMs": 2060
+    },
+    {
+     "token": "kuat,",
+     "startMs": 2060,
+     "endMs": 2720
+    },
+    {
+     "token": "kulitnya",
+     "startMs": 3160,
+     "endMs": 3680
+    },
+    {
+     "token": "kasar",
+     "startMs": 3680,
+     "endMs": 4400
+    },
+    {
+     "token": "bersisik",
+     "startMs": 4400,
+     "endMs": 4980
+    },
+    {
+     "token": "cokelat.",
+     "startMs": 4980,
+     "endMs": 5400
+    }
+   ]
+  },
+  {
+   "text": "Lidahnya panjang, kuning, dan bercabang seperti huruf Y.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Lidahnya",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "panjang,",
+     "startMs": 660,
+     "endMs": 1440
+    },
+    {
+     "token": "kuning,",
+     "startMs": 1900,
+     "endMs": 2400
+    },
+    {
+     "token": "dan",
+     "startMs": 2560,
+     "endMs": 2720
+    },
+    {
+     "token": "bercabang",
+     "startMs": 2720,
+     "endMs": 3660
+    },
+    {
+     "token": "seperti",
+     "startMs": 3660,
+     "endMs": 3920
+    },
+    {
+     "token": "huruf",
+     "startMs": 3920,
+     "endMs": 4360
+    },
+    {
+     "token": "Y.",
+     "startMs": 4360,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Lidah itu membantu komodo mencium bau dari jauh.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Lidah",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "itu",
+     "startMs": 360,
+     "endMs": 660
+    },
+    {
+     "token": "membantu",
+     "startMs": 660,
+     "endMs": 1220
+    },
+    {
+     "token": "komodo",
+     "startMs": 1220,
+     "endMs": 1680
+    },
+    {
+     "token": "mencium",
+     "startMs": 1680,
+     "endMs": 2140
+    },
+    {
+     "token": "bau",
+     "startMs": 2140,
+     "endMs": 2640
+    },
+    {
+     "token": "dari",
+     "startMs": 2640,
+     "endMs": 2920
+    },
+    {
+     "token": "jauh.",
+     "startMs": 2920,
+     "endMs": 3580
+    }
+   ]
+  },
+  {
+   "text": "Komodo suka berjemur agar tubuhnya hangat dan aktif.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Komodo",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "suka",
+     "startMs": 520,
+     "endMs": 1080
+    },
+    {
+     "token": "berjemur",
+     "startMs": 1080,
+     "endMs": 1920
+    },
+    {
+     "token": "agar",
+     "startMs": 2060,
+     "endMs": 2540
+    },
+    {
+     "token": "tubuhnya",
+     "startMs": 2540,
+     "endMs": 3060
+    },
+    {
+     "token": "hangat",
+     "startMs": 3060,
+     "endMs": 3700
+    },
+    {
+     "token": "dan",
+     "startMs": 3700,
+     "endMs": 3900
+    },
+    {
+     "token": "aktif.",
+     "startMs": 3900,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Ia berjalan perlahan, tetapi bisa bergerak cepat sebentar.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "berjalan",
+     "startMs": 340,
+     "endMs": 1020
+    },
+    {
+     "token": "perlahan,",
+     "startMs": 1020,
+     "endMs": 1960
+    },
+    {
+     "token": "tetapi",
+     "startMs": 1960,
+     "endMs": 2580
+    },
+    {
+     "token": "bisa",
+     "startMs": 2580,
+     "endMs": 3120
+    },
+    {
+     "token": "bergerak",
+     "startMs": 3120,
+     "endMs": 3700
+    },
+    {
+     "token": "cepat",
+     "startMs": 3700,
+     "endMs": 4220
+    },
+    {
+     "token": "sebentar.",
+     "startMs": 4220,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Pengunjung harus menjaga jarak dan mengikuti pemandu selalu.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Pengunjung",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "harus",
+     "startMs": 520,
+     "endMs": 840
+    },
+    {
+     "token": "menjaga",
+     "startMs": 840,
+     "endMs": 1380
+    },
+    {
+     "token": "jarak",
+     "startMs": 1380,
+     "endMs": 2020
+    },
+    {
+     "token": "dan",
+     "startMs": 2020,
+     "endMs": 2360
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 2360,
+     "endMs": 3040
+    },
+    {
+     "token": "pemandu",
+     "startMs": 3040,
+     "endMs": 3640
+    },
+    {
+     "token": "selalu.",
+     "startMs": 3640,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Laras melambai dari jauh, “Sampai jumpa, komodo hebat!”",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Laras",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "melambai",
+     "startMs": 480,
+     "endMs": 1060
+    },
+    {
+     "token": "dari",
+     "startMs": 1060,
+     "endMs": 1240
+    },
+    {
+     "token": "jauh,",
+     "startMs": 1240,
+     "endMs": 2120
+    },
+    {
+     "token": "“Sampai",
+     "startMs": 2120,
+     "endMs": 2380
+    },
+    {
+     "token": "jumpa,",
+     "startMs": 2380,
+     "endMs": 3020
+    },
+    {
+     "token": "komodo",
+     "startMs": 3140,
+     "endMs": 3540
+    },
+    {
+     "token": "hebat!”",
+     "startMs": 3540,
+     "endMs": 4100
+    }
+   ]
+  }
+ ]
+}

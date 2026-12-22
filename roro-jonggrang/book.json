@@ -1,0 +1,542 @@
+{
+ "version": 1,
+ "id": "roro-jonggrang",
+ "title": "Roro Jonggrang",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di dekat Prambanan tinggalah Putri Roro Jonggrang yang cerdik.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "dekat",
+     "startMs": 300,
+     "endMs": 740
+    },
+    {
+     "token": "Prambanan",
+     "startMs": 740,
+     "endMs": 1460
+    },
+    {
+     "token": "tinggalah",
+     "startMs": 1700,
+     "endMs": 2160
+    },
+    {
+     "token": "Putri",
+     "startMs": 2160,
+     "endMs": 2780
+    },
+    {
+     "token": "Roro",
+     "startMs": 2780,
+     "endMs": 3140
+    },
+    {
+     "token": "Jonggrang",
+     "startMs": 3140,
+     "endMs": 3720
+    },
+    {
+     "token": "yang",
+     "startMs": 3720,
+     "endMs": 3940
+    },
+    {
+     "token": "cerdik.",
+     "startMs": 3940,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Pangeran Bandung Bondowoso datang membawa bunga melati putih.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Pangeran",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "Bandung",
+     "startMs": 600,
+     "endMs": 1120
+    },
+    {
+     "token": "Bondowoso",
+     "startMs": 1120,
+     "endMs": 1800
+    },
+    {
+     "token": "datang",
+     "startMs": 1800,
+     "endMs": 2720
+    },
+    {
+     "token": "membawa",
+     "startMs": 2720,
+     "endMs": 3200
+    },
+    {
+     "token": "bunga",
+     "startMs": 3200,
+     "endMs": 3840
+    },
+    {
+     "token": "melati",
+     "startMs": 3840,
+     "endMs": 4260
+    },
+    {
+     "token": "putih.",
+     "startMs": 4260,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "“Buatkan seribu candi dalam semalam,” kata Roro sambil tersenyum.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Buatkan",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "seribu",
+     "startMs": 660,
+     "endMs": 1260
+    },
+    {
+     "token": "candi",
+     "startMs": 1260,
+     "endMs": 1720
+    },
+    {
+     "token": "dalam",
+     "startMs": 1720,
+     "endMs": 1920
+    },
+    {
+     "token": "semalam,”",
+     "startMs": 1920,
+     "endMs": 2440
+    },
+    {
+     "token": "kata",
+     "startMs": 2880,
+     "endMs": 3220
+    },
+    {
+     "token": "Roro",
+     "startMs": 3220,
+     "endMs": 3560
+    },
+    {
+     "token": "sambil",
+     "startMs": 3560,
+     "endMs": 4020
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 4020,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Bandung duduk bersila dan memanggil para jin penolong.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Bandung",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "duduk",
+     "startMs": 680,
+     "endMs": 1160
+    },
+    {
+     "token": "bersila",
+     "startMs": 1160,
+     "endMs": 1760
+    },
+    {
+     "token": "dan",
+     "startMs": 1760,
+     "endMs": 2360
+    },
+    {
+     "token": "memanggil",
+     "startMs": 2360,
+     "endMs": 3260
+    },
+    {
+     "token": "para",
+     "startMs": 3260,
+     "endMs": 3540
+    },
+    {
+     "token": "jin",
+     "startMs": 3540,
+     "endMs": 4000
+    },
+    {
+     "token": "penolong.",
+     "startMs": 4000,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Para jin menyusun batu abu-abu menjadi candi tinggi.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Para",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "jin",
+     "startMs": 260,
+     "endMs": 800
+    },
+    {
+     "token": "menyusun",
+     "startMs": 800,
+     "endMs": 1460
+    },
+    {
+     "token": "batu",
+     "startMs": 1460,
+     "endMs": 1940
+    },
+    {
+     "token": "abu-abu",
+     "startMs": 1940,
+     "endMs": 2600
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2600,
+     "endMs": 2900
+    },
+    {
+     "token": "candi",
+     "startMs": 2900,
+     "endMs": 3840
+    },
+    {
+     "token": "tinggi.",
+     "startMs": 3840,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Candi demi candi berdiri di bawah langit berbintang.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Candi",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "demi",
+     "startMs": 520,
+     "endMs": 820
+    },
+    {
+     "token": "candi",
+     "startMs": 820,
+     "endMs": 1280
+    },
+    {
+     "token": "berdiri",
+     "startMs": 1280,
+     "endMs": 1940
+    },
+    {
+     "token": "di",
+     "startMs": 1940,
+     "endMs": 2180
+    },
+    {
+     "token": "bawah",
+     "startMs": 2180,
+     "endMs": 2620
+    },
+    {
+     "token": "langit",
+     "startMs": 2620,
+     "endMs": 3120
+    },
+    {
+     "token": "berbintang.",
+     "startMs": 3120,
+     "endMs": 3820
+    }
+   ]
+  },
+  {
+   "text": "Roro khawatir melihat candi hampir selesai sebelum pagi.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Roro",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "khawatir",
+     "startMs": 500,
+     "endMs": 1280
+    },
+    {
+     "token": "melihat",
+     "startMs": 1280,
+     "endMs": 1700
+    },
+    {
+     "token": "candi",
+     "startMs": 1700,
+     "endMs": 2360
+    },
+    {
+     "token": "hampir",
+     "startMs": 2360,
+     "endMs": 2820
+    },
+    {
+     "token": "selesai",
+     "startMs": 2820,
+     "endMs": 3360
+    },
+    {
+     "token": "sebelum",
+     "startMs": 3360,
+     "endMs": 3760
+    },
+    {
+     "token": "pagi.",
+     "startMs": 3760,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Ia meminta dayang menumbuk lesung dan menyalakan api.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "meminta",
+     "startMs": 440,
+     "endMs": 740
+    },
+    {
+     "token": "dayang",
+     "startMs": 740,
+     "endMs": 1280
+    },
+    {
+     "token": "menumbuk",
+     "startMs": 1280,
+     "endMs": 1960
+    },
+    {
+     "token": "lesung",
+     "startMs": 1960,
+     "endMs": 2480
+    },
+    {
+     "token": "dan",
+     "startMs": 2480,
+     "endMs": 2840
+    },
+    {
+     "token": "menyalakan",
+     "startMs": 2840,
+     "endMs": 3620
+    },
+    {
+     "token": "api.",
+     "startMs": 3620,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Ayam berkokok karena langit timur mulai terang kemerahan.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Ayam",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "berkokok",
+     "startMs": 500,
+     "endMs": 1160
+    },
+    {
+     "token": "karena",
+     "startMs": 1160,
+     "endMs": 1580
+    },
+    {
+     "token": "langit",
+     "startMs": 1580,
+     "endMs": 2360
+    },
+    {
+     "token": "timur",
+     "startMs": 2360,
+     "endMs": 2700
+    },
+    {
+     "token": "mulai",
+     "startMs": 2700,
+     "endMs": 3100
+    },
+    {
+     "token": "terang",
+     "startMs": 3100,
+     "endMs": 3660
+    },
+    {
+     "token": "kemerahan.",
+     "startMs": 3660,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Para jin pergi, candi terakhir belum selesai dibangun.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Para",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "jin",
+     "startMs": 340,
+     "endMs": 780
+    },
+    {
+     "token": "pergi,",
+     "startMs": 780,
+     "endMs": 1480
+    },
+    {
+     "token": "candi",
+     "startMs": 1900,
+     "endMs": 2280
+    },
+    {
+     "token": "terakhir",
+     "startMs": 2280,
+     "endMs": 2860
+    },
+    {
+     "token": "belum",
+     "startMs": 2860,
+     "endMs": 3220
+    },
+    {
+     "token": "selesai",
+     "startMs": 3220,
+     "endMs": 3820
+    },
+    {
+     "token": "dibangun.",
+     "startMs": 3820,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Roro meminta maaf, lalu mereka menyelesaikan candi bersama warga.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Roro",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "meminta",
+     "startMs": 400,
+     "endMs": 880
+    },
+    {
+     "token": "maaf,",
+     "startMs": 880,
+     "endMs": 1640
+    },
+    {
+     "token": "lalu",
+     "startMs": 1880,
+     "endMs": 2240
+    },
+    {
+     "token": "mereka",
+     "startMs": 2240,
+     "endMs": 2560
+    },
+    {
+     "token": "menyelesaikan",
+     "startMs": 2560,
+     "endMs": 3160
+    },
+    {
+     "token": "candi",
+     "startMs": 3160,
+     "endMs": 3840
+    },
+    {
+     "token": "bersama",
+     "startMs": 3840,
+     "endMs": 4200
+    },
+    {
+     "token": "warga.",
+     "startMs": 4200,
+     "endMs": 4740
+    }
+   ]
+  }
+ ]
+}

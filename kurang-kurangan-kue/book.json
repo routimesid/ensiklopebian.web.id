@@ -1,0 +1,547 @@
+{
+ "version": 1,
+ "id": "kurang-kurangan-kue",
+ "title": "Kurang-Kurangan Kue",
+ "locale": "id-ID",
+ "category": "calistung",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Ibu meletakkan sembilan kue cokelat kecil di piring Dita.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 400,
+     "endMs": 1300
+    },
+    {
+     "token": "sembilan",
+     "startMs": 1300,
+     "endMs": 2100
+    },
+    {
+     "token": "kue",
+     "startMs": 2100,
+     "endMs": 2540
+    },
+    {
+     "token": "cokelat",
+     "startMs": 2540,
+     "endMs": 2900
+    },
+    {
+     "token": "kecil",
+     "startMs": 2900,
+     "endMs": 3480
+    },
+    {
+     "token": "di",
+     "startMs": 3480,
+     "endMs": 3920
+    },
+    {
+     "token": "piring",
+     "startMs": 3920,
+     "endMs": 4380
+    },
+    {
+     "token": "Dita.",
+     "startMs": 4380,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Dita menghitung kuenya pelan-pelan, satu sampai sembilan.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Dita",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "menghitung",
+     "startMs": 420,
+     "endMs": 920
+    },
+    {
+     "token": "kuenya",
+     "startMs": 920,
+     "endMs": 1420
+    },
+    {
+     "token": "pelan-pelan,",
+     "startMs": 1420,
+     "endMs": 2240
+    },
+    {
+     "token": "satu",
+     "startMs": 2540,
+     "endMs": 2940
+    },
+    {
+     "token": "sampai",
+     "startMs": 2940,
+     "endMs": 3520
+    },
+    {
+     "token": "sembilan.",
+     "startMs": 3520,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Dita memberi tiga kue kepada Rani, tersisa enam.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Dita",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "memberi",
+     "startMs": 460,
+     "endMs": 1040
+    },
+    {
+     "token": "tiga",
+     "startMs": 1040,
+     "endMs": 1480
+    },
+    {
+     "token": "kue",
+     "startMs": 1480,
+     "endMs": 1980
+    },
+    {
+     "token": "kepada",
+     "startMs": 1980,
+     "endMs": 2280
+    },
+    {
+     "token": "Rani,",
+     "startMs": 2280,
+     "endMs": 2580
+    },
+    {
+     "token": "tersisa",
+     "startMs": 2920,
+     "endMs": 3420
+    },
+    {
+     "token": "enam.",
+     "startMs": 3420,
+     "endMs": 4000
+    }
+   ]
+  },
+  {
+   "text": "Ia memberi dua kue kepada Bimo, tersisa empat.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "memberi",
+     "startMs": 440,
+     "endMs": 940
+    },
+    {
+     "token": "dua",
+     "startMs": 940,
+     "endMs": 1300
+    },
+    {
+     "token": "kue",
+     "startMs": 1300,
+     "endMs": 1860
+    },
+    {
+     "token": "kepada",
+     "startMs": 1860,
+     "endMs": 2060
+    },
+    {
+     "token": "Bimo,",
+     "startMs": 2060,
+     "endMs": 2480
+    },
+    {
+     "token": "tersisa",
+     "startMs": 2960,
+     "endMs": 3420
+    },
+    {
+     "token": "empat.",
+     "startMs": 3420,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Dita makan satu kue, sekarang tersisa tiga kue.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Dita",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "makan",
+     "startMs": 460,
+     "endMs": 740
+    },
+    {
+     "token": "satu",
+     "startMs": 740,
+     "endMs": 1140
+    },
+    {
+     "token": "kue,",
+     "startMs": 1140,
+     "endMs": 1540
+    },
+    {
+     "token": "sekarang",
+     "startMs": 1940,
+     "endMs": 2340
+    },
+    {
+     "token": "tersisa",
+     "startMs": 2340,
+     "endMs": 3080
+    },
+    {
+     "token": "tiga",
+     "startMs": 3080,
+     "endMs": 3640
+    },
+    {
+     "token": "kue.",
+     "startMs": 3640,
+     "endMs": 4000
+    }
+   ]
+  },
+  {
+   "text": "Ia memberi dua kue kepada Ibu, tersisa satu.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "memberi",
+     "startMs": 400,
+     "endMs": 900
+    },
+    {
+     "token": "dua",
+     "startMs": 900,
+     "endMs": 1300
+    },
+    {
+     "token": "kue",
+     "startMs": 1300,
+     "endMs": 1860
+    },
+    {
+     "token": "kepada",
+     "startMs": 1860,
+     "endMs": 2080
+    },
+    {
+     "token": "Ibu,",
+     "startMs": 2080,
+     "endMs": 2480
+    },
+    {
+     "token": "tersisa",
+     "startMs": 2980,
+     "endMs": 3640
+    },
+    {
+     "token": "satu.",
+     "startMs": 3640,
+     "endMs": 4100
+    }
+   ]
+  },
+  {
+   "text": "Dita memberi satu kue terakhir kepada Rani, piringnya kosong.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Dita",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "memberi",
+     "startMs": 520,
+     "endMs": 1080
+    },
+    {
+     "token": "satu",
+     "startMs": 1080,
+     "endMs": 1600
+    },
+    {
+     "token": "kue",
+     "startMs": 1600,
+     "endMs": 1920
+    },
+    {
+     "token": "terakhir",
+     "startMs": 1920,
+     "endMs": 2360
+    },
+    {
+     "token": "kepada",
+     "startMs": 2360,
+     "endMs": 2660
+    },
+    {
+     "token": "Rani,",
+     "startMs": 2660,
+     "endMs": 3120
+    },
+    {
+     "token": "piringnya",
+     "startMs": 3840,
+     "endMs": 4220
+    },
+    {
+     "token": "kosong.",
+     "startMs": 4220,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Piring Dita kosong, tetapi hatinya terasa gembira sekali.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Piring",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "Dita",
+     "startMs": 300,
+     "endMs": 820
+    },
+    {
+     "token": "kosong,",
+     "startMs": 820,
+     "endMs": 1340
+    },
+    {
+     "token": "tetapi",
+     "startMs": 1460,
+     "endMs": 1980
+    },
+    {
+     "token": "hatinya",
+     "startMs": 1980,
+     "endMs": 2840
+    },
+    {
+     "token": "terasa",
+     "startMs": 2840,
+     "endMs": 3320
+    },
+    {
+     "token": "gembira",
+     "startMs": 3320,
+     "endMs": 4220
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4220,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Rani, Bimo, dan Ibu tersenyum. Semua kebagian kue.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Rani,",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "Bimo,",
+     "startMs": 940,
+     "endMs": 1220
+    },
+    {
+     "token": "dan",
+     "startMs": 1220,
+     "endMs": 1580
+    },
+    {
+     "token": "Ibu",
+     "startMs": 1580,
+     "endMs": 2000
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 2000,
+     "endMs": 2660
+    },
+    {
+     "token": "Semua",
+     "startMs": 3260,
+     "endMs": 3620
+    },
+    {
+     "token": "kebagian",
+     "startMs": 3620,
+     "endMs": 4220
+    },
+    {
+     "token": "kue.",
+     "startMs": 4220,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Ibu meletakkan enam kue baru. Dua untuk Rani. Berapa tersisa?",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 380,
+     "endMs": 1260
+    },
+    {
+     "token": "enam",
+     "startMs": 1260,
+     "endMs": 1700
+    },
+    {
+     "token": "kue",
+     "startMs": 1700,
+     "endMs": 2080
+    },
+    {
+     "token": "baru.",
+     "startMs": 2080,
+     "endMs": 2420
+    },
+    {
+     "token": "Dua",
+     "startMs": 2920,
+     "endMs": 3240
+    },
+    {
+     "token": "untuk",
+     "startMs": 3240,
+     "endMs": 3680
+    },
+    {
+     "token": "Rani.",
+     "startMs": 3680,
+     "endMs": 4120
+    },
+    {
+     "token": "Berapa",
+     "startMs": 4720,
+     "endMs": 5020
+    },
+    {
+     "token": "tersisa?",
+     "startMs": 5020,
+     "endMs": 5500
+    }
+   ]
+  },
+  {
+   "text": "Enam kurang dua sama dengan empat. Hebat, kamu bisa!",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Enam",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "kurang",
+     "startMs": 480,
+     "endMs": 880
+    },
+    {
+     "token": "dua",
+     "startMs": 880,
+     "endMs": 1200
+    },
+    {
+     "token": "sama",
+     "startMs": 1200,
+     "endMs": 1660
+    },
+    {
+     "token": "dengan",
+     "startMs": 1660,
+     "endMs": 1940
+    },
+    {
+     "token": "empat.",
+     "startMs": 1940,
+     "endMs": 2560
+    },
+    {
+     "token": "Hebat,",
+     "startMs": 2940,
+     "endMs": 3400
+    },
+    {
+     "token": "kamu",
+     "startMs": 3680,
+     "endMs": 3860
+    },
+    {
+     "token": "bisa!",
+     "startMs": 3860,
+     "endMs": 4240
+    }
+   ]
+  }
+ ]
+}

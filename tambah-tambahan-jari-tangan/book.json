@@ -1,0 +1,542 @@
+{
+ "version": 1,
+ "id": "tambah-tambahan-jari-tangan",
+ "title": "Tambah-Tambahan Jari Tangan",
+ "locale": "id-ID",
+ "category": "calistung",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Sinta belajar tambah-tambahan memakai jari tangannya di kelas pagi ini.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "belajar",
+     "startMs": 500,
+     "endMs": 980
+    },
+    {
+     "token": "tambah-tambahan",
+     "startMs": 980,
+     "endMs": 2080
+    },
+    {
+     "token": "memakai",
+     "startMs": 2080,
+     "endMs": 2560
+    },
+    {
+     "token": "jari",
+     "startMs": 2560,
+     "endMs": 3020
+    },
+    {
+     "token": "tangannya",
+     "startMs": 3020,
+     "endMs": 3560
+    },
+    {
+     "token": "di",
+     "startMs": 3560,
+     "endMs": 3860
+    },
+    {
+     "token": "kelas",
+     "startMs": 3860,
+     "endMs": 4280
+    },
+    {
+     "token": "pagi",
+     "startMs": 4280,
+     "endMs": 4640
+    },
+    {
+     "token": "ini.",
+     "startMs": 4640,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Satu jari ditambah satu jari lagi menjadi dua.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Satu",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "jari",
+     "startMs": 500,
+     "endMs": 940
+    },
+    {
+     "token": "ditambah",
+     "startMs": 940,
+     "endMs": 1680
+    },
+    {
+     "token": "satu",
+     "startMs": 1680,
+     "endMs": 2120
+    },
+    {
+     "token": "jari",
+     "startMs": 2120,
+     "endMs": 2520
+    },
+    {
+     "token": "lagi",
+     "startMs": 2520,
+     "endMs": 2880
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2880,
+     "endMs": 3380
+    },
+    {
+     "token": "dua.",
+     "startMs": 3380,
+     "endMs": 4040
+    }
+   ]
+  },
+  {
+   "text": "Dua jari ditambah satu jari lagi menjadi tiga.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Dua",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "jari",
+     "startMs": 320,
+     "endMs": 920
+    },
+    {
+     "token": "ditambah",
+     "startMs": 920,
+     "endMs": 1800
+    },
+    {
+     "token": "satu",
+     "startMs": 1800,
+     "endMs": 2180
+    },
+    {
+     "token": "jari",
+     "startMs": 2180,
+     "endMs": 2600
+    },
+    {
+     "token": "lagi",
+     "startMs": 2600,
+     "endMs": 2960
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2960,
+     "endMs": 3440
+    },
+    {
+     "token": "tiga.",
+     "startMs": 3440,
+     "endMs": 4100
+    }
+   ]
+  },
+  {
+   "text": "Tiga jari ditambah satu jari lagi menjadi empat.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Tiga",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "jari",
+     "startMs": 360,
+     "endMs": 880
+    },
+    {
+     "token": "ditambah",
+     "startMs": 880,
+     "endMs": 1700
+    },
+    {
+     "token": "satu",
+     "startMs": 1700,
+     "endMs": 2040
+    },
+    {
+     "token": "jari",
+     "startMs": 2040,
+     "endMs": 2480
+    },
+    {
+     "token": "lagi",
+     "startMs": 2480,
+     "endMs": 2860
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2860,
+     "endMs": 3540
+    },
+    {
+     "token": "empat.",
+     "startMs": 3540,
+     "endMs": 4040
+    }
+   ]
+  },
+  {
+   "text": "Empat jari ditambah satu jari lagi menjadi lima.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Empat",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "jari",
+     "startMs": 520,
+     "endMs": 1020
+    },
+    {
+     "token": "ditambah",
+     "startMs": 1020,
+     "endMs": 1800
+    },
+    {
+     "token": "satu",
+     "startMs": 1800,
+     "endMs": 2220
+    },
+    {
+     "token": "jari",
+     "startMs": 2220,
+     "endMs": 2600
+    },
+    {
+     "token": "lagi",
+     "startMs": 2600,
+     "endMs": 3020
+    },
+    {
+     "token": "menjadi",
+     "startMs": 3020,
+     "endMs": 3520
+    },
+    {
+     "token": "lima.",
+     "startMs": 3520,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Lima jari ditambah satu jari lagi menjadi enam.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Lima",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "jari",
+     "startMs": 340,
+     "endMs": 900
+    },
+    {
+     "token": "ditambah",
+     "startMs": 1100,
+     "endMs": 1580
+    },
+    {
+     "token": "satu",
+     "startMs": 1580,
+     "endMs": 1980
+    },
+    {
+     "token": "jari",
+     "startMs": 1980,
+     "endMs": 2360
+    },
+    {
+     "token": "lagi",
+     "startMs": 2360,
+     "endMs": 2660
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2820,
+     "endMs": 3020
+    },
+    {
+     "token": "enam.",
+     "startMs": 3020,
+     "endMs": 3420
+    }
+   ]
+  },
+  {
+   "text": "Tiga jari ditambah dua jari lagi menjadi lima.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Tiga",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "jari",
+     "startMs": 420,
+     "endMs": 1000
+    },
+    {
+     "token": "ditambah",
+     "startMs": 1260,
+     "endMs": 1800
+    },
+    {
+     "token": "dua",
+     "startMs": 1800,
+     "endMs": 2100
+    },
+    {
+     "token": "jari",
+     "startMs": 2100,
+     "endMs": 2500
+    },
+    {
+     "token": "lagi",
+     "startMs": 2500,
+     "endMs": 2900
+    },
+    {
+     "token": "menjadi",
+     "startMs": 3200,
+     "endMs": 3520
+    },
+    {
+     "token": "lima.",
+     "startMs": 3520,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Empat jari ditambah dua jari lagi menjadi enam.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Empat",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "jari",
+     "startMs": 340,
+     "endMs": 1000
+    },
+    {
+     "token": "ditambah",
+     "startMs": 1200,
+     "endMs": 1780
+    },
+    {
+     "token": "dua",
+     "startMs": 1780,
+     "endMs": 2120
+    },
+    {
+     "token": "jari",
+     "startMs": 2120,
+     "endMs": 2520
+    },
+    {
+     "token": "lagi",
+     "startMs": 2520,
+     "endMs": 2900
+    },
+    {
+     "token": "menjadi",
+     "startMs": 3200,
+     "endMs": 3440
+    },
+    {
+     "token": "enam.",
+     "startMs": 3440,
+     "endMs": 4080
+    }
+   ]
+  },
+  {
+   "text": "Lima jari ditambah tiga jari lagi menjadi delapan.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Lima",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "jari",
+     "startMs": 440,
+     "endMs": 780
+    },
+    {
+     "token": "ditambah",
+     "startMs": 780,
+     "endMs": 1460
+    },
+    {
+     "token": "tiga",
+     "startMs": 1460,
+     "endMs": 1780
+    },
+    {
+     "token": "jari",
+     "startMs": 1780,
+     "endMs": 2140
+    },
+    {
+     "token": "lagi",
+     "startMs": 2140,
+     "endMs": 2440
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2440,
+     "endMs": 2800
+    },
+    {
+     "token": "delapan.",
+     "startMs": 2800,
+     "endMs": 3680
+    }
+   ]
+  },
+  {
+   "text": "Lima jari ditambah lima jari lagi menjadi sepuluh.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Lima",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "jari",
+     "startMs": 500,
+     "endMs": 880
+    },
+    {
+     "token": "ditambah",
+     "startMs": 1100,
+     "endMs": 1760
+    },
+    {
+     "token": "lima",
+     "startMs": 1760,
+     "endMs": 2280
+    },
+    {
+     "token": "jari",
+     "startMs": 2280,
+     "endMs": 2560
+    },
+    {
+     "token": "lagi",
+     "startMs": 2560,
+     "endMs": 2900
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2900,
+     "endMs": 3460
+    },
+    {
+     "token": "sepuluh.",
+     "startMs": 3460,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Sinta tersenyum bangga. Jari tangannya membantu menghitung dengan tepat.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 520,
+     "endMs": 1180
+    },
+    {
+     "token": "bangga.",
+     "startMs": 1180,
+     "endMs": 1620
+    },
+    {
+     "token": "Jari",
+     "startMs": 2160,
+     "endMs": 2420
+    },
+    {
+     "token": "tangannya",
+     "startMs": 2420,
+     "endMs": 2940
+    },
+    {
+     "token": "membantu",
+     "startMs": 2940,
+     "endMs": 3560
+    },
+    {
+     "token": "menghitung",
+     "startMs": 3560,
+     "endMs": 4080
+    },
+    {
+     "token": "dengan",
+     "startMs": 4080,
+     "endMs": 4420
+    },
+    {
+     "token": "tepat.",
+     "startMs": 4420,
+     "endMs": 4860
+    }
+   ]
+  }
+ ]
+}

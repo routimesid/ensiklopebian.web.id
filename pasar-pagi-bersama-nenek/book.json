@@ -1,0 +1,480 @@
+{
+ "version": 1,
+ "id": "pasar-pagi-bersama-nenek",
+ "title": "Pasar Pagi Bersama Nenek",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi ini Bimo pergi ke pasar bersama Nenek.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "ini",
+     "startMs": 320,
+     "endMs": 800
+    },
+    {
+     "token": "Bimo",
+     "startMs": 1120,
+     "endMs": 1500
+    },
+    {
+     "token": "pergi",
+     "startMs": 1500,
+     "endMs": 1760
+    },
+    {
+     "token": "ke",
+     "startMs": 1760,
+     "endMs": 1960
+    },
+    {
+     "token": "pasar",
+     "startMs": 1960,
+     "endMs": 2400
+    },
+    {
+     "token": "bersama",
+     "startMs": 2400,
+     "endMs": 3020
+    },
+    {
+     "token": "Nenek.",
+     "startMs": 3020,
+     "endMs": 3480
+    }
+   ]
+  },
+  {
+   "text": "Pasar ramai dengan lapak sayur warna-warni yang segar.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Pasar",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "ramai",
+     "startMs": 540,
+     "endMs": 1080
+    },
+    {
+     "token": "dengan",
+     "startMs": 1080,
+     "endMs": 1340
+    },
+    {
+     "token": "lapak",
+     "startMs": 1340,
+     "endMs": 2120
+    },
+    {
+     "token": "sayur",
+     "startMs": 2120,
+     "endMs": 2540
+    },
+    {
+     "token": "warna-warni",
+     "startMs": 2540,
+     "endMs": 3420
+    },
+    {
+     "token": "yang",
+     "startMs": 3420,
+     "endMs": 3560
+    },
+    {
+     "token": "segar.",
+     "startMs": 3560,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Nenek memilih wortel oranye yang panjang dan mulus.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Nenek",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "memilih",
+     "startMs": 480,
+     "endMs": 1220
+    },
+    {
+     "token": "wortel",
+     "startMs": 1220,
+     "endMs": 1600
+    },
+    {
+     "token": "oranye",
+     "startMs": 1600,
+     "endMs": 2020
+    },
+    {
+     "token": "yang",
+     "startMs": 2020,
+     "endMs": 2380
+    },
+    {
+     "token": "panjang",
+     "startMs": 2380,
+     "endMs": 3220
+    },
+    {
+     "token": "dan",
+     "startMs": 3220,
+     "endMs": 3480
+    },
+    {
+     "token": "mulus.",
+     "startMs": 3480,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Bimo memasukkan wortel itu ke keranjang anyaman Nenek.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Bimo",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 560,
+     "endMs": 1380
+    },
+    {
+     "token": "wortel",
+     "startMs": 1380,
+     "endMs": 1920
+    },
+    {
+     "token": "itu",
+     "startMs": 1920,
+     "endMs": 2260
+    },
+    {
+     "token": "ke",
+     "startMs": 2260,
+     "endMs": 2680
+    },
+    {
+     "token": "keranjang",
+     "startMs": 2680,
+     "endMs": 3640
+    },
+    {
+     "token": "anyaman",
+     "startMs": 3640,
+     "endMs": 4160
+    },
+    {
+     "token": "Nenek.",
+     "startMs": 4160,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Lalu Nenek mengambil bayam hijau dan tomat merah.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Lalu",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "Nenek",
+     "startMs": 760,
+     "endMs": 1240
+    },
+    {
+     "token": "mengambil",
+     "startMs": 1240,
+     "endMs": 1800
+    },
+    {
+     "token": "bayam",
+     "startMs": 1800,
+     "endMs": 2220
+    },
+    {
+     "token": "hijau",
+     "startMs": 2220,
+     "endMs": 2800
+    },
+    {
+     "token": "dan",
+     "startMs": 2800,
+     "endMs": 3180
+    },
+    {
+     "token": "tomat",
+     "startMs": 3180,
+     "endMs": 3740
+    },
+    {
+     "token": "merah.",
+     "startMs": 3740,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Tolong pegang keranjang ini, Bimo, kata Nenek lembut.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Tolong",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "pegang",
+     "startMs": 440,
+     "endMs": 960
+    },
+    {
+     "token": "keranjang",
+     "startMs": 960,
+     "endMs": 1460
+    },
+    {
+     "token": "ini,",
+     "startMs": 1460,
+     "endMs": 1820
+    },
+    {
+     "token": "Bimo,",
+     "startMs": 2120,
+     "endMs": 2340
+    },
+    {
+     "token": "kata",
+     "startMs": 2800,
+     "endMs": 3100
+    },
+    {
+     "token": "Nenek",
+     "startMs": 3100,
+     "endMs": 3620
+    },
+    {
+     "token": "lembut.",
+     "startMs": 3620,
+     "endMs": 4100
+    }
+   ]
+  },
+  {
+   "text": "Penjual menimbang sayur lalu tersenyum ramah kepada mereka.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Penjual",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "menimbang",
+     "startMs": 640,
+     "endMs": 1340
+    },
+    {
+     "token": "sayur",
+     "startMs": 1340,
+     "endMs": 2040
+    },
+    {
+     "token": "lalu",
+     "startMs": 2280,
+     "endMs": 2740
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 2740,
+     "endMs": 3460
+    },
+    {
+     "token": "ramah",
+     "startMs": 3460,
+     "endMs": 4080
+    },
+    {
+     "token": "kepada",
+     "startMs": 4080,
+     "endMs": 4320
+    },
+    {
+     "token": "mereka.",
+     "startMs": 4320,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "Penjual memberikan dua koin kembalian ke tangan Nenek.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Penjual",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "memberikan",
+     "startMs": 540,
+     "endMs": 1160
+    },
+    {
+     "token": "dua",
+     "startMs": 1160,
+     "endMs": 1700
+    },
+    {
+     "token": "koin",
+     "startMs": 1700,
+     "endMs": 2120
+    },
+    {
+     "token": "kembalian",
+     "startMs": 2120,
+     "endMs": 2940
+    },
+    {
+     "token": "ke",
+     "startMs": 2940,
+     "endMs": 3220
+    },
+    {
+     "token": "tangan",
+     "startMs": 3220,
+     "endMs": 3700
+    },
+    {
+     "token": "Nenek.",
+     "startMs": 3700,
+     "endMs": 4080
+    }
+   ]
+  },
+  {
+   "text": "Bimo menghitung koin itu: satu, dua, pas sekali!",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Bimo",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "menghitung",
+     "startMs": 460,
+     "endMs": 920
+    },
+    {
+     "token": "koin",
+     "startMs": 920,
+     "endMs": 1300
+    },
+    {
+     "token": "itu:",
+     "startMs": 1300,
+     "endMs": 1640
+    },
+    {
+     "token": "satu,",
+     "startMs": 2000,
+     "endMs": 2340
+    },
+    {
+     "token": "dua,",
+     "startMs": 2860,
+     "endMs": 3100
+    },
+    {
+     "token": "pas",
+     "startMs": 3600,
+     "endMs": 3980
+    },
+    {
+     "token": "sekali!",
+     "startMs": 3980,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Pulang membawa sayur segar, Bimo bangga membantu Nenek.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Pulang",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "membawa",
+     "startMs": 460,
+     "endMs": 940
+    },
+    {
+     "token": "sayur",
+     "startMs": 940,
+     "endMs": 1440
+    },
+    {
+     "token": "segar,",
+     "startMs": 1440,
+     "endMs": 2040
+    },
+    {
+     "token": "Bimo",
+     "startMs": 2460,
+     "endMs": 2820
+    },
+    {
+     "token": "bangga",
+     "startMs": 2820,
+     "endMs": 3520
+    },
+    {
+     "token": "membantu",
+     "startMs": 3520,
+     "endMs": 4080
+    },
+    {
+     "token": "Nenek.",
+     "startMs": 4080,
+     "endMs": 4540
+    }
+   ]
+  }
+ ]
+}

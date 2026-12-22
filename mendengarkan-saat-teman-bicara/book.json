@@ -1,0 +1,515 @@
+{
+ "version": 1,
+ "id": "mendengarkan-saat-teman-bicara",
+ "title": "Mendengarkan Saat Teman Bicara",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Zahra dan Tania duduk di karpet pojok baca kelas.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Zahra",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "dan",
+     "startMs": 520,
+     "endMs": 860
+    },
+    {
+     "token": "Tania",
+     "startMs": 860,
+     "endMs": 1540
+    },
+    {
+     "token": "duduk",
+     "startMs": 1540,
+     "endMs": 2300
+    },
+    {
+     "token": "di",
+     "startMs": 2300,
+     "endMs": 2480
+    },
+    {
+     "token": "karpet",
+     "startMs": 2480,
+     "endMs": 2960
+    },
+    {
+     "token": "pojok",
+     "startMs": 2960,
+     "endMs": 3600
+    },
+    {
+     "token": "baca",
+     "startMs": 3600,
+     "endMs": 4020
+    },
+    {
+     "token": "kelas.",
+     "startMs": 4020,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Tania membuka buku bergambar kupu-kupu oranye yang besar.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Tania",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "membuka",
+     "startMs": 460,
+     "endMs": 1060
+    },
+    {
+     "token": "buku",
+     "startMs": 1060,
+     "endMs": 1620
+    },
+    {
+     "token": "bergambar",
+     "startMs": 1620,
+     "endMs": 2400
+    },
+    {
+     "token": "kupu-kupu",
+     "startMs": 2400,
+     "endMs": 3160
+    },
+    {
+     "token": "oranye",
+     "startMs": 3160,
+     "endMs": 3640
+    },
+    {
+     "token": "yang",
+     "startMs": 3640,
+     "endMs": 3920
+    },
+    {
+     "token": "besar.",
+     "startMs": 3920,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "“Kemarin aku melihat kupu-kupu ini di taman,” kata Tania.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Kemarin",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "aku",
+     "startMs": 540,
+     "endMs": 1020
+    },
+    {
+     "token": "melihat",
+     "startMs": 1020,
+     "endMs": 1500
+    },
+    {
+     "token": "kupu-kupu",
+     "startMs": 1500,
+     "endMs": 2220
+    },
+    {
+     "token": "ini",
+     "startMs": 2220,
+     "endMs": 2460
+    },
+    {
+     "token": "di",
+     "startMs": 2460,
+     "endMs": 2740
+    },
+    {
+     "token": "taman,”",
+     "startMs": 2740,
+     "endMs": 3300
+    },
+    {
+     "token": "kata",
+     "startMs": 3300,
+     "endMs": 3880
+    },
+    {
+     "token": "Tania.",
+     "startMs": 3880,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Zahra ingin segera bertanya, tetapi Tania masih bercerita.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Zahra",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "ingin",
+     "startMs": 560,
+     "endMs": 1000
+    },
+    {
+     "token": "segera",
+     "startMs": 1000,
+     "endMs": 1500
+    },
+    {
+     "token": "bertanya,",
+     "startMs": 1500,
+     "endMs": 2020
+    },
+    {
+     "token": "tetapi",
+     "startMs": 2300,
+     "endMs": 2740
+    },
+    {
+     "token": "Tania",
+     "startMs": 2740,
+     "endMs": 3480
+    },
+    {
+     "token": "masih",
+     "startMs": 3480,
+     "endMs": 3820
+    },
+    {
+     "token": "bercerita.",
+     "startMs": 3820,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Zahra menahan pertanyaannya sambil menatap mata Tania dengan tenang.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Zahra",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "menahan",
+     "startMs": 600,
+     "endMs": 1360
+    },
+    {
+     "token": "pertanyaannya",
+     "startMs": 1360,
+     "endMs": 2380
+    },
+    {
+     "token": "sambil",
+     "startMs": 2600,
+     "endMs": 3140
+    },
+    {
+     "token": "menatap",
+     "startMs": 3140,
+     "endMs": 3860
+    },
+    {
+     "token": "mata",
+     "startMs": 3860,
+     "endMs": 4220
+    },
+    {
+     "token": "Tania",
+     "startMs": 4220,
+     "endMs": 4580
+    },
+    {
+     "token": "dengan",
+     "startMs": 4580,
+     "endMs": 4940
+    },
+    {
+     "token": "tenang.",
+     "startMs": 4940,
+     "endMs": 5760
+    }
+   ]
+  },
+  {
+   "text": "Ia mengangguk pelan sambil mendengarkan setiap kata Tania.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "mengangguk",
+     "startMs": 640,
+     "endMs": 1140
+    },
+    {
+     "token": "pelan",
+     "startMs": 1140,
+     "endMs": 1820
+    },
+    {
+     "token": "sambil",
+     "startMs": 1820,
+     "endMs": 2340
+    },
+    {
+     "token": "mendengarkan",
+     "startMs": 2340,
+     "endMs": 2980
+    },
+    {
+     "token": "setiap",
+     "startMs": 2980,
+     "endMs": 3780
+    },
+    {
+     "token": "kata",
+     "startMs": 3780,
+     "endMs": 4080
+    },
+    {
+     "token": "Tania.",
+     "startMs": 4080,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "“Kupu-kupu itu hinggap di bunga sepatu merah,” lanjut Tania.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "“Kupu-kupu",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "itu",
+     "startMs": 720,
+     "endMs": 1080
+    },
+    {
+     "token": "hinggap",
+     "startMs": 1080,
+     "endMs": 1800
+    },
+    {
+     "token": "di",
+     "startMs": 1800,
+     "endMs": 2080
+    },
+    {
+     "token": "bunga",
+     "startMs": 2080,
+     "endMs": 2560
+    },
+    {
+     "token": "sepatu",
+     "startMs": 2560,
+     "endMs": 2980
+    },
+    {
+     "token": "merah,”",
+     "startMs": 2980,
+     "endMs": 3540
+    },
+    {
+     "token": "lanjut",
+     "startMs": 3540,
+     "endMs": 3970
+    },
+    {
+     "token": "Tania.",
+     "startMs": 3970,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Tania tersenyum lebar. “Ceritaku selesai, sekarang giliranmu bertanya, Zahra.”",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Tania",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 360,
+     "endMs": 860
+    },
+    {
+     "token": "lebar.",
+     "startMs": 860,
+     "endMs": 1320
+    },
+    {
+     "token": "“Ceritaku",
+     "startMs": 1780,
+     "endMs": 2420
+    },
+    {
+     "token": "selesai,",
+     "startMs": 2420,
+     "endMs": 3040
+    },
+    {
+     "token": "sekarang",
+     "startMs": 3040,
+     "endMs": 3560
+    },
+    {
+     "token": "giliranmu",
+     "startMs": 3560,
+     "endMs": 4420
+    },
+    {
+     "token": "bertanya,",
+     "startMs": 4420,
+     "endMs": 4880
+    },
+    {
+     "token": "Zahra.”",
+     "startMs": 4880,
+     "endMs": 5360
+    }
+   ]
+  },
+  {
+   "text": "“Bunganya di dekat pagar atau kolam?” tanya Zahra penasaran.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "“Bunganya",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "di",
+     "startMs": 620,
+     "endMs": 980
+    },
+    {
+     "token": "dekat",
+     "startMs": 980,
+     "endMs": 1420
+    },
+    {
+     "token": "pagar",
+     "startMs": 1420,
+     "endMs": 1900
+    },
+    {
+     "token": "atau",
+     "startMs": 1900,
+     "endMs": 2360
+    },
+    {
+     "token": "kolam?”",
+     "startMs": 2360,
+     "endMs": 3080
+    },
+    {
+     "token": "tanya",
+     "startMs": 3360,
+     "endMs": 3660
+    },
+    {
+     "token": "Zahra",
+     "startMs": 3660,
+     "endMs": 4180
+    },
+    {
+     "token": "penasaran.",
+     "startMs": 4180,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Tania menjawab dengan senang karena Zahra mendengarkan sampai selesai.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Tania",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "menjawab",
+     "startMs": 420,
+     "endMs": 1060
+    },
+    {
+     "token": "dengan",
+     "startMs": 1060,
+     "endMs": 1240
+    },
+    {
+     "token": "senang",
+     "startMs": 1240,
+     "endMs": 1900
+    },
+    {
+     "token": "karena",
+     "startMs": 1900,
+     "endMs": 2400
+    },
+    {
+     "token": "Zahra",
+     "startMs": 2400,
+     "endMs": 3060
+    },
+    {
+     "token": "mendengarkan",
+     "startMs": 3060,
+     "endMs": 3640
+    },
+    {
+     "token": "sampai",
+     "startMs": 3640,
+     "endMs": 4080
+    },
+    {
+     "token": "selesai.",
+     "startMs": 4080,
+     "endMs": 4640
+    }
+   ]
+  }
+ ]
+}

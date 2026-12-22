@@ -1,0 +1,525 @@
+{
+ "version": 1,
+ "id": "buang-sampah-pada-tempatnya",
+ "title": "Buang Sampah pada Tempatnya",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Rani makan permen stroberi sambil berjalan di taman kota.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Rani",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "makan",
+     "startMs": 500,
+     "endMs": 900
+    },
+    {
+     "token": "permen",
+     "startMs": 900,
+     "endMs": 1560
+    },
+    {
+     "token": "stroberi",
+     "startMs": 1560,
+     "endMs": 2160
+    },
+    {
+     "token": "sambil",
+     "startMs": 2280,
+     "endMs": 2720
+    },
+    {
+     "token": "berjalan",
+     "startMs": 2720,
+     "endMs": 3240
+    },
+    {
+     "token": "di",
+     "startMs": 3240,
+     "endMs": 3420
+    },
+    {
+     "token": "taman",
+     "startMs": 3420,
+     "endMs": 3700
+    },
+    {
+     "token": "kota.",
+     "startMs": 3700,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Bungkus permen merah muda kini tinggal di tangan Rani.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Bungkus",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "permen",
+     "startMs": 640,
+     "endMs": 1000
+    },
+    {
+     "token": "merah",
+     "startMs": 1000,
+     "endMs": 1360
+    },
+    {
+     "token": "muda",
+     "startMs": 1360,
+     "endMs": 2080
+    },
+    {
+     "token": "kini",
+     "startMs": 2180,
+     "endMs": 2480
+    },
+    {
+     "token": "tinggal",
+     "startMs": 2480,
+     "endMs": 3080
+    },
+    {
+     "token": "di",
+     "startMs": 3080,
+     "endMs": 3340
+    },
+    {
+     "token": "tangan",
+     "startMs": 3340,
+     "endMs": 3780
+    },
+    {
+     "token": "Rani.",
+     "startMs": 3780,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "\"Buang saja ke selokan,\" kata Dito sambil menunjuk air.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "\"Buang",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "saja",
+     "startMs": 500,
+     "endMs": 880
+    },
+    {
+     "token": "ke",
+     "startMs": 880,
+     "endMs": 1320
+    },
+    {
+     "token": "selokan,\"",
+     "startMs": 1320,
+     "endMs": 1760
+    },
+    {
+     "token": "kata",
+     "startMs": 1940,
+     "endMs": 2160
+    },
+    {
+     "token": "Dito",
+     "startMs": 2160,
+     "endMs": 2700
+    },
+    {
+     "token": "sambil",
+     "startMs": 2700,
+     "endMs": 3280
+    },
+    {
+     "token": "menunjuk",
+     "startMs": 3280,
+     "endMs": 3740
+    },
+    {
+     "token": "air.",
+     "startMs": 3740,
+     "endMs": 4120
+    }
+   ]
+  },
+  {
+   "text": "Rani menggeleng pelan. \"Selokan bukan tempat sampah, Dito.\"",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Rani",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "menggeleng",
+     "startMs": 420,
+     "endMs": 1020
+    },
+    {
+     "token": "pelan.",
+     "startMs": 1020,
+     "endMs": 1460
+    },
+    {
+     "token": "\"Selokan",
+     "startMs": 1980,
+     "endMs": 2520
+    },
+    {
+     "token": "bukan",
+     "startMs": 2520,
+     "endMs": 2860
+    },
+    {
+     "token": "tempat",
+     "startMs": 2860,
+     "endMs": 3260
+    },
+    {
+     "token": "sampah,",
+     "startMs": 3260,
+     "endMs": 3800
+    },
+    {
+     "token": "Dito.\"",
+     "startMs": 3800,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Sampah bisa menyumbat air dan membuat taman jadi kotor.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Sampah",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "bisa",
+     "startMs": 600,
+     "endMs": 900
+    },
+    {
+     "token": "menyumbat",
+     "startMs": 900,
+     "endMs": 1600
+    },
+    {
+     "token": "air",
+     "startMs": 1600,
+     "endMs": 1960
+    },
+    {
+     "token": "dan",
+     "startMs": 1960,
+     "endMs": 2380
+    },
+    {
+     "token": "membuat",
+     "startMs": 2380,
+     "endMs": 2960
+    },
+    {
+     "token": "taman",
+     "startMs": 2960,
+     "endMs": 3380
+    },
+    {
+     "token": "jadi",
+     "startMs": 3380,
+     "endMs": 3660
+    },
+    {
+     "token": "kotor.",
+     "startMs": 3660,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Rani berjalan mencari tong sampah hijau di dekat bangku.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Rani",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "berjalan",
+     "startMs": 420,
+     "endMs": 1120
+    },
+    {
+     "token": "mencari",
+     "startMs": 1120,
+     "endMs": 1800
+    },
+    {
+     "token": "tong",
+     "startMs": 1800,
+     "endMs": 2100
+    },
+    {
+     "token": "sampah",
+     "startMs": 2100,
+     "endMs": 2580
+    },
+    {
+     "token": "hijau",
+     "startMs": 2580,
+     "endMs": 3080
+    },
+    {
+     "token": "di",
+     "startMs": 3080,
+     "endMs": 3320
+    },
+    {
+     "token": "dekat",
+     "startMs": 3320,
+     "endMs": 3700
+    },
+    {
+     "token": "bangku.",
+     "startMs": 3700,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Ia memasukkan bungkus permen ke dalam tong sampah hijau.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 520,
+     "endMs": 1040
+    },
+    {
+     "token": "bungkus",
+     "startMs": 1040,
+     "endMs": 1560
+    },
+    {
+     "token": "permen",
+     "startMs": 1560,
+     "endMs": 2080
+    },
+    {
+     "token": "ke",
+     "startMs": 2080,
+     "endMs": 2440
+    },
+    {
+     "token": "dalam",
+     "startMs": 2440,
+     "endMs": 2840
+    },
+    {
+     "token": "tong",
+     "startMs": 2840,
+     "endMs": 3240
+    },
+    {
+     "token": "sampah",
+     "startMs": 3240,
+     "endMs": 3780
+    },
+    {
+     "token": "hijau.",
+     "startMs": 3780,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Dito ikut memungut botol plastik kosong di atas rumput.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Dito",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "ikut",
+     "startMs": 480,
+     "endMs": 980
+    },
+    {
+     "token": "memungut",
+     "startMs": 980,
+     "endMs": 1580
+    },
+    {
+     "token": "botol",
+     "startMs": 1580,
+     "endMs": 2000
+    },
+    {
+     "token": "plastik",
+     "startMs": 2000,
+     "endMs": 2460
+    },
+    {
+     "token": "kosong",
+     "startMs": 2460,
+     "endMs": 2980
+    },
+    {
+     "token": "di",
+     "startMs": 2980,
+     "endMs": 3160
+    },
+    {
+     "token": "atas",
+     "startMs": 3160,
+     "endMs": 3640
+    },
+    {
+     "token": "rumput.",
+     "startMs": 3640,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Dito membuang botol itu ke tong sampah yang sama.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Dito",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "membuang",
+     "startMs": 460,
+     "endMs": 1020
+    },
+    {
+     "token": "botol",
+     "startMs": 1020,
+     "endMs": 1460
+    },
+    {
+     "token": "itu",
+     "startMs": 1460,
+     "endMs": 1740
+    },
+    {
+     "token": "ke",
+     "startMs": 1740,
+     "endMs": 2060
+    },
+    {
+     "token": "tong",
+     "startMs": 2060,
+     "endMs": 2440
+    },
+    {
+     "token": "sampah",
+     "startMs": 2440,
+     "endMs": 2960
+    },
+    {
+     "token": "yang",
+     "startMs": 2960,
+     "endMs": 3120
+    },
+    {
+     "token": "sama.",
+     "startMs": 3120,
+     "endMs": 3520
+    }
+   ]
+  },
+  {
+   "text": "Taman tetap bersih, air selokan mengalir jernih dan lancar.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Taman",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "tetap",
+     "startMs": 380,
+     "endMs": 780
+    },
+    {
+     "token": "bersih,",
+     "startMs": 780,
+     "endMs": 1320
+    },
+    {
+     "token": "air",
+     "startMs": 1720,
+     "endMs": 1900
+    },
+    {
+     "token": "selokan",
+     "startMs": 1900,
+     "endMs": 2420
+    },
+    {
+     "token": "mengalir",
+     "startMs": 2420,
+     "endMs": 2860
+    },
+    {
+     "token": "jernih",
+     "startMs": 2860,
+     "endMs": 3380
+    },
+    {
+     "token": "dan",
+     "startMs": 3380,
+     "endMs": 3760
+    },
+    {
+     "token": "lancar.",
+     "startMs": 3760,
+     "endMs": 4420
+    }
+   ]
+  }
+ ]
+}

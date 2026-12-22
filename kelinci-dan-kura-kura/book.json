@@ -1,0 +1,547 @@
+{
+ "version": 1,
+ "id": "kelinci-dan-kura-kura",
+ "title": "Kelinci dan Kura-Kura",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di padang rumput hijau, Kelinci melompat sangat cepat sekali.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "padang",
+     "startMs": 340,
+     "endMs": 840
+    },
+    {
+     "token": "rumput",
+     "startMs": 840,
+     "endMs": 1240
+    },
+    {
+     "token": "hijau,",
+     "startMs": 1240,
+     "endMs": 1740
+    },
+    {
+     "token": "Kelinci",
+     "startMs": 2200,
+     "endMs": 2520
+    },
+    {
+     "token": "melompat",
+     "startMs": 2520,
+     "endMs": 3320
+    },
+    {
+     "token": "sangat",
+     "startMs": 3320,
+     "endMs": 3840
+    },
+    {
+     "token": "cepat",
+     "startMs": 3840,
+     "endMs": 4320
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4320,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Kura-Kura berjalan pelan, tetapi langkahnya tetap dan tekun.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Kura-Kura",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "berjalan",
+     "startMs": 620,
+     "endMs": 1220
+    },
+    {
+     "token": "pelan,",
+     "startMs": 1220,
+     "endMs": 1900
+    },
+    {
+     "token": "tetapi",
+     "startMs": 2200,
+     "endMs": 2680
+    },
+    {
+     "token": "langkahnya",
+     "startMs": 2680,
+     "endMs": 3560
+    },
+    {
+     "token": "tetap",
+     "startMs": 3560,
+     "endMs": 4100
+    },
+    {
+     "token": "dan",
+     "startMs": 4100,
+     "endMs": 4440
+    },
+    {
+     "token": "tekun.",
+     "startMs": 4440,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Kelinci tertawa, “Kamu terlalu lambat untuk menang, Kura-Kura!”",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Kelinci",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "tertawa,",
+     "startMs": 400,
+     "endMs": 1060
+    },
+    {
+     "token": "“Kamu",
+     "startMs": 1420,
+     "endMs": 1840
+    },
+    {
+     "token": "terlalu",
+     "startMs": 1840,
+     "endMs": 2380
+    },
+    {
+     "token": "lambat",
+     "startMs": 2380,
+     "endMs": 3000
+    },
+    {
+     "token": "untuk",
+     "startMs": 3000,
+     "endMs": 3160
+    },
+    {
+     "token": "menang,",
+     "startMs": 3160,
+     "endMs": 3940
+    },
+    {
+     "token": "Kura-Kura!”",
+     "startMs": 3940,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "“Ayo berlomba sampai pohon mangga besar di ujung padang.”",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "“Ayo",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "berlomba",
+     "startMs": 420,
+     "endMs": 1100
+    },
+    {
+     "token": "sampai",
+     "startMs": 1100,
+     "endMs": 1460
+    },
+    {
+     "token": "pohon",
+     "startMs": 1460,
+     "endMs": 2120
+    },
+    {
+     "token": "mangga",
+     "startMs": 2120,
+     "endMs": 2400
+    },
+    {
+     "token": "besar",
+     "startMs": 2400,
+     "endMs": 2820
+    },
+    {
+     "token": "di",
+     "startMs": 2820,
+     "endMs": 3200
+    },
+    {
+     "token": "ujung",
+     "startMs": 3200,
+     "endMs": 3600
+    },
+    {
+     "token": "padang.”",
+     "startMs": 3600,
+     "endMs": 4120
+    }
+   ]
+  },
+  {
+   "text": "Burung pipit meniup peluit, lomba pun segera dimulai.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Burung",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "pipit",
+     "startMs": 420,
+     "endMs": 860
+    },
+    {
+     "token": "meniup",
+     "startMs": 860,
+     "endMs": 1480
+    },
+    {
+     "token": "peluit,",
+     "startMs": 1480,
+     "endMs": 2080
+    },
+    {
+     "token": "lomba",
+     "startMs": 2380,
+     "endMs": 2690
+    },
+    {
+     "token": "pun",
+     "startMs": 2690,
+     "endMs": 3000
+    },
+    {
+     "token": "segera",
+     "startMs": 3000,
+     "endMs": 3780
+    },
+    {
+     "token": "dimulai.",
+     "startMs": 3780,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Kelinci berlari jauh, meninggalkan Kura-Kura sendirian di belakangnya.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Kelinci",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "berlari",
+     "startMs": 640,
+     "endMs": 1320
+    },
+    {
+     "token": "jauh,",
+     "startMs": 1320,
+     "endMs": 2120
+    },
+    {
+     "token": "meninggalkan",
+     "startMs": 2120,
+     "endMs": 2760
+    },
+    {
+     "token": "Kura-Kura",
+     "startMs": 2760,
+     "endMs": 3420
+    },
+    {
+     "token": "sendirian",
+     "startMs": 3420,
+     "endMs": 4240
+    },
+    {
+     "token": "di",
+     "startMs": 4240,
+     "endMs": 4420
+    },
+    {
+     "token": "belakangnya.",
+     "startMs": 4420,
+     "endMs": 5000
+    }
+   ]
+  },
+  {
+   "text": "Di bawah pohon rindang, Kelinci berhenti untuk beristirahat sebentar.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "bawah",
+     "startMs": 340,
+     "endMs": 840
+    },
+    {
+     "token": "pohon",
+     "startMs": 840,
+     "endMs": 1220
+    },
+    {
+     "token": "rindang,",
+     "startMs": 1220,
+     "endMs": 1820
+    },
+    {
+     "token": "Kelinci",
+     "startMs": 2440,
+     "endMs": 2960
+    },
+    {
+     "token": "berhenti",
+     "startMs": 2960,
+     "endMs": 3720
+    },
+    {
+     "token": "untuk",
+     "startMs": 3720,
+     "endMs": 4180
+    },
+    {
+     "token": "beristirahat",
+     "startMs": 4180,
+     "endMs": 5160
+    },
+    {
+     "token": "sebentar.",
+     "startMs": 5160,
+     "endMs": 5600
+    }
+   ]
+  },
+  {
+   "text": "“Kura-Kura masih jauh,” katanya, lalu Kelinci tertidur pulas.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "“Kura-Kura",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "masih",
+     "startMs": 640,
+     "endMs": 1060
+    },
+    {
+     "token": "jauh,”",
+     "startMs": 1060,
+     "endMs": 1740
+    },
+    {
+     "token": "katanya,",
+     "startMs": 1740,
+     "endMs": 2280
+    },
+    {
+     "token": "lalu",
+     "startMs": 2900,
+     "endMs": 3280
+    },
+    {
+     "token": "Kelinci",
+     "startMs": 3280,
+     "endMs": 3840
+    },
+    {
+     "token": "tertidur",
+     "startMs": 3840,
+     "endMs": 4620
+    },
+    {
+     "token": "pulas.",
+     "startMs": 4620,
+     "endMs": 5180
+    }
+   ]
+  },
+  {
+   "text": "Kura-Kura terus berjalan melewati Kelinci yang sedang tidur.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Kura-Kura",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "terus",
+     "startMs": 640,
+     "endMs": 1200
+    },
+    {
+     "token": "berjalan",
+     "startMs": 1200,
+     "endMs": 1860
+    },
+    {
+     "token": "melewati",
+     "startMs": 1860,
+     "endMs": 2660
+    },
+    {
+     "token": "Kelinci",
+     "startMs": 2660,
+     "endMs": 3180
+    },
+    {
+     "token": "yang",
+     "startMs": 3180,
+     "endMs": 3500
+    },
+    {
+     "token": "sedang",
+     "startMs": 3500,
+     "endMs": 3940
+    },
+    {
+     "token": "tidur.",
+     "startMs": 3940,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Akhirnya Kura-Kura menyentuh pohon mangga besar lebih dulu.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Akhirnya",
+     "startMs": 0,
+     "endMs": 800
+    },
+    {
+     "token": "Kura-Kura",
+     "startMs": 1080,
+     "endMs": 1540
+    },
+    {
+     "token": "menyentuh",
+     "startMs": 1540,
+     "endMs": 2180
+    },
+    {
+     "token": "pohon",
+     "startMs": 2180,
+     "endMs": 2560
+    },
+    {
+     "token": "mangga",
+     "startMs": 2560,
+     "endMs": 2860
+    },
+    {
+     "token": "besar",
+     "startMs": 2860,
+     "endMs": 3280
+    },
+    {
+     "token": "lebih",
+     "startMs": 3280,
+     "endMs": 3840
+    },
+    {
+     "token": "dulu.",
+     "startMs": 3840,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Kelinci terbangun, meminta maaf, dan belajar tidak meremehkan teman.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Kelinci",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "terbangun,",
+     "startMs": 500,
+     "endMs": 1340
+    },
+    {
+     "token": "meminta",
+     "startMs": 1560,
+     "endMs": 1880
+    },
+    {
+     "token": "maaf,",
+     "startMs": 1880,
+     "endMs": 2520
+    },
+    {
+     "token": "dan",
+     "startMs": 2520,
+     "endMs": 2880
+    },
+    {
+     "token": "belajar",
+     "startMs": 2880,
+     "endMs": 3800
+    },
+    {
+     "token": "tidak",
+     "startMs": 3800,
+     "endMs": 4300
+    },
+    {
+     "token": "meremehkan",
+     "startMs": 4300,
+     "endMs": 5020
+    },
+    {
+     "token": "teman.",
+     "startMs": 5020,
+     "endMs": 5500
+    }
+   ]
+  }
+ ]
+}

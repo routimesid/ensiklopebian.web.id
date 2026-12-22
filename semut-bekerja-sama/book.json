@@ -1,0 +1,567 @@
+{
+ "version": 1,
+ "id": "semut-bekerja-sama",
+ "title": "Semut Bekerja Sama",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di bawah pohon mangga, semut-semut kecil berjalan berbaris rapi.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 240
+    },
+    {
+     "token": "bawah",
+     "startMs": 240,
+     "endMs": 700
+    },
+    {
+     "token": "pohon",
+     "startMs": 700,
+     "endMs": 1000
+    },
+    {
+     "token": "mangga,",
+     "startMs": 1000,
+     "endMs": 1400
+    },
+    {
+     "token": "semut-semut",
+     "startMs": 1940,
+     "endMs": 2560
+    },
+    {
+     "token": "kecil",
+     "startMs": 2560,
+     "endMs": 2960
+    },
+    {
+     "token": "berjalan",
+     "startMs": 2960,
+     "endMs": 3680
+    },
+    {
+     "token": "berbaris",
+     "startMs": 3680,
+     "endMs": 4440
+    },
+    {
+     "token": "rapi.",
+     "startMs": 4440,
+     "endMs": 4980
+    }
+   ]
+  },
+  {
+   "text": "Seekor semut menemukan remah kue kuning besar berbentuk segitiga.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Seekor",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "semut",
+     "startMs": 560,
+     "endMs": 860
+    },
+    {
+     "token": "menemukan",
+     "startMs": 860,
+     "endMs": 1600
+    },
+    {
+     "token": "remah",
+     "startMs": 1600,
+     "endMs": 2500
+    },
+    {
+     "token": "kue",
+     "startMs": 2500,
+     "endMs": 2670
+    },
+    {
+     "token": "kuning",
+     "startMs": 2670,
+     "endMs": 2840
+    },
+    {
+     "token": "besar",
+     "startMs": 2840,
+     "endMs": 3360
+    },
+    {
+     "token": "berbentuk",
+     "startMs": 3360,
+     "endMs": 4140
+    },
+    {
+     "token": "segitiga.",
+     "startMs": 4140,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "Remah itu terlalu berat dibawa sendirian oleh semut kecil.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Remah",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "itu",
+     "startMs": 460,
+     "endMs": 760
+    },
+    {
+     "token": "terlalu",
+     "startMs": 760,
+     "endMs": 1520
+    },
+    {
+     "token": "berat",
+     "startMs": 1520,
+     "endMs": 1980
+    },
+    {
+     "token": "dibawa",
+     "startMs": 1980,
+     "endMs": 2380
+    },
+    {
+     "token": "sendirian",
+     "startMs": 2380,
+     "endMs": 3000
+    },
+    {
+     "token": "oleh",
+     "startMs": 3000,
+     "endMs": 3260
+    },
+    {
+     "token": "semut",
+     "startMs": 3260,
+     "endMs": 3640
+    },
+    {
+     "token": "kecil.",
+     "startMs": 3640,
+     "endMs": 4080
+    }
+   ]
+  },
+  {
+   "text": "Semut menyentuh sungut temannya untuk meminta bantuan segera.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Semut",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "menyentuh",
+     "startMs": 620,
+     "endMs": 1320
+    },
+    {
+     "token": "sungut",
+     "startMs": 1320,
+     "endMs": 1900
+    },
+    {
+     "token": "temannya",
+     "startMs": 1900,
+     "endMs": 2460
+    },
+    {
+     "token": "untuk",
+     "startMs": 2460,
+     "endMs": 2960
+    },
+    {
+     "token": "meminta",
+     "startMs": 2960,
+     "endMs": 3740
+    },
+    {
+     "token": "bantuan",
+     "startMs": 3740,
+     "endMs": 4240
+    },
+    {
+     "token": "segera.",
+     "startMs": 4240,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Teman-teman semut datang dan menggigit tepi remah bersama-sama.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Teman-teman",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "semut",
+     "startMs": 560,
+     "endMs": 920
+    },
+    {
+     "token": "datang",
+     "startMs": 920,
+     "endMs": 1700
+    },
+    {
+     "token": "dan",
+     "startMs": 1700,
+     "endMs": 1980
+    },
+    {
+     "token": "menggigit",
+     "startMs": 1980,
+     "endMs": 3120
+    },
+    {
+     "token": "tepi",
+     "startMs": 3120,
+     "endMs": 3510
+    },
+    {
+     "token": "remah",
+     "startMs": 3510,
+     "endMs": 3900
+    },
+    {
+     "token": "bersama-sama.",
+     "startMs": 3900,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Ada yang menarik di depan, ada yang mendorong di belakang.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ada",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "yang",
+     "startMs": 260,
+     "endMs": 440
+    },
+    {
+     "token": "menarik",
+     "startMs": 440,
+     "endMs": 960
+    },
+    {
+     "token": "di",
+     "startMs": 960,
+     "endMs": 1080
+    },
+    {
+     "token": "depan,",
+     "startMs": 1080,
+     "endMs": 1740
+    },
+    {
+     "token": "ada",
+     "startMs": 1960,
+     "endMs": 2100
+    },
+    {
+     "token": "yang",
+     "startMs": 2100,
+     "endMs": 2320
+    },
+    {
+     "token": "mendorong",
+     "startMs": 2320,
+     "endMs": 3040
+    },
+    {
+     "token": "di",
+     "startMs": 3040,
+     "endMs": 3160
+    },
+    {
+     "token": "belakang.",
+     "startMs": 3160,
+     "endMs": 3760
+    }
+   ]
+  },
+  {
+   "text": "Perlahan remah kuning bergerak melewati kerikil dan ranting kecil.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Perlahan",
+     "startMs": 0,
+     "endMs": 860
+    },
+    {
+     "token": "remah",
+     "startMs": 1020,
+     "endMs": 1380
+    },
+    {
+     "token": "kuning",
+     "startMs": 1380,
+     "endMs": 1880
+    },
+    {
+     "token": "bergerak",
+     "startMs": 1880,
+     "endMs": 2460
+    },
+    {
+     "token": "melewati",
+     "startMs": 2460,
+     "endMs": 2940
+    },
+    {
+     "token": "kerikil",
+     "startMs": 2940,
+     "endMs": 3600
+    },
+    {
+     "token": "dan",
+     "startMs": 3600,
+     "endMs": 3880
+    },
+    {
+     "token": "ranting",
+     "startMs": 3880,
+     "endMs": 4400
+    },
+    {
+     "token": "kecil.",
+     "startMs": 4400,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Semut lain memberi jalan agar rombongan tidak bertabrakan.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Semut",
+     "startMs": 0,
+     "endMs": 390
+    },
+    {
+     "token": "lain",
+     "startMs": 390,
+     "endMs": 780
+    },
+    {
+     "token": "memberi",
+     "startMs": 780,
+     "endMs": 1420
+    },
+    {
+     "token": "jalan",
+     "startMs": 1420,
+     "endMs": 2000
+    },
+    {
+     "token": "agar",
+     "startMs": 2000,
+     "endMs": 2740
+    },
+    {
+     "token": "rombongan",
+     "startMs": 2740,
+     "endMs": 3340
+    },
+    {
+     "token": "tidak",
+     "startMs": 3340,
+     "endMs": 3740
+    },
+    {
+     "token": "bertabrakan.",
+     "startMs": 3740,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Akhirnya remah sampai di lubang sarang dekat akar pohon.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Akhirnya",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "remah",
+     "startMs": 660,
+     "endMs": 1480
+    },
+    {
+     "token": "sampai",
+     "startMs": 1480,
+     "endMs": 1860
+    },
+    {
+     "token": "di",
+     "startMs": 1860,
+     "endMs": 2220
+    },
+    {
+     "token": "lubang",
+     "startMs": 2220,
+     "endMs": 2720
+    },
+    {
+     "token": "sarang",
+     "startMs": 2720,
+     "endMs": 3340
+    },
+    {
+     "token": "dekat",
+     "startMs": 3340,
+     "endMs": 3820
+    },
+    {
+     "token": "akar",
+     "startMs": 3820,
+     "endMs": 4270
+    },
+    {
+     "token": "pohon.",
+     "startMs": 4270,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Di dalam sarang, remah disimpan untuk seluruh koloni semut.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "dalam",
+     "startMs": 280,
+     "endMs": 580
+    },
+    {
+     "token": "sarang,",
+     "startMs": 580,
+     "endMs": 1320
+    },
+    {
+     "token": "remah",
+     "startMs": 1640,
+     "endMs": 1980
+    },
+    {
+     "token": "disimpan",
+     "startMs": 1980,
+     "endMs": 2700
+    },
+    {
+     "token": "untuk",
+     "startMs": 2700,
+     "endMs": 3040
+    },
+    {
+     "token": "seluruh",
+     "startMs": 3040,
+     "endMs": 3980
+    },
+    {
+     "token": "koloni",
+     "startMs": 3980,
+     "endMs": 4430
+    },
+    {
+     "token": "semut.",
+     "startMs": 4430,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Kecil-kecil, semut kuat karena bekerja sama dengan teman-temannya.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Kecil-kecil,",
+     "startMs": 0,
+     "endMs": 860
+    },
+    {
+     "token": "semut",
+     "startMs": 1200,
+     "endMs": 1540
+    },
+    {
+     "token": "kuat",
+     "startMs": 1540,
+     "endMs": 2020
+    },
+    {
+     "token": "karena",
+     "startMs": 2020,
+     "endMs": 2340
+    },
+    {
+     "token": "bekerja",
+     "startMs": 2340,
+     "endMs": 2940
+    },
+    {
+     "token": "sama",
+     "startMs": 2940,
+     "endMs": 3300
+    },
+    {
+     "token": "dengan",
+     "startMs": 3300,
+     "endMs": 3600
+    },
+    {
+     "token": "teman-temannya.",
+     "startMs": 3600,
+     "endMs": 4520
+    }
+   ]
+  }
+ ]
+}

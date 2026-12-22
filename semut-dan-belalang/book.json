@@ -1,0 +1,537 @@
+{
+ "version": 1,
+ "id": "semut-dan-belalang",
+ "title": "Semut dan Belalang",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di ladang hijau, Semut membawa jagung kuning yang besar.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "ladang",
+     "startMs": 280,
+     "endMs": 760
+    },
+    {
+     "token": "hijau,",
+     "startMs": 760,
+     "endMs": 1300
+    },
+    {
+     "token": "Semut",
+     "startMs": 1520,
+     "endMs": 2020
+    },
+    {
+     "token": "membawa",
+     "startMs": 2020,
+     "endMs": 2500
+    },
+    {
+     "token": "jagung",
+     "startMs": 2500,
+     "endMs": 3160
+    },
+    {
+     "token": "kuning",
+     "startMs": 3160,
+     "endMs": 3620
+    },
+    {
+     "token": "yang",
+     "startMs": 3620,
+     "endMs": 3760
+    },
+    {
+     "token": "besar.",
+     "startMs": 3760,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Belalang memetik gitar kecil sambil bernyanyi riang sekali.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Belalang",
+     "startMs": 0,
+     "endMs": 740
+    },
+    {
+     "token": "memetik",
+     "startMs": 740,
+     "endMs": 1280
+    },
+    {
+     "token": "gitar",
+     "startMs": 1280,
+     "endMs": 1540
+    },
+    {
+     "token": "kecil",
+     "startMs": 1540,
+     "endMs": 2100
+    },
+    {
+     "token": "sambil",
+     "startMs": 2240,
+     "endMs": 2820
+    },
+    {
+     "token": "bernyanyi",
+     "startMs": 2820,
+     "endMs": 3580
+    },
+    {
+     "token": "riang",
+     "startMs": 3580,
+     "endMs": 4280
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4280,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "“Ayo simpan makanan sebelum hujan,” kata Semut ramah.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Ayo",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "simpan",
+     "startMs": 640,
+     "endMs": 920
+    },
+    {
+     "token": "makanan",
+     "startMs": 920,
+     "endMs": 1300
+    },
+    {
+     "token": "sebelum",
+     "startMs": 1300,
+     "endMs": 1720
+    },
+    {
+     "token": "hujan,”",
+     "startMs": 1720,
+     "endMs": 2100
+    },
+    {
+     "token": "kata",
+     "startMs": 2400,
+     "endMs": 2820
+    },
+    {
+     "token": "Semut",
+     "startMs": 2820,
+     "endMs": 3360
+    },
+    {
+     "token": "ramah.",
+     "startMs": 3360,
+     "endMs": 3800
+    }
+   ]
+  },
+  {
+   "text": "Belalang tertawa, lalu melompat mengejar kupu-kupu kuning di ladang.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Belalang",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "tertawa,",
+     "startMs": 520,
+     "endMs": 1080
+    },
+    {
+     "token": "lalu",
+     "startMs": 1380,
+     "endMs": 1740
+    },
+    {
+     "token": "melompat",
+     "startMs": 1740,
+     "endMs": 2500
+    },
+    {
+     "token": "mengejar",
+     "startMs": 2500,
+     "endMs": 3000
+    },
+    {
+     "token": "kupu-kupu",
+     "startMs": 3000,
+     "endMs": 3640
+    },
+    {
+     "token": "kuning",
+     "startMs": 3640,
+     "endMs": 4020
+    },
+    {
+     "token": "di",
+     "startMs": 4020,
+     "endMs": 4140
+    },
+    {
+     "token": "ladang.",
+     "startMs": 4140,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Setiap pagi, Semut membawa jagung ke sarang tanahnya.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Setiap",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "pagi,",
+     "startMs": 540,
+     "endMs": 1040
+    },
+    {
+     "token": "Semut",
+     "startMs": 1260,
+     "endMs": 1780
+    },
+    {
+     "token": "membawa",
+     "startMs": 1780,
+     "endMs": 2160
+    },
+    {
+     "token": "jagung",
+     "startMs": 2160,
+     "endMs": 2800
+    },
+    {
+     "token": "ke",
+     "startMs": 2800,
+     "endMs": 3080
+    },
+    {
+     "token": "sarang",
+     "startMs": 3080,
+     "endMs": 3660
+    },
+    {
+     "token": "tanahnya.",
+     "startMs": 3660,
+     "endMs": 4240
+    }
+   ]
+  },
+  {
+   "text": "Gudang sarang perlahan penuh jagung kuning yang kering.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Gudang",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "sarang",
+     "startMs": 480,
+     "endMs": 1200
+    },
+    {
+     "token": "perlahan",
+     "startMs": 1360,
+     "endMs": 1900
+    },
+    {
+     "token": "penuh",
+     "startMs": 1900,
+     "endMs": 2500
+    },
+    {
+     "token": "jagung",
+     "startMs": 2500,
+     "endMs": 3000
+    },
+    {
+     "token": "kuning",
+     "startMs": 3000,
+     "endMs": 3460
+    },
+    {
+     "token": "yang",
+     "startMs": 3460,
+     "endMs": 3600
+    },
+    {
+     "token": "kering.",
+     "startMs": 3600,
+     "endMs": 4000
+    }
+   ]
+  },
+  {
+   "text": "Awan gelap datang, hujan turun membasahi seluruh ladang.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Awan",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "gelap",
+     "startMs": 440,
+     "endMs": 820
+    },
+    {
+     "token": "datang,",
+     "startMs": 820,
+     "endMs": 1500
+    },
+    {
+     "token": "hujan",
+     "startMs": 1820,
+     "endMs": 2140
+    },
+    {
+     "token": "turun",
+     "startMs": 2140,
+     "endMs": 2820
+    },
+    {
+     "token": "membasahi",
+     "startMs": 2820,
+     "endMs": 3740
+    },
+    {
+     "token": "seluruh",
+     "startMs": 3740,
+     "endMs": 4320
+    },
+    {
+     "token": "ladang.",
+     "startMs": 4320,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Belalang basah kuyup, perutnya berbunyi keroncongan hari itu.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Belalang",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "basah",
+     "startMs": 580,
+     "endMs": 980
+    },
+    {
+     "token": "kuyup,",
+     "startMs": 980,
+     "endMs": 1620
+    },
+    {
+     "token": "perutnya",
+     "startMs": 2040,
+     "endMs": 2400
+    },
+    {
+     "token": "berbunyi",
+     "startMs": 2400,
+     "endMs": 2980
+    },
+    {
+     "token": "keroncongan",
+     "startMs": 2980,
+     "endMs": 3800
+    },
+    {
+     "token": "hari",
+     "startMs": 3800,
+     "endMs": 4080
+    },
+    {
+     "token": "itu.",
+     "startMs": 4080,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Ia mengetuk pintu sarang Semut dengan malu-malu pelan.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "mengetuk",
+     "startMs": 320,
+     "endMs": 1040
+    },
+    {
+     "token": "pintu",
+     "startMs": 1040,
+     "endMs": 1540
+    },
+    {
+     "token": "sarang",
+     "startMs": 1540,
+     "endMs": 1940
+    },
+    {
+     "token": "Semut",
+     "startMs": 1940,
+     "endMs": 2280
+    },
+    {
+     "token": "dengan",
+     "startMs": 2280,
+     "endMs": 2640
+    },
+    {
+     "token": "malu-malu",
+     "startMs": 2640,
+     "endMs": 3840
+    },
+    {
+     "token": "pelan.",
+     "startMs": 3840,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Semut membagi jagung kuning dan sup hangat bersama.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Semut",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "membagi",
+     "startMs": 460,
+     "endMs": 1080
+    },
+    {
+     "token": "jagung",
+     "startMs": 1080,
+     "endMs": 1520
+    },
+    {
+     "token": "kuning",
+     "startMs": 1520,
+     "endMs": 1940
+    },
+    {
+     "token": "dan",
+     "startMs": 1940,
+     "endMs": 2160
+    },
+    {
+     "token": "sup",
+     "startMs": 2160,
+     "endMs": 2600
+    },
+    {
+     "token": "hangat",
+     "startMs": 2600,
+     "endMs": 3040
+    },
+    {
+     "token": "bersama.",
+     "startMs": 3040,
+     "endMs": 3520
+    }
+   ]
+  },
+  {
+   "text": "Belalang berjanji rajin bekerja sambil tetap bernyanyi gembira.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Belalang",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "berjanji",
+     "startMs": 680,
+     "endMs": 1320
+    },
+    {
+     "token": "rajin",
+     "startMs": 1520,
+     "endMs": 1940
+    },
+    {
+     "token": "bekerja",
+     "startMs": 1940,
+     "endMs": 2460
+    },
+    {
+     "token": "sambil",
+     "startMs": 2460,
+     "endMs": 3160
+    },
+    {
+     "token": "tetap",
+     "startMs": 3160,
+     "endMs": 3680
+    },
+    {
+     "token": "bernyanyi",
+     "startMs": 3680,
+     "endMs": 4220
+    },
+    {
+     "token": "gembira.",
+     "startMs": 4220,
+     "endMs": 4640
+    }
+   ]
+  }
+ ]
+}

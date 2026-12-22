@@ -1,0 +1,594 @@
+{
+ "version": 1,
+ "id": "kenapa-gunung-berapi-meletus",
+ "title": "Kenapa Gunung Berapi Meletus?",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Aira melihat gunung jauh dari pos pengamatan yang aman.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Aira",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "melihat",
+     "startMs": 420,
+     "endMs": 1040
+    },
+    {
+     "token": "gunung",
+     "startMs": 1040,
+     "endMs": 1700
+    },
+    {
+     "token": "jauh",
+     "startMs": 1700,
+     "endMs": 2380
+    },
+    {
+     "token": "dari",
+     "startMs": 2380,
+     "endMs": 2560
+    },
+    {
+     "token": "pos",
+     "startMs": 2560,
+     "endMs": 3000
+    },
+    {
+     "token": "pengamatan",
+     "startMs": 3000,
+     "endMs": 3640
+    },
+    {
+     "token": "yang",
+     "startMs": 3640,
+     "endMs": 3840
+    },
+    {
+     "token": "aman.",
+     "startMs": 3840,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "“Kenapa gunung berapi bisa meletus, Bu Ratna?” tanya Aira.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Kenapa",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "gunung",
+     "startMs": 560,
+     "endMs": 1240
+    },
+    {
+     "token": "berapi",
+     "startMs": 1240,
+     "endMs": 1640
+    },
+    {
+     "token": "bisa",
+     "startMs": 1640,
+     "endMs": 1980
+    },
+    {
+     "token": "meletus,",
+     "startMs": 1980,
+     "endMs": 2640
+    },
+    {
+     "token": "Bu",
+     "startMs": 2640,
+     "endMs": 3100
+    },
+    {
+     "token": "Ratna?”",
+     "startMs": 3100,
+     "endMs": 3240
+    },
+    {
+     "token": "tanya",
+     "startMs": 3740,
+     "endMs": 4000
+    },
+    {
+     "token": "Aira.",
+     "startMs": 4000,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Jauh di bawah tanah, batuan sangat panas meleleh menjadi magma.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Jauh",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "di",
+     "startMs": 600,
+     "endMs": 820
+    },
+    {
+     "token": "bawah",
+     "startMs": 820,
+     "endMs": 1040
+    },
+    {
+     "token": "tanah,",
+     "startMs": 1040,
+     "endMs": 1520
+    },
+    {
+     "token": "batuan",
+     "startMs": 1880,
+     "endMs": 2260
+    },
+    {
+     "token": "sangat",
+     "startMs": 2260,
+     "endMs": 2800
+    },
+    {
+     "token": "panas",
+     "startMs": 2800,
+     "endMs": 3440
+    },
+    {
+     "token": "meleleh",
+     "startMs": 3440,
+     "endMs": 4060
+    },
+    {
+     "token": "menjadi",
+     "startMs": 4060,
+     "endMs": 4360
+    },
+    {
+     "token": "magma.",
+     "startMs": 4360,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Magma berkumpul di kantong besar di bawah gunung.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Magma",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "berkumpul",
+     "startMs": 500,
+     "endMs": 1180
+    },
+    {
+     "token": "di",
+     "startMs": 1180,
+     "endMs": 1320
+    },
+    {
+     "token": "kantong",
+     "startMs": 1320,
+     "endMs": 1900
+    },
+    {
+     "token": "besar",
+     "startMs": 1900,
+     "endMs": 2280
+    },
+    {
+     "token": "di",
+     "startMs": 2280,
+     "endMs": 2580
+    },
+    {
+     "token": "bawah",
+     "startMs": 2580,
+     "endMs": 2880
+    },
+    {
+     "token": "gunung.",
+     "startMs": 2880,
+     "endMs": 3240
+    }
+   ]
+  },
+  {
+   "text": "Gas di dalam magma membuat tekanan makin besar.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Gas",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "di",
+     "startMs": 380,
+     "endMs": 600
+    },
+    {
+     "token": "dalam",
+     "startMs": 600,
+     "endMs": 860
+    },
+    {
+     "token": "magma",
+     "startMs": 860,
+     "endMs": 1440
+    },
+    {
+     "token": "membuat",
+     "startMs": 1440,
+     "endMs": 2000
+    },
+    {
+     "token": "tekanan",
+     "startMs": 2000,
+     "endMs": 2700
+    },
+    {
+     "token": "makin",
+     "startMs": 2700,
+     "endMs": 3200
+    },
+    {
+     "token": "besar.",
+     "startMs": 3200,
+     "endMs": 3600
+    }
+   ]
+  },
+  {
+   "text": "Tekanan mendorong magma naik perlahan melalui celah batuan.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Tekanan",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "mendorong",
+     "startMs": 620,
+     "endMs": 1420
+    },
+    {
+     "token": "magma",
+     "startMs": 1420,
+     "endMs": 1920
+    },
+    {
+     "token": "naik",
+     "startMs": 1920,
+     "endMs": 2340
+    },
+    {
+     "token": "perlahan",
+     "startMs": 2340,
+     "endMs": 3160
+    },
+    {
+     "token": "melalui",
+     "startMs": 3160,
+     "endMs": 3740
+    },
+    {
+     "token": "celah",
+     "startMs": 3740,
+     "endMs": 4320
+    },
+    {
+     "token": "batuan.",
+     "startMs": 4320,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Magma panas yang keluar ke permukaan disebut lava.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Magma",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "panas",
+     "startMs": 540,
+     "endMs": 1080
+    },
+    {
+     "token": "yang",
+     "startMs": 1080,
+     "endMs": 1300
+    },
+    {
+     "token": "keluar",
+     "startMs": 1300,
+     "endMs": 1840
+    },
+    {
+     "token": "ke",
+     "startMs": 1840,
+     "endMs": 2180
+    },
+    {
+     "token": "permukaan",
+     "startMs": 2180,
+     "endMs": 3080
+    },
+    {
+     "token": "disebut",
+     "startMs": 3080,
+     "endMs": 3680
+    },
+    {
+     "token": "lava.",
+     "startMs": 3680,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Abu dan gas juga menyembur dari puncak gunung.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Abu",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "dan",
+     "startMs": 560,
+     "endMs": 720
+    },
+    {
+     "token": "gas",
+     "startMs": 720,
+     "endMs": 1060
+    },
+    {
+     "token": "juga",
+     "startMs": 1060,
+     "endMs": 1480
+    },
+    {
+     "token": "menyembur",
+     "startMs": 1480,
+     "endMs": 2260
+    },
+    {
+     "token": "dari",
+     "startMs": 2260,
+     "endMs": 2500
+    },
+    {
+     "token": "puncak",
+     "startMs": 2500,
+     "endMs": 2920
+    },
+    {
+     "token": "gunung.",
+     "startMs": 2920,
+     "endMs": 3400
+    }
+   ]
+  },
+  {
+   "text": "Lava mengalir menuruni lereng, lalu perlahan menjadi dingin.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Lava",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "mengalir",
+     "startMs": 520,
+     "endMs": 1300
+    },
+    {
+     "token": "menuruni",
+     "startMs": 1300,
+     "endMs": 1840
+    },
+    {
+     "token": "lereng,",
+     "startMs": 1840,
+     "endMs": 2520
+    },
+    {
+     "token": "lalu",
+     "startMs": 2880,
+     "endMs": 3240
+    },
+    {
+     "token": "perlahan",
+     "startMs": 3240,
+     "endMs": 4060
+    },
+    {
+     "token": "menjadi",
+     "startMs": 4060,
+     "endMs": 4320
+    },
+    {
+     "token": "dingin.",
+     "startMs": 4320,
+     "endMs": 5020
+    }
+   ]
+  },
+  {
+   "text": "Lava dingin mengeras menjadi batuan baru yang gelap.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Lava",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "dingin",
+     "startMs": 400,
+     "endMs": 940
+    },
+    {
+     "token": "mengeras",
+     "startMs": 940,
+     "endMs": 1480
+    },
+    {
+     "token": "menjadi",
+     "startMs": 1480,
+     "endMs": 1920
+    },
+    {
+     "token": "batuan",
+     "startMs": 1920,
+     "endMs": 2460
+    },
+    {
+     "token": "baru",
+     "startMs": 2460,
+     "endMs": 2880
+    },
+    {
+     "token": "yang",
+     "startMs": 2880,
+     "endMs": 3100
+    },
+    {
+     "token": "gelap.",
+     "startMs": 3100,
+     "endMs": 3680
+    }
+   ]
+  },
+  {
+   "text": "Petugas memantau gunung agar warga menjauh saat berbahaya.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Petugas",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "memantau",
+     "startMs": 620,
+     "endMs": 1120
+    },
+    {
+     "token": "gunung",
+     "startMs": 1120,
+     "endMs": 1660
+    },
+    {
+     "token": "agar",
+     "startMs": 1660,
+     "endMs": 2160
+    },
+    {
+     "token": "warga",
+     "startMs": 2160,
+     "endMs": 2560
+    },
+    {
+     "token": "menjauh",
+     "startMs": 2560,
+     "endMs": 3320
+    },
+    {
+     "token": "saat",
+     "startMs": 3320,
+     "endMs": 3420
+    },
+    {
+     "token": "berbahaya.",
+     "startMs": 3420,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Kita mengamati dari jauh dan mengikuti arahan petugas.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Kita",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "mengamati",
+     "startMs": 380,
+     "endMs": 1180
+    },
+    {
+     "token": "dari",
+     "startMs": 1180,
+     "endMs": 1420
+    },
+    {
+     "token": "jauh",
+     "startMs": 1420,
+     "endMs": 2180
+    },
+    {
+     "token": "dan",
+     "startMs": 2180,
+     "endMs": 2340
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 2340,
+     "endMs": 3260
+    },
+    {
+     "token": "arahan",
+     "startMs": 3260,
+     "endMs": 3700
+    },
+    {
+     "token": "petugas.",
+     "startMs": 3700,
+     "endMs": 4460
+    }
+   ]
+  }
+ ]
+}

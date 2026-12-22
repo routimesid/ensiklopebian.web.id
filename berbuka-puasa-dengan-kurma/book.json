@@ -1,0 +1,604 @@
+{
+ "version": 1,
+ "id": "berbuka-puasa-dengan-kurma",
+ "title": "Berbuka Puasa dengan Kurma",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Sore Ramadan, Bian belajar berpuasa dan menunggu waktu berbuka.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Sore",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "Ramadan,",
+     "startMs": 400,
+     "endMs": 860
+    },
+    {
+     "token": "Bian",
+     "startMs": 1440,
+     "endMs": 1660
+    },
+    {
+     "token": "belajar",
+     "startMs": 1660,
+     "endMs": 2160
+    },
+    {
+     "token": "berpuasa",
+     "startMs": 2160,
+     "endMs": 2900
+    },
+    {
+     "token": "dan",
+     "startMs": 2900,
+     "endMs": 3480
+    },
+    {
+     "token": "menunggu",
+     "startMs": 3480,
+     "endMs": 4120
+    },
+    {
+     "token": "waktu",
+     "startMs": 4120,
+     "endMs": 4520
+    },
+    {
+     "token": "berbuka.",
+     "startMs": 4520,
+     "endMs": 5120
+    }
+   ]
+  },
+  {
+   "text": "Di meja ada tiga kurma dan segelas air putih.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "meja",
+     "startMs": 320,
+     "endMs": 880
+    },
+    {
+     "token": "ada",
+     "startMs": 880,
+     "endMs": 1300
+    },
+    {
+     "token": "tiga",
+     "startMs": 1300,
+     "endMs": 1860
+    },
+    {
+     "token": "kurma",
+     "startMs": 1860,
+     "endMs": 2400
+    },
+    {
+     "token": "dan",
+     "startMs": 2400,
+     "endMs": 2820
+    },
+    {
+     "token": "segelas",
+     "startMs": 2820,
+     "endMs": 3740
+    },
+    {
+     "token": "air",
+     "startMs": 3740,
+     "endMs": 4020
+    },
+    {
+     "token": "putih.",
+     "startMs": 4020,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "“Kita tunggu matahari terbenam dan adzan Maghrib,” kata Ibu.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Kita",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "tunggu",
+     "startMs": 400,
+     "endMs": 980
+    },
+    {
+     "token": "matahari",
+     "startMs": 980,
+     "endMs": 1480
+    },
+    {
+     "token": "terbenam",
+     "startMs": 1480,
+     "endMs": 2120
+    },
+    {
+     "token": "dan",
+     "startMs": 2120,
+     "endMs": 2580
+    },
+    {
+     "token": "adzan",
+     "startMs": 2580,
+     "endMs": 3180
+    },
+    {
+     "token": "Maghrib,”",
+     "startMs": 3180,
+     "endMs": 3580
+    },
+    {
+     "token": "kata",
+     "startMs": 3580,
+     "endMs": 4000
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 4000,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Langit berubah jingga, lalu adzan terdengar dari masjid.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Langit",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "berubah",
+     "startMs": 620,
+     "endMs": 1100
+    },
+    {
+     "token": "jingga,",
+     "startMs": 1100,
+     "endMs": 1740
+    },
+    {
+     "token": "lalu",
+     "startMs": 1740,
+     "endMs": 2820
+    },
+    {
+     "token": "adzan",
+     "startMs": 2820,
+     "endMs": 3460
+    },
+    {
+     "token": "terdengar",
+     "startMs": 3460,
+     "endMs": 4060
+    },
+    {
+     "token": "dari",
+     "startMs": 4060,
+     "endMs": 4260
+    },
+    {
+     "token": "masjid.",
+     "startMs": 4260,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Bian membaca basmalah, lalu makan kurma dengan tangan kanan.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Bian",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "membaca",
+     "startMs": 440,
+     "endMs": 1060
+    },
+    {
+     "token": "basmalah,",
+     "startMs": 1060,
+     "endMs": 1720
+    },
+    {
+     "token": "lalu",
+     "startMs": 2280,
+     "endMs": 2580
+    },
+    {
+     "token": "makan",
+     "startMs": 2580,
+     "endMs": 2920
+    },
+    {
+     "token": "kurma",
+     "startMs": 2920,
+     "endMs": 3460
+    },
+    {
+     "token": "dengan",
+     "startMs": 3460,
+     "endMs": 3800
+    },
+    {
+     "token": "tangan",
+     "startMs": 3800,
+     "endMs": 4380
+    },
+    {
+     "token": "kanan.",
+     "startMs": 4380,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Ia minum air putih perlahan dan tersenyum lega.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "minum",
+     "startMs": 320,
+     "endMs": 880
+    },
+    {
+     "token": "air",
+     "startMs": 880,
+     "endMs": 1080
+    },
+    {
+     "token": "putih",
+     "startMs": 1080,
+     "endMs": 1460
+    },
+    {
+     "token": "perlahan",
+     "startMs": 1460,
+     "endMs": 2180
+    },
+    {
+     "token": "dan",
+     "startMs": 2180,
+     "endMs": 2480
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 2480,
+     "endMs": 3620
+    },
+    {
+     "token": "lega.",
+     "startMs": 3620,
+     "endMs": 4100
+    }
+   ]
+  },
+  {
+   "text": "“Dzahabazh zhama'u wabtallatil 'uruqu wa tsabatal ajru insya Allah.”",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "“Dzahabazh",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "zhama'u",
+     "startMs": 560,
+     "endMs": 1500
+    },
+    {
+     "token": "wabtallatil",
+     "startMs": 1660,
+     "endMs": 2400
+    },
+    {
+     "token": "'uruqu",
+     "startMs": 2400,
+     "endMs": 3120
+    },
+    {
+     "token": "wa",
+     "startMs": 3460,
+     "endMs": 3780
+    },
+    {
+     "token": "tsabatal",
+     "startMs": 3780,
+     "endMs": 4480
+    },
+    {
+     "token": "ajru",
+     "startMs": 4480,
+     "endMs": 4800
+    },
+    {
+     "token": "insya",
+     "startMs": 4800,
+     "endMs": 5280
+    },
+    {
+     "token": "Allah.”",
+     "startMs": 5280,
+     "endMs": 5540
+    }
+   ]
+  },
+  {
+   "text": "Artinya, rasa haus hilang dan pahala tetap, insya Allah.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Artinya,",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "rasa",
+     "startMs": 520,
+     "endMs": 1220
+    },
+    {
+     "token": "haus",
+     "startMs": 1220,
+     "endMs": 1620
+    },
+    {
+     "token": "hilang",
+     "startMs": 1620,
+     "endMs": 2180
+    },
+    {
+     "token": "dan",
+     "startMs": 2180,
+     "endMs": 2480
+    },
+    {
+     "token": "pahala",
+     "startMs": 2480,
+     "endMs": 3100
+    },
+    {
+     "token": "tetap,",
+     "startMs": 3100,
+     "endMs": 3620
+    },
+    {
+     "token": "insya",
+     "startMs": 3620,
+     "endMs": 4100
+    },
+    {
+     "token": "Allah.",
+     "startMs": 4100,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Setelah berbuka ringan, keluarga Bian bersiap Sholat Maghrib.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Setelah",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "berbuka",
+     "startMs": 560,
+     "endMs": 1140
+    },
+    {
+     "token": "ringan,",
+     "startMs": 1140,
+     "endMs": 1580
+    },
+    {
+     "token": "keluarga",
+     "startMs": 1960,
+     "endMs": 2360
+    },
+    {
+     "token": "Bian",
+     "startMs": 2360,
+     "endMs": 2780
+    },
+    {
+     "token": "bersiap",
+     "startMs": 2780,
+     "endMs": 3540
+    },
+    {
+     "token": "Sholat",
+     "startMs": 3540,
+     "endMs": 3940
+    },
+    {
+     "token": "Maghrib.",
+     "startMs": 3940,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Bian berwudhu dengan tertib mengikuti Ayah di wastafel.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Bian",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "berwudhu",
+     "startMs": 480,
+     "endMs": 1180
+    },
+    {
+     "token": "dengan",
+     "startMs": 1180,
+     "endMs": 1480
+    },
+    {
+     "token": "tertib",
+     "startMs": 1480,
+     "endMs": 2220
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 2220,
+     "endMs": 3000
+    },
+    {
+     "token": "Ayah",
+     "startMs": 3000,
+     "endMs": 3740
+    },
+    {
+     "token": "di",
+     "startMs": 3740,
+     "endMs": 3960
+    },
+    {
+     "token": "wastafel.",
+     "startMs": 3960,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Di atas sajadah, Bian Sholat Maghrib bersama keluarganya.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "atas",
+     "startMs": 300,
+     "endMs": 740
+    },
+    {
+     "token": "sajadah,",
+     "startMs": 740,
+     "endMs": 1240
+    },
+    {
+     "token": "Bian",
+     "startMs": 1800,
+     "endMs": 2180
+    },
+    {
+     "token": "Sholat",
+     "startMs": 2180,
+     "endMs": 2560
+    },
+    {
+     "token": "Maghrib",
+     "startMs": 2560,
+     "endMs": 2940
+    },
+    {
+     "token": "bersama",
+     "startMs": 2940,
+     "endMs": 3540
+    },
+    {
+     "token": "keluarganya.",
+     "startMs": 3540,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Makan malam terasa nikmat, hati Bian penuh syukur.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Makan",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "malam",
+     "startMs": 300,
+     "endMs": 840
+    },
+    {
+     "token": "terasa",
+     "startMs": 840,
+     "endMs": 1200
+    },
+    {
+     "token": "nikmat,",
+     "startMs": 1200,
+     "endMs": 1960
+    },
+    {
+     "token": "hati",
+     "startMs": 1960,
+     "endMs": 2560
+    },
+    {
+     "token": "Bian",
+     "startMs": 2560,
+     "endMs": 2880
+    },
+    {
+     "token": "penuh",
+     "startMs": 2880,
+     "endMs": 3620
+    },
+    {
+     "token": "syukur.",
+     "startMs": 3620,
+     "endMs": 4000
+    }
+   ]
+  }
+ ]
+}

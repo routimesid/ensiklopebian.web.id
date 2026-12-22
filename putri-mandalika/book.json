@@ -1,0 +1,672 @@
+{
+ "version": 1,
+ "id": "putri-mandalika",
+ "title": "Putri Mandalika",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di Lombok yang indah, Putri Mandalika suka menolong dan tersenyum ramah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "Lombok",
+     "startMs": 340,
+     "endMs": 800
+    },
+    {
+     "token": "yang",
+     "startMs": 800,
+     "endMs": 960
+    },
+    {
+     "token": "indah,",
+     "startMs": 960,
+     "endMs": 1560
+    },
+    {
+     "token": "Putri",
+     "startMs": 1880,
+     "endMs": 2200
+    },
+    {
+     "token": "Mandalika",
+     "startMs": 2200,
+     "endMs": 2960
+    },
+    {
+     "token": "suka",
+     "startMs": 2960,
+     "endMs": 3460
+    },
+    {
+     "token": "menolong",
+     "startMs": 3460,
+     "endMs": 4260
+    },
+    {
+     "token": "dan",
+     "startMs": 4260,
+     "endMs": 4520
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 4520,
+     "endMs": 5220
+    },
+    {
+     "token": "ramah.",
+     "startMs": 5220,
+     "endMs": 5620
+    }
+   ]
+  },
+  {
+   "text": "Tiga pangeran datang membawa bunga, masing-masing ingin menikah dengan sang putri.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Tiga",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "pangeran",
+     "startMs": 360,
+     "endMs": 820
+    },
+    {
+     "token": "datang",
+     "startMs": 820,
+     "endMs": 1380
+    },
+    {
+     "token": "membawa",
+     "startMs": 1380,
+     "endMs": 1760
+    },
+    {
+     "token": "bunga,",
+     "startMs": 1760,
+     "endMs": 2260
+    },
+    {
+     "token": "masing-masing",
+     "startMs": 2740,
+     "endMs": 3420
+    },
+    {
+     "token": "ingin",
+     "startMs": 3420,
+     "endMs": 3980
+    },
+    {
+     "token": "menikah",
+     "startMs": 3980,
+     "endMs": 4440
+    },
+    {
+     "token": "dengan",
+     "startMs": 4440,
+     "endMs": 4680
+    },
+    {
+     "token": "sang",
+     "startMs": 4680,
+     "endMs": 5060
+    },
+    {
+     "token": "putri.",
+     "startMs": 5060,
+     "endMs": 5440
+    }
+   ]
+  },
+  {
+   "text": "Mereka mulai bertengkar keras, membuat rakyat cemas dan pasar menjadi sepi.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Mereka",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "mulai",
+     "startMs": 380,
+     "endMs": 760
+    },
+    {
+     "token": "bertengkar",
+     "startMs": 760,
+     "endMs": 1280
+    },
+    {
+     "token": "keras,",
+     "startMs": 1280,
+     "endMs": 1920
+    },
+    {
+     "token": "membuat",
+     "startMs": 2120,
+     "endMs": 2440
+    },
+    {
+     "token": "rakyat",
+     "startMs": 2440,
+     "endMs": 3100
+    },
+    {
+     "token": "cemas",
+     "startMs": 3100,
+     "endMs": 3400
+    },
+    {
+     "token": "dan",
+     "startMs": 3400,
+     "endMs": 3860
+    },
+    {
+     "token": "pasar",
+     "startMs": 3860,
+     "endMs": 4420
+    },
+    {
+     "token": "menjadi",
+     "startMs": 4420,
+     "endMs": 4740
+    },
+    {
+     "token": "sepi.",
+     "startMs": 4740,
+     "endMs": 5300
+    }
+   ]
+  },
+  {
+   "text": "Mandalika berkata lembut, “Aku tidak ingin ada yang terluka karena aku.”",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Mandalika",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "berkata",
+     "startMs": 620,
+     "endMs": 1040
+    },
+    {
+     "token": "lembut,",
+     "startMs": 1040,
+     "endMs": 1480
+    },
+    {
+     "token": "“Aku",
+     "startMs": 2120,
+     "endMs": 2420
+    },
+    {
+     "token": "tidak",
+     "startMs": 2420,
+     "endMs": 2620
+    },
+    {
+     "token": "ingin",
+     "startMs": 2620,
+     "endMs": 3140
+    },
+    {
+     "token": "ada",
+     "startMs": 3140,
+     "endMs": 3500
+    },
+    {
+     "token": "yang",
+     "startMs": 3500,
+     "endMs": 3740
+    },
+    {
+     "token": "terluka",
+     "startMs": 3740,
+     "endMs": 4260
+    },
+    {
+     "token": "karena",
+     "startMs": 4260,
+     "endMs": 4660
+    },
+    {
+     "token": "aku.”",
+     "startMs": 4660,
+     "endMs": 5060
+    }
+   ]
+  },
+  {
+   "text": "Malam itu ia berdoa, memikirkan cara menjaga semua orang tetap damai.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Malam",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "itu",
+     "startMs": 420,
+     "endMs": 780
+    },
+    {
+     "token": "ia",
+     "startMs": 980,
+     "endMs": 1120
+    },
+    {
+     "token": "berdoa,",
+     "startMs": 1120,
+     "endMs": 1880
+    },
+    {
+     "token": "memikirkan",
+     "startMs": 1880,
+     "endMs": 2780
+    },
+    {
+     "token": "cara",
+     "startMs": 2780,
+     "endMs": 3200
+    },
+    {
+     "token": "menjaga",
+     "startMs": 3200,
+     "endMs": 3700
+    },
+    {
+     "token": "semua",
+     "startMs": 3700,
+     "endMs": 4200
+    },
+    {
+     "token": "orang",
+     "startMs": 4200,
+     "endMs": 4600
+    },
+    {
+     "token": "tetap",
+     "startMs": 4600,
+     "endMs": 5240
+    },
+    {
+     "token": "damai.",
+     "startMs": 5240,
+     "endMs": 5760
+    }
+   ]
+  },
+  {
+   "text": "Saat fajar, Mandalika berjalan ke Pantai Seger dengan langkah yang tenang.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "fajar,",
+     "startMs": 340,
+     "endMs": 1000
+    },
+    {
+     "token": "Mandalika",
+     "startMs": 1220,
+     "endMs": 1800
+    },
+    {
+     "token": "berjalan",
+     "startMs": 1800,
+     "endMs": 2380
+    },
+    {
+     "token": "ke",
+     "startMs": 2380,
+     "endMs": 2700
+    },
+    {
+     "token": "Pantai",
+     "startMs": 2700,
+     "endMs": 3240
+    },
+    {
+     "token": "Seger",
+     "startMs": 3240,
+     "endMs": 3560
+    },
+    {
+     "token": "dengan",
+     "startMs": 3560,
+     "endMs": 3960
+    },
+    {
+     "token": "langkah",
+     "startMs": 3960,
+     "endMs": 4440
+    },
+    {
+     "token": "yang",
+     "startMs": 4440,
+     "endMs": 4620
+    },
+    {
+     "token": "tenang.",
+     "startMs": 4620,
+     "endMs": 5140
+    }
+   ]
+  },
+  {
+   "text": "Rakyat dan tiga pangeran mengikuti dari jauh, kini berhenti bertengkar.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Rakyat",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "dan",
+     "startMs": 540,
+     "endMs": 800
+    },
+    {
+     "token": "tiga",
+     "startMs": 800,
+     "endMs": 1240
+    },
+    {
+     "token": "pangeran",
+     "startMs": 1240,
+     "endMs": 1740
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 1740,
+     "endMs": 2340
+    },
+    {
+     "token": "dari",
+     "startMs": 2340,
+     "endMs": 2600
+    },
+    {
+     "token": "jauh,",
+     "startMs": 2600,
+     "endMs": 3500
+    },
+    {
+     "token": "kini",
+     "startMs": 3500,
+     "endMs": 3780
+    },
+    {
+     "token": "berhenti",
+     "startMs": 3780,
+     "endMs": 4500
+    },
+    {
+     "token": "bertengkar.",
+     "startMs": 4500,
+     "endMs": 5120
+    }
+   ]
+  },
+  {
+   "text": "Di air dangkal yang berkilau, Mandalika melambaikan tangan dan tersenyum.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 240
+    },
+    {
+     "token": "air",
+     "startMs": 240,
+     "endMs": 500
+    },
+    {
+     "token": "dangkal",
+     "startMs": 500,
+     "endMs": 1020
+    },
+    {
+     "token": "yang",
+     "startMs": 1020,
+     "endMs": 1180
+    },
+    {
+     "token": "berkilau,",
+     "startMs": 1180,
+     "endMs": 1960
+    },
+    {
+     "token": "Mandalika",
+     "startMs": 2160,
+     "endMs": 2760
+    },
+    {
+     "token": "melambaikan",
+     "startMs": 2760,
+     "endMs": 3520
+    },
+    {
+     "token": "tangan",
+     "startMs": 3520,
+     "endMs": 4000
+    },
+    {
+     "token": "dan",
+     "startMs": 4000,
+     "endMs": 4260
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 4260,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Ajaib! Cahaya warna-warni muncul, lalu cacing laut kecil berenang mengelilinginya.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Ajaib!",
+     "startMs": 0,
+     "endMs": 740
+    },
+    {
+     "token": "Cahaya",
+     "startMs": 1200,
+     "endMs": 1620
+    },
+    {
+     "token": "warna-warni",
+     "startMs": 1620,
+     "endMs": 2420
+    },
+    {
+     "token": "muncul,",
+     "startMs": 2420,
+     "endMs": 2920
+    },
+    {
+     "token": "lalu",
+     "startMs": 3360,
+     "endMs": 3620
+    },
+    {
+     "token": "cacing",
+     "startMs": 3620,
+     "endMs": 4120
+    },
+    {
+     "token": "laut",
+     "startMs": 4120,
+     "endMs": 4320
+    },
+    {
+     "token": "kecil",
+     "startMs": 4320,
+     "endMs": 4720
+    },
+    {
+     "token": "berenang",
+     "startMs": 4720,
+     "endMs": 5300
+    },
+    {
+     "token": "mengelilinginya.",
+     "startMs": 5300,
+     "endMs": 6160
+    }
+   ]
+  },
+  {
+   "text": "Mandalika berubah menjadi nyale warna-warni, hadiah damai untuk laut Lombok.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Mandalika",
+     "startMs": 0,
+     "endMs": 740
+    },
+    {
+     "token": "berubah",
+     "startMs": 740,
+     "endMs": 1400
+    },
+    {
+     "token": "menjadi",
+     "startMs": 1400,
+     "endMs": 1760
+    },
+    {
+     "token": "nyale",
+     "startMs": 1760,
+     "endMs": 2500
+    },
+    {
+     "token": "warna-warni,",
+     "startMs": 2500,
+     "endMs": 3620
+    },
+    {
+     "token": "hadiah",
+     "startMs": 3800,
+     "endMs": 4080
+    },
+    {
+     "token": "damai",
+     "startMs": 4080,
+     "endMs": 4600
+    },
+    {
+     "token": "untuk",
+     "startMs": 4600,
+     "endMs": 4900
+    },
+    {
+     "token": "laut",
+     "startMs": 4900,
+     "endMs": 5380
+    },
+    {
+     "token": "Lombok.",
+     "startMs": 5380,
+     "endMs": 5980
+    }
+   ]
+  },
+  {
+   "text": "Setiap tahun rakyat berkumpul di pantai, mengenang Mandalika dan menjaga perdamaian.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Setiap",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "tahun",
+     "startMs": 460,
+     "endMs": 800
+    },
+    {
+     "token": "rakyat",
+     "startMs": 1220,
+     "endMs": 1580
+    },
+    {
+     "token": "berkumpul",
+     "startMs": 1580,
+     "endMs": 2080
+    },
+    {
+     "token": "di",
+     "startMs": 2080,
+     "endMs": 2160
+    },
+    {
+     "token": "pantai,",
+     "startMs": 2160,
+     "endMs": 2960
+    },
+    {
+     "token": "mengenang",
+     "startMs": 3220,
+     "endMs": 3600
+    },
+    {
+     "token": "Mandalika",
+     "startMs": 3600,
+     "endMs": 4280
+    },
+    {
+     "token": "dan",
+     "startMs": 4280,
+     "endMs": 4700
+    },
+    {
+     "token": "menjaga",
+     "startMs": 4700,
+     "endMs": 5440
+    },
+    {
+     "token": "perdamaian.",
+     "startMs": 5440,
+     "endMs": 6200
+    }
+   ]
+  }
+ ]
+}

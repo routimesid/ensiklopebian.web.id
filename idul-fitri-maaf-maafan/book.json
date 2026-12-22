@@ -1,0 +1,619 @@
+{
+ "version": 1,
+ "id": "idul-fitri-maaf-maafan",
+ "title": "Idul Fitri, Maaf-Maafan",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi Idul Fitri, Zidan memakai baju koko putih bersih.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "Idul",
+     "startMs": 420,
+     "endMs": 820
+    },
+    {
+     "token": "Fitri,",
+     "startMs": 820,
+     "endMs": 1300
+    },
+    {
+     "token": "Zidan",
+     "startMs": 1880,
+     "endMs": 2220
+    },
+    {
+     "token": "memakai",
+     "startMs": 2220,
+     "endMs": 3020
+    },
+    {
+     "token": "baju",
+     "startMs": 3020,
+     "endMs": 3460
+    },
+    {
+     "token": "koko",
+     "startMs": 3460,
+     "endMs": 3900
+    },
+    {
+     "token": "putih",
+     "startMs": 3900,
+     "endMs": 4560
+    },
+    {
+     "token": "bersih.",
+     "startMs": 4560,
+     "endMs": 5060
+    }
+   ]
+  },
+  {
+   "text": "Ibu menyajikan tiga kurma manis sebelum berangkat Sholat Id.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "menyajikan",
+     "startMs": 420,
+     "endMs": 1220
+    },
+    {
+     "token": "tiga",
+     "startMs": 1220,
+     "endMs": 1800
+    },
+    {
+     "token": "kurma",
+     "startMs": 1800,
+     "endMs": 2300
+    },
+    {
+     "token": "manis",
+     "startMs": 2300,
+     "endMs": 2900
+    },
+    {
+     "token": "sebelum",
+     "startMs": 2900,
+     "endMs": 3560
+    },
+    {
+     "token": "berangkat",
+     "startMs": 3560,
+     "endMs": 3960
+    },
+    {
+     "token": "Sholat",
+     "startMs": 3960,
+     "endMs": 4440
+    },
+    {
+     "token": "Id.",
+     "startMs": 4440,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Ayah mengajak Zidan berjalan ke masjid sambil bertakbir pelan.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ayah",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "mengajak",
+     "startMs": 460,
+     "endMs": 1160
+    },
+    {
+     "token": "Zidan",
+     "startMs": 1160,
+     "endMs": 1640
+    },
+    {
+     "token": "berjalan",
+     "startMs": 1640,
+     "endMs": 2180
+    },
+    {
+     "token": "ke",
+     "startMs": 2180,
+     "endMs": 2340
+    },
+    {
+     "token": "masjid",
+     "startMs": 2340,
+     "endMs": 3020
+    },
+    {
+     "token": "sambil",
+     "startMs": 3060,
+     "endMs": 3560
+    },
+    {
+     "token": "bertakbir",
+     "startMs": 3560,
+     "endMs": 4260
+    },
+    {
+     "token": "pelan.",
+     "startMs": 4260,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Di masjid, Zidan berdiri rapi di samping Ayah tersayang.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "masjid,",
+     "startMs": 320,
+     "endMs": 1020
+    },
+    {
+     "token": "Zidan",
+     "startMs": 1480,
+     "endMs": 1900
+    },
+    {
+     "token": "berdiri",
+     "startMs": 1900,
+     "endMs": 2300
+    },
+    {
+     "token": "rapi",
+     "startMs": 2300,
+     "endMs": 2940
+    },
+    {
+     "token": "di",
+     "startMs": 2940,
+     "endMs": 3100
+    },
+    {
+     "token": "samping",
+     "startMs": 3100,
+     "endMs": 3680
+    },
+    {
+     "token": "Ayah",
+     "startMs": 3680,
+     "endMs": 4200
+    },
+    {
+     "token": "tersayang.",
+     "startMs": 4200,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Sholat Id dua rakaat dan sangat dianjurkan bagi Muslim.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Sholat",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "Id",
+     "startMs": 540,
+     "endMs": 940
+    },
+    {
+     "token": "dua",
+     "startMs": 1160,
+     "endMs": 1300
+    },
+    {
+     "token": "rakaat",
+     "startMs": 1300,
+     "endMs": 2040
+    },
+    {
+     "token": "dan",
+     "startMs": 2040,
+     "endMs": 2340
+    },
+    {
+     "token": "sangat",
+     "startMs": 2340,
+     "endMs": 3120
+    },
+    {
+     "token": "dianjurkan",
+     "startMs": 3120,
+     "endMs": 3820
+    },
+    {
+     "token": "bagi",
+     "startMs": 3820,
+     "endMs": 4180
+    },
+    {
+     "token": "Muslim.",
+     "startMs": 4180,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Rakaat pertama, Zidan bertakbir tambahan tujuh kali mengikuti imam.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Rakaat",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "pertama,",
+     "startMs": 540,
+     "endMs": 1020
+    },
+    {
+     "token": "Zidan",
+     "startMs": 1460,
+     "endMs": 1920
+    },
+    {
+     "token": "bertakbir",
+     "startMs": 1920,
+     "endMs": 2500
+    },
+    {
+     "token": "tambahan",
+     "startMs": 2500,
+     "endMs": 2980
+    },
+    {
+     "token": "tujuh",
+     "startMs": 2980,
+     "endMs": 3600
+    },
+    {
+     "token": "kali",
+     "startMs": 3600,
+     "endMs": 3880
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 3880,
+     "endMs": 4500
+    },
+    {
+     "token": "imam.",
+     "startMs": 4500,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Imam membaca Al-Fatihah, lalu Zidan rukuk dan sujud tenang.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Imam",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "membaca",
+     "startMs": 360,
+     "endMs": 1000
+    },
+    {
+     "token": "Al-Fatihah,",
+     "startMs": 1000,
+     "endMs": 1940
+    },
+    {
+     "token": "lalu",
+     "startMs": 2380,
+     "endMs": 2800
+    },
+    {
+     "token": "Zidan",
+     "startMs": 2800,
+     "endMs": 3480
+    },
+    {
+     "token": "rukuk",
+     "startMs": 3480,
+     "endMs": 4060
+    },
+    {
+     "token": "dan",
+     "startMs": 4060,
+     "endMs": 4520
+    },
+    {
+     "token": "sujud",
+     "startMs": 4520,
+     "endMs": 5260
+    },
+    {
+     "token": "tenang.",
+     "startMs": 5260,
+     "endMs": 5720
+    }
+   ]
+  },
+  {
+   "text": "Rakaat kedua, takbir tambahan lima kali sebelum Al-Fatihah.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Rakaat",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "kedua,",
+     "startMs": 560,
+     "endMs": 1080
+    },
+    {
+     "token": "takbir",
+     "startMs": 1080,
+     "endMs": 1580
+    },
+    {
+     "token": "tambahan",
+     "startMs": 1580,
+     "endMs": 2460
+    },
+    {
+     "token": "lima",
+     "startMs": 2460,
+     "endMs": 2840
+    },
+    {
+     "token": "kali",
+     "startMs": 2840,
+     "endMs": 3120
+    },
+    {
+     "token": "sebelum",
+     "startMs": 3120,
+     "endMs": 3880
+    },
+    {
+     "token": "Al-Fatihah.",
+     "startMs": 3880,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Setelah salam, Zidan duduk mendengarkan khutbah Idul Fitri.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Setelah",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "salam,",
+     "startMs": 480,
+     "endMs": 1080
+    },
+    {
+     "token": "Zidan",
+     "startMs": 1360,
+     "endMs": 1780
+    },
+    {
+     "token": "duduk",
+     "startMs": 1780,
+     "endMs": 2320
+    },
+    {
+     "token": "mendengarkan",
+     "startMs": 2320,
+     "endMs": 3000
+    },
+    {
+     "token": "khutbah",
+     "startMs": 3000,
+     "endMs": 3680
+    },
+    {
+     "token": "Idul",
+     "startMs": 3680,
+     "endMs": 4100
+    },
+    {
+     "token": "Fitri.",
+     "startMs": 4100,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Selesai khutbah, Zidan bersalaman. “Mohon maaf lahir batin.”",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Selesai",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "khutbah,",
+     "startMs": 500,
+     "endMs": 880
+    },
+    {
+     "token": "Zidan",
+     "startMs": 1340,
+     "endMs": 1680
+    },
+    {
+     "token": "bersalaman.",
+     "startMs": 1680,
+     "endMs": 2360
+    },
+    {
+     "token": "“Mohon",
+     "startMs": 3140,
+     "endMs": 3420
+    },
+    {
+     "token": "maaf",
+     "startMs": 3420,
+     "endMs": 3960
+    },
+    {
+     "token": "lahir",
+     "startMs": 3960,
+     "endMs": 4320
+    },
+    {
+     "token": "batin.”",
+     "startMs": 4320,
+     "endMs": 4800
+    }
+   ]
+  },
+  {
+   "text": "Di rumah, Zidan meminta maaf kepada Ibu dan Ayah.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "rumah,",
+     "startMs": 300,
+     "endMs": 720
+    },
+    {
+     "token": "Zidan",
+     "startMs": 1260,
+     "endMs": 1640
+    },
+    {
+     "token": "meminta",
+     "startMs": 1640,
+     "endMs": 2160
+    },
+    {
+     "token": "maaf",
+     "startMs": 2160,
+     "endMs": 2520
+    },
+    {
+     "token": "kepada",
+     "startMs": 2520,
+     "endMs": 2900
+    },
+    {
+     "token": "Ibu",
+     "startMs": 2900,
+     "endMs": 3560
+    },
+    {
+     "token": "dan",
+     "startMs": 3560,
+     "endMs": 3860
+    },
+    {
+     "token": "Ayah.",
+     "startMs": 3860,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Tetangga datang berbagi ketupat. Hati Zidan senang dan damai.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Tetangga",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "datang",
+     "startMs": 580,
+     "endMs": 1100
+    },
+    {
+     "token": "berbagi",
+     "startMs": 1100,
+     "endMs": 1580
+    },
+    {
+     "token": "ketupat.",
+     "startMs": 1580,
+     "endMs": 2340
+    },
+    {
+     "token": "Hati",
+     "startMs": 2820,
+     "endMs": 3080
+    },
+    {
+     "token": "Zidan",
+     "startMs": 3080,
+     "endMs": 3400
+    },
+    {
+     "token": "senang",
+     "startMs": 3400,
+     "endMs": 4000
+    },
+    {
+     "token": "dan",
+     "startMs": 4000,
+     "endMs": 4260
+    },
+    {
+     "token": "damai.",
+     "startMs": 4260,
+     "endMs": 4860
+    }
+   ]
+  }
+ ]
+}

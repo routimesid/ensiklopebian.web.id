@@ -1,0 +1,889 @@
+{
+ "version": 1,
+ "id": "bawang-merah-bawang-putih",
+ "title": "Bawang Merah dan Bawang Putih",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di desa dekat sungai, hiduplah Bawang Putih yang rajin bersama ibu tiri dan Bawang Merah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "desa",
+     "startMs": 300,
+     "endMs": 860
+    },
+    {
+     "token": "dekat",
+     "startMs": 860,
+     "endMs": 1100
+    },
+    {
+     "token": "sungai,",
+     "startMs": 1100,
+     "endMs": 1680
+    },
+    {
+     "token": "hiduplah",
+     "startMs": 2020,
+     "endMs": 2460
+    },
+    {
+     "token": "Bawang",
+     "startMs": 2460,
+     "endMs": 3040
+    },
+    {
+     "token": "Putih",
+     "startMs": 3040,
+     "endMs": 3480
+    },
+    {
+     "token": "yang",
+     "startMs": 3480,
+     "endMs": 3660
+    },
+    {
+     "token": "rajin",
+     "startMs": 3660,
+     "endMs": 4260
+    },
+    {
+     "token": "bersama",
+     "startMs": 4260,
+     "endMs": 4780
+    },
+    {
+     "token": "ibu",
+     "startMs": 4780,
+     "endMs": 5140
+    },
+    {
+     "token": "tiri",
+     "startMs": 5140,
+     "endMs": 5500
+    },
+    {
+     "token": "dan",
+     "startMs": 5500,
+     "endMs": 5780
+    },
+    {
+     "token": "Bawang",
+     "startMs": 5780,
+     "endMs": 6340
+    },
+    {
+     "token": "Merah.",
+     "startMs": 6340,
+     "endMs": 6740
+    }
+   ]
+  },
+  {
+   "text": "Bawang Putih menyapu dan memasak, sedangkan Bawang Merah berbaring sambil menyuruh-nyuruh.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Bawang",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "Putih",
+     "startMs": 420,
+     "endMs": 840
+    },
+    {
+     "token": "menyapu",
+     "startMs": 840,
+     "endMs": 1520
+    },
+    {
+     "token": "dan",
+     "startMs": 1520,
+     "endMs": 1680
+    },
+    {
+     "token": "memasak,",
+     "startMs": 1680,
+     "endMs": 2480
+    },
+    {
+     "token": "sedangkan",
+     "startMs": 2480,
+     "endMs": 3260
+    },
+    {
+     "token": "Bawang",
+     "startMs": 3260,
+     "endMs": 3780
+    },
+    {
+     "token": "Merah",
+     "startMs": 3780,
+     "endMs": 4100
+    },
+    {
+     "token": "berbaring",
+     "startMs": 4100,
+     "endMs": 4800
+    },
+    {
+     "token": "sambil",
+     "startMs": 4800,
+     "endMs": 5340
+    },
+    {
+     "token": "menyuruh-nyuruh.",
+     "startMs": 5340,
+     "endMs": 6280
+    }
+   ]
+  },
+  {
+   "text": "Saat mencuci di sungai, selendang biru kesayangan ibu tiri hanyut terbawa arus.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "mencuci",
+     "startMs": 480,
+     "endMs": 1020
+    },
+    {
+     "token": "di",
+     "startMs": 1020,
+     "endMs": 1140
+    },
+    {
+     "token": "sungai,",
+     "startMs": 1140,
+     "endMs": 1660
+    },
+    {
+     "token": "selendang",
+     "startMs": 2220,
+     "endMs": 2720
+    },
+    {
+     "token": "biru",
+     "startMs": 2720,
+     "endMs": 3080
+    },
+    {
+     "token": "kesayangan",
+     "startMs": 3080,
+     "endMs": 3660
+    },
+    {
+     "token": "ibu",
+     "startMs": 3660,
+     "endMs": 3920
+    },
+    {
+     "token": "tiri",
+     "startMs": 3920,
+     "endMs": 4320
+    },
+    {
+     "token": "hanyut",
+     "startMs": 4320,
+     "endMs": 4980
+    },
+    {
+     "token": "terbawa",
+     "startMs": 4980,
+     "endMs": 5600
+    },
+    {
+     "token": "arus.",
+     "startMs": 5600,
+     "endMs": 6180
+    }
+   ]
+  },
+  {
+   "text": "“Cari selendang itu!” kata ibu tiri. Bawang Putih berangkat menyusuri sungai dengan berani.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "“Cari",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "selendang",
+     "startMs": 500,
+     "endMs": 1040
+    },
+    {
+     "token": "itu!”",
+     "startMs": 1040,
+     "endMs": 1320
+    },
+    {
+     "token": "kata",
+     "startMs": 1320,
+     "endMs": 1860
+    },
+    {
+     "token": "ibu",
+     "startMs": 1860,
+     "endMs": 2200
+    },
+    {
+     "token": "tiri.",
+     "startMs": 2200,
+     "endMs": 2560
+    },
+    {
+     "token": "Bawang",
+     "startMs": 3400,
+     "endMs": 3620
+    },
+    {
+     "token": "Putih",
+     "startMs": 3620,
+     "endMs": 3980
+    },
+    {
+     "token": "berangkat",
+     "startMs": 3980,
+     "endMs": 4520
+    },
+    {
+     "token": "menyusuri",
+     "startMs": 4520,
+     "endMs": 5080
+    },
+    {
+     "token": "sungai",
+     "startMs": 5080,
+     "endMs": 5520
+    },
+    {
+     "token": "dengan",
+     "startMs": 5520,
+     "endMs": 5820
+    },
+    {
+     "token": "berani.",
+     "startMs": 5820,
+     "endMs": 6560
+    }
+   ]
+  },
+  {
+   "text": "Di tepi hutan, nenek baik hati menemukan selendang biru itu di dekat pondoknya.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "tepi",
+     "startMs": 280,
+     "endMs": 700
+    },
+    {
+     "token": "hutan,",
+     "startMs": 700,
+     "endMs": 1260
+    },
+    {
+     "token": "nenek",
+     "startMs": 1560,
+     "endMs": 1840
+    },
+    {
+     "token": "baik",
+     "startMs": 1840,
+     "endMs": 2060
+    },
+    {
+     "token": "hati",
+     "startMs": 2060,
+     "endMs": 2580
+    },
+    {
+     "token": "menemukan",
+     "startMs": 2580,
+     "endMs": 3160
+    },
+    {
+     "token": "selendang",
+     "startMs": 3160,
+     "endMs": 4000
+    },
+    {
+     "token": "biru",
+     "startMs": 4000,
+     "endMs": 4400
+    },
+    {
+     "token": "itu",
+     "startMs": 4400,
+     "endMs": 4640
+    },
+    {
+     "token": "di",
+     "startMs": 4640,
+     "endMs": 4900
+    },
+    {
+     "token": "dekat",
+     "startMs": 4900,
+     "endMs": 5240
+    },
+    {
+     "token": "pondoknya.",
+     "startMs": 5240,
+     "endMs": 5840
+    }
+   ]
+  },
+  {
+   "text": "“Bantu Nenek menyapu, ya,” pinta nenek. Bawang Putih membantu dengan tulus tanpa mengeluh.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "“Bantu",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "Nenek",
+     "startMs": 600,
+     "endMs": 1060
+    },
+    {
+     "token": "menyapu,",
+     "startMs": 1060,
+     "endMs": 1720
+    },
+    {
+     "token": "ya,”",
+     "startMs": 1720,
+     "endMs": 2000
+    },
+    {
+     "token": "pinta",
+     "startMs": 2540,
+     "endMs": 2880
+    },
+    {
+     "token": "nenek.",
+     "startMs": 2880,
+     "endMs": 3280
+    },
+    {
+     "token": "Bawang",
+     "startMs": 3880,
+     "endMs": 4140
+    },
+    {
+     "token": "Putih",
+     "startMs": 4140,
+     "endMs": 4520
+    },
+    {
+     "token": "membantu",
+     "startMs": 4520,
+     "endMs": 5160
+    },
+    {
+     "token": "dengan",
+     "startMs": 5160,
+     "endMs": 5420
+    },
+    {
+     "token": "tulus",
+     "startMs": 5420,
+     "endMs": 6120
+    },
+    {
+     "token": "tanpa",
+     "startMs": 6120,
+     "endMs": 6840
+    },
+    {
+     "token": "mengeluh.",
+     "startMs": 6840,
+     "endMs": 7340
+    }
+   ]
+  },
+  {
+   "text": "Sebagai terima kasih, nenek menawarkan labu kecil keemasan dan labu besar hijau. Bawang Putih memilih yang kecil.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Sebagai",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "terima",
+     "startMs": 440,
+     "endMs": 780
+    },
+    {
+     "token": "kasih,",
+     "startMs": 780,
+     "endMs": 1180
+    },
+    {
+     "token": "nenek",
+     "startMs": 1700,
+     "endMs": 1920
+    },
+    {
+     "token": "menawarkan",
+     "startMs": 1920,
+     "endMs": 2540
+    },
+    {
+     "token": "labu",
+     "startMs": 2540,
+     "endMs": 3300
+    },
+    {
+     "token": "kecil",
+     "startMs": 3300,
+     "endMs": 3660
+    },
+    {
+     "token": "keemasan",
+     "startMs": 3660,
+     "endMs": 4520
+    },
+    {
+     "token": "dan",
+     "startMs": 4520,
+     "endMs": 5040
+    },
+    {
+     "token": "labu",
+     "startMs": 5040,
+     "endMs": 5620
+    },
+    {
+     "token": "besar",
+     "startMs": 5620,
+     "endMs": 5820
+    },
+    {
+     "token": "hijau.",
+     "startMs": 5820,
+     "endMs": 6320
+    },
+    {
+     "token": "Bawang",
+     "startMs": 6920,
+     "endMs": 7220
+    },
+    {
+     "token": "Putih",
+     "startMs": 7220,
+     "endMs": 7600
+    },
+    {
+     "token": "memilih",
+     "startMs": 7600,
+     "endMs": 8200
+    },
+    {
+     "token": "yang",
+     "startMs": 8200,
+     "endMs": 8360
+    },
+    {
+     "token": "kecil.",
+     "startMs": 8360,
+     "endMs": 8960
+    }
+   ]
+  },
+  {
+   "text": "Di rumah, labu kecil dibuka. Isinya perhiasan berkilau! Ibu tiri dan Bawang Merah terkejut.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 220
+    },
+    {
+     "token": "rumah,",
+     "startMs": 220,
+     "endMs": 500
+    },
+    {
+     "token": "labu",
+     "startMs": 1000,
+     "endMs": 1220
+    },
+    {
+     "token": "kecil",
+     "startMs": 1220,
+     "endMs": 1480
+    },
+    {
+     "token": "dibuka.",
+     "startMs": 1480,
+     "endMs": 1980
+    },
+    {
+     "token": "Isinya",
+     "startMs": 2580,
+     "endMs": 2940
+    },
+    {
+     "token": "perhiasan",
+     "startMs": 2940,
+     "endMs": 3940
+    },
+    {
+     "token": "berkilau!",
+     "startMs": 3940,
+     "endMs": 4760
+    },
+    {
+     "token": "Ibu",
+     "startMs": 5240,
+     "endMs": 5440
+    },
+    {
+     "token": "tiri",
+     "startMs": 5440,
+     "endMs": 5840
+    },
+    {
+     "token": "dan",
+     "startMs": 5840,
+     "endMs": 6100
+    },
+    {
+     "token": "Bawang",
+     "startMs": 6100,
+     "endMs": 6560
+    },
+    {
+     "token": "Merah",
+     "startMs": 6560,
+     "endMs": 6880
+    },
+    {
+     "token": "terkejut.",
+     "startMs": 6880,
+     "endMs": 7560
+    }
+   ]
+  },
+  {
+   "text": "Bawang Merah menghanyutkan selendang, lalu menuntut labu besar hijau tanpa membantu nenek.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Bawang",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "Merah",
+     "startMs": 440,
+     "endMs": 860
+    },
+    {
+     "token": "menghanyutkan",
+     "startMs": 860,
+     "endMs": 1660
+    },
+    {
+     "token": "selendang,",
+     "startMs": 1660,
+     "endMs": 2400
+    },
+    {
+     "token": "lalu",
+     "startMs": 2580,
+     "endMs": 2900
+    },
+    {
+     "token": "menuntut",
+     "startMs": 2900,
+     "endMs": 3600
+    },
+    {
+     "token": "labu",
+     "startMs": 3600,
+     "endMs": 4000
+    },
+    {
+     "token": "besar",
+     "startMs": 4000,
+     "endMs": 4260
+    },
+    {
+     "token": "hijau",
+     "startMs": 4260,
+     "endMs": 4880
+    },
+    {
+     "token": "tanpa",
+     "startMs": 4880,
+     "endMs": 5500
+    },
+    {
+     "token": "membantu",
+     "startMs": 5500,
+     "endMs": 6020
+    },
+    {
+     "token": "nenek.",
+     "startMs": 6020,
+     "endMs": 6440
+    }
+   ]
+  },
+  {
+   "text": "Labu besar dibuka. Lebah-lebah kecil beterbangan keluar! Semua berlari, tetapi tidak ada yang terluka.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Labu",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "besar",
+     "startMs": 460,
+     "endMs": 740
+    },
+    {
+     "token": "dibuka.",
+     "startMs": 740,
+     "endMs": 1300
+    },
+    {
+     "token": "Lebah-lebah",
+     "startMs": 1800,
+     "endMs": 2340
+    },
+    {
+     "token": "kecil",
+     "startMs": 2340,
+     "endMs": 2760
+    },
+    {
+     "token": "beterbangan",
+     "startMs": 2760,
+     "endMs": 3640
+    },
+    {
+     "token": "keluar!",
+     "startMs": 3640,
+     "endMs": 4120
+    },
+    {
+     "token": "Semua",
+     "startMs": 4600,
+     "endMs": 4980
+    },
+    {
+     "token": "berlari,",
+     "startMs": 4980,
+     "endMs": 5580
+    },
+    {
+     "token": "tetapi",
+     "startMs": 5580,
+     "endMs": 6140
+    },
+    {
+     "token": "tidak",
+     "startMs": 6140,
+     "endMs": 6720
+    },
+    {
+     "token": "ada",
+     "startMs": 6720,
+     "endMs": 7040
+    },
+    {
+     "token": "yang",
+     "startMs": 7040,
+     "endMs": 7260
+    },
+    {
+     "token": "terluka.",
+     "startMs": 7260,
+     "endMs": 7740
+    }
+   ]
+  },
+  {
+   "text": "Bawang Merah menangis menyesal dan meminta maaf. Bawang Putih memaafkannya dengan lembut.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Bawang",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "Merah",
+     "startMs": 420,
+     "endMs": 760
+    },
+    {
+     "token": "menangis",
+     "startMs": 760,
+     "endMs": 1460
+    },
+    {
+     "token": "menyesal",
+     "startMs": 1460,
+     "endMs": 2160
+    },
+    {
+     "token": "dan",
+     "startMs": 2160,
+     "endMs": 2480
+    },
+    {
+     "token": "meminta",
+     "startMs": 2480,
+     "endMs": 2900
+    },
+    {
+     "token": "maaf.",
+     "startMs": 2900,
+     "endMs": 3440
+    },
+    {
+     "token": "Bawang",
+     "startMs": 4020,
+     "endMs": 4280
+    },
+    {
+     "token": "Putih",
+     "startMs": 4280,
+     "endMs": 4720
+    },
+    {
+     "token": "memaafkannya",
+     "startMs": 4720,
+     "endMs": 5660
+    },
+    {
+     "token": "dengan",
+     "startMs": 5660,
+     "endMs": 5880
+    },
+    {
+     "token": "lembut.",
+     "startMs": 5880,
+     "endMs": 6280
+    }
+   ]
+  },
+  {
+   "text": "Sejak itu Bawang Merah belajar rajin dan berbagi pekerjaan. Keluarga mereka hidup rukun.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Sejak",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "itu",
+     "startMs": 360,
+     "endMs": 780
+    },
+    {
+     "token": "Bawang",
+     "startMs": 1040,
+     "endMs": 1480
+    },
+    {
+     "token": "Merah",
+     "startMs": 1480,
+     "endMs": 1820
+    },
+    {
+     "token": "belajar",
+     "startMs": 1820,
+     "endMs": 2220
+    },
+    {
+     "token": "rajin",
+     "startMs": 2220,
+     "endMs": 2880
+    },
+    {
+     "token": "dan",
+     "startMs": 2880,
+     "endMs": 3160
+    },
+    {
+     "token": "berbagi",
+     "startMs": 3160,
+     "endMs": 3700
+    },
+    {
+     "token": "pekerjaan.",
+     "startMs": 3700,
+     "endMs": 4500
+    },
+    {
+     "token": "Keluarga",
+     "startMs": 5000,
+     "endMs": 5300
+    },
+    {
+     "token": "mereka",
+     "startMs": 5300,
+     "endMs": 5540
+    },
+    {
+     "token": "hidup",
+     "startMs": 5540,
+     "endMs": 5900
+    },
+    {
+     "token": "rukun.",
+     "startMs": 5900,
+     "endMs": 6320
+    }
+   ]
+  }
+ ]
+}

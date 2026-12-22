@@ -1,0 +1,624 @@
+{
+ "version": 1,
+ "id": "berani-meminta-maaf",
+ "title": "Berani Meminta Maaf",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Istirahat tiba. Lila membawa nampan biru ke meja kantin.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Istirahat",
+     "startMs": 0,
+     "endMs": 760
+    },
+    {
+     "token": "tiba.",
+     "startMs": 760,
+     "endMs": 1020
+    },
+    {
+     "token": "Lila",
+     "startMs": 1660,
+     "endMs": 1940
+    },
+    {
+     "token": "membawa",
+     "startMs": 1940,
+     "endMs": 2440
+    },
+    {
+     "token": "nampan",
+     "startMs": 2440,
+     "endMs": 3020
+    },
+    {
+     "token": "biru",
+     "startMs": 3020,
+     "endMs": 3480
+    },
+    {
+     "token": "ke",
+     "startMs": 3480,
+     "endMs": 3720
+    },
+    {
+     "token": "meja",
+     "startMs": 3720,
+     "endMs": 4100
+    },
+    {
+     "token": "kantin.",
+     "startMs": 4100,
+     "endMs": 4640
+    }
+   ]
+  },
+  {
+   "text": "Rafi duduk sambil memegang gelas jus jeruknya dengan hati-hati.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Rafi",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "duduk",
+     "startMs": 440,
+     "endMs": 900
+    },
+    {
+     "token": "sambil",
+     "startMs": 900,
+     "endMs": 1420
+    },
+    {
+     "token": "memegang",
+     "startMs": 1420,
+     "endMs": 1980
+    },
+    {
+     "token": "gelas",
+     "startMs": 1980,
+     "endMs": 2400
+    },
+    {
+     "token": "jus",
+     "startMs": 2400,
+     "endMs": 2800
+    },
+    {
+     "token": "jeruknya",
+     "startMs": 2800,
+     "endMs": 3200
+    },
+    {
+     "token": "dengan",
+     "startMs": 3200,
+     "endMs": 3560
+    },
+    {
+     "token": "hati-hati.",
+     "startMs": 3560,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Lila berbalik cepat. Sikutnya menyenggol gelas jus Rafi.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Lila",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "berbalik",
+     "startMs": 400,
+     "endMs": 1020
+    },
+    {
+     "token": "cepat.",
+     "startMs": 1020,
+     "endMs": 1460
+    },
+    {
+     "token": "Sikutnya",
+     "startMs": 1940,
+     "endMs": 2400
+    },
+    {
+     "token": "menyenggol",
+     "startMs": 2400,
+     "endMs": 3180
+    },
+    {
+     "token": "gelas",
+     "startMs": 3180,
+     "endMs": 3480
+    },
+    {
+     "token": "jus",
+     "startMs": 3480,
+     "endMs": 3820
+    },
+    {
+     "token": "Rafi.",
+     "startMs": 3820,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Jus jeruk tumpah membasahi meja dan baju Rafi.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Jus",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "jeruk",
+     "startMs": 380,
+     "endMs": 800
+    },
+    {
+     "token": "tumpah",
+     "startMs": 800,
+     "endMs": 1500
+    },
+    {
+     "token": "membasahi",
+     "startMs": 1500,
+     "endMs": 2100
+    },
+    {
+     "token": "meja",
+     "startMs": 2100,
+     "endMs": 2700
+    },
+    {
+     "token": "dan",
+     "startMs": 2700,
+     "endMs": 3100
+    },
+    {
+     "token": "baju",
+     "startMs": 3100,
+     "endMs": 3680
+    },
+    {
+     "token": "Rafi.",
+     "startMs": 3680,
+     "endMs": 4080
+    }
+   ]
+  },
+  {
+   "text": "Rafi terkejut sekali. Lila menunduk, pipinya terasa panas.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Rafi",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "terkejut",
+     "startMs": 580,
+     "endMs": 1080
+    },
+    {
+     "token": "sekali.",
+     "startMs": 1080,
+     "endMs": 1760
+    },
+    {
+     "token": "Lila",
+     "startMs": 2420,
+     "endMs": 2600
+    },
+    {
+     "token": "menunduk,",
+     "startMs": 2600,
+     "endMs": 3380
+    },
+    {
+     "token": "pipinya",
+     "startMs": 3380,
+     "endMs": 3930
+    },
+    {
+     "token": "terasa",
+     "startMs": 3930,
+     "endMs": 4480
+    },
+    {
+     "token": "panas.",
+     "startMs": 4480,
+     "endMs": 5140
+    }
+   ]
+  },
+  {
+   "text": "Lila ingin lari, tetapi ia berhenti dan menarik napas.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Lila",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "ingin",
+     "startMs": 460,
+     "endMs": 900
+    },
+    {
+     "token": "lari,",
+     "startMs": 900,
+     "endMs": 1580
+    },
+    {
+     "token": "tetapi",
+     "startMs": 1580,
+     "endMs": 2100
+    },
+    {
+     "token": "ia",
+     "startMs": 2100,
+     "endMs": 2740
+    },
+    {
+     "token": "berhenti",
+     "startMs": 2740,
+     "endMs": 3340
+    },
+    {
+     "token": "dan",
+     "startMs": 3340,
+     "endMs": 3740
+    },
+    {
+     "token": "menarik",
+     "startMs": 3740,
+     "endMs": 4520
+    },
+    {
+     "token": "napas.",
+     "startMs": 4520,
+     "endMs": 5060
+    }
+   ]
+  },
+  {
+   "text": "“Maaf, Rafi. Aku menyenggol gelasmu. Aku tidak sengaja,” kata Lila.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "“Maaf,",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "Rafi.",
+     "startMs": 720,
+     "endMs": 1200
+    },
+    {
+     "token": "Aku",
+     "startMs": 1780,
+     "endMs": 2080
+    },
+    {
+     "token": "menyenggol",
+     "startMs": 2080,
+     "endMs": 2760
+    },
+    {
+     "token": "gelasmu.",
+     "startMs": 2760,
+     "endMs": 3380
+    },
+    {
+     "token": "Aku",
+     "startMs": 3980,
+     "endMs": 4140
+    },
+    {
+     "token": "tidak",
+     "startMs": 4140,
+     "endMs": 4340
+    },
+    {
+     "token": "sengaja,”",
+     "startMs": 4340,
+     "endMs": 4960
+    },
+    {
+     "token": "kata",
+     "startMs": 4960,
+     "endMs": 5440
+    },
+    {
+     "token": "Lila.",
+     "startMs": 5440,
+     "endMs": 5920
+    }
+   ]
+  },
+  {
+   "text": "Lila mengambil lap kuning lalu membersihkan meja bersama Rafi.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Lila",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "mengambil",
+     "startMs": 440,
+     "endMs": 1120
+    },
+    {
+     "token": "lap",
+     "startMs": 1120,
+     "endMs": 1400
+    },
+    {
+     "token": "kuning",
+     "startMs": 1400,
+     "endMs": 1960
+    },
+    {
+     "token": "lalu",
+     "startMs": 2200,
+     "endMs": 2560
+    },
+    {
+     "token": "membersihkan",
+     "startMs": 2560,
+     "endMs": 3200
+    },
+    {
+     "token": "meja",
+     "startMs": 3200,
+     "endMs": 3620
+    },
+    {
+     "token": "bersama",
+     "startMs": 3620,
+     "endMs": 4180
+    },
+    {
+     "token": "Rafi.",
+     "startMs": 4180,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Meja kembali bersih, tetapi baju Rafi masih basah.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Meja",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "kembali",
+     "startMs": 520,
+     "endMs": 920
+    },
+    {
+     "token": "bersih,",
+     "startMs": 920,
+     "endMs": 1520
+    },
+    {
+     "token": "tetapi",
+     "startMs": 1740,
+     "endMs": 2200
+    },
+    {
+     "token": "baju",
+     "startMs": 2200,
+     "endMs": 3000
+    },
+    {
+     "token": "Rafi",
+     "startMs": 3000,
+     "endMs": 3420
+    },
+    {
+     "token": "masih",
+     "startMs": 3420,
+     "endMs": 3780
+    },
+    {
+     "token": "basah.",
+     "startMs": 3780,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Lila membelikan jus jeruk baru untuk Rafi dengan uang jajannya.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Lila",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "membelikan",
+     "startMs": 440,
+     "endMs": 1140
+    },
+    {
+     "token": "jus",
+     "startMs": 1140,
+     "endMs": 1560
+    },
+    {
+     "token": "jeruk",
+     "startMs": 1560,
+     "endMs": 1940
+    },
+    {
+     "token": "baru",
+     "startMs": 1940,
+     "endMs": 2220
+    },
+    {
+     "token": "untuk",
+     "startMs": 2220,
+     "endMs": 2500
+    },
+    {
+     "token": "Rafi",
+     "startMs": 2500,
+     "endMs": 3080
+    },
+    {
+     "token": "dengan",
+     "startMs": 3080,
+     "endMs": 3400
+    },
+    {
+     "token": "uang",
+     "startMs": 3400,
+     "endMs": 3960
+    },
+    {
+     "token": "jajannya.",
+     "startMs": 3960,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Rafi tersenyum. “Tidak apa-apa. Terima kasih sudah meminta maaf.”",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Rafi",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 480,
+     "endMs": 1120
+    },
+    {
+     "token": "“Tidak",
+     "startMs": 1620,
+     "endMs": 2000
+    },
+    {
+     "token": "apa-apa.",
+     "startMs": 2000,
+     "endMs": 2620
+    },
+    {
+     "token": "Terima",
+     "startMs": 3260,
+     "endMs": 3480
+    },
+    {
+     "token": "kasih",
+     "startMs": 3480,
+     "endMs": 3840
+    },
+    {
+     "token": "sudah",
+     "startMs": 3840,
+     "endMs": 4280
+    },
+    {
+     "token": "meminta",
+     "startMs": 4280,
+     "endMs": 4840
+    },
+    {
+     "token": "maaf.”",
+     "startMs": 4840,
+     "endMs": 5380
+    }
+   ]
+  },
+  {
+   "text": "Lila lega. Berani meminta maaf membuat hati kembali ringan.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Lila",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "lega.",
+     "startMs": 420,
+     "endMs": 880
+    },
+    {
+     "token": "Berani",
+     "startMs": 1360,
+     "endMs": 1780
+    },
+    {
+     "token": "meminta",
+     "startMs": 1780,
+     "endMs": 2220
+    },
+    {
+     "token": "maaf",
+     "startMs": 2220,
+     "endMs": 2740
+    },
+    {
+     "token": "membuat",
+     "startMs": 2740,
+     "endMs": 3240
+    },
+    {
+     "token": "hati",
+     "startMs": 3240,
+     "endMs": 3700
+    },
+    {
+     "token": "kembali",
+     "startMs": 3700,
+     "endMs": 4220
+    },
+    {
+     "token": "ringan.",
+     "startMs": 4220,
+     "endMs": 4800
+    }
+   ]
+  }
+ ]
+}

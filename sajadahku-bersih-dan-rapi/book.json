@@ -1,0 +1,584 @@
+{
+ "version": 1,
+ "id": "sajadahku-bersih-dan-rapi",
+ "title": "Sajadahku Bersih dan Rapi",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Sore ini Nadira bersiap Sholat Ashar bersama Ibu.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Sore",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "ini",
+     "startMs": 400,
+     "endMs": 720
+    },
+    {
+     "token": "Nadira",
+     "startMs": 720,
+     "endMs": 1580
+    },
+    {
+     "token": "bersiap",
+     "startMs": 1580,
+     "endMs": 2180
+    },
+    {
+     "token": "Sholat",
+     "startMs": 2180,
+     "endMs": 2580
+    },
+    {
+     "token": "Ashar",
+     "startMs": 2580,
+     "endMs": 3120
+    },
+    {
+     "token": "bersama",
+     "startMs": 3120,
+     "endMs": 3580
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 3580,
+     "endMs": 3940
+    }
+   ]
+  },
+  {
+   "text": "Nadira sudah berwudhu dengan tertib, ditemani Ibu di dekatnya.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Nadira",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "sudah",
+     "startMs": 520,
+     "endMs": 920
+    },
+    {
+     "token": "berwudhu",
+     "startMs": 920,
+     "endMs": 1600
+    },
+    {
+     "token": "dengan",
+     "startMs": 1600,
+     "endMs": 1820
+    },
+    {
+     "token": "tertib,",
+     "startMs": 1820,
+     "endMs": 2500
+    },
+    {
+     "token": "ditemani",
+     "startMs": 2500,
+     "endMs": 3380
+    },
+    {
+     "token": "Ibu",
+     "startMs": 3380,
+     "endMs": 3860
+    },
+    {
+     "token": "di",
+     "startMs": 3860,
+     "endMs": 4060
+    },
+    {
+     "token": "dekatnya.",
+     "startMs": 4060,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Ia mengambil sajadah marun kesayangannya dari lemari kayu.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "mengambil",
+     "startMs": 300,
+     "endMs": 1100
+    },
+    {
+     "token": "sajadah",
+     "startMs": 1100,
+     "endMs": 1680
+    },
+    {
+     "token": "marun",
+     "startMs": 1680,
+     "endMs": 2140
+    },
+    {
+     "token": "kesayangannya",
+     "startMs": 2140,
+     "endMs": 3000
+    },
+    {
+     "token": "dari",
+     "startMs": 3000,
+     "endMs": 3480
+    },
+    {
+     "token": "lemari",
+     "startMs": 3480,
+     "endMs": 4060
+    },
+    {
+     "token": "kayu.",
+     "startMs": 4060,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Sajadah itu bersih, kering, dan tidak berbau apek.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Sajadah",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "itu",
+     "startMs": 580,
+     "endMs": 860
+    },
+    {
+     "token": "bersih,",
+     "startMs": 860,
+     "endMs": 1600
+    },
+    {
+     "token": "kering,",
+     "startMs": 1920,
+     "endMs": 2220
+    },
+    {
+     "token": "dan",
+     "startMs": 2560,
+     "endMs": 2660
+    },
+    {
+     "token": "tidak",
+     "startMs": 2660,
+     "endMs": 3240
+    },
+    {
+     "token": "berbau",
+     "startMs": 3240,
+     "endMs": 3660
+    },
+    {
+     "token": "apek.",
+     "startMs": 3660,
+     "endMs": 4240
+    }
+   ]
+  },
+  {
+   "text": "Kata Ibu, tempat Sholat harus bersih dan suci.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Kata",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "Ibu,",
+     "startMs": 300,
+     "endMs": 740
+    },
+    {
+     "token": "tempat",
+     "startMs": 740,
+     "endMs": 1440
+    },
+    {
+     "token": "Sholat",
+     "startMs": 1440,
+     "endMs": 1980
+    },
+    {
+     "token": "harus",
+     "startMs": 1980,
+     "endMs": 2220
+    },
+    {
+     "token": "bersih",
+     "startMs": 2220,
+     "endMs": 3060
+    },
+    {
+     "token": "dan",
+     "startMs": 3060,
+     "endMs": 3380
+    },
+    {
+     "token": "suci.",
+     "startMs": 3380,
+     "endMs": 4120
+    }
+   ]
+  },
+  {
+   "text": "Nadira menggelar sajadahnya rapi di lantai yang bersih.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Nadira",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "menggelar",
+     "startMs": 580,
+     "endMs": 1300
+    },
+    {
+     "token": "sajadahnya",
+     "startMs": 1300,
+     "endMs": 2020
+    },
+    {
+     "token": "rapi",
+     "startMs": 2020,
+     "endMs": 2760
+    },
+    {
+     "token": "di",
+     "startMs": 2760,
+     "endMs": 2960
+    },
+    {
+     "token": "lantai",
+     "startMs": 2960,
+     "endMs": 3660
+    },
+    {
+     "token": "yang",
+     "startMs": 3660,
+     "endMs": 3780
+    },
+    {
+     "token": "bersih.",
+     "startMs": 3780,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Ibu menunjukkan arah kiblat, lalu Nadira meluruskan sajadahnya.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "menunjukkan",
+     "startMs": 380,
+     "endMs": 1140
+    },
+    {
+     "token": "arah",
+     "startMs": 1140,
+     "endMs": 1600
+    },
+    {
+     "token": "kiblat,",
+     "startMs": 1600,
+     "endMs": 2200
+    },
+    {
+     "token": "lalu",
+     "startMs": 2420,
+     "endMs": 2960
+    },
+    {
+     "token": "Nadira",
+     "startMs": 2960,
+     "endMs": 3700
+    },
+    {
+     "token": "meluruskan",
+     "startMs": 3700,
+     "endMs": 4300
+    },
+    {
+     "token": "sajadahnya.",
+     "startMs": 4300,
+     "endMs": 5080
+    }
+   ]
+  },
+  {
+   "text": "Ia memakai mukena putih bersih yang menutupi rambutnya.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "memakai",
+     "startMs": 300,
+     "endMs": 1020
+    },
+    {
+     "token": "mukena",
+     "startMs": 1020,
+     "endMs": 1440
+    },
+    {
+     "token": "putih",
+     "startMs": 1440,
+     "endMs": 1920
+    },
+    {
+     "token": "bersih",
+     "startMs": 1920,
+     "endMs": 2500
+    },
+    {
+     "token": "yang",
+     "startMs": 2500,
+     "endMs": 2740
+    },
+    {
+     "token": "menutupi",
+     "startMs": 2740,
+     "endMs": 3580
+    },
+    {
+     "token": "rambutnya.",
+     "startMs": 3580,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Berdiri tenang di atas sajadah, Nadira memulai Sholat Ashar.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Berdiri",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "tenang",
+     "startMs": 560,
+     "endMs": 1080
+    },
+    {
+     "token": "di",
+     "startMs": 1080,
+     "endMs": 1300
+    },
+    {
+     "token": "atas",
+     "startMs": 1300,
+     "endMs": 1640
+    },
+    {
+     "token": "sajadah,",
+     "startMs": 1640,
+     "endMs": 2180
+    },
+    {
+     "token": "Nadira",
+     "startMs": 2920,
+     "endMs": 3340
+    },
+    {
+     "token": "memulai",
+     "startMs": 3340,
+     "endMs": 4100
+    },
+    {
+     "token": "Sholat",
+     "startMs": 4100,
+     "endMs": 4560
+    },
+    {
+     "token": "Ashar.",
+     "startMs": 4560,
+     "endMs": 5080
+    }
+   ]
+  },
+  {
+   "text": "Setelah salam, Nadira berdoa sebentar dengan tangan terangkat.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Setelah",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "salam,",
+     "startMs": 540,
+     "endMs": 1020
+    },
+    {
+     "token": "Nadira",
+     "startMs": 1300,
+     "endMs": 1740
+    },
+    {
+     "token": "berdoa",
+     "startMs": 1740,
+     "endMs": 2480
+    },
+    {
+     "token": "sebentar",
+     "startMs": 2480,
+     "endMs": 3100
+    },
+    {
+     "token": "dengan",
+     "startMs": 3100,
+     "endMs": 3400
+    },
+    {
+     "token": "tangan",
+     "startMs": 3400,
+     "endMs": 4060
+    },
+    {
+     "token": "terangkat.",
+     "startMs": 4060,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "Selesai berdoa, Nadira melepas mukena lalu melipat sajadahnya.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Selesai",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "berdoa,",
+     "startMs": 520,
+     "endMs": 1240
+    },
+    {
+     "token": "Nadira",
+     "startMs": 1500,
+     "endMs": 1940
+    },
+    {
+     "token": "melepas",
+     "startMs": 1940,
+     "endMs": 2560
+    },
+    {
+     "token": "mukena",
+     "startMs": 2560,
+     "endMs": 3060
+    },
+    {
+     "token": "lalu",
+     "startMs": 3420,
+     "endMs": 3860
+    },
+    {
+     "token": "melipat",
+     "startMs": 3860,
+     "endMs": 4520
+    },
+    {
+     "token": "sajadahnya.",
+     "startMs": 4520,
+     "endMs": 5280
+    }
+   ]
+  },
+  {
+   "text": "Sajadah bersih disimpan kembali, siap dipakai Sholat berikutnya.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Sajadah",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "bersih",
+     "startMs": 540,
+     "endMs": 980
+    },
+    {
+     "token": "disimpan",
+     "startMs": 980,
+     "endMs": 1640
+    },
+    {
+     "token": "kembali,",
+     "startMs": 1640,
+     "endMs": 2140
+    },
+    {
+     "token": "siap",
+     "startMs": 2580,
+     "endMs": 3020
+    },
+    {
+     "token": "dipakai",
+     "startMs": 3020,
+     "endMs": 3540
+    },
+    {
+     "token": "Sholat",
+     "startMs": 3540,
+     "endMs": 3960
+    },
+    {
+     "token": "berikutnya.",
+     "startMs": 3960,
+     "endMs": 4520
+    }
+   ]
+  }
+ ]
+}

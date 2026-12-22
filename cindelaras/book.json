@@ -1,0 +1,577 @@
+{
+ "version": 1,
+ "id": "cindelaras",
+ "title": "Cindelaras",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Cindelaras dan Ibu tinggal di rumah kayu tepi hutan.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Cindelaras",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "dan",
+     "startMs": 680,
+     "endMs": 1160
+    },
+    {
+     "token": "Ibu",
+     "startMs": 1160,
+     "endMs": 1640
+    },
+    {
+     "token": "tinggal",
+     "startMs": 1640,
+     "endMs": 2340
+    },
+    {
+     "token": "di",
+     "startMs": 2340,
+     "endMs": 2640
+    },
+    {
+     "token": "rumah",
+     "startMs": 2640,
+     "endMs": 2960
+    },
+    {
+     "token": "kayu",
+     "startMs": 2960,
+     "endMs": 3460
+    },
+    {
+     "token": "tepi",
+     "startMs": 3460,
+     "endMs": 3700
+    },
+    {
+     "token": "hutan.",
+     "startMs": 3700,
+     "endMs": 4020
+    }
+   ]
+  },
+  {
+   "text": "Suatu pagi, ia menemukan telur berbintik cokelat di rumput.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Suatu",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "pagi,",
+     "startMs": 360,
+     "endMs": 980
+    },
+    {
+     "token": "ia",
+     "startMs": 1240,
+     "endMs": 1420
+    },
+    {
+     "token": "menemukan",
+     "startMs": 1420,
+     "endMs": 2020
+    },
+    {
+     "token": "telur",
+     "startMs": 2020,
+     "endMs": 2560
+    },
+    {
+     "token": "berbintik",
+     "startMs": 2560,
+     "endMs": 3320
+    },
+    {
+     "token": "cokelat",
+     "startMs": 3320,
+     "endMs": 3720
+    },
+    {
+     "token": "di",
+     "startMs": 3720,
+     "endMs": 4000
+    },
+    {
+     "token": "rumput.",
+     "startMs": 4000,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Ibu membantunya membuat sarang jerami yang hangat dan lembut.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "membantunya",
+     "startMs": 380,
+     "endMs": 1140
+    },
+    {
+     "token": "membuat",
+     "startMs": 1140,
+     "endMs": 1620
+    },
+    {
+     "token": "sarang",
+     "startMs": 1620,
+     "endMs": 2200
+    },
+    {
+     "token": "jerami",
+     "startMs": 2200,
+     "endMs": 2700
+    },
+    {
+     "token": "yang",
+     "startMs": 2700,
+     "endMs": 2840
+    },
+    {
+     "token": "hangat",
+     "startMs": 2840,
+     "endMs": 3600
+    },
+    {
+     "token": "dan",
+     "startMs": 3600,
+     "endMs": 3760
+    },
+    {
+     "token": "lembut.",
+     "startMs": 3760,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Beberapa hari kemudian, telur itu menetas menjadi anak ayam.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Beberapa",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "hari",
+     "startMs": 520,
+     "endMs": 760
+    },
+    {
+     "token": "kemudian,",
+     "startMs": 760,
+     "endMs": 1420
+    },
+    {
+     "token": "telur",
+     "startMs": 1740,
+     "endMs": 2060
+    },
+    {
+     "token": "itu",
+     "startMs": 2060,
+     "endMs": 2280
+    },
+    {
+     "token": "menetas",
+     "startMs": 2280,
+     "endMs": 3040
+    },
+    {
+     "token": "menjadi",
+     "startMs": 3040,
+     "endMs": 3400
+    },
+    {
+     "token": "anak",
+     "startMs": 3400,
+     "endMs": 3900
+    },
+    {
+     "token": "ayam.",
+     "startMs": 3900,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Anak ayam tumbuh menjadi ayam jago berbulu sangat cerah.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Anak",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "ayam",
+     "startMs": 280,
+     "endMs": 900
+    },
+    {
+     "token": "tumbuh",
+     "startMs": 900,
+     "endMs": 1480
+    },
+    {
+     "token": "menjadi",
+     "startMs": 1480,
+     "endMs": 1860
+    },
+    {
+     "token": "ayam",
+     "startMs": 1860,
+     "endMs": 2480
+    },
+    {
+     "token": "jago",
+     "startMs": 2480,
+     "endMs": 3020
+    },
+    {
+     "token": "berbulu",
+     "startMs": 3020,
+     "endMs": 3600
+    },
+    {
+     "token": "sangat",
+     "startMs": 3600,
+     "endMs": 4080
+    },
+    {
+     "token": "cerah.",
+     "startMs": 4080,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "“Kukuruyuk!” ayam jago berkokok nyaring menyapa matahari terbit.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "“Kukuruyuk!”",
+     "startMs": 0,
+     "endMs": 840
+    },
+    {
+     "token": "ayam",
+     "startMs": 1160,
+     "endMs": 1520
+    },
+    {
+     "token": "jago",
+     "startMs": 1520,
+     "endMs": 1980
+    },
+    {
+     "token": "berkokok",
+     "startMs": 1980,
+     "endMs": 2780
+    },
+    {
+     "token": "nyaring",
+     "startMs": 3060,
+     "endMs": 3460
+    },
+    {
+     "token": "menyapa",
+     "startMs": 3460,
+     "endMs": 4080
+    },
+    {
+     "token": "matahari",
+     "startMs": 4080,
+     "endMs": 4640
+    },
+    {
+     "token": "terbit.",
+     "startMs": 4640,
+     "endMs": 5020
+    }
+   ]
+  },
+  {
+   "text": "Kokok istimewa itu terdengar sampai istana, Raja pun penasaran.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Kokok",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "istimewa",
+     "startMs": 440,
+     "endMs": 1160
+    },
+    {
+     "token": "itu",
+     "startMs": 1160,
+     "endMs": 1460
+    },
+    {
+     "token": "terdengar",
+     "startMs": 1460,
+     "endMs": 2300
+    },
+    {
+     "token": "sampai",
+     "startMs": 2300,
+     "endMs": 2640
+    },
+    {
+     "token": "istana,",
+     "startMs": 2640,
+     "endMs": 3200
+    },
+    {
+     "token": "Raja",
+     "startMs": 3760,
+     "endMs": 4090
+    },
+    {
+     "token": "pun",
+     "startMs": 4090,
+     "endMs": 4420
+    },
+    {
+     "token": "penasaran.",
+     "startMs": 4420,
+     "endMs": 5100
+    }
+   ]
+  },
+  {
+   "text": "Raja mengundang Cindelaras, Ibu, dan ayam jago ke pendopo.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Raja",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "mengundang",
+     "startMs": 480,
+     "endMs": 1280
+    },
+    {
+     "token": "Cindelaras,",
+     "startMs": 1280,
+     "endMs": 2340
+    },
+    {
+     "token": "Ibu,",
+     "startMs": 2440,
+     "endMs": 2780
+    },
+    {
+     "token": "dan",
+     "startMs": 2780,
+     "endMs": 3120
+    },
+    {
+     "token": "ayam",
+     "startMs": 3120,
+     "endMs": 3680
+    },
+    {
+     "token": "jago",
+     "startMs": 3680,
+     "endMs": 4120
+    },
+    {
+     "token": "ke",
+     "startMs": 4120,
+     "endMs": 4300
+    },
+    {
+     "token": "pendopo.",
+     "startMs": 4300,
+     "endMs": 4940
+    }
+   ]
+  },
+  {
+   "text": "Ayam jago berkokok, “Cindelaras adalah putra Raja yang hilang!”",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Ayam",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "jago",
+     "startMs": 380,
+     "endMs": 720
+    },
+    {
+     "token": "berkokok,",
+     "startMs": 720,
+     "endMs": 1440
+    },
+    {
+     "token": "“Cindelaras",
+     "startMs": 1960,
+     "endMs": 2660
+    },
+    {
+     "token": "adalah",
+     "startMs": 2660,
+     "endMs": 2900
+    },
+    {
+     "token": "putra",
+     "startMs": 2900,
+     "endMs": 3540
+    },
+    {
+     "token": "Raja",
+     "startMs": 3540,
+     "endMs": 3920
+    },
+    {
+     "token": "yang",
+     "startMs": 3920,
+     "endMs": 4160
+    },
+    {
+     "token": "hilang!”",
+     "startMs": 4160,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Raja memeluk Cindelaras dan meminta maaf kepada Ibu.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Raja",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "memeluk",
+     "startMs": 440,
+     "endMs": 1080
+    },
+    {
+     "token": "Cindelaras",
+     "startMs": 1080,
+     "endMs": 2000
+    },
+    {
+     "token": "dan",
+     "startMs": 2000,
+     "endMs": 2380
+    },
+    {
+     "token": "meminta",
+     "startMs": 2380,
+     "endMs": 3100
+    },
+    {
+     "token": "maaf",
+     "startMs": 3100,
+     "endMs": 3460
+    },
+    {
+     "token": "kepada",
+     "startMs": 3460,
+     "endMs": 3860
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 3860,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Kini mereka tinggal bersama, ayam jago berkokok gembira setiap pagi.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Kini",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "mereka",
+     "startMs": 340,
+     "endMs": 680
+    },
+    {
+     "token": "tinggal",
+     "startMs": 680,
+     "endMs": 1140
+    },
+    {
+     "token": "bersama,",
+     "startMs": 1140,
+     "endMs": 1720
+    },
+    {
+     "token": "ayam",
+     "startMs": 2220,
+     "endMs": 2520
+    },
+    {
+     "token": "jago",
+     "startMs": 2520,
+     "endMs": 2880
+    },
+    {
+     "token": "berkokok",
+     "startMs": 2880,
+     "endMs": 3460
+    },
+    {
+     "token": "gembira",
+     "startMs": 3460,
+     "endMs": 3960
+    },
+    {
+     "token": "setiap",
+     "startMs": 3960,
+     "endMs": 4700
+    },
+    {
+     "token": "pagi.",
+     "startMs": 4700,
+     "endMs": 5120
+    }
+   ]
+  }
+ ]
+}

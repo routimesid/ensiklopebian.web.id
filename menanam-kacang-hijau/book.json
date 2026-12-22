@@ -1,0 +1,574 @@
+{
+ "version": 1,
+ "id": "menanam-kacang-hijau",
+ "title": "Menanam Kacang Hijau",
+ "locale": "id-ID",
+ "category": "aktivitas",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Laras menemukan biji kacang hijau di dapur Ibu.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Laras",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "menemukan",
+     "startMs": 640,
+     "endMs": 1280
+    },
+    {
+     "token": "biji",
+     "startMs": 1280,
+     "endMs": 2000
+    },
+    {
+     "token": "kacang",
+     "startMs": 2000,
+     "endMs": 2340
+    },
+    {
+     "token": "hijau",
+     "startMs": 2340,
+     "endMs": 2880
+    },
+    {
+     "token": "di",
+     "startMs": 2880,
+     "endMs": 3120
+    },
+    {
+     "token": "dapur",
+     "startMs": 3120,
+     "endMs": 3680
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 3680,
+     "endMs": 4020
+    }
+   ]
+  },
+  {
+   "text": "“Boleh aku menanam biji ini, Bu?” tanya Laras.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Boleh",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "aku",
+     "startMs": 520,
+     "endMs": 780
+    },
+    {
+     "token": "menanam",
+     "startMs": 780,
+     "endMs": 1130
+    },
+    {
+     "token": "biji",
+     "startMs": 1130,
+     "endMs": 1480
+    },
+    {
+     "token": "ini,",
+     "startMs": 1480,
+     "endMs": 2080
+    },
+    {
+     "token": "Bu?”",
+     "startMs": 2080,
+     "endMs": 2680
+    },
+    {
+     "token": "tanya",
+     "startMs": 2960,
+     "endMs": 3380
+    },
+    {
+     "token": "Laras.",
+     "startMs": 3380,
+     "endMs": 4080
+    }
+   ]
+  },
+  {
+   "text": "Ibu memberi gelas kaca dan kapas putih bersih.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "memberi",
+     "startMs": 500,
+     "endMs": 1160
+    },
+    {
+     "token": "gelas",
+     "startMs": 1160,
+     "endMs": 1600
+    },
+    {
+     "token": "kaca",
+     "startMs": 1600,
+     "endMs": 2060
+    },
+    {
+     "token": "dan",
+     "startMs": 2060,
+     "endMs": 2620
+    },
+    {
+     "token": "kapas",
+     "startMs": 2620,
+     "endMs": 3260
+    },
+    {
+     "token": "putih",
+     "startMs": 3260,
+     "endMs": 3700
+    },
+    {
+     "token": "bersih.",
+     "startMs": 3700,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Laras merendam biji kacang hijau semalaman dalam air.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Laras",
+     "startMs": 0,
+     "endMs": 700
+    },
+    {
+     "token": "merendam",
+     "startMs": 700,
+     "endMs": 1500
+    },
+    {
+     "token": "biji",
+     "startMs": 1500,
+     "endMs": 2060
+    },
+    {
+     "token": "kacang",
+     "startMs": 2060,
+     "endMs": 2400
+    },
+    {
+     "token": "hijau",
+     "startMs": 2400,
+     "endMs": 2900
+    },
+    {
+     "token": "semalaman",
+     "startMs": 2900,
+     "endMs": 3780
+    },
+    {
+     "token": "dalam",
+     "startMs": 3780,
+     "endMs": 4000
+    },
+    {
+     "token": "air.",
+     "startMs": 4000,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Pagi harinya, Laras meniriskan biji dengan hati-hati sekali.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "harinya,",
+     "startMs": 280,
+     "endMs": 780
+    },
+    {
+     "token": "Laras",
+     "startMs": 1280,
+     "endMs": 1700
+    },
+    {
+     "token": "meniriskan",
+     "startMs": 1700,
+     "endMs": 2600
+    },
+    {
+     "token": "biji",
+     "startMs": 2600,
+     "endMs": 3140
+    },
+    {
+     "token": "dengan",
+     "startMs": 3140,
+     "endMs": 3380
+    },
+    {
+     "token": "hati-hati",
+     "startMs": 3380,
+     "endMs": 4440
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4440,
+     "endMs": 4980
+    }
+   ]
+  },
+  {
+   "text": "Ia meletakkan biji di atas kapas basah lembut.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 600,
+     "endMs": 1220
+    },
+    {
+     "token": "biji",
+     "startMs": 1220,
+     "endMs": 1780
+    },
+    {
+     "token": "di",
+     "startMs": 1780,
+     "endMs": 2000
+    },
+    {
+     "token": "atas",
+     "startMs": 2000,
+     "endMs": 2620
+    },
+    {
+     "token": "kapas",
+     "startMs": 2620,
+     "endMs": 3200
+    },
+    {
+     "token": "basah",
+     "startMs": 3200,
+     "endMs": 3720
+    },
+    {
+     "token": "lembut.",
+     "startMs": 3720,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Gelas diletakkan dekat jendela yang terang dan hangat.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Gelas",
+     "startMs": 0,
+     "endMs": 740
+    },
+    {
+     "token": "diletakkan",
+     "startMs": 740,
+     "endMs": 1720
+    },
+    {
+     "token": "dekat",
+     "startMs": 1720,
+     "endMs": 2180
+    },
+    {
+     "token": "jendela",
+     "startMs": 2180,
+     "endMs": 2700
+    },
+    {
+     "token": "yang",
+     "startMs": 2700,
+     "endMs": 3040
+    },
+    {
+     "token": "terang",
+     "startMs": 3040,
+     "endMs": 3740
+    },
+    {
+     "token": "dan",
+     "startMs": 3740,
+     "endMs": 4080
+    },
+    {
+     "token": "hangat.",
+     "startMs": 4080,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Setiap pagi, Laras menyemprot kapas agar tetap lembap.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Setiap",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "pagi,",
+     "startMs": 520,
+     "endMs": 1160
+    },
+    {
+     "token": "Laras",
+     "startMs": 1360,
+     "endMs": 1800
+    },
+    {
+     "token": "menyemprot",
+     "startMs": 1800,
+     "endMs": 2440
+    },
+    {
+     "token": "kapas",
+     "startMs": 2440,
+     "endMs": 3020
+    },
+    {
+     "token": "agar",
+     "startMs": 3020,
+     "endMs": 3540
+    },
+    {
+     "token": "tetap",
+     "startMs": 3540,
+     "endMs": 3920
+    },
+    {
+     "token": "lembap.",
+     "startMs": 3920,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Hari berikutnya, akar putih kecil mulai keluar perlahan.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Hari",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "berikutnya,",
+     "startMs": 280,
+     "endMs": 940
+    },
+    {
+     "token": "akar",
+     "startMs": 1360,
+     "endMs": 1820
+    },
+    {
+     "token": "putih",
+     "startMs": 1820,
+     "endMs": 2220
+    },
+    {
+     "token": "kecil",
+     "startMs": 2220,
+     "endMs": 2680
+    },
+    {
+     "token": "mulai",
+     "startMs": 2680,
+     "endMs": 3160
+    },
+    {
+     "token": "keluar",
+     "startMs": 3160,
+     "endMs": 3600
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 3600,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Batang hijau tumbuh tegak mencari cahaya matahari pagi.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Batang",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "hijau",
+     "startMs": 580,
+     "endMs": 1100
+    },
+    {
+     "token": "tumbuh",
+     "startMs": 1100,
+     "endMs": 1680
+    },
+    {
+     "token": "tegak",
+     "startMs": 1680,
+     "endMs": 2280
+    },
+    {
+     "token": "mencari",
+     "startMs": 2420,
+     "endMs": 3020
+    },
+    {
+     "token": "cahaya",
+     "startMs": 3020,
+     "endMs": 3680
+    },
+    {
+     "token": "matahari",
+     "startMs": 3680,
+     "endMs": 4220
+    },
+    {
+     "token": "pagi.",
+     "startMs": 4220,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Dua daun kecil terbuka hijau di ujung batang.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Dua",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "daun",
+     "startMs": 380,
+     "endMs": 740
+    },
+    {
+     "token": "kecil",
+     "startMs": 740,
+     "endMs": 1220
+    },
+    {
+     "token": "terbuka",
+     "startMs": 1580,
+     "endMs": 1900
+    },
+    {
+     "token": "hijau",
+     "startMs": 1900,
+     "endMs": 2400
+    },
+    {
+     "token": "di",
+     "startMs": 2400,
+     "endMs": 2620
+    },
+    {
+     "token": "ujung",
+     "startMs": 2620,
+     "endMs": 3080
+    },
+    {
+     "token": "batang.",
+     "startMs": 3080,
+     "endMs": 3640
+    }
+   ]
+  },
+  {
+   "text": "Laras tersenyum bangga melihat tanaman kecilnya tumbuh sehat.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Laras",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 600,
+     "endMs": 1300
+    },
+    {
+     "token": "bangga",
+     "startMs": 1300,
+     "endMs": 1800
+    },
+    {
+     "token": "melihat",
+     "startMs": 1800,
+     "endMs": 2320
+    },
+    {
+     "token": "tanaman",
+     "startMs": 2320,
+     "endMs": 2800
+    },
+    {
+     "token": "kecilnya",
+     "startMs": 2800,
+     "endMs": 3420
+    },
+    {
+     "token": "tumbuh",
+     "startMs": 3420,
+     "endMs": 4100
+    },
+    {
+     "token": "sehat.",
+     "startMs": 4100,
+     "endMs": 4620
+    }
+   ]
+  }
+ ]
+}

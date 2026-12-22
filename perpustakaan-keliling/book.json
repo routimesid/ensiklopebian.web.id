@@ -1,0 +1,537 @@
+{
+ "version": 1,
+ "id": "perpustakaan-keliling",
+ "title": "Perpustakaan Keliling",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Sore ini Salsabila menunggu di balai desa bersama Ibu.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Sore",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "ini",
+     "startMs": 400,
+     "endMs": 780
+    },
+    {
+     "token": "Salsabila",
+     "startMs": 1020,
+     "endMs": 1740
+    },
+    {
+     "token": "menunggu",
+     "startMs": 1740,
+     "endMs": 2300
+    },
+    {
+     "token": "di",
+     "startMs": 2300,
+     "endMs": 2540
+    },
+    {
+     "token": "balai",
+     "startMs": 2540,
+     "endMs": 3100
+    },
+    {
+     "token": "desa",
+     "startMs": 3100,
+     "endMs": 3540
+    },
+    {
+     "token": "bersama",
+     "startMs": 3540,
+     "endMs": 4000
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 4000,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Dari jalan terdengar bunyi klakson pelan, tin, tin!",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Dari",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "jalan",
+     "startMs": 300,
+     "endMs": 780
+    },
+    {
+     "token": "terdengar",
+     "startMs": 780,
+     "endMs": 1500
+    },
+    {
+     "token": "bunyi",
+     "startMs": 1500,
+     "endMs": 1920
+    },
+    {
+     "token": "klakson",
+     "startMs": 1920,
+     "endMs": 2380
+    },
+    {
+     "token": "pelan,",
+     "startMs": 2380,
+     "endMs": 2860
+    },
+    {
+     "token": "tin,",
+     "startMs": 3160,
+     "endMs": 3560
+    },
+    {
+     "token": "tin!",
+     "startMs": 3560,
+     "endMs": 3960
+    }
+   ]
+  },
+  {
+   "text": "Mobil perpustakaan kuning berhenti di bawah pohon rindang.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Mobil",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "perpustakaan",
+     "startMs": 440,
+     "endMs": 1420
+    },
+    {
+     "token": "kuning",
+     "startMs": 1420,
+     "endMs": 1980
+    },
+    {
+     "token": "berhenti",
+     "startMs": 1980,
+     "endMs": 2640
+    },
+    {
+     "token": "di",
+     "startMs": 2640,
+     "endMs": 2920
+    },
+    {
+     "token": "bawah",
+     "startMs": 2920,
+     "endMs": 3420
+    },
+    {
+     "token": "pohon",
+     "startMs": 3420,
+     "endMs": 3720
+    },
+    {
+     "token": "rindang.",
+     "startMs": 3720,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Pak Darto membuka pintu samping dan tersenyum ramah.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Pak",
+     "startMs": 0,
+     "endMs": 200
+    },
+    {
+     "token": "Darto",
+     "startMs": 200,
+     "endMs": 780
+    },
+    {
+     "token": "membuka",
+     "startMs": 780,
+     "endMs": 1400
+    },
+    {
+     "token": "pintu",
+     "startMs": 1400,
+     "endMs": 1800
+    },
+    {
+     "token": "samping",
+     "startMs": 1800,
+     "endMs": 2340
+    },
+    {
+     "token": "dan",
+     "startMs": 2340,
+     "endMs": 2640
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 2640,
+     "endMs": 3640
+    },
+    {
+     "token": "ramah.",
+     "startMs": 3640,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Rak-rak penuh buku warna-warni terlihat dari dalam mobil.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Rak-rak",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "penuh",
+     "startMs": 560,
+     "endMs": 1020
+    },
+    {
+     "token": "buku",
+     "startMs": 1020,
+     "endMs": 1440
+    },
+    {
+     "token": "warna-warni",
+     "startMs": 1440,
+     "endMs": 2440
+    },
+    {
+     "token": "terlihat",
+     "startMs": 2440,
+     "endMs": 3080
+    },
+    {
+     "token": "dari",
+     "startMs": 3080,
+     "endMs": 3320
+    },
+    {
+     "token": "dalam",
+     "startMs": 3320,
+     "endMs": 3680
+    },
+    {
+     "token": "mobil.",
+     "startMs": 3680,
+     "endMs": 4060
+    }
+   ]
+  },
+  {
+   "text": "Salsabila melihat buku biru bergambar paus di rak.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Salsabila",
+     "startMs": 0,
+     "endMs": 920
+    },
+    {
+     "token": "melihat",
+     "startMs": 920,
+     "endMs": 1200
+    },
+    {
+     "token": "buku",
+     "startMs": 1200,
+     "endMs": 1780
+    },
+    {
+     "token": "biru",
+     "startMs": 1780,
+     "endMs": 2360
+    },
+    {
+     "token": "bergambar",
+     "startMs": 2360,
+     "endMs": 2900
+    },
+    {
+     "token": "paus",
+     "startMs": 2900,
+     "endMs": 3460
+    },
+    {
+     "token": "di",
+     "startMs": 3460,
+     "endMs": 3750
+    },
+    {
+     "token": "rak.",
+     "startMs": 3750,
+     "endMs": 4040
+    }
+   ]
+  },
+  {
+   "text": "Ia membuka halaman pertama perlahan di tikar pandan.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "membuka",
+     "startMs": 500,
+     "endMs": 880
+    },
+    {
+     "token": "halaman",
+     "startMs": 880,
+     "endMs": 1280
+    },
+    {
+     "token": "pertama",
+     "startMs": 1280,
+     "endMs": 1820
+    },
+    {
+     "token": "perlahan",
+     "startMs": 1820,
+     "endMs": 2800
+    },
+    {
+     "token": "di",
+     "startMs": 2800,
+     "endMs": 2980
+    },
+    {
+     "token": "tikar",
+     "startMs": 2980,
+     "endMs": 3510
+    },
+    {
+     "token": "pandan.",
+     "startMs": 3510,
+     "endMs": 4040
+    }
+   ]
+  },
+  {
+   "text": "Paus biru berenang melewati terumbu karang merah muda.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Paus",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "biru",
+     "startMs": 380,
+     "endMs": 960
+    },
+    {
+     "token": "berenang",
+     "startMs": 960,
+     "endMs": 1600
+    },
+    {
+     "token": "melewati",
+     "startMs": 1600,
+     "endMs": 2220
+    },
+    {
+     "token": "terumbu",
+     "startMs": 2220,
+     "endMs": 2860
+    },
+    {
+     "token": "karang",
+     "startMs": 2860,
+     "endMs": 3260
+    },
+    {
+     "token": "merah",
+     "startMs": 3260,
+     "endMs": 3580
+    },
+    {
+     "token": "muda.",
+     "startMs": 3580,
+     "endMs": 4060
+    }
+   ]
+  },
+  {
+   "text": "“Boleh kupinjam buku ini, Pak?” tanya Salsabila sopan.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "“Boleh",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "kupinjam",
+     "startMs": 560,
+     "endMs": 1100
+    },
+    {
+     "token": "buku",
+     "startMs": 1100,
+     "endMs": 1600
+    },
+    {
+     "token": "ini,",
+     "startMs": 1600,
+     "endMs": 1840
+    },
+    {
+     "token": "Pak?”",
+     "startMs": 1840,
+     "endMs": 2100
+    },
+    {
+     "token": "tanya",
+     "startMs": 2500,
+     "endMs": 3020
+    },
+    {
+     "token": "Salsabila",
+     "startMs": 3020,
+     "endMs": 3940
+    },
+    {
+     "token": "sopan.",
+     "startMs": 3940,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Pak Darto mencatat namanya, lalu Salsabila memeluk buku itu.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Pak",
+     "startMs": 0,
+     "endMs": 220
+    },
+    {
+     "token": "Darto",
+     "startMs": 220,
+     "endMs": 780
+    },
+    {
+     "token": "mencatat",
+     "startMs": 780,
+     "endMs": 1340
+    },
+    {
+     "token": "namanya,",
+     "startMs": 1340,
+     "endMs": 1940
+    },
+    {
+     "token": "lalu",
+     "startMs": 2300,
+     "endMs": 2760
+    },
+    {
+     "token": "Salsabila",
+     "startMs": 2760,
+     "endMs": 3520
+    },
+    {
+     "token": "memeluk",
+     "startMs": 3520,
+     "endMs": 4100
+    },
+    {
+     "token": "buku",
+     "startMs": 4100,
+     "endMs": 4380
+    },
+    {
+     "token": "itu.",
+     "startMs": 4380,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Mobil kuning pergi perlahan, Salsabila melambai sambil tersenyum.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Mobil",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "kuning",
+     "startMs": 320,
+     "endMs": 800
+    },
+    {
+     "token": "pergi",
+     "startMs": 800,
+     "endMs": 1120
+    },
+    {
+     "token": "perlahan,",
+     "startMs": 1120,
+     "endMs": 1900
+    },
+    {
+     "token": "Salsabila",
+     "startMs": 2260,
+     "endMs": 2940
+    },
+    {
+     "token": "melambai",
+     "startMs": 2940,
+     "endMs": 3740
+    },
+    {
+     "token": "sambil",
+     "startMs": 3740,
+     "endMs": 4180
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 4180,
+     "endMs": 4720
+    }
+   ]
+  }
+ ]
+}

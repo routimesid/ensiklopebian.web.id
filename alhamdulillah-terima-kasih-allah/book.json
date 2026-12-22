@@ -1,0 +1,485 @@
+{
+ "version": 1,
+ "id": "alhamdulillah-terima-kasih-allah",
+ "title": "Alhamdulillah, Terima Kasih Allah",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi ini Sinta bangun dengan badan yang sehat.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "ini",
+     "startMs": 280,
+     "endMs": 620
+    },
+    {
+     "token": "Sinta",
+     "startMs": 900,
+     "endMs": 1200
+    },
+    {
+     "token": "bangun",
+     "startMs": 1200,
+     "endMs": 1660
+    },
+    {
+     "token": "dengan",
+     "startMs": 1660,
+     "endMs": 1980
+    },
+    {
+     "token": "badan",
+     "startMs": 1980,
+     "endMs": 2660
+    },
+    {
+     "token": "yang",
+     "startMs": 2660,
+     "endMs": 2780
+    },
+    {
+     "token": "sehat.",
+     "startMs": 2780,
+     "endMs": 3300
+    }
+   ]
+  },
+  {
+   "text": "“Alhamdulillah, terima kasih Allah,” ucap Sinta sambil tersenyum.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Alhamdulillah,",
+     "startMs": 0,
+     "endMs": 900
+    },
+    {
+     "token": "terima",
+     "startMs": 1200,
+     "endMs": 1400
+    },
+    {
+     "token": "kasih",
+     "startMs": 1400,
+     "endMs": 1680
+    },
+    {
+     "token": "Allah,”",
+     "startMs": 1680,
+     "endMs": 2100
+    },
+    {
+     "token": "ucap",
+     "startMs": 2100,
+     "endMs": 2680
+    },
+    {
+     "token": "Sinta",
+     "startMs": 2680,
+     "endMs": 3260
+    },
+    {
+     "token": "sambil",
+     "startMs": 3260,
+     "endMs": 3820
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 3820,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Alhamdulillah artinya segala puji bagi Allah, Tuhan seluruh alam.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Alhamdulillah",
+     "startMs": 0,
+     "endMs": 980
+    },
+    {
+     "token": "artinya",
+     "startMs": 1360,
+     "endMs": 1840
+    },
+    {
+     "token": "segala",
+     "startMs": 1840,
+     "endMs": 2780
+    },
+    {
+     "token": "puji",
+     "startMs": 2780,
+     "endMs": 3180
+    },
+    {
+     "token": "bagi",
+     "startMs": 3180,
+     "endMs": 3540
+    },
+    {
+     "token": "Allah,",
+     "startMs": 3540,
+     "endMs": 3840
+    },
+    {
+     "token": "Tuhan",
+     "startMs": 4200,
+     "endMs": 4560
+    },
+    {
+     "token": "seluruh",
+     "startMs": 4560,
+     "endMs": 5440
+    },
+    {
+     "token": "alam.",
+     "startMs": 5440,
+     "endMs": 5800
+    }
+   ]
+  },
+  {
+   "text": "Di meja ada nasi hangat, telur, dan sayur.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "meja",
+     "startMs": 260,
+     "endMs": 740
+    },
+    {
+     "token": "ada",
+     "startMs": 740,
+     "endMs": 1100
+    },
+    {
+     "token": "nasi",
+     "startMs": 1100,
+     "endMs": 1660
+    },
+    {
+     "token": "hangat,",
+     "startMs": 1660,
+     "endMs": 2300
+    },
+    {
+     "token": "telur,",
+     "startMs": 2440,
+     "endMs": 2940
+    },
+    {
+     "token": "dan",
+     "startMs": 2940,
+     "endMs": 3260
+    },
+    {
+     "token": "sayur.",
+     "startMs": 3260,
+     "endMs": 3940
+    }
+   ]
+  },
+  {
+   "text": "Selesai makan, Sinta mengucap alhamdulillah dengan hati gembira.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Selesai",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "makan,",
+     "startMs": 480,
+     "endMs": 840
+    },
+    {
+     "token": "Sinta",
+     "startMs": 1260,
+     "endMs": 1680
+    },
+    {
+     "token": "mengucap",
+     "startMs": 1680,
+     "endMs": 2280
+    },
+    {
+     "token": "alhamdulillah",
+     "startMs": 2280,
+     "endMs": 3420
+    },
+    {
+     "token": "dengan",
+     "startMs": 3420,
+     "endMs": 3820
+    },
+    {
+     "token": "hati",
+     "startMs": 3820,
+     "endMs": 4480
+    },
+    {
+     "token": "gembira.",
+     "startMs": 4480,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Ibu memeluk Sinta, Ayah tersenyum di samping mereka.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "memeluk",
+     "startMs": 420,
+     "endMs": 920
+    },
+    {
+     "token": "Sinta,",
+     "startMs": 920,
+     "endMs": 1380
+    },
+    {
+     "token": "Ayah",
+     "startMs": 1980,
+     "endMs": 2520
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 2520,
+     "endMs": 3260
+    },
+    {
+     "token": "di",
+     "startMs": 3260,
+     "endMs": 3540
+    },
+    {
+     "token": "samping",
+     "startMs": 3540,
+     "endMs": 4080
+    },
+    {
+     "token": "mereka.",
+     "startMs": 4080,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Sinta bermain bola bersama Rani di halaman rumah.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "bermain",
+     "startMs": 540,
+     "endMs": 980
+    },
+    {
+     "token": "bola",
+     "startMs": 980,
+     "endMs": 1320
+    },
+    {
+     "token": "bersama",
+     "startMs": 1320,
+     "endMs": 1840
+    },
+    {
+     "token": "Rani",
+     "startMs": 1840,
+     "endMs": 2380
+    },
+    {
+     "token": "di",
+     "startMs": 2380,
+     "endMs": 2700
+    },
+    {
+     "token": "halaman",
+     "startMs": 2700,
+     "endMs": 3500
+    },
+    {
+     "token": "rumah.",
+     "startMs": 3500,
+     "endMs": 3880
+    }
+   ]
+  },
+  {
+   "text": "Sinta berbagi roti dengan Rani sebagai tanda syukur.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "berbagi",
+     "startMs": 540,
+     "endMs": 1180
+    },
+    {
+     "token": "roti",
+     "startMs": 1180,
+     "endMs": 1560
+    },
+    {
+     "token": "dengan",
+     "startMs": 1560,
+     "endMs": 1780
+    },
+    {
+     "token": "Rani",
+     "startMs": 1780,
+     "endMs": 2400
+    },
+    {
+     "token": "sebagai",
+     "startMs": 2400,
+     "endMs": 2900
+    },
+    {
+     "token": "tanda",
+     "startMs": 2900,
+     "endMs": 3460
+    },
+    {
+     "token": "syukur.",
+     "startMs": 3460,
+     "endMs": 3800
+    }
+   ]
+  },
+  {
+   "text": "Mata Sinta bisa melihat gambar warna-warni di buku.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Mata",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "Sinta",
+     "startMs": 520,
+     "endMs": 1040
+    },
+    {
+     "token": "bisa",
+     "startMs": 1040,
+     "endMs": 1600
+    },
+    {
+     "token": "melihat",
+     "startMs": 1600,
+     "endMs": 2200
+    },
+    {
+     "token": "gambar",
+     "startMs": 2200,
+     "endMs": 2780
+    },
+    {
+     "token": "warna-warni",
+     "startMs": 2780,
+     "endMs": 3720
+    },
+    {
+     "token": "di",
+     "startMs": 3720,
+     "endMs": 3820
+    },
+    {
+     "token": "buku.",
+     "startMs": 3820,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Setiap hari Sinta bersyukur, alhamdulillah, terima kasih Allah.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Setiap",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "hari",
+     "startMs": 520,
+     "endMs": 780
+    },
+    {
+     "token": "Sinta",
+     "startMs": 1140,
+     "endMs": 1440
+    },
+    {
+     "token": "bersyukur,",
+     "startMs": 1440,
+     "endMs": 2200
+    },
+    {
+     "token": "alhamdulillah,",
+     "startMs": 2660,
+     "endMs": 3280
+    },
+    {
+     "token": "terima",
+     "startMs": 3600,
+     "endMs": 3800
+    },
+    {
+     "token": "kasih",
+     "startMs": 3800,
+     "endMs": 4380
+    },
+    {
+     "token": "Allah.",
+     "startMs": 4380,
+     "endMs": 4660
+    }
+   ]
+  }
+ ]
+}

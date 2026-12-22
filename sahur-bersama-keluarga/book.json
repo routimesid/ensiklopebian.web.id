@@ -1,0 +1,622 @@
+{
+ "version": 1,
+ "id": "sahur-bersama-keluarga",
+ "title": "Sahur Bersama Keluarga",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Langit masih gelap. Ibu membangunkan Fania pelan untuk sahur bersama keluarga.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Langit",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "masih",
+     "startMs": 520,
+     "endMs": 800
+    },
+    {
+     "token": "gelap.",
+     "startMs": 800,
+     "endMs": 1420
+    },
+    {
+     "token": "Ibu",
+     "startMs": 1940,
+     "endMs": 2220
+    },
+    {
+     "token": "membangunkan",
+     "startMs": 2220,
+     "endMs": 3000
+    },
+    {
+     "token": "Fania",
+     "startMs": 3000,
+     "endMs": 3480
+    },
+    {
+     "token": "pelan",
+     "startMs": 3480,
+     "endMs": 4020
+    },
+    {
+     "token": "untuk",
+     "startMs": 4020,
+     "endMs": 4400
+    },
+    {
+     "token": "sahur",
+     "startMs": 4400,
+     "endMs": 5080
+    },
+    {
+     "token": "bersama",
+     "startMs": 5080,
+     "endMs": 5480
+    },
+    {
+     "token": "keluarga.",
+     "startMs": 5480,
+     "endMs": 6120
+    }
+   ]
+  },
+  {
+   "text": "Fania menguap lebar. “Sahur itu makan sebelum fajar,” kata Ibu.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Fania",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "menguap",
+     "startMs": 420,
+     "endMs": 1120
+    },
+    {
+     "token": "lebar.",
+     "startMs": 1120,
+     "endMs": 1560
+    },
+    {
+     "token": "“Sahur",
+     "startMs": 2240,
+     "endMs": 2600
+    },
+    {
+     "token": "itu",
+     "startMs": 2600,
+     "endMs": 2960
+    },
+    {
+     "token": "makan",
+     "startMs": 2960,
+     "endMs": 3420
+    },
+    {
+     "token": "sebelum",
+     "startMs": 3420,
+     "endMs": 3960
+    },
+    {
+     "token": "fajar,”",
+     "startMs": 3960,
+     "endMs": 4540
+    },
+    {
+     "token": "kata",
+     "startMs": 4800,
+     "endMs": 4960
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 4960,
+     "endMs": 5240
+    }
+   ]
+  },
+  {
+   "text": "Ayah menyiapkan nasi, telur, dan air putih di meja makan.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ayah",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "menyiapkan",
+     "startMs": 480,
+     "endMs": 1040
+    },
+    {
+     "token": "nasi,",
+     "startMs": 1040,
+     "endMs": 1700
+    },
+    {
+     "token": "telur,",
+     "startMs": 1880,
+     "endMs": 2400
+    },
+    {
+     "token": "dan",
+     "startMs": 2400,
+     "endMs": 2680
+    },
+    {
+     "token": "air",
+     "startMs": 2680,
+     "endMs": 3160
+    },
+    {
+     "token": "putih",
+     "startMs": 3160,
+     "endMs": 3660
+    },
+    {
+     "token": "di",
+     "startMs": 3660,
+     "endMs": 3840
+    },
+    {
+     "token": "meja",
+     "startMs": 3840,
+     "endMs": 4210
+    },
+    {
+     "token": "makan.",
+     "startMs": 4210,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Sebelum makan, Fania membaca Bismillah lalu makan dengan tangan kanan.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Sebelum",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "makan,",
+     "startMs": 440,
+     "endMs": 760
+    },
+    {
+     "token": "Fania",
+     "startMs": 1200,
+     "endMs": 1520
+    },
+    {
+     "token": "membaca",
+     "startMs": 1520,
+     "endMs": 1960
+    },
+    {
+     "token": "Bismillah",
+     "startMs": 1960,
+     "endMs": 2660
+    },
+    {
+     "token": "lalu",
+     "startMs": 3040,
+     "endMs": 3340
+    },
+    {
+     "token": "makan",
+     "startMs": 3340,
+     "endMs": 3820
+    },
+    {
+     "token": "dengan",
+     "startMs": 3820,
+     "endMs": 4160
+    },
+    {
+     "token": "tangan",
+     "startMs": 4160,
+     "endMs": 4680
+    },
+    {
+     "token": "kanan.",
+     "startMs": 4680,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "“Sahur itu sunnah dan penuh berkah,” kata Ayah sambil tersenyum.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "“Sahur",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "itu",
+     "startMs": 560,
+     "endMs": 840
+    },
+    {
+     "token": "sunnah",
+     "startMs": 840,
+     "endMs": 1420
+    },
+    {
+     "token": "dan",
+     "startMs": 1420,
+     "endMs": 1720
+    },
+    {
+     "token": "penuh",
+     "startMs": 1720,
+     "endMs": 2180
+    },
+    {
+     "token": "berkah,”",
+     "startMs": 2180,
+     "endMs": 2680
+    },
+    {
+     "token": "kata",
+     "startMs": 3140,
+     "endMs": 3400
+    },
+    {
+     "token": "Ayah",
+     "startMs": 3400,
+     "endMs": 3760
+    },
+    {
+     "token": "sambil",
+     "startMs": 3760,
+     "endMs": 4140
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 4140,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "Fania makan secukupnya, tidak terlalu kenyang dan tidak terburu-buru.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Fania",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "makan",
+     "startMs": 400,
+     "endMs": 800
+    },
+    {
+     "token": "secukupnya,",
+     "startMs": 800,
+     "endMs": 1720
+    },
+    {
+     "token": "tidak",
+     "startMs": 2100,
+     "endMs": 2420
+    },
+    {
+     "token": "terlalu",
+     "startMs": 2420,
+     "endMs": 2980
+    },
+    {
+     "token": "kenyang",
+     "startMs": 2980,
+     "endMs": 3380
+    },
+    {
+     "token": "dan",
+     "startMs": 3380,
+     "endMs": 3800
+    },
+    {
+     "token": "tidak",
+     "startMs": 3800,
+     "endMs": 4380
+    },
+    {
+     "token": "terburu-buru.",
+     "startMs": 4380,
+     "endMs": 5100
+    }
+   ]
+  },
+  {
+   "text": "Ia minum air putih agar badannya segar saat berpuasa nanti.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "minum",
+     "startMs": 340,
+     "endMs": 820
+    },
+    {
+     "token": "air",
+     "startMs": 820,
+     "endMs": 1060
+    },
+    {
+     "token": "putih",
+     "startMs": 1060,
+     "endMs": 1720
+    },
+    {
+     "token": "agar",
+     "startMs": 1860,
+     "endMs": 2360
+    },
+    {
+     "token": "badannya",
+     "startMs": 2360,
+     "endMs": 2800
+    },
+    {
+     "token": "segar",
+     "startMs": 2800,
+     "endMs": 3340
+    },
+    {
+     "token": "saat",
+     "startMs": 3340,
+     "endMs": 3660
+    },
+    {
+     "token": "berpuasa",
+     "startMs": 3660,
+     "endMs": 4300
+    },
+    {
+     "token": "nanti.",
+     "startMs": 4300,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Di luar jendela dapur, langit mulai terang sedikit demi sedikit.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "luar",
+     "startMs": 300,
+     "endMs": 880
+    },
+    {
+     "token": "jendela",
+     "startMs": 880,
+     "endMs": 1280
+    },
+    {
+     "token": "dapur,",
+     "startMs": 1280,
+     "endMs": 1920
+    },
+    {
+     "token": "langit",
+     "startMs": 2340,
+     "endMs": 2640
+    },
+    {
+     "token": "mulai",
+     "startMs": 2640,
+     "endMs": 3020
+    },
+    {
+     "token": "terang",
+     "startMs": 3020,
+     "endMs": 3560
+    },
+    {
+     "token": "sedikit",
+     "startMs": 3560,
+     "endMs": 4120
+    },
+    {
+     "token": "demi",
+     "startMs": 4120,
+     "endMs": 4400
+    },
+    {
+     "token": "sedikit.",
+     "startMs": 4400,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "“Sebentar lagi fajar, kita berhenti makan,” kata Ibu lembut.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "“Sebentar",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "lagi",
+     "startMs": 600,
+     "endMs": 820
+    },
+    {
+     "token": "fajar,",
+     "startMs": 820,
+     "endMs": 1580
+    },
+    {
+     "token": "kita",
+     "startMs": 1580,
+     "endMs": 2120
+    },
+    {
+     "token": "berhenti",
+     "startMs": 2120,
+     "endMs": 2740
+    },
+    {
+     "token": "makan,”",
+     "startMs": 2740,
+     "endMs": 3160
+    },
+    {
+     "token": "kata",
+     "startMs": 3480,
+     "endMs": 3880
+    },
+    {
+     "token": "Ibu",
+     "startMs": 3880,
+     "endMs": 4260
+    },
+    {
+     "token": "lembut.",
+     "startMs": 4260,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "Adzan Shubuh terdengar. Keluarga bersiap Sholat Shubuh bersama-sama.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Adzan",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "Shubuh",
+     "startMs": 500,
+     "endMs": 1060
+    },
+    {
+     "token": "terdengar.",
+     "startMs": 1060,
+     "endMs": 1760
+    },
+    {
+     "token": "Keluarga",
+     "startMs": 2380,
+     "endMs": 2920
+    },
+    {
+     "token": "bersiap",
+     "startMs": 2920,
+     "endMs": 3520
+    },
+    {
+     "token": "Sholat",
+     "startMs": 3520,
+     "endMs": 3840
+    },
+    {
+     "token": "Shubuh",
+     "startMs": 3840,
+     "endMs": 4440
+    },
+    {
+     "token": "bersama-sama.",
+     "startMs": 4440,
+     "endMs": 5220
+    }
+   ]
+  },
+  {
+   "text": "Fania senang sahur bersama keluarga dan siap menyambut pagi Ramadan.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Fania",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "senang",
+     "startMs": 360,
+     "endMs": 1120
+    },
+    {
+     "token": "sahur",
+     "startMs": 1120,
+     "endMs": 1520
+    },
+    {
+     "token": "bersama",
+     "startMs": 1520,
+     "endMs": 1900
+    },
+    {
+     "token": "keluarga",
+     "startMs": 1900,
+     "endMs": 2440
+    },
+    {
+     "token": "dan",
+     "startMs": 2440,
+     "endMs": 2940
+    },
+    {
+     "token": "siap",
+     "startMs": 2940,
+     "endMs": 3580
+    },
+    {
+     "token": "menyambut",
+     "startMs": 3580,
+     "endMs": 4120
+    },
+    {
+     "token": "pagi",
+     "startMs": 4120,
+     "endMs": 4520
+    },
+    {
+     "token": "Ramadan.",
+     "startMs": 4520,
+     "endMs": 4980
+    }
+   ]
+  }
+ ]
+}

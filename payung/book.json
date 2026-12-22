@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "id": "payung",
+  "title": "Payung Awan",
+  "locale": "id-ID",
+  "category": "bergambar",
+  "cover": "cover.webp",
+  "pages": [
+    {
+      "text": "Tik, tik, tik! Hujan turun di telinga Awan. Untung kelinci kecil itu membawa payung.",
+      "image": "01.webp",
+      "audio": "01.mp3",
+      "words": [
+        {
+          "token": "Tik,",
+          "startMs": 100,
+          "endMs": 403
+        },
+        {
+          "token": "tik,",
+          "startMs": 705,
+          "endMs": 1126
+        },
+        {
+          "token": "tik!",
+          "startMs": 1403,
+          "endMs": 1797
+        },
+        {
+          "token": "Hujan",
+          "startMs": 2682,
+          "endMs": 3182
+        },
+        {
+          "token": "turun",
+          "startMs": 3182,
+          "endMs": 3603
+        },
+        {
+          "token": "di",
+          "startMs": 3603,
+          "endMs": 3721
+        },
+        {
+          "token": "telinga",
+          "startMs": 3721,
+          "endMs": 4208
+        },
+        {
+          "token": "Awan.",
+          "startMs": 4208,
+          "endMs": 4866
+        },
+        {
+          "token": "Untung",
+          "startMs": 5747,
+          "endMs": 6261
+        },
+        {
+          "token": "kelinci",
+          "startMs": 6261,
+          "endMs": 6642
+        },
+        {
+          "token": "kecil",
+          "startMs": 6642,
+          "endMs": 6984
+        },
+        {
+          "token": "itu",
+          "startMs": 6984,
+          "endMs": 7524
+        },
+        {
+          "token": "membawa",
+          "startMs": 7524,
+          "endMs": 8063
+        },
+        {
+          "token": "payung.",
+          "startMs": 8063,
+          "endMs": 8787
+        }
+      ]
+    },
+    {
+      "text": "Di balik bunga, ada suara lirih. “Kwek.” Seekor anak bebek menggigil.",
+      "image": "02.webp",
+      "audio": "02.mp3",
+      "words": [
+        {
+          "token": "Di",
+          "startMs": 100,
+          "endMs": 311
+        },
+        {
+          "token": "balik",
+          "startMs": 311,
+          "endMs": 705
+        },
+        {
+          "token": "bunga,",
+          "startMs": 705,
+          "endMs": 1310
+        },
+        {
+          "token": "ada",
+          "startMs": 1666,
+          "endMs": 1995
+        },
+        {
+          "token": "suara",
+          "startMs": 1995,
+          "endMs": 2455
+        },
+        {
+          "token": "lirih.",
+          "startMs": 2455,
+          "endMs": 3087
+        },
+        {
+          "token": "“Kwek.”",
+          "startMs": 3971,
+          "endMs": 4445
+        },
+        {
+          "token": "Seekor",
+          "startMs": 5418,
+          "endMs": 6103
+        },
+        {
+          "token": "anak",
+          "startMs": 6103,
+          "endMs": 6563
+        },
+        {
+          "token": "bebek",
+          "startMs": 6563,
+          "endMs": 6997
+        },
+        {
+          "token": "menggigil.",
+          "startMs": 6997,
+          "endMs": 7879
+        }
+      ]
+    },
+    {
+      "text": "Awan memiringkan payungnya. “Sini, masih ada tempat untukmu!”",
+      "image": "03.webp",
+      "audio": "03.mp3",
+      "words": [
+        {
+          "token": "Awan",
+          "startMs": 100,
+          "endMs": 561
+        },
+        {
+          "token": "memiringkan",
+          "startMs": 561,
+          "endMs": 1363
+        },
+        {
+          "token": "payungnya.",
+          "startMs": 1363,
+          "endMs": 2258
+        },
+        {
+          "token": "“Sini,",
+          "startMs": 3142,
+          "endMs": 3892
+        },
+        {
+          "token": "masih",
+          "startMs": 4313,
+          "endMs": 4774
+        },
+        {
+          "token": "ada",
+          "startMs": 4774,
+          "endMs": 5076
+        },
+        {
+          "token": "tempat",
+          "startMs": 5076,
+          "endMs": 5471
+        },
+        {
+          "token": "untukmu!”",
+          "startMs": 5471,
+          "endMs": 6287
+        }
+      ]
+    },
+    {
+      "text": "Plip, plup, byur! Empat kaki mungil menari di bawah pelangi.",
+      "image": "04.webp",
+      "audio": "04.mp3",
+      "words": [
+        {
+          "token": "Plip,",
+          "startMs": 100,
+          "endMs": 561
+        },
+        {
+          "token": "plup,",
+          "startMs": 903,
+          "endMs": 1376
+        },
+        {
+          "token": "byur!",
+          "startMs": 1666,
+          "endMs": 2376
+        },
+        {
+          "token": "Empat",
+          "startMs": 3261,
+          "endMs": 3668
+        },
+        {
+          "token": "kaki",
+          "startMs": 3668,
+          "endMs": 4050
+        },
+        {
+          "token": "mungil",
+          "startMs": 4050,
+          "endMs": 4537
+        },
+        {
+          "token": "menari",
+          "startMs": 4537,
+          "endMs": 5142
+        },
+        {
+          "token": "di",
+          "startMs": 5142,
+          "endMs": 5326
+        },
+        {
+          "token": "bawah",
+          "startMs": 5326,
+          "endMs": 5761
+        },
+        {
+          "token": "pelangi.",
+          "startMs": 5761,
+          "endMs": 6458
+        }
+      ]
+    }
+  ],
+  "urutan": 3,
+  "deskripsi": "Awan membawa payung merah saat hujan turun. Dari balik bunga, ia mendengar suara kecil yang butuh tempat berteduh."
+}

@@ -1,0 +1,480 @@
+{
+ "version": 1,
+ "id": "balon-yang-terbang-jauh",
+ "title": "Balon yang Terbang Jauh",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Salsa membawa balon biru kesayangannya ke taman kota.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Salsa",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "membawa",
+     "startMs": 560,
+     "endMs": 1220
+    },
+    {
+     "token": "balon",
+     "startMs": 1220,
+     "endMs": 1720
+    },
+    {
+     "token": "biru",
+     "startMs": 1720,
+     "endMs": 2100
+    },
+    {
+     "token": "kesayangannya",
+     "startMs": 2100,
+     "endMs": 2820
+    },
+    {
+     "token": "ke",
+     "startMs": 2820,
+     "endMs": 3120
+    },
+    {
+     "token": "taman",
+     "startMs": 3120,
+     "endMs": 3480
+    },
+    {
+     "token": "kota.",
+     "startMs": 3480,
+     "endMs": 3880
+    }
+   ]
+  },
+  {
+   "text": "Balon itu menari-nari tertiup angin sore yang sejuk.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Balon",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "itu",
+     "startMs": 500,
+     "endMs": 780
+    },
+    {
+     "token": "menari-nari",
+     "startMs": 780,
+     "endMs": 2020
+    },
+    {
+     "token": "tertiup",
+     "startMs": 2020,
+     "endMs": 2780
+    },
+    {
+     "token": "angin",
+     "startMs": 2780,
+     "endMs": 3200
+    },
+    {
+     "token": "sore",
+     "startMs": 3200,
+     "endMs": 3660
+    },
+    {
+     "token": "yang",
+     "startMs": 3660,
+     "endMs": 3880
+    },
+    {
+     "token": "sejuk.",
+     "startMs": 3880,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Salsa berlari kecil sambil tertawa melihat bayangannya bergerak.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Salsa",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "berlari",
+     "startMs": 600,
+     "endMs": 1260
+    },
+    {
+     "token": "kecil",
+     "startMs": 1260,
+     "endMs": 1700
+    },
+    {
+     "token": "sambil",
+     "startMs": 1880,
+     "endMs": 2160
+    },
+    {
+     "token": "tertawa",
+     "startMs": 2160,
+     "endMs": 2740
+    },
+    {
+     "token": "melihat",
+     "startMs": 2740,
+     "endMs": 3140
+    },
+    {
+     "token": "bayangannya",
+     "startMs": 3140,
+     "endMs": 3840
+    },
+    {
+     "token": "bergerak.",
+     "startMs": 3840,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Tiba-tiba tali putih terlepas dari genggaman tangan Salsa.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Tiba-tiba",
+     "startMs": 0,
+     "endMs": 800
+    },
+    {
+     "token": "tali",
+     "startMs": 1080,
+     "endMs": 1370
+    },
+    {
+     "token": "putih",
+     "startMs": 1370,
+     "endMs": 1660
+    },
+    {
+     "token": "terlepas",
+     "startMs": 1660,
+     "endMs": 2420
+    },
+    {
+     "token": "dari",
+     "startMs": 2420,
+     "endMs": 2720
+    },
+    {
+     "token": "genggaman",
+     "startMs": 2720,
+     "endMs": 3240
+    },
+    {
+     "token": "tangan",
+     "startMs": 3240,
+     "endMs": 3580
+    },
+    {
+     "token": "Salsa.",
+     "startMs": 3580,
+     "endMs": 3940
+    }
+   ]
+  },
+  {
+   "text": "Balon biru naik melewati pohon flamboyan yang rindang.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Balon",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "biru",
+     "startMs": 500,
+     "endMs": 1040
+    },
+    {
+     "token": "naik",
+     "startMs": 1040,
+     "endMs": 1540
+    },
+    {
+     "token": "melewati",
+     "startMs": 1540,
+     "endMs": 2200
+    },
+    {
+     "token": "pohon",
+     "startMs": 2200,
+     "endMs": 2700
+    },
+    {
+     "token": "flamboyan",
+     "startMs": 2700,
+     "endMs": 3480
+    },
+    {
+     "token": "yang",
+     "startMs": 3480,
+     "endMs": 3580
+    },
+    {
+     "token": "rindang.",
+     "startMs": 3580,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Salsa berjinjit dan mengulurkan tangan, tetapi balon menjauh.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Salsa",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "berjinjit",
+     "startMs": 540,
+     "endMs": 1320
+    },
+    {
+     "token": "dan",
+     "startMs": 1320,
+     "endMs": 1500
+    },
+    {
+     "token": "mengulurkan",
+     "startMs": 1500,
+     "endMs": 2140
+    },
+    {
+     "token": "tangan,",
+     "startMs": 2140,
+     "endMs": 2780
+    },
+    {
+     "token": "tetapi",
+     "startMs": 3040,
+     "endMs": 3560
+    },
+    {
+     "token": "balon",
+     "startMs": 3560,
+     "endMs": 4260
+    },
+    {
+     "token": "menjauh.",
+     "startMs": 4260,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Matanya berkaca-kaca melihat balon makin kecil di langit.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Matanya",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "berkaca-kaca",
+     "startMs": 560,
+     "endMs": 1940
+    },
+    {
+     "token": "melihat",
+     "startMs": 1940,
+     "endMs": 2280
+    },
+    {
+     "token": "balon",
+     "startMs": 2280,
+     "endMs": 2860
+    },
+    {
+     "token": "makin",
+     "startMs": 2860,
+     "endMs": 3380
+    },
+    {
+     "token": "kecil",
+     "startMs": 3380,
+     "endMs": 3880
+    },
+    {
+     "token": "di",
+     "startMs": 3880,
+     "endMs": 4240
+    },
+    {
+     "token": "langit.",
+     "startMs": 4240,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Ibu memeluk Salsa dan mengajaknya melambaikan tangan bersama.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "memeluk",
+     "startMs": 420,
+     "endMs": 920
+    },
+    {
+     "token": "Salsa",
+     "startMs": 920,
+     "endMs": 1320
+    },
+    {
+     "token": "dan",
+     "startMs": 1320,
+     "endMs": 1860
+    },
+    {
+     "token": "mengajaknya",
+     "startMs": 1860,
+     "endMs": 2840
+    },
+    {
+     "token": "melambaikan",
+     "startMs": 2840,
+     "endMs": 3740
+    },
+    {
+     "token": "tangan",
+     "startMs": 3740,
+     "endMs": 4180
+    },
+    {
+     "token": "bersama.",
+     "startMs": 4180,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "“Selamat jalan, balon biru!” seru Salsa sambil tersenyum.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "“Selamat",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "jalan,",
+     "startMs": 500,
+     "endMs": 980
+    },
+    {
+     "token": "balon",
+     "startMs": 980,
+     "endMs": 1560
+    },
+    {
+     "token": "biru!”",
+     "startMs": 1560,
+     "endMs": 2200
+    },
+    {
+     "token": "seru",
+     "startMs": 2440,
+     "endMs": 2920
+    },
+    {
+     "token": "Salsa",
+     "startMs": 2920,
+     "endMs": 3360
+    },
+    {
+     "token": "sambil",
+     "startMs": 3360,
+     "endMs": 3920
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 3920,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Di rumah, Salsa menggambar balon biru terbang jauh.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "rumah,",
+     "startMs": 300,
+     "endMs": 660
+    },
+    {
+     "token": "Salsa",
+     "startMs": 1040,
+     "endMs": 1400
+    },
+    {
+     "token": "menggambar",
+     "startMs": 1400,
+     "endMs": 2260
+    },
+    {
+     "token": "balon",
+     "startMs": 2260,
+     "endMs": 2720
+    },
+    {
+     "token": "biru",
+     "startMs": 2720,
+     "endMs": 3240
+    },
+    {
+     "token": "terbang",
+     "startMs": 3240,
+     "endMs": 3700
+    },
+    {
+     "token": "jauh.",
+     "startMs": 3700,
+     "endMs": 4380
+    }
+   ]
+  }
+ ]
+}

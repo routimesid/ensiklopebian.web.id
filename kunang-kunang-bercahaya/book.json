@@ -1,0 +1,614 @@
+{
+ "version": 1,
+ "id": "kunang-kunang-bercahaya",
+ "title": "Kunang-Kunang Bercahaya",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Senja turun, Zea berjalan pelan di pematang sawah bersama Ibu.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Senja",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "turun,",
+     "startMs": 520,
+     "endMs": 1040
+    },
+    {
+     "token": "Zea",
+     "startMs": 1380,
+     "endMs": 1820
+    },
+    {
+     "token": "berjalan",
+     "startMs": 1820,
+     "endMs": 2400
+    },
+    {
+     "token": "pelan",
+     "startMs": 2400,
+     "endMs": 2980
+    },
+    {
+     "token": "di",
+     "startMs": 2980,
+     "endMs": 3260
+    },
+    {
+     "token": "pematang",
+     "startMs": 3260,
+     "endMs": 3860
+    },
+    {
+     "token": "sawah",
+     "startMs": 3860,
+     "endMs": 4260
+    },
+    {
+     "token": "bersama",
+     "startMs": 4260,
+     "endMs": 4720
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 4720,
+     "endMs": 5040
+    }
+   ]
+  },
+  {
+   "text": "Lihat, Bu! Ada lampu kecil berkelip di rumput, kata Zea.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Lihat,",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "Bu!",
+     "startMs": 320,
+     "endMs": 580
+    },
+    {
+     "token": "Ada",
+     "startMs": 1120,
+     "endMs": 1340
+    },
+    {
+     "token": "lampu",
+     "startMs": 1340,
+     "endMs": 1820
+    },
+    {
+     "token": "kecil",
+     "startMs": 1820,
+     "endMs": 2120
+    },
+    {
+     "token": "berkelip",
+     "startMs": 2120,
+     "endMs": 2740
+    },
+    {
+     "token": "di",
+     "startMs": 2740,
+     "endMs": 2880
+    },
+    {
+     "token": "rumput,",
+     "startMs": 2880,
+     "endMs": 3380
+    },
+    {
+     "token": "kata",
+     "startMs": 3600,
+     "endMs": 3840
+    },
+    {
+     "token": "Zea.",
+     "startMs": 3840,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Itu kunang-kunang, serangga kecil dengan sayap cokelat lembut.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Itu",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "kunang-kunang,",
+     "startMs": 420,
+     "endMs": 1460
+    },
+    {
+     "token": "serangga",
+     "startMs": 1720,
+     "endMs": 2140
+    },
+    {
+     "token": "kecil",
+     "startMs": 2140,
+     "endMs": 2560
+    },
+    {
+     "token": "dengan",
+     "startMs": 2560,
+     "endMs": 2920
+    },
+    {
+     "token": "sayap",
+     "startMs": 2920,
+     "endMs": 3640
+    },
+    {
+     "token": "cokelat",
+     "startMs": 3640,
+     "endMs": 3980
+    },
+    {
+     "token": "lembut.",
+     "startMs": 3980,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Cahaya kuning kehijauan menyala dari perut bagian bawahnya.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Cahaya",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "kuning",
+     "startMs": 400,
+     "endMs": 800
+    },
+    {
+     "token": "kehijauan",
+     "startMs": 800,
+     "endMs": 1460
+    },
+    {
+     "token": "menyala",
+     "startMs": 1460,
+     "endMs": 2100
+    },
+    {
+     "token": "dari",
+     "startMs": 2100,
+     "endMs": 2740
+    },
+    {
+     "token": "perut",
+     "startMs": 2740,
+     "endMs": 3220
+    },
+    {
+     "token": "bagian",
+     "startMs": 3220,
+     "endMs": 3580
+    },
+    {
+     "token": "bawahnya.",
+     "startMs": 3580,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Di dalam perutnya, bahan khusus bertemu oksigen dari udara.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "dalam",
+     "startMs": 280,
+     "endMs": 580
+    },
+    {
+     "token": "perutnya,",
+     "startMs": 580,
+     "endMs": 1260
+    },
+    {
+     "token": "bahan",
+     "startMs": 1480,
+     "endMs": 1860
+    },
+    {
+     "token": "khusus",
+     "startMs": 1860,
+     "endMs": 2340
+    },
+    {
+     "token": "bertemu",
+     "startMs": 2340,
+     "endMs": 2840
+    },
+    {
+     "token": "oksigen",
+     "startMs": 2840,
+     "endMs": 3320
+    },
+    {
+     "token": "dari",
+     "startMs": 3320,
+     "endMs": 3940
+    },
+    {
+     "token": "udara.",
+     "startMs": 3940,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Pertemuan itu membuat cahaya tanpa panas yang berarti.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Pertemuan",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "itu",
+     "startMs": 480,
+     "endMs": 900
+    },
+    {
+     "token": "membuat",
+     "startMs": 900,
+     "endMs": 1540
+    },
+    {
+     "token": "cahaya",
+     "startMs": 1540,
+     "endMs": 2140
+    },
+    {
+     "token": "tanpa",
+     "startMs": 2140,
+     "endMs": 2740
+    },
+    {
+     "token": "panas",
+     "startMs": 2740,
+     "endMs": 3340
+    },
+    {
+     "token": "yang",
+     "startMs": 3340,
+     "endMs": 3540
+    },
+    {
+     "token": "berarti.",
+     "startMs": 3540,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Kunang-kunang menyalakan dan mematikan cahayanya dengan pola kelip.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Kunang-kunang",
+     "startMs": 0,
+     "endMs": 840
+    },
+    {
+     "token": "menyalakan",
+     "startMs": 840,
+     "endMs": 1640
+    },
+    {
+     "token": "dan",
+     "startMs": 1640,
+     "endMs": 2000
+    },
+    {
+     "token": "mematikan",
+     "startMs": 2000,
+     "endMs": 2840
+    },
+    {
+     "token": "cahayanya",
+     "startMs": 2840,
+     "endMs": 3580
+    },
+    {
+     "token": "dengan",
+     "startMs": 3580,
+     "endMs": 3900
+    },
+    {
+     "token": "pola",
+     "startMs": 3900,
+     "endMs": 4520
+    },
+    {
+     "token": "kelip.",
+     "startMs": 4520,
+     "endMs": 4980
+    }
+   ]
+  },
+  {
+   "text": "Pola kelip membantu kunang-kunang menemukan teman sejenisnya di kegelapan.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Pola",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "kelip",
+     "startMs": 460,
+     "endMs": 1000
+    },
+    {
+     "token": "membantu",
+     "startMs": 1000,
+     "endMs": 1780
+    },
+    {
+     "token": "kunang-kunang",
+     "startMs": 1780,
+     "endMs": 2640
+    },
+    {
+     "token": "menemukan",
+     "startMs": 2640,
+     "endMs": 3180
+    },
+    {
+     "token": "teman",
+     "startMs": 3180,
+     "endMs": 3680
+    },
+    {
+     "token": "sejenisnya",
+     "startMs": 3680,
+     "endMs": 4380
+    },
+    {
+     "token": "di",
+     "startMs": 4380,
+     "endMs": 4580
+    },
+    {
+     "token": "kegelapan.",
+     "startMs": 4580,
+     "endMs": 5220
+    }
+   ]
+  },
+  {
+   "text": "Setiap jenis kunang-kunang punya pola kelip yang berbeda.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Setiap",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "jenis",
+     "startMs": 640,
+     "endMs": 1020
+    },
+    {
+     "token": "kunang-kunang",
+     "startMs": 1020,
+     "endMs": 1900
+    },
+    {
+     "token": "punya",
+     "startMs": 1900,
+     "endMs": 2280
+    },
+    {
+     "token": "pola",
+     "startMs": 2280,
+     "endMs": 2980
+    },
+    {
+     "token": "kelip",
+     "startMs": 2980,
+     "endMs": 3380
+    },
+    {
+     "token": "yang",
+     "startMs": 3380,
+     "endMs": 3620
+    },
+    {
+     "token": "berbeda.",
+     "startMs": 3620,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Kunang-kunang suka tempat gelap, lembap, dan bersih dekat air.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Kunang-kunang",
+     "startMs": 0,
+     "endMs": 900
+    },
+    {
+     "token": "suka",
+     "startMs": 900,
+     "endMs": 1360
+    },
+    {
+     "token": "tempat",
+     "startMs": 1360,
+     "endMs": 1860
+    },
+    {
+     "token": "gelap,",
+     "startMs": 1860,
+     "endMs": 2480
+    },
+    {
+     "token": "lembap,",
+     "startMs": 2660,
+     "endMs": 3200
+    },
+    {
+     "token": "dan",
+     "startMs": 3200,
+     "endMs": 3480
+    },
+    {
+     "token": "bersih",
+     "startMs": 3480,
+     "endMs": 4120
+    },
+    {
+     "token": "dekat",
+     "startMs": 4120,
+     "endMs": 4420
+    },
+    {
+     "token": "air.",
+     "startMs": 4420,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Zea menyimpan senter kuningnya dan membiarkan kunang-kunang terbang bebas.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Zea",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "menyimpan",
+     "startMs": 620,
+     "endMs": 1260
+    },
+    {
+     "token": "senter",
+     "startMs": 1260,
+     "endMs": 1800
+    },
+    {
+     "token": "kuningnya",
+     "startMs": 1800,
+     "endMs": 2500
+    },
+    {
+     "token": "dan",
+     "startMs": 2500,
+     "endMs": 2940
+    },
+    {
+     "token": "membiarkan",
+     "startMs": 2940,
+     "endMs": 3720
+    },
+    {
+     "token": "kunang-kunang",
+     "startMs": 3720,
+     "endMs": 4700
+    },
+    {
+     "token": "terbang",
+     "startMs": 4700,
+     "endMs": 5200
+    },
+    {
+     "token": "bebas.",
+     "startMs": 5200,
+     "endMs": 5720
+    }
+   ]
+  },
+  {
+   "text": "Kalau melihat kunang-kunang, amati pelan-pelan tanpa menangkapnya, ya!",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Kalau",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "melihat",
+     "startMs": 340,
+     "endMs": 980
+    },
+    {
+     "token": "kunang-kunang,",
+     "startMs": 980,
+     "endMs": 1960
+    },
+    {
+     "token": "amati",
+     "startMs": 2300,
+     "endMs": 2720
+    },
+    {
+     "token": "pelan-pelan",
+     "startMs": 2720,
+     "endMs": 3580
+    },
+    {
+     "token": "tanpa",
+     "startMs": 3580,
+     "endMs": 4160
+    },
+    {
+     "token": "menangkapnya,",
+     "startMs": 4160,
+     "endMs": 4960
+    },
+    {
+     "token": "ya!",
+     "startMs": 5160,
+     "endMs": 5240
+    }
+   ]
+  }
+ ]
+}

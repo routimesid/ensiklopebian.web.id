@@ -1,0 +1,510 @@
+{
+ "version": 1,
+ "id": "hujan-pertama-rani",
+ "title": "Hujan Pertama Rani",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi ini, awan kelabu berkumpul di atas rumah Rani.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "ini,",
+     "startMs": 300,
+     "endMs": 680
+    },
+    {
+     "token": "awan",
+     "startMs": 1100,
+     "endMs": 1420
+    },
+    {
+     "token": "kelabu",
+     "startMs": 1420,
+     "endMs": 1920
+    },
+    {
+     "token": "berkumpul",
+     "startMs": 1920,
+     "endMs": 2780
+    },
+    {
+     "token": "di",
+     "startMs": 2780,
+     "endMs": 2920
+    },
+    {
+     "token": "atas",
+     "startMs": 2920,
+     "endMs": 3320
+    },
+    {
+     "token": "rumah",
+     "startMs": 3320,
+     "endMs": 3740
+    },
+    {
+     "token": "Rani.",
+     "startMs": 3740,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Tik, tik, tik! Hujan pertama turun di halaman rumah.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Tik,",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "tik,",
+     "startMs": 420,
+     "endMs": 680
+    },
+    {
+     "token": "tik!",
+     "startMs": 800,
+     "endMs": 1100
+    },
+    {
+     "token": "Hujan",
+     "startMs": 1160,
+     "endMs": 1880
+    },
+    {
+     "token": "pertama",
+     "startMs": 1880,
+     "endMs": 2400
+    },
+    {
+     "token": "turun",
+     "startMs": 2400,
+     "endMs": 3000
+    },
+    {
+     "token": "di",
+     "startMs": 3000,
+     "endMs": 3160
+    },
+    {
+     "token": "halaman",
+     "startMs": 3160,
+     "endMs": 3660
+    },
+    {
+     "token": "rumah.",
+     "startMs": 3660,
+     "endMs": 4120
+    }
+   ]
+  },
+  {
+   "text": "Rani memakai jas hujan kuning dan sepatu bot merah.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Rani",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "memakai",
+     "startMs": 460,
+     "endMs": 1100
+    },
+    {
+     "token": "jas",
+     "startMs": 1100,
+     "endMs": 1440
+    },
+    {
+     "token": "hujan",
+     "startMs": 1440,
+     "endMs": 1720
+    },
+    {
+     "token": "kuning",
+     "startMs": 1720,
+     "endMs": 2300
+    },
+    {
+     "token": "dan",
+     "startMs": 2300,
+     "endMs": 2620
+    },
+    {
+     "token": "sepatu",
+     "startMs": 2620,
+     "endMs": 3400
+    },
+    {
+     "token": "bot",
+     "startMs": 3400,
+     "endMs": 3580
+    },
+    {
+     "token": "merah.",
+     "startMs": 3580,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Ibu tersenyum, “Ayo bermain sebentar di dekat teras.”",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 320,
+     "endMs": 960
+    },
+    {
+     "token": "“Ayo",
+     "startMs": 1620,
+     "endMs": 1920
+    },
+    {
+     "token": "bermain",
+     "startMs": 1920,
+     "endMs": 2400
+    },
+    {
+     "token": "sebentar",
+     "startMs": 2400,
+     "endMs": 2920
+    },
+    {
+     "token": "di",
+     "startMs": 2920,
+     "endMs": 3180
+    },
+    {
+     "token": "dekat",
+     "startMs": 3180,
+     "endMs": 3610
+    },
+    {
+     "token": "teras.”",
+     "startMs": 3610,
+     "endMs": 4040
+    }
+   ]
+  },
+  {
+   "text": "Rani menengadah, merasakan tetes hujan di pipinya lembut.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Rani",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "menengadah,",
+     "startMs": 440,
+     "endMs": 1280
+    },
+    {
+     "token": "merasakan",
+     "startMs": 1280,
+     "endMs": 2040
+    },
+    {
+     "token": "tetes",
+     "startMs": 2040,
+     "endMs": 2560
+    },
+    {
+     "token": "hujan",
+     "startMs": 2560,
+     "endMs": 3020
+    },
+    {
+     "token": "di",
+     "startMs": 3020,
+     "endMs": 3340
+    },
+    {
+     "token": "pipinya",
+     "startMs": 3340,
+     "endMs": 3980
+    },
+    {
+     "token": "lembut.",
+     "startMs": 3980,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Air hujan membuat genangan kecil berkilau di halaman rumah.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Air",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "hujan",
+     "startMs": 280,
+     "endMs": 780
+    },
+    {
+     "token": "membuat",
+     "startMs": 780,
+     "endMs": 1440
+    },
+    {
+     "token": "genangan",
+     "startMs": 1440,
+     "endMs": 2100
+    },
+    {
+     "token": "kecil",
+     "startMs": 2100,
+     "endMs": 2680
+    },
+    {
+     "token": "berkilau",
+     "startMs": 2680,
+     "endMs": 3580
+    },
+    {
+     "token": "di",
+     "startMs": 3580,
+     "endMs": 3820
+    },
+    {
+     "token": "halaman",
+     "startMs": 3820,
+     "endMs": 4260
+    },
+    {
+     "token": "rumah.",
+     "startMs": 4260,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Rani melompat pelan, cipak! Air memercik ke sepatu merahnya.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Rani",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "melompat",
+     "startMs": 460,
+     "endMs": 1100
+    },
+    {
+     "token": "pelan,",
+     "startMs": 1100,
+     "endMs": 1540
+    },
+    {
+     "token": "cipak!",
+     "startMs": 1860,
+     "endMs": 2320
+    },
+    {
+     "token": "Air",
+     "startMs": 2720,
+     "endMs": 3100
+    },
+    {
+     "token": "memercik",
+     "startMs": 3100,
+     "endMs": 3720
+    },
+    {
+     "token": "ke",
+     "startMs": 3720,
+     "endMs": 3900
+    },
+    {
+     "token": "sepatu",
+     "startMs": 3900,
+     "endMs": 4420
+    },
+    {
+     "token": "merahnya.",
+     "startMs": 4420,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Daun mangga bergoyang, tetes air jatuh satu-satu perlahan.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Daun",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "mangga",
+     "startMs": 480,
+     "endMs": 860
+    },
+    {
+     "token": "bergoyang,",
+     "startMs": 860,
+     "endMs": 1800
+    },
+    {
+     "token": "tetes",
+     "startMs": 2140,
+     "endMs": 2560
+    },
+    {
+     "token": "air",
+     "startMs": 2560,
+     "endMs": 2820
+    },
+    {
+     "token": "jatuh",
+     "startMs": 2820,
+     "endMs": 3420
+    },
+    {
+     "token": "satu-satu",
+     "startMs": 3420,
+     "endMs": 4440
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 4440,
+     "endMs": 5060
+    }
+   ]
+  },
+  {
+   "text": "Hujan reda, Rani melihat pelangi tipis di langit biru.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Hujan",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "reda,",
+     "startMs": 360,
+     "endMs": 940
+    },
+    {
+     "token": "Rani",
+     "startMs": 940,
+     "endMs": 1780
+    },
+    {
+     "token": "melihat",
+     "startMs": 1780,
+     "endMs": 2200
+    },
+    {
+     "token": "pelangi",
+     "startMs": 2200,
+     "endMs": 2680
+    },
+    {
+     "token": "tipis",
+     "startMs": 2680,
+     "endMs": 3400
+    },
+    {
+     "token": "di",
+     "startMs": 3400,
+     "endMs": 3600
+    },
+    {
+     "token": "langit",
+     "startMs": 3600,
+     "endMs": 4100
+    },
+    {
+     "token": "biru.",
+     "startMs": 4100,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "“Hujan pertama seru sekali!” kata Rani sambil melambai.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "“Hujan",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "pertama",
+     "startMs": 400,
+     "endMs": 880
+    },
+    {
+     "token": "seru",
+     "startMs": 1100,
+     "endMs": 1440
+    },
+    {
+     "token": "sekali!”",
+     "startMs": 1440,
+     "endMs": 1940
+    },
+    {
+     "token": "kata",
+     "startMs": 2240,
+     "endMs": 2580
+    },
+    {
+     "token": "Rani",
+     "startMs": 2580,
+     "endMs": 2920
+    },
+    {
+     "token": "sambil",
+     "startMs": 3120,
+     "endMs": 3500
+    },
+    {
+     "token": "melambai.",
+     "startMs": 3500,
+     "endMs": 4180
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,589 @@
+{
+ "version": 1,
+ "id": "sura-dan-baya",
+ "title": "Sura dan Baya",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di muara sungai besar, tinggalah Sura si hiu dan Baya si buaya.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "muara",
+     "startMs": 280,
+     "endMs": 720
+    },
+    {
+     "token": "sungai",
+     "startMs": 720,
+     "endMs": 1120
+    },
+    {
+     "token": "besar,",
+     "startMs": 1120,
+     "endMs": 1660
+    },
+    {
+     "token": "tinggalah",
+     "startMs": 1940,
+     "endMs": 2500
+    },
+    {
+     "token": "Sura",
+     "startMs": 2500,
+     "endMs": 3100
+    },
+    {
+     "token": "si",
+     "startMs": 3100,
+     "endMs": 3390
+    },
+    {
+     "token": "hiu",
+     "startMs": 3390,
+     "endMs": 3680
+    },
+    {
+     "token": "dan",
+     "startMs": 3680,
+     "endMs": 4040
+    },
+    {
+     "token": "Baya",
+     "startMs": 4040,
+     "endMs": 4450
+    },
+    {
+     "token": "si",
+     "startMs": 4450,
+     "endMs": 4860
+    },
+    {
+     "token": "buaya.",
+     "startMs": 4860,
+     "endMs": 5420
+    }
+   ]
+  },
+  {
+   "text": "Sura berenang lincah di air laut yang biru jernih.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Sura",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "berenang",
+     "startMs": 620,
+     "endMs": 1160
+    },
+    {
+     "token": "lincah",
+     "startMs": 1160,
+     "endMs": 1840
+    },
+    {
+     "token": "di",
+     "startMs": 1840,
+     "endMs": 2060
+    },
+    {
+     "token": "air",
+     "startMs": 2060,
+     "endMs": 2500
+    },
+    {
+     "token": "laut",
+     "startMs": 2500,
+     "endMs": 2880
+    },
+    {
+     "token": "yang",
+     "startMs": 2880,
+     "endMs": 3120
+    },
+    {
+     "token": "biru",
+     "startMs": 3120,
+     "endMs": 3820
+    },
+    {
+     "token": "jernih.",
+     "startMs": 3820,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Baya berjemur tenang di tepi sungai yang berlumpur.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Baya",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "berjemur",
+     "startMs": 540,
+     "endMs": 1220
+    },
+    {
+     "token": "tenang",
+     "startMs": 1220,
+     "endMs": 1940
+    },
+    {
+     "token": "di",
+     "startMs": 1940,
+     "endMs": 2220
+    },
+    {
+     "token": "tepi",
+     "startMs": 2220,
+     "endMs": 2640
+    },
+    {
+     "token": "sungai",
+     "startMs": 2640,
+     "endMs": 3060
+    },
+    {
+     "token": "yang",
+     "startMs": 3060,
+     "endMs": 3340
+    },
+    {
+     "token": "berlumpur.",
+     "startMs": 3340,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Suatu hari, Sura berenang masuk jauh ke sungai.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Suatu",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "hari,",
+     "startMs": 420,
+     "endMs": 800
+    },
+    {
+     "token": "Sura",
+     "startMs": 1180,
+     "endMs": 1860
+    },
+    {
+     "token": "berenang",
+     "startMs": 1860,
+     "endMs": 2420
+    },
+    {
+     "token": "masuk",
+     "startMs": 2420,
+     "endMs": 2820
+    },
+    {
+     "token": "jauh",
+     "startMs": 2820,
+     "endMs": 3680
+    },
+    {
+     "token": "ke",
+     "startMs": 3680,
+     "endMs": 3930
+    },
+    {
+     "token": "sungai.",
+     "startMs": 3930,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "“Ini tempatku!” kata Baya sambil mengangkat kepalanya.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "“Ini",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "tempatku!”",
+     "startMs": 280,
+     "endMs": 980
+    },
+    {
+     "token": "kata",
+     "startMs": 980,
+     "endMs": 1620
+    },
+    {
+     "token": "Baya",
+     "startMs": 1620,
+     "endMs": 2240
+    },
+    {
+     "token": "sambil",
+     "startMs": 2240,
+     "endMs": 2820
+    },
+    {
+     "token": "mengangkat",
+     "startMs": 2820,
+     "endMs": 3540
+    },
+    {
+     "token": "kepalanya.",
+     "startMs": 3540,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "“Laut dan sungai bertemu di sini,” jawab Sura.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "“Laut",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "dan",
+     "startMs": 460,
+     "endMs": 900
+    },
+    {
+     "token": "sungai",
+     "startMs": 900,
+     "endMs": 1480
+    },
+    {
+     "token": "bertemu",
+     "startMs": 1480,
+     "endMs": 2180
+    },
+    {
+     "token": "di",
+     "startMs": 2180,
+     "endMs": 2380
+    },
+    {
+     "token": "sini,”",
+     "startMs": 2380,
+     "endMs": 2720
+    },
+    {
+     "token": "jawab",
+     "startMs": 3340,
+     "endMs": 3820
+    },
+    {
+     "token": "Sura.",
+     "startMs": 3820,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Keduanya berenang berputar, saling menatap dengan kesal.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Keduanya",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "berenang",
+     "startMs": 580,
+     "endMs": 1200
+    },
+    {
+     "token": "berputar,",
+     "startMs": 1200,
+     "endMs": 2100
+    },
+    {
+     "token": "saling",
+     "startMs": 2100,
+     "endMs": 2720
+    },
+    {
+     "token": "menatap",
+     "startMs": 2720,
+     "endMs": 3340
+    },
+    {
+     "token": "dengan",
+     "startMs": 3340,
+     "endMs": 3520
+    },
+    {
+     "token": "kesal.",
+     "startMs": 3520,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Seekor ikan kecil tersangkut jaring tua di muara.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Seekor",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "ikan",
+     "startMs": 560,
+     "endMs": 1000
+    },
+    {
+     "token": "kecil",
+     "startMs": 1000,
+     "endMs": 1460
+    },
+    {
+     "token": "tersangkut",
+     "startMs": 1460,
+     "endMs": 2180
+    },
+    {
+     "token": "jaring",
+     "startMs": 2180,
+     "endMs": 2460
+    },
+    {
+     "token": "tua",
+     "startMs": 2460,
+     "endMs": 2800
+    },
+    {
+     "token": "di",
+     "startMs": 2800,
+     "endMs": 3080
+    },
+    {
+     "token": "muara.",
+     "startMs": 3080,
+     "endMs": 3660
+    }
+   ]
+  },
+  {
+   "text": "Sura mendorong jaring, Baya menggigit tali dengan hati-hati.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Sura",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "mendorong",
+     "startMs": 580,
+     "endMs": 1060
+    },
+    {
+     "token": "jaring,",
+     "startMs": 1060,
+     "endMs": 1560
+    },
+    {
+     "token": "Baya",
+     "startMs": 2080,
+     "endMs": 2440
+    },
+    {
+     "token": "menggigit",
+     "startMs": 2440,
+     "endMs": 2880
+    },
+    {
+     "token": "tali",
+     "startMs": 2880,
+     "endMs": 3320
+    },
+    {
+     "token": "dengan",
+     "startMs": 3320,
+     "endMs": 3580
+    },
+    {
+     "token": "hati-hati.",
+     "startMs": 3580,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Ikan kecil bebas! Sura dan Baya tertawa bersama.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ikan",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "kecil",
+     "startMs": 320,
+     "endMs": 660
+    },
+    {
+     "token": "bebas!",
+     "startMs": 660,
+     "endMs": 1300
+    },
+    {
+     "token": "Sura",
+     "startMs": 1720,
+     "endMs": 2220
+    },
+    {
+     "token": "dan",
+     "startMs": 2220,
+     "endMs": 2440
+    },
+    {
+     "token": "Baya",
+     "startMs": 2440,
+     "endMs": 2920
+    },
+    {
+     "token": "tertawa",
+     "startMs": 2920,
+     "endMs": 3660
+    },
+    {
+     "token": "bersama.",
+     "startMs": 3660,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Sejak itu mereka berbagi muara dengan damai selamanya.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Sejak",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "itu",
+     "startMs": 340,
+     "endMs": 800
+    },
+    {
+     "token": "mereka",
+     "startMs": 800,
+     "endMs": 1280
+    },
+    {
+     "token": "berbagi",
+     "startMs": 1280,
+     "endMs": 2180
+    },
+    {
+     "token": "muara",
+     "startMs": 2180,
+     "endMs": 2580
+    },
+    {
+     "token": "dengan",
+     "startMs": 2580,
+     "endMs": 2880
+    },
+    {
+     "token": "damai",
+     "startMs": 2880,
+     "endMs": 3680
+    },
+    {
+     "token": "selamanya.",
+     "startMs": 3680,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Nama mereka bergabung menjadi Surabaya, kota yang ramai.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Nama",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "mereka",
+     "startMs": 420,
+     "endMs": 740
+    },
+    {
+     "token": "bergabung",
+     "startMs": 740,
+     "endMs": 1480
+    },
+    {
+     "token": "menjadi",
+     "startMs": 1480,
+     "endMs": 1880
+    },
+    {
+     "token": "Surabaya,",
+     "startMs": 1880,
+     "endMs": 2820
+    },
+    {
+     "token": "kota",
+     "startMs": 3180,
+     "endMs": 3500
+    },
+    {
+     "token": "yang",
+     "startMs": 3500,
+     "endMs": 3720
+    },
+    {
+     "token": "ramai.",
+     "startMs": 3720,
+     "endMs": 4380
+    }
+   ]
+  }
+ ]
+}

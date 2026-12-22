@@ -1,0 +1,654 @@
+{
+ "version": 1,
+ "id": "si-kabayan",
+ "title": "Si Kabayan",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di kampung Sunda yang hijau, hiduplah Si Kabayan yang santai.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "kampung",
+     "startMs": 320,
+     "endMs": 780
+    },
+    {
+     "token": "Sunda",
+     "startMs": 780,
+     "endMs": 1240
+    },
+    {
+     "token": "yang",
+     "startMs": 1240,
+     "endMs": 1460
+    },
+    {
+     "token": "hijau,",
+     "startMs": 1460,
+     "endMs": 2120
+    },
+    {
+     "token": "hiduplah",
+     "startMs": 2120,
+     "endMs": 2980
+    },
+    {
+     "token": "Si",
+     "startMs": 2980,
+     "endMs": 3480
+    },
+    {
+     "token": "Kabayan",
+     "startMs": 3480,
+     "endMs": 3980
+    },
+    {
+     "token": "yang",
+     "startMs": 3980,
+     "endMs": 4280
+    },
+    {
+     "token": "santai.",
+     "startMs": 4280,
+     "endMs": 5040
+    }
+   ]
+  },
+  {
+   "text": "Pagi ini, Nyi Iteung menyiapkan sekeranjang singkong untuk Abah.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "ini,",
+     "startMs": 300,
+     "endMs": 800
+    },
+    {
+     "token": "Nyi",
+     "startMs": 1160,
+     "endMs": 1500
+    },
+    {
+     "token": "Iteung",
+     "startMs": 1500,
+     "endMs": 1840
+    },
+    {
+     "token": "menyiapkan",
+     "startMs": 1840,
+     "endMs": 2640
+    },
+    {
+     "token": "sekeranjang",
+     "startMs": 2640,
+     "endMs": 3480
+    },
+    {
+     "token": "singkong",
+     "startMs": 3480,
+     "endMs": 3980
+    },
+    {
+     "token": "untuk",
+     "startMs": 3980,
+     "endMs": 4320
+    },
+    {
+     "token": "Abah.",
+     "startMs": 4320,
+     "endMs": 4800
+    }
+   ]
+  },
+  {
+   "text": "“Tolong antar singkong ini ke rumah Abah, ya,” kata Nyi Iteung.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Tolong",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "antar",
+     "startMs": 580,
+     "endMs": 1130
+    },
+    {
+     "token": "singkong",
+     "startMs": 1130,
+     "endMs": 1680
+    },
+    {
+     "token": "ini",
+     "startMs": 1680,
+     "endMs": 1940
+    },
+    {
+     "token": "ke",
+     "startMs": 1940,
+     "endMs": 2240
+    },
+    {
+     "token": "rumah",
+     "startMs": 2240,
+     "endMs": 2540
+    },
+    {
+     "token": "Abah,",
+     "startMs": 2540,
+     "endMs": 3040
+    },
+    {
+     "token": "ya,”",
+     "startMs": 3040,
+     "endMs": 3280
+    },
+    {
+     "token": "kata",
+     "startMs": 3580,
+     "endMs": 3910
+    },
+    {
+     "token": "Nyi",
+     "startMs": 3910,
+     "endMs": 4240
+    },
+    {
+     "token": "Iteung.",
+     "startMs": 4240,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Kabayan memikul keranjang dan berjalan melewati sawah yang hijau.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Kabayan",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "memikul",
+     "startMs": 640,
+     "endMs": 1420
+    },
+    {
+     "token": "keranjang",
+     "startMs": 1420,
+     "endMs": 2220
+    },
+    {
+     "token": "dan",
+     "startMs": 2220,
+     "endMs": 2740
+    },
+    {
+     "token": "berjalan",
+     "startMs": 2740,
+     "endMs": 3500
+    },
+    {
+     "token": "melewati",
+     "startMs": 3500,
+     "endMs": 4060
+    },
+    {
+     "token": "sawah",
+     "startMs": 4060,
+     "endMs": 4520
+    },
+    {
+     "token": "yang",
+     "startMs": 4520,
+     "endMs": 4760
+    },
+    {
+     "token": "hijau.",
+     "startMs": 4760,
+     "endMs": 5400
+    }
+   ]
+  },
+  {
+   "text": "Ia tiba di sungai, tetapi jembatan bambunya miring dan rusak.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "tiba",
+     "startMs": 680,
+     "endMs": 880
+    },
+    {
+     "token": "di",
+     "startMs": 880,
+     "endMs": 1060
+    },
+    {
+     "token": "sungai,",
+     "startMs": 1060,
+     "endMs": 1640
+    },
+    {
+     "token": "tetapi",
+     "startMs": 1820,
+     "endMs": 2220
+    },
+    {
+     "token": "jembatan",
+     "startMs": 2220,
+     "endMs": 3020
+    },
+    {
+     "token": "bambunya",
+     "startMs": 3020,
+     "endMs": 3520
+    },
+    {
+     "token": "miring",
+     "startMs": 3520,
+     "endMs": 4180
+    },
+    {
+     "token": "dan",
+     "startMs": 4180,
+     "endMs": 4400
+    },
+    {
+     "token": "rusak.",
+     "startMs": 4400,
+     "endMs": 5200
+    }
+   ]
+  },
+  {
+   "text": "Kabayan duduk dan berpikir, tidak buru-buru menyeberang sendirian.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Kabayan",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "duduk",
+     "startMs": 480,
+     "endMs": 960
+    },
+    {
+     "token": "dan",
+     "startMs": 960,
+     "endMs": 1260
+    },
+    {
+     "token": "berpikir,",
+     "startMs": 1260,
+     "endMs": 1940
+    },
+    {
+     "token": "tidak",
+     "startMs": 2400,
+     "endMs": 2780
+    },
+    {
+     "token": "buru-buru",
+     "startMs": 2780,
+     "endMs": 3400
+    },
+    {
+     "token": "menyeberang",
+     "startMs": 3400,
+     "endMs": 3980
+    },
+    {
+     "token": "sendirian.",
+     "startMs": 3980,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Ia melihat tiga bambu panjang tergeletak di tepi sungai.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "melihat",
+     "startMs": 280,
+     "endMs": 700
+    },
+    {
+     "token": "tiga",
+     "startMs": 700,
+     "endMs": 1200
+    },
+    {
+     "token": "bambu",
+     "startMs": 1200,
+     "endMs": 1740
+    },
+    {
+     "token": "panjang",
+     "startMs": 1740,
+     "endMs": 2320
+    },
+    {
+     "token": "tergeletak",
+     "startMs": 2320,
+     "endMs": 3240
+    },
+    {
+     "token": "di",
+     "startMs": 3240,
+     "endMs": 3440
+    },
+    {
+     "token": "tepi",
+     "startMs": 3440,
+     "endMs": 3860
+    },
+    {
+     "token": "sungai.",
+     "startMs": 3860,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Kabayan mengikat tiga bambu itu menjadi rakit kecil yang kuat.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Kabayan",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "mengikat",
+     "startMs": 580,
+     "endMs": 1260
+    },
+    {
+     "token": "tiga",
+     "startMs": 1260,
+     "endMs": 1680
+    },
+    {
+     "token": "bambu",
+     "startMs": 1680,
+     "endMs": 2100
+    },
+    {
+     "token": "itu",
+     "startMs": 2100,
+     "endMs": 2400
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2400,
+     "endMs": 2840
+    },
+    {
+     "token": "rakit",
+     "startMs": 2840,
+     "endMs": 3640
+    },
+    {
+     "token": "kecil",
+     "startMs": 3640,
+     "endMs": 4020
+    },
+    {
+     "token": "yang",
+     "startMs": 4020,
+     "endMs": 4240
+    },
+    {
+     "token": "kuat.",
+     "startMs": 4240,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Perlahan, ia mendayung rakit sambil menjaga keranjang tetap kering.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Perlahan,",
+     "startMs": 0,
+     "endMs": 840
+    },
+    {
+     "token": "ia",
+     "startMs": 1040,
+     "endMs": 1220
+    },
+    {
+     "token": "mendayung",
+     "startMs": 1220,
+     "endMs": 1940
+    },
+    {
+     "token": "rakit",
+     "startMs": 1940,
+     "endMs": 2520
+    },
+    {
+     "token": "sambil",
+     "startMs": 2640,
+     "endMs": 3020
+    },
+    {
+     "token": "menjaga",
+     "startMs": 3020,
+     "endMs": 3620
+    },
+    {
+     "token": "keranjang",
+     "startMs": 3620,
+     "endMs": 4160
+    },
+    {
+     "token": "tetap",
+     "startMs": 4160,
+     "endMs": 4640
+    },
+    {
+     "token": "kering.",
+     "startMs": 4640,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Rakit sampai di seberang, singkong pun tetap kering dan utuh.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Rakit",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "sampai",
+     "startMs": 520,
+     "endMs": 780
+    },
+    {
+     "token": "di",
+     "startMs": 780,
+     "endMs": 1000
+    },
+    {
+     "token": "seberang,",
+     "startMs": 1000,
+     "endMs": 1560
+    },
+    {
+     "token": "singkong",
+     "startMs": 2040,
+     "endMs": 2440
+    },
+    {
+     "token": "pun",
+     "startMs": 2440,
+     "endMs": 2660
+    },
+    {
+     "token": "tetap",
+     "startMs": 2660,
+     "endMs": 3280
+    },
+    {
+     "token": "kering",
+     "startMs": 3280,
+     "endMs": 3660
+    },
+    {
+     "token": "dan",
+     "startMs": 3660,
+     "endMs": 3980
+    },
+    {
+     "token": "utuh.",
+     "startMs": 3980,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Abah tersenyum, “Kau santai, tetapi akalmu bekerja dengan baik.”",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Abah",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 360,
+     "endMs": 1080
+    },
+    {
+     "token": "“Kau",
+     "startMs": 1480,
+     "endMs": 1720
+    },
+    {
+     "token": "santai,",
+     "startMs": 1720,
+     "endMs": 2580
+    },
+    {
+     "token": "tetapi",
+     "startMs": 2580,
+     "endMs": 3240
+    },
+    {
+     "token": "akalmu",
+     "startMs": 3240,
+     "endMs": 4160
+    },
+    {
+     "token": "bekerja",
+     "startMs": 4160,
+     "endMs": 4620
+    },
+    {
+     "token": "dengan",
+     "startMs": 4620,
+     "endMs": 4860
+    },
+    {
+     "token": "baik.”",
+     "startMs": 4860,
+     "endMs": 5360
+    }
+   ]
+  },
+  {
+   "text": "Kabayan tertawa, “Santai dulu, berpikir dulu, baru menyeberang.”",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Kabayan",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "tertawa,",
+     "startMs": 420,
+     "endMs": 1020
+    },
+    {
+     "token": "“Santai",
+     "startMs": 1380,
+     "endMs": 1820
+    },
+    {
+     "token": "dulu,",
+     "startMs": 1820,
+     "endMs": 2260
+    },
+    {
+     "token": "berpikir",
+     "startMs": 2380,
+     "endMs": 2900
+    },
+    {
+     "token": "dulu,",
+     "startMs": 2900,
+     "endMs": 3220
+    },
+    {
+     "token": "baru",
+     "startMs": 3540,
+     "endMs": 4180
+    },
+    {
+     "token": "menyeberang.”",
+     "startMs": 4180,
+     "endMs": 4580
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,634 @@
+{
+ "version": 1,
+ "id": "lebai-malang",
+ "title": "Lebai Malang",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Lebai Malang tinggal di kampung tepi sungai yang tenang.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Lebai",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "Malang",
+     "startMs": 400,
+     "endMs": 960
+    },
+    {
+     "token": "tinggal",
+     "startMs": 960,
+     "endMs": 1500
+    },
+    {
+     "token": "di",
+     "startMs": 1500,
+     "endMs": 1780
+    },
+    {
+     "token": "kampung",
+     "startMs": 1780,
+     "endMs": 2520
+    },
+    {
+     "token": "tepi",
+     "startMs": 2520,
+     "endMs": 2930
+    },
+    {
+     "token": "sungai",
+     "startMs": 2930,
+     "endMs": 3340
+    },
+    {
+     "token": "yang",
+     "startMs": 3340,
+     "endMs": 3720
+    },
+    {
+     "token": "tenang.",
+     "startMs": 3720,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Suatu pagi, dua undangan kenduri datang bersamaan untuk Lebai.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Suatu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "pagi,",
+     "startMs": 380,
+     "endMs": 1060
+    },
+    {
+     "token": "dua",
+     "startMs": 1240,
+     "endMs": 1500
+    },
+    {
+     "token": "undangan",
+     "startMs": 1500,
+     "endMs": 2020
+    },
+    {
+     "token": "kenduri",
+     "startMs": 2020,
+     "endMs": 2560
+    },
+    {
+     "token": "datang",
+     "startMs": 2560,
+     "endMs": 3160
+    },
+    {
+     "token": "bersamaan",
+     "startMs": 3160,
+     "endMs": 3800
+    },
+    {
+     "token": "untuk",
+     "startMs": 3800,
+     "endMs": 4320
+    },
+    {
+     "token": "Lebai.",
+     "startMs": 4320,
+     "endMs": 5180
+    }
+   ]
+  },
+  {
+   "text": "Kenduri pertama di hilir sungai, kenduri kedua di hulu.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Kenduri",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "pertama",
+     "startMs": 460,
+     "endMs": 940
+    },
+    {
+     "token": "di",
+     "startMs": 940,
+     "endMs": 1260
+    },
+    {
+     "token": "hilir",
+     "startMs": 1260,
+     "endMs": 1780
+    },
+    {
+     "token": "sungai,",
+     "startMs": 1780,
+     "endMs": 2260
+    },
+    {
+     "token": "kenduri",
+     "startMs": 2620,
+     "endMs": 3000
+    },
+    {
+     "token": "kedua",
+     "startMs": 3000,
+     "endMs": 3560
+    },
+    {
+     "token": "di",
+     "startMs": 3560,
+     "endMs": 3840
+    },
+    {
+     "token": "hulu.",
+     "startMs": 3840,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Lebai menggaruk kepala, “Yang mana kupilih lebih dulu, ya?”",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Lebai",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "menggaruk",
+     "startMs": 520,
+     "endMs": 1020
+    },
+    {
+     "token": "kepala,",
+     "startMs": 1020,
+     "endMs": 1480
+    },
+    {
+     "token": "“Yang",
+     "startMs": 2060,
+     "endMs": 2300
+    },
+    {
+     "token": "mana",
+     "startMs": 2300,
+     "endMs": 2720
+    },
+    {
+     "token": "kupilih",
+     "startMs": 2720,
+     "endMs": 3360
+    },
+    {
+     "token": "lebih",
+     "startMs": 3360,
+     "endMs": 3480
+    },
+    {
+     "token": "dulu,",
+     "startMs": 3480,
+     "endMs": 3860
+    },
+    {
+     "token": "ya?”",
+     "startMs": 3860,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Keponakannya, Kirana, berkata, “Pilih satu, lalu berangkat sekarang, Paman.”",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Keponakannya,",
+     "startMs": 0,
+     "endMs": 760
+    },
+    {
+     "token": "Kirana,",
+     "startMs": 1000,
+     "endMs": 1420
+    },
+    {
+     "token": "berkata,",
+     "startMs": 1420,
+     "endMs": 2080
+    },
+    {
+     "token": "“Pilih",
+     "startMs": 2700,
+     "endMs": 3080
+    },
+    {
+     "token": "satu,",
+     "startMs": 3080,
+     "endMs": 3320
+    },
+    {
+     "token": "lalu",
+     "startMs": 3740,
+     "endMs": 3980
+    },
+    {
+     "token": "berangkat",
+     "startMs": 3980,
+     "endMs": 4560
+    },
+    {
+     "token": "sekarang,",
+     "startMs": 4560,
+     "endMs": 4880
+    },
+    {
+     "token": "Paman.”",
+     "startMs": 5080,
+     "endMs": 5260
+    }
+   ]
+  },
+  {
+   "text": "Lebai mendayung sampan cokelatnya ke hilir dengan semangat sekali.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Lebai",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "mendayung",
+     "startMs": 500,
+     "endMs": 1180
+    },
+    {
+     "token": "sampan",
+     "startMs": 1180,
+     "endMs": 1660
+    },
+    {
+     "token": "cokelatnya",
+     "startMs": 1660,
+     "endMs": 2220
+    },
+    {
+     "token": "ke",
+     "startMs": 2220,
+     "endMs": 2460
+    },
+    {
+     "token": "hilir",
+     "startMs": 2460,
+     "endMs": 3040
+    },
+    {
+     "token": "dengan",
+     "startMs": 3040,
+     "endMs": 3340
+    },
+    {
+     "token": "semangat",
+     "startMs": 3340,
+     "endMs": 4320
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4320,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Di tengah jalan, ia berhenti dan berpikir lagi lama.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "tengah",
+     "startMs": 320,
+     "endMs": 760
+    },
+    {
+     "token": "jalan,",
+     "startMs": 760,
+     "endMs": 1260
+    },
+    {
+     "token": "ia",
+     "startMs": 1580,
+     "endMs": 1740
+    },
+    {
+     "token": "berhenti",
+     "startMs": 1740,
+     "endMs": 2480
+    },
+    {
+     "token": "dan",
+     "startMs": 2480,
+     "endMs": 2860
+    },
+    {
+     "token": "berpikir",
+     "startMs": 2860,
+     "endMs": 3820
+    },
+    {
+     "token": "lagi",
+     "startMs": 3820,
+     "endMs": 4080
+    },
+    {
+     "token": "lama.",
+     "startMs": 4080,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "“Kenduri hulu mungkin lebih ramai,” gumam Lebai sambil berbalik.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "“Kenduri",
+     "startMs": 0,
+     "endMs": 430
+    },
+    {
+     "token": "hulu",
+     "startMs": 430,
+     "endMs": 860
+    },
+    {
+     "token": "mungkin",
+     "startMs": 860,
+     "endMs": 1400
+    },
+    {
+     "token": "lebih",
+     "startMs": 1400,
+     "endMs": 1680
+    },
+    {
+     "token": "ramai,”",
+     "startMs": 1680,
+     "endMs": 2400
+    },
+    {
+     "token": "gumam",
+     "startMs": 2680,
+     "endMs": 2880
+    },
+    {
+     "token": "Lebai",
+     "startMs": 2880,
+     "endMs": 3460
+    },
+    {
+     "token": "sambil",
+     "startMs": 3460,
+     "endMs": 3820
+    },
+    {
+     "token": "berbalik.",
+     "startMs": 3820,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Sampan berputar, lalu mendayung jauh menuju kampung di hulu.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Sampan",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "berputar,",
+     "startMs": 500,
+     "endMs": 1260
+    },
+    {
+     "token": "lalu",
+     "startMs": 1480,
+     "endMs": 1880
+    },
+    {
+     "token": "mendayung",
+     "startMs": 1880,
+     "endMs": 2680
+    },
+    {
+     "token": "jauh",
+     "startMs": 2680,
+     "endMs": 3280
+    },
+    {
+     "token": "menuju",
+     "startMs": 3280,
+     "endMs": 3640
+    },
+    {
+     "token": "kampung",
+     "startMs": 3640,
+     "endMs": 4200
+    },
+    {
+     "token": "di",
+     "startMs": 4200,
+     "endMs": 4340
+    },
+    {
+     "token": "hulu.",
+     "startMs": 4340,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "Sesampai di sana, kenduri sudah selesai dan tamu pulang.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Sesampai",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "di",
+     "startMs": 660,
+     "endMs": 760
+    },
+    {
+     "token": "sana,",
+     "startMs": 760,
+     "endMs": 1120
+    },
+    {
+     "token": "kenduri",
+     "startMs": 1640,
+     "endMs": 2140
+    },
+    {
+     "token": "sudah",
+     "startMs": 2140,
+     "endMs": 2340
+    },
+    {
+     "token": "selesai",
+     "startMs": 2340,
+     "endMs": 3080
+    },
+    {
+     "token": "dan",
+     "startMs": 3080,
+     "endMs": 3480
+    },
+    {
+     "token": "tamu",
+     "startMs": 3480,
+     "endMs": 4180
+    },
+    {
+     "token": "pulang.",
+     "startMs": 4180,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Lebai kembali ke hilir, tetapi kenduri itu pun selesai.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Lebai",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "kembali",
+     "startMs": 520,
+     "endMs": 1080
+    },
+    {
+     "token": "ke",
+     "startMs": 1080,
+     "endMs": 1490
+    },
+    {
+     "token": "hilir,",
+     "startMs": 1490,
+     "endMs": 1900
+    },
+    {
+     "token": "tetapi",
+     "startMs": 1900,
+     "endMs": 2600
+    },
+    {
+     "token": "kenduri",
+     "startMs": 2600,
+     "endMs": 3340
+    },
+    {
+     "token": "itu",
+     "startMs": 3340,
+     "endMs": 3580
+    },
+    {
+     "token": "pun",
+     "startMs": 3580,
+     "endMs": 3820
+    },
+    {
+     "token": "selesai.",
+     "startMs": 3820,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Tuan rumah memberi sepiring nasi, Lebai belajar segera memutuskan.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Tuan",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "rumah",
+     "startMs": 300,
+     "endMs": 640
+    },
+    {
+     "token": "memberi",
+     "startMs": 640,
+     "endMs": 1320
+    },
+    {
+     "token": "sepiring",
+     "startMs": 1320,
+     "endMs": 1800
+    },
+    {
+     "token": "nasi,",
+     "startMs": 1800,
+     "endMs": 2360
+    },
+    {
+     "token": "Lebai",
+     "startMs": 2880,
+     "endMs": 3300
+    },
+    {
+     "token": "belajar",
+     "startMs": 3300,
+     "endMs": 3960
+    },
+    {
+     "token": "segera",
+     "startMs": 3960,
+     "endMs": 4420
+    },
+    {
+     "token": "memutuskan.",
+     "startMs": 4420,
+     "endMs": 5180
+    }
+   ]
+  }
+ ]
+}

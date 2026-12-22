@@ -1,0 +1,607 @@
+{
+ "version": 1,
+ "id": "surat-untuk-sahabat",
+ "title": "Surat untuk Sahabat",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Tiara menatap foto sahabatnya, Sari, yang kini tinggal jauh.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Tiara",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "menatap",
+     "startMs": 400,
+     "endMs": 1040
+    },
+    {
+     "token": "foto",
+     "startMs": 1040,
+     "endMs": 1260
+    },
+    {
+     "token": "sahabatnya,",
+     "startMs": 1260,
+     "endMs": 2060
+    },
+    {
+     "token": "Sari,",
+     "startMs": 2060,
+     "endMs": 2860
+    },
+    {
+     "token": "yang",
+     "startMs": 2860,
+     "endMs": 3080
+    },
+    {
+     "token": "kini",
+     "startMs": 3080,
+     "endMs": 3640
+    },
+    {
+     "token": "tinggal",
+     "startMs": 3640,
+     "endMs": 4020
+    },
+    {
+     "token": "jauh.",
+     "startMs": 4020,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "“Aku ingin bercerita untuk Sari,” kata Tiara sambil mengambil kertas.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Aku",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "ingin",
+     "startMs": 400,
+     "endMs": 780
+    },
+    {
+     "token": "bercerita",
+     "startMs": 780,
+     "endMs": 1420
+    },
+    {
+     "token": "untuk",
+     "startMs": 1420,
+     "endMs": 1740
+    },
+    {
+     "token": "Sari,”",
+     "startMs": 1740,
+     "endMs": 2380
+    },
+    {
+     "token": "kata",
+     "startMs": 2680,
+     "endMs": 2980
+    },
+    {
+     "token": "Tiara",
+     "startMs": 2980,
+     "endMs": 3540
+    },
+    {
+     "token": "sambil",
+     "startMs": 3540,
+     "endMs": 3980
+    },
+    {
+     "token": "mengambil",
+     "startMs": 3980,
+     "endMs": 4400
+    },
+    {
+     "token": "kertas.",
+     "startMs": 4400,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Tiara menulis perlahan dengan pensil biru kesayangannya di meja belajar.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Tiara",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "menulis",
+     "startMs": 420,
+     "endMs": 960
+    },
+    {
+     "token": "perlahan",
+     "startMs": 960,
+     "endMs": 1700
+    },
+    {
+     "token": "dengan",
+     "startMs": 1700,
+     "endMs": 1940
+    },
+    {
+     "token": "pensil",
+     "startMs": 1940,
+     "endMs": 2480
+    },
+    {
+     "token": "biru",
+     "startMs": 2480,
+     "endMs": 2960
+    },
+    {
+     "token": "kesayangannya",
+     "startMs": 2960,
+     "endMs": 3680
+    },
+    {
+     "token": "di",
+     "startMs": 3680,
+     "endMs": 4000
+    },
+    {
+     "token": "meja",
+     "startMs": 4000,
+     "endMs": 4400
+    },
+    {
+     "token": "belajar.",
+     "startMs": 4400,
+     "endMs": 5020
+    }
+   ]
+  },
+  {
+   "text": "Ia menggambar bunga kecil dan matahari tersenyum di sudut surat.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "menggambar",
+     "startMs": 300,
+     "endMs": 1000
+    },
+    {
+     "token": "bunga",
+     "startMs": 1000,
+     "endMs": 1360
+    },
+    {
+     "token": "kecil",
+     "startMs": 1360,
+     "endMs": 1840
+    },
+    {
+     "token": "dan",
+     "startMs": 1840,
+     "endMs": 2240
+    },
+    {
+     "token": "matahari",
+     "startMs": 2240,
+     "endMs": 3040
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 3040,
+     "endMs": 3620
+    },
+    {
+     "token": "di",
+     "startMs": 3620,
+     "endMs": 3880
+    },
+    {
+     "token": "sudut",
+     "startMs": 3880,
+     "endMs": 4380
+    },
+    {
+     "token": "surat.",
+     "startMs": 4380,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Surat dilipat rapi, lalu dimasukkan ke dalam amplop kuning.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Surat",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "dilipat",
+     "startMs": 500,
+     "endMs": 980
+    },
+    {
+     "token": "rapi,",
+     "startMs": 980,
+     "endMs": 1680
+    },
+    {
+     "token": "lalu",
+     "startMs": 1860,
+     "endMs": 2260
+    },
+    {
+     "token": "dimasukkan",
+     "startMs": 2260,
+     "endMs": 2960
+    },
+    {
+     "token": "ke",
+     "startMs": 2960,
+     "endMs": 3180
+    },
+    {
+     "token": "dalam",
+     "startMs": 3180,
+     "endMs": 3480
+    },
+    {
+     "token": "amplop",
+     "startMs": 3480,
+     "endMs": 4200
+    },
+    {
+     "token": "kuning.",
+     "startMs": 4200,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Ibu membantu Tiara menulis alamat Sari pada amplop itu.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "membantu",
+     "startMs": 400,
+     "endMs": 960
+    },
+    {
+     "token": "Tiara",
+     "startMs": 960,
+     "endMs": 1500
+    },
+    {
+     "token": "menulis",
+     "startMs": 1500,
+     "endMs": 2160
+    },
+    {
+     "token": "alamat",
+     "startMs": 2160,
+     "endMs": 2500
+    },
+    {
+     "token": "Sari",
+     "startMs": 2500,
+     "endMs": 2940
+    },
+    {
+     "token": "pada",
+     "startMs": 2940,
+     "endMs": 3320
+    },
+    {
+     "token": "amplop",
+     "startMs": 3320,
+     "endMs": 3940
+    },
+    {
+     "token": "itu.",
+     "startMs": 3940,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Di kantor pos, Tiara menempel perangko merah bergambar bunga.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "kantor",
+     "startMs": 320,
+     "endMs": 820
+    },
+    {
+     "token": "pos,",
+     "startMs": 820,
+     "endMs": 1260
+    },
+    {
+     "token": "Tiara",
+     "startMs": 1660,
+     "endMs": 2080
+    },
+    {
+     "token": "menempel",
+     "startMs": 2080,
+     "endMs": 2760
+    },
+    {
+     "token": "perangko",
+     "startMs": 2760,
+     "endMs": 3260
+    },
+    {
+     "token": "merah",
+     "startMs": 3260,
+     "endMs": 3700
+    },
+    {
+     "token": "bergambar",
+     "startMs": 3700,
+     "endMs": 4360
+    },
+    {
+     "token": "bunga.",
+     "startMs": 4360,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Petugas tersenyum dan memasukkan amplop ke kotak surat oranye.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Petugas",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 600,
+     "endMs": 1420
+    },
+    {
+     "token": "dan",
+     "startMs": 1420,
+     "endMs": 1740
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 1740,
+     "endMs": 2560
+    },
+    {
+     "token": "amplop",
+     "startMs": 2560,
+     "endMs": 3180
+    },
+    {
+     "token": "ke",
+     "startMs": 3180,
+     "endMs": 3420
+    },
+    {
+     "token": "kotak",
+     "startMs": 3420,
+     "endMs": 3940
+    },
+    {
+     "token": "surat",
+     "startMs": 3940,
+     "endMs": 4320
+    },
+    {
+     "token": "oranye.",
+     "startMs": 4320,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "“Semoga suratku cepat sampai,” bisik Tiara sambil melambai pelan.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "“Semoga",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "suratku",
+     "startMs": 540,
+     "endMs": 1420
+    },
+    {
+     "token": "cepat",
+     "startMs": 1420,
+     "endMs": 1820
+    },
+    {
+     "token": "sampai,”",
+     "startMs": 1820,
+     "endMs": 2340
+    },
+    {
+     "token": "bisik",
+     "startMs": 2340,
+     "endMs": 3080
+    },
+    {
+     "token": "Tiara",
+     "startMs": 3080,
+     "endMs": 3520
+    },
+    {
+     "token": "sambil",
+     "startMs": 3520,
+     "endMs": 4120
+    },
+    {
+     "token": "melambai",
+     "startMs": 4120,
+     "endMs": 4700
+    },
+    {
+     "token": "pelan.",
+     "startMs": 4700,
+     "endMs": 5120
+    }
+   ]
+  },
+  {
+   "text": "Beberapa hari kemudian, Sari menerima amplop kuning itu dengan gembira.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Beberapa",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "hari",
+     "startMs": 500,
+     "endMs": 760
+    },
+    {
+     "token": "kemudian,",
+     "startMs": 760,
+     "endMs": 1440
+    },
+    {
+     "token": "Sari",
+     "startMs": 1920,
+     "endMs": 2260
+    },
+    {
+     "token": "menerima",
+     "startMs": 2260,
+     "endMs": 2820
+    },
+    {
+     "token": "amplop",
+     "startMs": 2820,
+     "endMs": 3420
+    },
+    {
+     "token": "kuning",
+     "startMs": 3420,
+     "endMs": 3800
+    },
+    {
+     "token": "itu",
+     "startMs": 3800,
+     "endMs": 4080
+    },
+    {
+     "token": "dengan",
+     "startMs": 4080,
+     "endMs": 4400
+    },
+    {
+     "token": "gembira.",
+     "startMs": 4400,
+     "endMs": 5100
+    }
+   ]
+  },
+  {
+   "text": "Sari membaca surat Tiara dan tersenyum lebar. “Terima kasih, Tiara!”",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Sari",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "membaca",
+     "startMs": 520,
+     "endMs": 960
+    },
+    {
+     "token": "surat",
+     "startMs": 960,
+     "endMs": 1540
+    },
+    {
+     "token": "Tiara",
+     "startMs": 1540,
+     "endMs": 1880
+    },
+    {
+     "token": "dan",
+     "startMs": 1880,
+     "endMs": 2260
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 2260,
+     "endMs": 2920
+    },
+    {
+     "token": "lebar.",
+     "startMs": 2920,
+     "endMs": 3360
+    },
+    {
+     "token": "“Terima",
+     "startMs": 3920,
+     "endMs": 4160
+    },
+    {
+     "token": "kasih,",
+     "startMs": 4160,
+     "endMs": 4520
+    },
+    {
+     "token": "Tiara!”",
+     "startMs": 4820,
+     "endMs": 5060
+    }
+   ]
+  }
+ ]
+}

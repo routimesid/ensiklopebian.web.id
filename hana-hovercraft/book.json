@@ -1,0 +1,902 @@
+{
+  "version": 1,
+  "id": "hana-hovercraft",
+  "title": "Hana Naik Hovercraft",
+  "locale": "id-ID",
+  "category": "fakta",
+  "cover": "cover.webp",
+  "pages": [
+    {
+      "text": "Hana memasukkan buku terakhir ke tas merahnya. Di pulau seberang, Rafi dan Lila sudah menunggu.",
+      "image": "01.webp",
+      "audio": "01.mp3",
+      "words": [
+        {
+          "token": "Hana",
+          "startMs": 100,
+          "endMs": 587
+        },
+        {
+          "token": "memasukkan",
+          "startMs": 587,
+          "endMs": 1297
+        },
+        {
+          "token": "buku",
+          "startMs": 1297,
+          "endMs": 1692
+        },
+        {
+          "token": "terakhir",
+          "startMs": 1692,
+          "endMs": 2258
+        },
+        {
+          "token": "ke",
+          "startMs": 2258,
+          "endMs": 2442
+        },
+        {
+          "token": "tas",
+          "startMs": 2442,
+          "endMs": 2797
+        },
+        {
+          "token": "merahnya.",
+          "startMs": 2797,
+          "endMs": 3574
+        },
+        {
+          "token": "Di",
+          "startMs": 4458,
+          "endMs": 4655
+        },
+        {
+          "token": "pulau",
+          "startMs": 4655,
+          "endMs": 5037
+        },
+        {
+          "token": "seberang,",
+          "startMs": 5037,
+          "endMs": 5695
+        },
+        {
+          "token": "Rafi",
+          "startMs": 6050,
+          "endMs": 6550
+        },
+        {
+          "token": "dan",
+          "startMs": 6550,
+          "endMs": 6787
+        },
+        {
+          "token": "Lila",
+          "startMs": 6787,
+          "endMs": 7195
+        },
+        {
+          "token": "sudah",
+          "startMs": 7195,
+          "endMs": 7629
+        },
+        {
+          "token": "menunggu.",
+          "startMs": 7629,
+          "endMs": 8392
+        }
+      ]
+    },
+    {
+      "text": "Wus! Ayah datang dari laut. Kendaraan kuningnya terus melaju di atas pasir. “Kok, tidak ada rodanya?”",
+      "image": "02.webp",
+      "audio": "02.mp3",
+      "words": [
+        {
+          "token": "Wus!",
+          "startMs": 100,
+          "endMs": 797
+        },
+        {
+          "token": "Ayah",
+          "startMs": 1682,
+          "endMs": 2116
+        },
+        {
+          "token": "datang",
+          "startMs": 2116,
+          "endMs": 2642
+        },
+        {
+          "token": "dari",
+          "startMs": 2642,
+          "endMs": 2997
+        },
+        {
+          "token": "laut.",
+          "startMs": 2997,
+          "endMs": 3484
+        },
+        {
+          "token": "Kendaraan",
+          "startMs": 4366,
+          "endMs": 5076
+        },
+        {
+          "token": "kuningnya",
+          "startMs": 5076,
+          "endMs": 5629
+        },
+        {
+          "token": "terus",
+          "startMs": 5629,
+          "endMs": 6063
+        },
+        {
+          "token": "melaju",
+          "startMs": 6063,
+          "endMs": 6668
+        },
+        {
+          "token": "di",
+          "startMs": 6668,
+          "endMs": 6866
+        },
+        {
+          "token": "atas",
+          "startMs": 6866,
+          "endMs": 7326
+        },
+        {
+          "token": "pasir.",
+          "startMs": 7326,
+          "endMs": 7984
+        },
+        {
+          "token": "“Kok,",
+          "startMs": 8866,
+          "endMs": 9221
+        },
+        {
+          "token": "tidak",
+          "startMs": 9603,
+          "endMs": 9971
+        },
+        {
+          "token": "ada",
+          "startMs": 9971,
+          "endMs": 10247
+        },
+        {
+          "token": "rodanya?”",
+          "startMs": 10247,
+          "endMs": 10997
+        }
+      ]
+    },
+    {
+      "text": "“Namanya hovercraft,” kata Ayah. Hana memakai rompi pelampung dan pelindung telinga. “Ayah, apa yang mengangkat kita?”",
+      "image": "03.webp",
+      "audio": "03.mp3",
+      "words": [
+        {
+          "token": "“Namanya",
+          "startMs": 100,
+          "endMs": 718
+        },
+        {
+          "token": "hovercraft,”",
+          "startMs": 718,
+          "endMs": 1705
+        },
+        {
+          "token": "kata",
+          "startMs": 2113,
+          "endMs": 2521
+        },
+        {
+          "token": "Ayah.",
+          "startMs": 2521,
+          "endMs": 3139
+        },
+        {
+          "token": "Hana",
+          "startMs": 4024,
+          "endMs": 4510
+        },
+        {
+          "token": "memakai",
+          "startMs": 4511,
+          "endMs": 5063
+        },
+        {
+          "token": "rompi",
+          "startMs": 5063,
+          "endMs": 5458
+        },
+        {
+          "token": "pelampung",
+          "startMs": 5458,
+          "endMs": 6182
+        },
+        {
+          "token": "dan",
+          "startMs": 6182,
+          "endMs": 6432
+        },
+        {
+          "token": "pelindung",
+          "startMs": 6432,
+          "endMs": 6984
+        },
+        {
+          "token": "telinga.",
+          "startMs": 6984,
+          "endMs": 7642
+        },
+        {
+          "token": "“Ayah,",
+          "startMs": 8524,
+          "endMs": 9155
+        },
+        {
+          "token": "apa",
+          "startMs": 9589,
+          "endMs": 9932
+        },
+        {
+          "token": "yang",
+          "startMs": 9932,
+          "endMs": 10089
+        },
+        {
+          "token": "mengangkat",
+          "startMs": 10089,
+          "endMs": 10537
+        },
+        {
+          "token": "kita?”",
+          "startMs": 10537,
+          "endMs": 11103
+        }
+      ]
+    },
+    {
+      "text": "Kipas di depan meniupkan udara ke bawah. Udara itu membentuk bantalan yang mengangkat hovercraft sedikit dari tanah.",
+      "image": "04.webp",
+      "audio": "04.mp3",
+      "words": [
+        {
+          "token": "Kipas",
+          "startMs": 100,
+          "endMs": 613
+        },
+        {
+          "token": "di",
+          "startMs": 613,
+          "endMs": 718
+        },
+        {
+          "token": "depan",
+          "startMs": 718,
+          "endMs": 1126
+        },
+        {
+          "token": "meniupkan",
+          "startMs": 1126,
+          "endMs": 1692
+        },
+        {
+          "token": "udara",
+          "startMs": 1692,
+          "endMs": 2258
+        },
+        {
+          "token": "ke",
+          "startMs": 2258,
+          "endMs": 2403
+        },
+        {
+          "token": "bawah.",
+          "startMs": 2403,
+          "endMs": 3047
+        },
+        {
+          "token": "Udara",
+          "startMs": 3932,
+          "endMs": 4326
+        },
+        {
+          "token": "itu",
+          "startMs": 4326,
+          "endMs": 4695
+        },
+        {
+          "token": "membentuk",
+          "startMs": 4695,
+          "endMs": 5208
+        },
+        {
+          "token": "bantalan",
+          "startMs": 5208,
+          "endMs": 5774
+        },
+        {
+          "token": "yang",
+          "startMs": 5774,
+          "endMs": 5892
+        },
+        {
+          "token": "mengangkat",
+          "startMs": 5892,
+          "endMs": 6339
+        },
+        {
+          "token": "hovercraft",
+          "startMs": 6339,
+          "endMs": 7076
+        },
+        {
+          "token": "sedikit",
+          "startMs": 7076,
+          "endMs": 7761
+        },
+        {
+          "token": "dari",
+          "startMs": 7761,
+          "endMs": 8063
+        },
+        {
+          "token": "tanah.",
+          "startMs": 8063,
+          "endMs": 8682
+        }
+      ]
+    },
+    {
+      "text": "Lihat lipatan hitam di sekelilingnya. Namanya rok! Rok lentur ini menahan udara di bawah kendaraan agar tidak cepat keluar.",
+      "image": "05.webp",
+      "audio": "05.mp3",
+      "words": [
+        {
+          "token": "Lihat",
+          "startMs": 100,
+          "endMs": 574
+        },
+        {
+          "token": "lipatan",
+          "startMs": 574,
+          "endMs": 1034
+        },
+        {
+          "token": "hitam",
+          "startMs": 1034,
+          "endMs": 1587
+        },
+        {
+          "token": "di",
+          "startMs": 1587,
+          "endMs": 1784
+        },
+        {
+          "token": "sekelilingnya.",
+          "startMs": 1784,
+          "endMs": 2876
+        },
+        {
+          "token": "Namanya",
+          "startMs": 3761,
+          "endMs": 4471
+        },
+        {
+          "token": "rok!",
+          "startMs": 4471,
+          "endMs": 4853
+        },
+        {
+          "token": "Rok",
+          "startMs": 5734,
+          "endMs": 6076
+        },
+        {
+          "token": "lentur",
+          "startMs": 6076,
+          "endMs": 6379
+        },
+        {
+          "token": "ini",
+          "startMs": 6379,
+          "endMs": 6747
+        },
+        {
+          "token": "menahan",
+          "startMs": 6747,
+          "endMs": 7129
+        },
+        {
+          "token": "udara",
+          "startMs": 7129,
+          "endMs": 7629
+        },
+        {
+          "token": "di",
+          "startMs": 7629,
+          "endMs": 7774
+        },
+        {
+          "token": "bawah",
+          "startMs": 7774,
+          "endMs": 8129
+        },
+        {
+          "token": "kendaraan",
+          "startMs": 8129,
+          "endMs": 8839
+        },
+        {
+          "token": "agar",
+          "startMs": 8839,
+          "endMs": 9247
+        },
+        {
+          "token": "tidak",
+          "startMs": 9247,
+          "endMs": 9642
+        },
+        {
+          "token": "cepat",
+          "startMs": 9642,
+          "endMs": 10063
+        },
+        {
+          "token": "keluar.",
+          "startMs": 10063,
+          "endMs": 10747
+        }
+      ]
+    },
+    {
+      "text": "Apa yang membuatnya maju? Saat kipas besar meniupkan udara ke belakang, hovercraft terdorong ke depan!",
+      "image": "06.webp",
+      "audio": "06.mp3",
+      "words": [
+        {
+          "token": "Apa",
+          "startMs": 100,
+          "endMs": 547
+        },
+        {
+          "token": "yang",
+          "startMs": 547,
+          "endMs": 732
+        },
+        {
+          "token": "membuatnya",
+          "startMs": 732,
+          "endMs": 1311
+        },
+        {
+          "token": "maju?",
+          "startMs": 1311,
+          "endMs": 1916
+        },
+        {
+          "token": "Saat",
+          "startMs": 2800,
+          "endMs": 3300
+        },
+        {
+          "token": "kipas",
+          "startMs": 3300,
+          "endMs": 3734
+        },
+        {
+          "token": "besar",
+          "startMs": 3734,
+          "endMs": 4129
+        },
+        {
+          "token": "meniupkan",
+          "startMs": 4129,
+          "endMs": 4695
+        },
+        {
+          "token": "udara",
+          "startMs": 4695,
+          "endMs": 5142
+        },
+        {
+          "token": "ke",
+          "startMs": 5142,
+          "endMs": 5274
+        },
+        {
+          "token": "belakang,",
+          "startMs": 5274,
+          "endMs": 5984
+        },
+        {
+          "token": "hovercraft",
+          "startMs": 6313,
+          "endMs": 6997
+        },
+        {
+          "token": "terdorong",
+          "startMs": 6997,
+          "endMs": 7589
+        },
+        {
+          "token": "ke",
+          "startMs": 7589,
+          "endMs": 7708
+        },
+        {
+          "token": "depan!",
+          "startMs": 7708,
+          "endMs": 8326
+        }
+      ]
+    },
+    {
+      "text": "Hana melambaikan tangan. Dari pasir, mereka meluncur ke laut. Air memercik! “Semoga bukunya tetap kering!”",
+      "image": "07.webp",
+      "audio": "07.mp3",
+      "words": [
+        {
+          "token": "Hana",
+          "startMs": 100,
+          "endMs": 600
+        },
+        {
+          "token": "melambaikan",
+          "startMs": 600,
+          "endMs": 1376
+        },
+        {
+          "token": "tangan.",
+          "startMs": 1376,
+          "endMs": 2074
+        },
+        {
+          "token": "Dari",
+          "startMs": 2958,
+          "endMs": 3300
+        },
+        {
+          "token": "pasir,",
+          "startMs": 3300,
+          "endMs": 3932
+        },
+        {
+          "token": "mereka",
+          "startMs": 4287,
+          "endMs": 4721
+        },
+        {
+          "token": "meluncur",
+          "startMs": 4721,
+          "endMs": 5366
+        },
+        {
+          "token": "ke",
+          "startMs": 5366,
+          "endMs": 5511
+        },
+        {
+          "token": "laut.",
+          "startMs": 5511,
+          "endMs": 5971
+        },
+        {
+          "token": "Air",
+          "startMs": 6853,
+          "endMs": 7287
+        },
+        {
+          "token": "memercik!",
+          "startMs": 7287,
+          "endMs": 7971
+        },
+        {
+          "token": "“Semoga",
+          "startMs": 8853,
+          "endMs": 9497
+        },
+        {
+          "token": "bukunya",
+          "startMs": 9497,
+          "endMs": 10076
+        },
+        {
+          "token": "tetap",
+          "startMs": 10076,
+          "endMs": 10471
+        },
+        {
+          "token": "kering!”",
+          "startMs": 10471,
+          "endMs": 11076
+        }
+      ]
+    },
+    {
+      "text": "Ada pelampung merah di depan! Ayah memutar kemudi. Mereka berbelok, meninggalkan jejak putih melengkung di air.",
+      "image": "08.webp",
+      "audio": "08.mp3",
+      "words": [
+        {
+          "token": "Ada",
+          "startMs": 100,
+          "endMs": 455
+        },
+        {
+          "token": "pelampung",
+          "startMs": 455,
+          "endMs": 1034
+        },
+        {
+          "token": "merah",
+          "startMs": 1034,
+          "endMs": 1495
+        },
+        {
+          "token": "di",
+          "startMs": 1495,
+          "endMs": 1653
+        },
+        {
+          "token": "depan!",
+          "startMs": 1653,
+          "endMs": 2271
+        },
+        {
+          "token": "Ayah",
+          "startMs": 3155,
+          "endMs": 3695
+        },
+        {
+          "token": "memutar",
+          "startMs": 3695,
+          "endMs": 4274
+        },
+        {
+          "token": "kemudi.",
+          "startMs": 4274,
+          "endMs": 5076
+        },
+        {
+          "token": "Mereka",
+          "startMs": 5958,
+          "endMs": 6445
+        },
+        {
+          "token": "berbelok,",
+          "startMs": 6445,
+          "endMs": 7155
+        },
+        {
+          "token": "meninggalkan",
+          "startMs": 7511,
+          "endMs": 8221
+        },
+        {
+          "token": "jejak",
+          "startMs": 8221,
+          "endMs": 8576
+        },
+        {
+          "token": "putih",
+          "startMs": 8576,
+          "endMs": 9103
+        },
+        {
+          "token": "melengkung",
+          "startMs": 9103,
+          "endMs": 9734
+        },
+        {
+          "token": "di",
+          "startMs": 9734,
+          "endMs": 9892
+        },
+        {
+          "token": "air.",
+          "startMs": 9892,
+          "endMs": 10511
+        }
+      ]
+    },
+    {
+      "text": "Di pantai seberang, mesin pun dimatikan. Hana membuka tasnya. “Hore, semuanya kering!” Ia menyerahkan buku hijau kepada Rafi.",
+      "image": "09.webp",
+      "audio": "09.mp3",
+      "words": [
+        {
+          "token": "Di",
+          "startMs": 100,
+          "endMs": 324
+        },
+        {
+          "token": "pantai",
+          "startMs": 324,
+          "endMs": 784
+        },
+        {
+          "token": "seberang,",
+          "startMs": 784,
+          "endMs": 1468
+        },
+        {
+          "token": "mesin",
+          "startMs": 1811,
+          "endMs": 2205
+        },
+        {
+          "token": "pun",
+          "startMs": 2205,
+          "endMs": 2482
+        },
+        {
+          "token": "dimatikan.",
+          "startMs": 2482,
+          "endMs": 3482
+        },
+        {
+          "token": "Hana",
+          "startMs": 4366,
+          "endMs": 4879
+        },
+        {
+          "token": "membuka",
+          "startMs": 4879,
+          "endMs": 5405
+        },
+        {
+          "token": "tasnya.",
+          "startMs": 5405,
+          "endMs": 6168
+        },
+        {
+          "token": "“Hore,",
+          "startMs": 7050,
+          "endMs": 7800
+        },
+        {
+          "token": "semuanya",
+          "startMs": 8182,
+          "endMs": 8866
+        },
+        {
+          "token": "kering!”",
+          "startMs": 8866,
+          "endMs": 9484
+        },
+        {
+          "token": "Ia",
+          "startMs": 10497,
+          "endMs": 10813
+        },
+        {
+          "token": "menyerahkan",
+          "startMs": 10813,
+          "endMs": 11458
+        },
+        {
+          "token": "buku",
+          "startMs": 11458,
+          "endMs": 11839
+        },
+        {
+          "token": "hijau",
+          "startMs": 11839,
+          "endMs": 12418
+        },
+        {
+          "token": "kepada",
+          "startMs": 12418,
+          "endMs": 12984
+        },
+        {
+          "token": "Rafi.",
+          "startMs": 12984,
+          "endMs": 13563
+        }
+      ]
+    },
+    {
+      "text": "“Bantalku berisi kapas,” kata Rafi. Hana menunjuk gambar hovercraft. “Kalau bantal yang ini?” “Isinya udara!” seru Lila.",
+      "image": "10.webp",
+      "audio": "10.mp3",
+      "words": [
+        {
+          "token": "“Bantalku",
+          "startMs": 100,
+          "endMs": 850
+        },
+        {
+          "token": "berisi",
+          "startMs": 850,
+          "endMs": 1232
+        },
+        {
+          "token": "kapas,”",
+          "startMs": 1232,
+          "endMs": 1916
+        },
+        {
+          "token": "kata",
+          "startMs": 2284,
+          "endMs": 2692
+        },
+        {
+          "token": "Rafi.",
+          "startMs": 2692,
+          "endMs": 3297
+        },
+        {
+          "token": "Hana",
+          "startMs": 4182,
+          "endMs": 4682
+        },
+        {
+          "token": "menunjuk",
+          "startMs": 4682,
+          "endMs": 5287
+        },
+        {
+          "token": "gambar",
+          "startMs": 5287,
+          "endMs": 5774
+        },
+        {
+          "token": "hovercraft.",
+          "startMs": 5774,
+          "endMs": 6721
+        },
+        {
+          "token": "“Kalau",
+          "startMs": 7603,
+          "endMs": 7984
+        },
+        {
+          "token": "bantal",
+          "startMs": 7984,
+          "endMs": 8497
+        },
+        {
+          "token": "yang",
+          "startMs": 8497,
+          "endMs": 8655
+        },
+        {
+          "token": "ini?”",
+          "startMs": 8655,
+          "endMs": 9182
+        },
+        {
+          "token": "“Isinya",
+          "startMs": 10182,
+          "endMs": 10708
+        },
+        {
+          "token": "udara!”",
+          "startMs": 10708,
+          "endMs": 11432
+        },
+        {
+          "token": "seru",
+          "startMs": 11879,
+          "endMs": 12353
+        },
+        {
+          "token": "Lila.",
+          "startMs": 12353,
+          "endMs": 13010
+        }
+      ]
+    }
+  ],
+  "urutan": 1,
+  "deskripsi": "Bersama Ayah, Hana mengantar buku ke pulau seberang. Bagaimana kendaraan mereka bisa melaju di laut dan di pasir tanpa roda?"
+}

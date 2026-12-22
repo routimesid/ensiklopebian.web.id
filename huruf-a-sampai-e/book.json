@@ -1,0 +1,527 @@
+{
+ "version": 1,
+ "id": "huruf-a-sampai-e",
+ "title": "Huruf A sampai E",
+ "locale": "id-ID",
+ "category": "calistung",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi ini, Rania melihat lima kartu huruf warna-warni.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "ini,",
+     "startMs": 340,
+     "endMs": 680
+    },
+    {
+     "token": "Rania",
+     "startMs": 1020,
+     "endMs": 1400
+    },
+    {
+     "token": "melihat",
+     "startMs": 1400,
+     "endMs": 1960
+    },
+    {
+     "token": "lima",
+     "startMs": 1960,
+     "endMs": 2680
+    },
+    {
+     "token": "kartu",
+     "startMs": 2680,
+     "endMs": 3190
+    },
+    {
+     "token": "huruf",
+     "startMs": 3190,
+     "endMs": 3700
+    },
+    {
+     "token": "warna-warni.",
+     "startMs": 3700,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "A untuk Ayam. Ayam berkokok di dekat pagar.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "A",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "untuk",
+     "startMs": 260,
+     "endMs": 740
+    },
+    {
+     "token": "Ayam.",
+     "startMs": 740,
+     "endMs": 1140
+    },
+    {
+     "token": "Ayam",
+     "startMs": 1500,
+     "endMs": 2020
+    },
+    {
+     "token": "berkokok",
+     "startMs": 2020,
+     "endMs": 2580
+    },
+    {
+     "token": "di",
+     "startMs": 2580,
+     "endMs": 2820
+    },
+    {
+     "token": "dekat",
+     "startMs": 2820,
+     "endMs": 3200
+    },
+    {
+     "token": "pagar.",
+     "startMs": 3200,
+     "endMs": 3740
+    }
+   ]
+  },
+  {
+   "text": "B untuk Bebek. Bebek berenang di kolam kecil.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "B",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "untuk",
+     "startMs": 380,
+     "endMs": 1180
+    },
+    {
+     "token": "Bebek.",
+     "startMs": 1180,
+     "endMs": 1660
+    },
+    {
+     "token": "Bebek",
+     "startMs": 1660,
+     "endMs": 2560
+    },
+    {
+     "token": "berenang",
+     "startMs": 2560,
+     "endMs": 3080
+    },
+    {
+     "token": "di",
+     "startMs": 3080,
+     "endMs": 3320
+    },
+    {
+     "token": "kolam",
+     "startMs": 3320,
+     "endMs": 3760
+    },
+    {
+     "token": "kecil.",
+     "startMs": 3760,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "C untuk Cicak. Cicak merayap pelan di dinding.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "C",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "untuk",
+     "startMs": 440,
+     "endMs": 680
+    },
+    {
+     "token": "Cicak.",
+     "startMs": 680,
+     "endMs": 1480
+    },
+    {
+     "token": "Cicak",
+     "startMs": 1700,
+     "endMs": 2420
+    },
+    {
+     "token": "merayap",
+     "startMs": 2420,
+     "endMs": 2940
+    },
+    {
+     "token": "pelan",
+     "startMs": 2940,
+     "endMs": 3400
+    },
+    {
+     "token": "di",
+     "startMs": 3400,
+     "endMs": 3720
+    },
+    {
+     "token": "dinding.",
+     "startMs": 3720,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "D untuk Domba. Domba makan rumput hijau segar.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "D",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "untuk",
+     "startMs": 400,
+     "endMs": 1040
+    },
+    {
+     "token": "Domba.",
+     "startMs": 1040,
+     "endMs": 1540
+    },
+    {
+     "token": "Domba",
+     "startMs": 1900,
+     "endMs": 2420
+    },
+    {
+     "token": "makan",
+     "startMs": 2420,
+     "endMs": 2800
+    },
+    {
+     "token": "rumput",
+     "startMs": 2800,
+     "endMs": 3460
+    },
+    {
+     "token": "hijau",
+     "startMs": 3460,
+     "endMs": 3840
+    },
+    {
+     "token": "segar.",
+     "startMs": 3840,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "E untuk Elang. Elang terbang tinggi di langit.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "E",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "untuk",
+     "startMs": 260,
+     "endMs": 600
+    },
+    {
+     "token": "Elang.",
+     "startMs": 600,
+     "endMs": 1240
+    },
+    {
+     "token": "Elang",
+     "startMs": 1640,
+     "endMs": 2020
+    },
+    {
+     "token": "terbang",
+     "startMs": 2020,
+     "endMs": 2360
+    },
+    {
+     "token": "tinggi",
+     "startMs": 2360,
+     "endMs": 2920
+    },
+    {
+     "token": "di",
+     "startMs": 2920,
+     "endMs": 3080
+    },
+    {
+     "token": "langit.",
+     "startMs": 3080,
+     "endMs": 3560
+    }
+   ]
+  },
+  {
+   "text": "Rania menunjuk kartu A, lalu kartu B berurutan.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Rania",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "menunjuk",
+     "startMs": 580,
+     "endMs": 1160
+    },
+    {
+     "token": "kartu",
+     "startMs": 1160,
+     "endMs": 1600
+    },
+    {
+     "token": "A,",
+     "startMs": 1600,
+     "endMs": 1860
+    },
+    {
+     "token": "lalu",
+     "startMs": 2200,
+     "endMs": 2640
+    },
+    {
+     "token": "kartu",
+     "startMs": 2640,
+     "endMs": 3260
+    },
+    {
+     "token": "B",
+     "startMs": 3260,
+     "endMs": 3440
+    },
+    {
+     "token": "berurutan.",
+     "startMs": 3440,
+     "endMs": 4100
+    }
+   ]
+  },
+  {
+   "text": "Ia melanjutkan C, D, lalu E dengan gembira.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "melanjutkan",
+     "startMs": 280,
+     "endMs": 1060
+    },
+    {
+     "token": "C,",
+     "startMs": 1060,
+     "endMs": 1520
+    },
+    {
+     "token": "D,",
+     "startMs": 1880,
+     "endMs": 2220
+    },
+    {
+     "token": "lalu",
+     "startMs": 2640,
+     "endMs": 2960
+    },
+    {
+     "token": "E",
+     "startMs": 3240,
+     "endMs": 3420
+    },
+    {
+     "token": "dengan",
+     "startMs": 3420,
+     "endMs": 3800
+    },
+    {
+     "token": "gembira.",
+     "startMs": 3800,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Kartu mana yang bergambar bebek kuning? Ayo, tebak!",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Kartu",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "mana",
+     "startMs": 400,
+     "endMs": 700
+    },
+    {
+     "token": "yang",
+     "startMs": 700,
+     "endMs": 1140
+    },
+    {
+     "token": "bergambar",
+     "startMs": 1140,
+     "endMs": 1860
+    },
+    {
+     "token": "bebek",
+     "startMs": 1860,
+     "endMs": 2240
+    },
+    {
+     "token": "kuning?",
+     "startMs": 2240,
+     "endMs": 2640
+    },
+    {
+     "token": "Ayo,",
+     "startMs": 3040,
+     "endMs": 3260
+    },
+    {
+     "token": "tebak!",
+     "startMs": 3580,
+     "endMs": 3760
+    }
+   ]
+  },
+  {
+   "text": "“Bebek diawali huruf B!” seru Rania dengan bangga.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "“Bebek",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "diawali",
+     "startMs": 660,
+     "endMs": 1400
+    },
+    {
+     "token": "huruf",
+     "startMs": 1400,
+     "endMs": 1820
+    },
+    {
+     "token": "B!”",
+     "startMs": 1820,
+     "endMs": 2120
+    },
+    {
+     "token": "seru",
+     "startMs": 2480,
+     "endMs": 3020
+    },
+    {
+     "token": "Rania",
+     "startMs": 3020,
+     "endMs": 3540
+    },
+    {
+     "token": "dengan",
+     "startMs": 3540,
+     "endMs": 3760
+    },
+    {
+     "token": "bangga.",
+     "startMs": 3760,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Ayo sebut A sampai E bersama Rania sekarang!",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Ayo",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "sebut",
+     "startMs": 560,
+     "endMs": 820
+    },
+    {
+     "token": "A",
+     "startMs": 820,
+     "endMs": 1400
+    },
+    {
+     "token": "sampai",
+     "startMs": 1400,
+     "endMs": 1680
+    },
+    {
+     "token": "E",
+     "startMs": 1680,
+     "endMs": 1860
+    },
+    {
+     "token": "bersama",
+     "startMs": 1860,
+     "endMs": 2280
+    },
+    {
+     "token": "Rania",
+     "startMs": 2280,
+     "endMs": 2820
+    },
+    {
+     "token": "sekarang!",
+     "startMs": 2820,
+     "endMs": 3180
+    }
+   ]
+  }
+ ]
+}

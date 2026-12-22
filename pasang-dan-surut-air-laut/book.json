@@ -1,0 +1,654 @@
+{
+ "version": 1,
+ "id": "pasang-dan-surut-air-laut",
+ "title": "Pasang dan Surut Air Laut",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi ini, perahu kuning Ayah terdampar di lumpur pantai.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "ini,",
+     "startMs": 280,
+     "endMs": 660
+    },
+    {
+     "token": "perahu",
+     "startMs": 1020,
+     "endMs": 1390
+    },
+    {
+     "token": "kuning",
+     "startMs": 1390,
+     "endMs": 1760
+    },
+    {
+     "token": "Ayah",
+     "startMs": 1760,
+     "endMs": 2260
+    },
+    {
+     "token": "terdampar",
+     "startMs": 2260,
+     "endMs": 3160
+    },
+    {
+     "token": "di",
+     "startMs": 3160,
+     "endMs": 3340
+    },
+    {
+     "token": "lumpur",
+     "startMs": 3340,
+     "endMs": 3880
+    },
+    {
+     "token": "pantai.",
+     "startMs": 3880,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "“Ke mana air laut pergi?” tanya Salwa dengan heran.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Ke",
+     "startMs": 0,
+     "endMs": 230
+    },
+    {
+     "token": "mana",
+     "startMs": 230,
+     "endMs": 460
+    },
+    {
+     "token": "air",
+     "startMs": 460,
+     "endMs": 800
+    },
+    {
+     "token": "laut",
+     "startMs": 800,
+     "endMs": 1060
+    },
+    {
+     "token": "pergi?”",
+     "startMs": 1060,
+     "endMs": 1480
+    },
+    {
+     "token": "tanya",
+     "startMs": 2180,
+     "endMs": 2440
+    },
+    {
+     "token": "Salwa",
+     "startMs": 2440,
+     "endMs": 3000
+    },
+    {
+     "token": "dengan",
+     "startMs": 3000,
+     "endMs": 3360
+    },
+    {
+     "token": "heran.",
+     "startMs": 3360,
+     "endMs": 4040
+    }
+   ]
+  },
+  {
+   "text": "Ayah menancapkan tongkat kayu bergaris merah di tepi air.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ayah",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "menancapkan",
+     "startMs": 480,
+     "endMs": 1240
+    },
+    {
+     "token": "tongkat",
+     "startMs": 1240,
+     "endMs": 2020
+    },
+    {
+     "token": "kayu",
+     "startMs": 2020,
+     "endMs": 2440
+    },
+    {
+     "token": "bergaris",
+     "startMs": 2440,
+     "endMs": 2940
+    },
+    {
+     "token": "merah",
+     "startMs": 2940,
+     "endMs": 3440
+    },
+    {
+     "token": "di",
+     "startMs": 3440,
+     "endMs": 3740
+    },
+    {
+     "token": "tepi",
+     "startMs": 3740,
+     "endMs": 4180
+    },
+    {
+     "token": "air.",
+     "startMs": 4180,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "“Air sedang surut, jadi pantai tampak lebih lebar,” kata Ayah.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "“Air",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "sedang",
+     "startMs": 380,
+     "endMs": 760
+    },
+    {
+     "token": "surut,",
+     "startMs": 760,
+     "endMs": 1260
+    },
+    {
+     "token": "jadi",
+     "startMs": 1380,
+     "endMs": 1600
+    },
+    {
+     "token": "pantai",
+     "startMs": 1600,
+     "endMs": 2380
+    },
+    {
+     "token": "tampak",
+     "startMs": 2380,
+     "endMs": 2720
+    },
+    {
+     "token": "lebih",
+     "startMs": 2720,
+     "endMs": 2920
+    },
+    {
+     "token": "lebar,”",
+     "startMs": 2920,
+     "endMs": 3420
+    },
+    {
+     "token": "kata",
+     "startMs": 3720,
+     "endMs": 3900
+    },
+    {
+     "token": "Ayah.",
+     "startMs": 3900,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Bulan menarik air laut dengan gaya tariknya yang kuat.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Bulan",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "menarik",
+     "startMs": 460,
+     "endMs": 1080
+    },
+    {
+     "token": "air",
+     "startMs": 1080,
+     "endMs": 1300
+    },
+    {
+     "token": "laut",
+     "startMs": 1300,
+     "endMs": 1660
+    },
+    {
+     "token": "dengan",
+     "startMs": 1660,
+     "endMs": 2100
+    },
+    {
+     "token": "gaya",
+     "startMs": 2100,
+     "endMs": 2780
+    },
+    {
+     "token": "tariknya",
+     "startMs": 2780,
+     "endMs": 3360
+    },
+    {
+     "token": "yang",
+     "startMs": 3360,
+     "endMs": 3560
+    },
+    {
+     "token": "kuat.",
+     "startMs": 3560,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Matahari juga ikut menarik, walau pengaruhnya lebih kecil.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Matahari",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "juga",
+     "startMs": 560,
+     "endMs": 880
+    },
+    {
+     "token": "ikut",
+     "startMs": 880,
+     "endMs": 1360
+    },
+    {
+     "token": "menarik,",
+     "startMs": 1360,
+     "endMs": 1920
+    },
+    {
+     "token": "walau",
+     "startMs": 2040,
+     "endMs": 2680
+    },
+    {
+     "token": "pengaruhnya",
+     "startMs": 2680,
+     "endMs": 3200
+    },
+    {
+     "token": "lebih",
+     "startMs": 3200,
+     "endMs": 3540
+    },
+    {
+     "token": "kecil.",
+     "startMs": 3540,
+     "endMs": 3960
+    }
+   ]
+  },
+  {
+   "text": "Bumi terus berputar, jadi pantai kita bergantian merasakan tarikannya.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Bumi",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "terus",
+     "startMs": 400,
+     "endMs": 700
+    },
+    {
+     "token": "berputar,",
+     "startMs": 700,
+     "endMs": 1440
+    },
+    {
+     "token": "jadi",
+     "startMs": 1680,
+     "endMs": 1920
+    },
+    {
+     "token": "pantai",
+     "startMs": 1920,
+     "endMs": 2620
+    },
+    {
+     "token": "kita",
+     "startMs": 2620,
+     "endMs": 2920
+    },
+    {
+     "token": "bergantian",
+     "startMs": 2920,
+     "endMs": 3800
+    },
+    {
+     "token": "merasakan",
+     "startMs": 3800,
+     "endMs": 4360
+    },
+    {
+     "token": "tarikannya.",
+     "startMs": 4360,
+     "endMs": 5100
+    }
+   ]
+  },
+  {
+   "text": "Saat air naik mendekati pantai, kita menyebutnya air pasang.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "air",
+     "startMs": 460,
+     "endMs": 900
+    },
+    {
+     "token": "naik",
+     "startMs": 900,
+     "endMs": 1340
+    },
+    {
+     "token": "mendekati",
+     "startMs": 1340,
+     "endMs": 1780
+    },
+    {
+     "token": "pantai,",
+     "startMs": 1780,
+     "endMs": 2380
+    },
+    {
+     "token": "kita",
+     "startMs": 2940,
+     "endMs": 3000
+    },
+    {
+     "token": "menyebutnya",
+     "startMs": 3000,
+     "endMs": 3760
+    },
+    {
+     "token": "air",
+     "startMs": 3760,
+     "endMs": 4260
+    },
+    {
+     "token": "pasang.",
+     "startMs": 4260,
+     "endMs": 4980
+    }
+   ]
+  },
+  {
+   "text": "Saat air turun menjauhi pantai, kita menyebutnya air surut.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "air",
+     "startMs": 400,
+     "endMs": 840
+    },
+    {
+     "token": "turun",
+     "startMs": 840,
+     "endMs": 1480
+    },
+    {
+     "token": "menjauhi",
+     "startMs": 1480,
+     "endMs": 2040
+    },
+    {
+     "token": "pantai,",
+     "startMs": 2040,
+     "endMs": 2640
+    },
+    {
+     "token": "kita",
+     "startMs": 3040,
+     "endMs": 3160
+    },
+    {
+     "token": "menyebutnya",
+     "startMs": 3160,
+     "endMs": 3880
+    },
+    {
+     "token": "air",
+     "startMs": 3880,
+     "endMs": 4400
+    },
+    {
+     "token": "surut.",
+     "startMs": 4400,
+     "endMs": 5040
+    }
+   ]
+  },
+  {
+   "text": "Di banyak pantai, pasang dan surut bergantian kira-kira dua kali sehari.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "banyak",
+     "startMs": 300,
+     "endMs": 720
+    },
+    {
+     "token": "pantai,",
+     "startMs": 720,
+     "endMs": 1380
+    },
+    {
+     "token": "pasang",
+     "startMs": 1800,
+     "endMs": 2160
+    },
+    {
+     "token": "dan",
+     "startMs": 2160,
+     "endMs": 2440
+    },
+    {
+     "token": "surut",
+     "startMs": 2440,
+     "endMs": 2880
+    },
+    {
+     "token": "bergantian",
+     "startMs": 2880,
+     "endMs": 3580
+    },
+    {
+     "token": "kira-kira",
+     "startMs": 3580,
+     "endMs": 4420
+    },
+    {
+     "token": "dua",
+     "startMs": 4420,
+     "endMs": 5020
+    },
+    {
+     "token": "kali",
+     "startMs": 5020,
+     "endMs": 5380
+    },
+    {
+     "token": "sehari.",
+     "startMs": 5380,
+     "endMs": 5860
+    }
+   ]
+  },
+  {
+   "text": "Sore hari, air mencapai garis merah dan perahu mulai terapung.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Sore",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "hari,",
+     "startMs": 420,
+     "endMs": 720
+    },
+    {
+     "token": "air",
+     "startMs": 1180,
+     "endMs": 1420
+    },
+    {
+     "token": "mencapai",
+     "startMs": 1420,
+     "endMs": 2040
+    },
+    {
+     "token": "garis",
+     "startMs": 2040,
+     "endMs": 2380
+    },
+    {
+     "token": "merah",
+     "startMs": 2380,
+     "endMs": 2880
+    },
+    {
+     "token": "dan",
+     "startMs": 2880,
+     "endMs": 3300
+    },
+    {
+     "token": "perahu",
+     "startMs": 3300,
+     "endMs": 3900
+    },
+    {
+     "token": "mulai",
+     "startMs": 3900,
+     "endMs": 4240
+    },
+    {
+     "token": "terapung.",
+     "startMs": 4240,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Salwa tersenyum, kini ia paham laut naik turun setiap hari.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Salwa",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 440,
+     "endMs": 1200
+    },
+    {
+     "token": "kini",
+     "startMs": 1620,
+     "endMs": 1880
+    },
+    {
+     "token": "ia",
+     "startMs": 1880,
+     "endMs": 2160
+    },
+    {
+     "token": "paham",
+     "startMs": 2160,
+     "endMs": 2720
+    },
+    {
+     "token": "laut",
+     "startMs": 2720,
+     "endMs": 3140
+    },
+    {
+     "token": "naik",
+     "startMs": 3140,
+     "endMs": 3620
+    },
+    {
+     "token": "turun",
+     "startMs": 3620,
+     "endMs": 4040
+    },
+    {
+     "token": "setiap",
+     "startMs": 4040,
+     "endMs": 4700
+    },
+    {
+     "token": "hari.",
+     "startMs": 4700,
+     "endMs": 5000
+    }
+   ]
+  }
+ ]
+}

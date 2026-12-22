@@ -1,0 +1,552 @@
+{
+ "version": 1,
+ "id": "lumba-lumba-mendengar-dengan-gema",
+ "title": "Lumba-Lumba Mendengar dengan Gema",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Intan naik perahu kayu biru bersama Ibu di laut Sulawesi.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Intan",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "naik",
+     "startMs": 680,
+     "endMs": 1200
+    },
+    {
+     "token": "perahu",
+     "startMs": 1200,
+     "endMs": 1620
+    },
+    {
+     "token": "kayu",
+     "startMs": 1620,
+     "endMs": 1880
+    },
+    {
+     "token": "biru",
+     "startMs": 1880,
+     "endMs": 2360
+    },
+    {
+     "token": "bersama",
+     "startMs": 2360,
+     "endMs": 2840
+    },
+    {
+     "token": "Ibu",
+     "startMs": 2840,
+     "endMs": 3360
+    },
+    {
+     "token": "di",
+     "startMs": 3360,
+     "endMs": 3680
+    },
+    {
+     "token": "laut",
+     "startMs": 3680,
+     "endMs": 4080
+    },
+    {
+     "token": "Sulawesi.",
+     "startMs": 4080,
+     "endMs": 4800
+    }
+   ]
+  },
+  {
+   "text": "Seekor lumba-lumba abu-abu melompat menyapa dari ombak laut.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Seekor",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "lumba-lumba",
+     "startMs": 620,
+     "endMs": 1380
+    },
+    {
+     "token": "abu-abu",
+     "startMs": 1380,
+     "endMs": 2160
+    },
+    {
+     "token": "melompat",
+     "startMs": 2160,
+     "endMs": 3020
+    },
+    {
+     "token": "menyapa",
+     "startMs": 3020,
+     "endMs": 3680
+    },
+    {
+     "token": "dari",
+     "startMs": 3680,
+     "endMs": 3960
+    },
+    {
+     "token": "ombak",
+     "startMs": 3960,
+     "endMs": 4420
+    },
+    {
+     "token": "laut.",
+     "startMs": 4420,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "“Bagaimana ia menemukan ikan di air keruh?” tanya Intan.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Bagaimana",
+     "startMs": 0,
+     "endMs": 700
+    },
+    {
+     "token": "ia",
+     "startMs": 700,
+     "endMs": 1020
+    },
+    {
+     "token": "menemukan",
+     "startMs": 1020,
+     "endMs": 1680
+    },
+    {
+     "token": "ikan",
+     "startMs": 1680,
+     "endMs": 2240
+    },
+    {
+     "token": "di",
+     "startMs": 2240,
+     "endMs": 2420
+    },
+    {
+     "token": "air",
+     "startMs": 2420,
+     "endMs": 2780
+    },
+    {
+     "token": "keruh?”",
+     "startMs": 2780,
+     "endMs": 3360
+    },
+    {
+     "token": "tanya",
+     "startMs": 3520,
+     "endMs": 3940
+    },
+    {
+     "token": "Intan.",
+     "startMs": 3940,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Lumba-lumba membuat bunyi klik cepat dari dahi bulatnya.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Lumba-lumba",
+     "startMs": 0,
+     "endMs": 880
+    },
+    {
+     "token": "membuat",
+     "startMs": 880,
+     "endMs": 1280
+    },
+    {
+     "token": "bunyi",
+     "startMs": 1280,
+     "endMs": 1780
+    },
+    {
+     "token": "klik",
+     "startMs": 1780,
+     "endMs": 2200
+    },
+    {
+     "token": "cepat",
+     "startMs": 2200,
+     "endMs": 2720
+    },
+    {
+     "token": "dari",
+     "startMs": 2720,
+     "endMs": 3140
+    },
+    {
+     "token": "dahi",
+     "startMs": 3140,
+     "endMs": 3720
+    },
+    {
+     "token": "bulatnya.",
+     "startMs": 3720,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Bunyi itu berjalan menembus air seperti gelombang kecil.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Bunyi",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "itu",
+     "startMs": 440,
+     "endMs": 740
+    },
+    {
+     "token": "berjalan",
+     "startMs": 740,
+     "endMs": 1480
+    },
+    {
+     "token": "menembus",
+     "startMs": 1480,
+     "endMs": 2020
+    },
+    {
+     "token": "air",
+     "startMs": 2020,
+     "endMs": 2400
+    },
+    {
+     "token": "seperti",
+     "startMs": 2400,
+     "endMs": 2900
+    },
+    {
+     "token": "gelombang",
+     "startMs": 2900,
+     "endMs": 3800
+    },
+    {
+     "token": "kecil.",
+     "startMs": 3800,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Bunyi menabrak ikan perak, lalu memantul kembali sebagai gema.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Bunyi",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "menabrak",
+     "startMs": 500,
+     "endMs": 980
+    },
+    {
+     "token": "ikan",
+     "startMs": 980,
+     "endMs": 1320
+    },
+    {
+     "token": "perak,",
+     "startMs": 1320,
+     "endMs": 1920
+    },
+    {
+     "token": "lalu",
+     "startMs": 2060,
+     "endMs": 2520
+    },
+    {
+     "token": "memantul",
+     "startMs": 2520,
+     "endMs": 3340
+    },
+    {
+     "token": "kembali",
+     "startMs": 3340,
+     "endMs": 3800
+    },
+    {
+     "token": "sebagai",
+     "startMs": 3800,
+     "endMs": 4160
+    },
+    {
+     "token": "gema.",
+     "startMs": 4160,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Gema itu kembali ke rahang dan telinga lumba-lumba.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Gema",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "itu",
+     "startMs": 480,
+     "endMs": 780
+    },
+    {
+     "token": "kembali",
+     "startMs": 780,
+     "endMs": 1280
+    },
+    {
+     "token": "ke",
+     "startMs": 1280,
+     "endMs": 1660
+    },
+    {
+     "token": "rahang",
+     "startMs": 1660,
+     "endMs": 2040
+    },
+    {
+     "token": "dan",
+     "startMs": 2040,
+     "endMs": 2260
+    },
+    {
+     "token": "telinga",
+     "startMs": 2260,
+     "endMs": 2920
+    },
+    {
+     "token": "lumba-lumba.",
+     "startMs": 2920,
+     "endMs": 3540
+    }
+   ]
+  },
+  {
+   "text": "Dari gema, lumba-lumba tahu arah dan jarak ikan.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Dari",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "gema,",
+     "startMs": 440,
+     "endMs": 1040
+    },
+    {
+     "token": "lumba-lumba",
+     "startMs": 1260,
+     "endMs": 1960
+    },
+    {
+     "token": "tahu",
+     "startMs": 1960,
+     "endMs": 2220
+    },
+    {
+     "token": "arah",
+     "startMs": 2220,
+     "endMs": 2980
+    },
+    {
+     "token": "dan",
+     "startMs": 2980,
+     "endMs": 3140
+    },
+    {
+     "token": "jarak",
+     "startMs": 3140,
+     "endMs": 3860
+    },
+    {
+     "token": "ikan.",
+     "startMs": 3860,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Ia juga tahu besar dan bentuk benda di depannya.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "juga",
+     "startMs": 320,
+     "endMs": 500
+    },
+    {
+     "token": "tahu",
+     "startMs": 500,
+     "endMs": 820
+    },
+    {
+     "token": "besar",
+     "startMs": 820,
+     "endMs": 1300
+    },
+    {
+     "token": "dan",
+     "startMs": 1300,
+     "endMs": 1800
+    },
+    {
+     "token": "bentuk",
+     "startMs": 1800,
+     "endMs": 2320
+    },
+    {
+     "token": "benda",
+     "startMs": 2320,
+     "endMs": 2680
+    },
+    {
+     "token": "di",
+     "startMs": 2680,
+     "endMs": 2900
+    },
+    {
+     "token": "depannya.",
+     "startMs": 2900,
+     "endMs": 3360
+    }
+   ]
+  },
+  {
+   "text": "Dengan klik cepat, lumba-lumba berbelok menuju ikan perak.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Dengan",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "klik",
+     "startMs": 460,
+     "endMs": 920
+    },
+    {
+     "token": "cepat,",
+     "startMs": 920,
+     "endMs": 1460
+    },
+    {
+     "token": "lumba-lumba",
+     "startMs": 1840,
+     "endMs": 2360
+    },
+    {
+     "token": "berbelok",
+     "startMs": 2360,
+     "endMs": 3180
+    },
+    {
+     "token": "menuju",
+     "startMs": 3180,
+     "endMs": 3620
+    },
+    {
+     "token": "ikan",
+     "startMs": 3620,
+     "endMs": 4160
+    },
+    {
+     "token": "perak.",
+     "startMs": 4160,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "“Telinganya mendengar pantulan bunyi!” seru Intan kagum sekali.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "“Telinganya",
+     "startMs": 0,
+     "endMs": 700
+    },
+    {
+     "token": "mendengar",
+     "startMs": 700,
+     "endMs": 1320
+    },
+    {
+     "token": "pantulan",
+     "startMs": 1320,
+     "endMs": 1800
+    },
+    {
+     "token": "bunyi!”",
+     "startMs": 1800,
+     "endMs": 2460
+    },
+    {
+     "token": "seru",
+     "startMs": 2820,
+     "endMs": 3300
+    },
+    {
+     "token": "Intan",
+     "startMs": 3300,
+     "endMs": 3800
+    },
+    {
+     "token": "kagum",
+     "startMs": 3800,
+     "endMs": 4380
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4380,
+     "endMs": 4800
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "version": 1,
+ "id": "bagaimana-ikan-bernapas",
+ "title": "Bagaimana Ikan Bernapas?",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Nayla melihat ikan mas oranye berenang di akuarium kelas.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Nayla",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "melihat",
+     "startMs": 620,
+     "endMs": 1160
+    },
+    {
+     "token": "ikan",
+     "startMs": 1160,
+     "endMs": 1620
+    },
+    {
+     "token": "mas",
+     "startMs": 1620,
+     "endMs": 1820
+    },
+    {
+     "token": "oranye",
+     "startMs": 1820,
+     "endMs": 2560
+    },
+    {
+     "token": "berenang",
+     "startMs": 2560,
+     "endMs": 3240
+    },
+    {
+     "token": "di",
+     "startMs": 3240,
+     "endMs": 3480
+    },
+    {
+     "token": "akuarium",
+     "startMs": 3480,
+     "endMs": 4100
+    },
+    {
+     "token": "kelas.",
+     "startMs": 4100,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Mulut ikan membuka, lalu menutup, membuka lagi perlahan.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Mulut",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "ikan",
+     "startMs": 460,
+     "endMs": 860
+    },
+    {
+     "token": "membuka,",
+     "startMs": 860,
+     "endMs": 1420
+    },
+    {
+     "token": "lalu",
+     "startMs": 1420,
+     "endMs": 2100
+    },
+    {
+     "token": "menutup,",
+     "startMs": 2100,
+     "endMs": 2840
+    },
+    {
+     "token": "membuka",
+     "startMs": 2840,
+     "endMs": 3580
+    },
+    {
+     "token": "lagi",
+     "startMs": 3580,
+     "endMs": 3960
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 3960,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Nayla bertanya, bagaimana ikan bernapas di dalam air?",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Nayla",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "bertanya,",
+     "startMs": 640,
+     "endMs": 1180
+    },
+    {
+     "token": "bagaimana",
+     "startMs": 1860,
+     "endMs": 2400
+    },
+    {
+     "token": "ikan",
+     "startMs": 2400,
+     "endMs": 3000
+    },
+    {
+     "token": "bernapas",
+     "startMs": 3000,
+     "endMs": 3760
+    },
+    {
+     "token": "di",
+     "startMs": 3760,
+     "endMs": 3920
+    },
+    {
+     "token": "dalam",
+     "startMs": 3920,
+     "endMs": 4160
+    },
+    {
+     "token": "air?",
+     "startMs": 4160,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Air bersih masuk melalui mulut ikan yang membuka.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Air",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "bersih",
+     "startMs": 280,
+     "endMs": 760
+    },
+    {
+     "token": "masuk",
+     "startMs": 760,
+     "endMs": 1120
+    },
+    {
+     "token": "melalui",
+     "startMs": 1120,
+     "endMs": 1700
+    },
+    {
+     "token": "mulut",
+     "startMs": 1700,
+     "endMs": 2180
+    },
+    {
+     "token": "ikan",
+     "startMs": 2180,
+     "endMs": 2580
+    },
+    {
+     "token": "yang",
+     "startMs": 2580,
+     "endMs": 2720
+    },
+    {
+     "token": "membuka.",
+     "startMs": 2720,
+     "endMs": 3260
+    }
+   ]
+  },
+  {
+   "text": "Air mengalir melewati insang di sisi kepala ikan.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Air",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "mengalir",
+     "startMs": 480,
+     "endMs": 1120
+    },
+    {
+     "token": "melewati",
+     "startMs": 1120,
+     "endMs": 1700
+    },
+    {
+     "token": "insang",
+     "startMs": 1700,
+     "endMs": 2420
+    },
+    {
+     "token": "di",
+     "startMs": 2420,
+     "endMs": 2660
+    },
+    {
+     "token": "sisi",
+     "startMs": 2660,
+     "endMs": 3220
+    },
+    {
+     "token": "kepala",
+     "startMs": 3220,
+     "endMs": 3620
+    },
+    {
+     "token": "ikan.",
+     "startMs": 3620,
+     "endMs": 4040
+    }
+   ]
+  },
+  {
+   "text": "Insang mengambil oksigen yang larut di dalam air.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Insang",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "mengambil",
+     "startMs": 500,
+     "endMs": 1120
+    },
+    {
+     "token": "oksigen",
+     "startMs": 1120,
+     "endMs": 1540
+    },
+    {
+     "token": "yang",
+     "startMs": 1540,
+     "endMs": 1960
+    },
+    {
+     "token": "larut",
+     "startMs": 1960,
+     "endMs": 2600
+    },
+    {
+     "token": "di",
+     "startMs": 2600,
+     "endMs": 2700
+    },
+    {
+     "token": "dalam",
+     "startMs": 2700,
+     "endMs": 2920
+    },
+    {
+     "token": "air.",
+     "startMs": 2920,
+     "endMs": 3280
+    }
+   ]
+  },
+  {
+   "text": "Oksigen membantu tubuh ikan tetap kuat dan aktif.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Oksigen",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "membantu",
+     "startMs": 660,
+     "endMs": 1360
+    },
+    {
+     "token": "tubuh",
+     "startMs": 1360,
+     "endMs": 1860
+    },
+    {
+     "token": "ikan",
+     "startMs": 1860,
+     "endMs": 2220
+    },
+    {
+     "token": "tetap",
+     "startMs": 2220,
+     "endMs": 2780
+    },
+    {
+     "token": "kuat",
+     "startMs": 2780,
+     "endMs": 3220
+    },
+    {
+     "token": "dan",
+     "startMs": 3220,
+     "endMs": 3360
+    },
+    {
+     "token": "aktif.",
+     "startMs": 3360,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Air keluar lagi dari celah tutup insang ikan.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Air",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "keluar",
+     "startMs": 420,
+     "endMs": 720
+    },
+    {
+     "token": "lagi",
+     "startMs": 720,
+     "endMs": 1200
+    },
+    {
+     "token": "dari",
+     "startMs": 1200,
+     "endMs": 1620
+    },
+    {
+     "token": "celah",
+     "startMs": 1620,
+     "endMs": 2240
+    },
+    {
+     "token": "tutup",
+     "startMs": 2240,
+     "endMs": 2620
+    },
+    {
+     "token": "insang",
+     "startMs": 2620,
+     "endMs": 3040
+    },
+    {
+     "token": "ikan.",
+     "startMs": 3040,
+     "endMs": 3460
+    }
+   ]
+  },
+  {
+   "text": "Tutup insang bergerak membuka dan menutup mengikuti aliran.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Tutup",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "insang",
+     "startMs": 380,
+     "endMs": 880
+    },
+    {
+     "token": "bergerak",
+     "startMs": 880,
+     "endMs": 1460
+    },
+    {
+     "token": "membuka",
+     "startMs": 1460,
+     "endMs": 2020
+    },
+    {
+     "token": "dan",
+     "startMs": 2020,
+     "endMs": 2340
+    },
+    {
+     "token": "menutup",
+     "startMs": 2340,
+     "endMs": 2980
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 2980,
+     "endMs": 3600
+    },
+    {
+     "token": "aliran.",
+     "startMs": 3600,
+     "endMs": 4080
+    }
+   ]
+  },
+  {
+   "text": "Karena itu, air akuarium harus bersih dan beroksigen.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Karena",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "itu,",
+     "startMs": 300,
+     "endMs": 780
+    },
+    {
+     "token": "air",
+     "startMs": 1200,
+     "endMs": 1400
+    },
+    {
+     "token": "akuarium",
+     "startMs": 1400,
+     "endMs": 1960
+    },
+    {
+     "token": "harus",
+     "startMs": 1960,
+     "endMs": 2380
+    },
+    {
+     "token": "bersih",
+     "startMs": 2380,
+     "endMs": 3100
+    },
+    {
+     "token": "dan",
+     "startMs": 3100,
+     "endMs": 3420
+    },
+    {
+     "token": "beroksigen.",
+     "startMs": 3420,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Nayla tersenyum, ikan bernapas dengan insang, bukan paru-paru.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Nayla",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 420,
+     "endMs": 1240
+    },
+    {
+     "token": "ikan",
+     "startMs": 1660,
+     "endMs": 2060
+    },
+    {
+     "token": "bernapas",
+     "startMs": 2060,
+     "endMs": 2740
+    },
+    {
+     "token": "dengan",
+     "startMs": 2740,
+     "endMs": 2960
+    },
+    {
+     "token": "insang,",
+     "startMs": 2960,
+     "endMs": 3720
+    },
+    {
+     "token": "bukan",
+     "startMs": 3720,
+     "endMs": 4320
+    },
+    {
+     "token": "paru-paru.",
+     "startMs": 4320,
+     "endMs": 5100
+    }
+   ]
+  }
+ ]
+}

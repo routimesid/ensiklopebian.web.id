@@ -1,0 +1,505 @@
+{
+ "version": 1,
+ "id": "berbagi-mainan",
+ "title": "Berbagi Mainan",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Bimo membawa truk merah kesayangannya ke taman pagi ini.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Bimo",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "membawa",
+     "startMs": 500,
+     "endMs": 1040
+    },
+    {
+     "token": "truk",
+     "startMs": 1040,
+     "endMs": 1420
+    },
+    {
+     "token": "merah",
+     "startMs": 1420,
+     "endMs": 1840
+    },
+    {
+     "token": "kesayangannya",
+     "startMs": 1840,
+     "endMs": 2580
+    },
+    {
+     "token": "ke",
+     "startMs": 2580,
+     "endMs": 2840
+    },
+    {
+     "token": "taman",
+     "startMs": 2840,
+     "endMs": 3300
+    },
+    {
+     "token": "pagi",
+     "startMs": 3300,
+     "endMs": 3780
+    },
+    {
+     "token": "ini.",
+     "startMs": 3780,
+     "endMs": 4020
+    }
+   ]
+  },
+  {
+   "text": "Di taman, Dimas melihat truk itu dengan mata berbinar.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "taman,",
+     "startMs": 300,
+     "endMs": 780
+    },
+    {
+     "token": "Dimas",
+     "startMs": 1380,
+     "endMs": 1720
+    },
+    {
+     "token": "melihat",
+     "startMs": 1720,
+     "endMs": 2120
+    },
+    {
+     "token": "truk",
+     "startMs": 2120,
+     "endMs": 2440
+    },
+    {
+     "token": "itu",
+     "startMs": 2440,
+     "endMs": 2780
+    },
+    {
+     "token": "dengan",
+     "startMs": 2780,
+     "endMs": 3120
+    },
+    {
+     "token": "mata",
+     "startMs": 3120,
+     "endMs": 3780
+    },
+    {
+     "token": "berbinar.",
+     "startMs": 3780,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "“Boleh aku ikut bermain?” tanya Dimas sambil tersenyum malu.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Boleh",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "aku",
+     "startMs": 520,
+     "endMs": 760
+    },
+    {
+     "token": "ikut",
+     "startMs": 760,
+     "endMs": 1120
+    },
+    {
+     "token": "bermain?”",
+     "startMs": 1120,
+     "endMs": 1640
+    },
+    {
+     "token": "tanya",
+     "startMs": 2120,
+     "endMs": 2480
+    },
+    {
+     "token": "Dimas",
+     "startMs": 2480,
+     "endMs": 3100
+    },
+    {
+     "token": "sambil",
+     "startMs": 3100,
+     "endMs": 3620
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 3620,
+     "endMs": 4220
+    },
+    {
+     "token": "malu.",
+     "startMs": 4220,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Bimo memeluk truknya. Ia masih ingin bermain sendiri dulu.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Bimo",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "memeluk",
+     "startMs": 440,
+     "endMs": 960
+    },
+    {
+     "token": "truknya.",
+     "startMs": 960,
+     "endMs": 1400
+    },
+    {
+     "token": "Ia",
+     "startMs": 1940,
+     "endMs": 2280
+    },
+    {
+     "token": "masih",
+     "startMs": 2280,
+     "endMs": 2920
+    },
+    {
+     "token": "ingin",
+     "startMs": 2920,
+     "endMs": 3360
+    },
+    {
+     "token": "bermain",
+     "startMs": 3360,
+     "endMs": 3680
+    },
+    {
+     "token": "sendiri",
+     "startMs": 3680,
+     "endMs": 4080
+    },
+    {
+     "token": "dulu.",
+     "startMs": 4080,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Dimas duduk diam. Tangannya kosong, wajahnya tampak sedih.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Dimas",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "duduk",
+     "startMs": 520,
+     "endMs": 920
+    },
+    {
+     "token": "diam.",
+     "startMs": 920,
+     "endMs": 1220
+    },
+    {
+     "token": "Tangannya",
+     "startMs": 1680,
+     "endMs": 2060
+    },
+    {
+     "token": "kosong,",
+     "startMs": 2060,
+     "endMs": 2900
+    },
+    {
+     "token": "wajahnya",
+     "startMs": 3120,
+     "endMs": 3760
+    },
+    {
+     "token": "tampak",
+     "startMs": 3760,
+     "endMs": 4340
+    },
+    {
+     "token": "sedih.",
+     "startMs": 4340,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Bimo melihat Dimas, lalu hatinya terasa tidak enak.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Bimo",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "melihat",
+     "startMs": 460,
+     "endMs": 1120
+    },
+    {
+     "token": "Dimas,",
+     "startMs": 1120,
+     "endMs": 1760
+    },
+    {
+     "token": "lalu",
+     "startMs": 2020,
+     "endMs": 2340
+    },
+    {
+     "token": "hatinya",
+     "startMs": 2340,
+     "endMs": 3100
+    },
+    {
+     "token": "terasa",
+     "startMs": 3100,
+     "endMs": 3540
+    },
+    {
+     "token": "tidak",
+     "startMs": 3540,
+     "endMs": 4180
+    },
+    {
+     "token": "enak.",
+     "startMs": 4180,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "“Ayo, kita angkut daun bersama!” kata Bimo ceria.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "“Ayo,",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "kita",
+     "startMs": 480,
+     "endMs": 980
+    },
+    {
+     "token": "angkut",
+     "startMs": 980,
+     "endMs": 1620
+    },
+    {
+     "token": "daun",
+     "startMs": 1620,
+     "endMs": 1840
+    },
+    {
+     "token": "bersama!”",
+     "startMs": 1840,
+     "endMs": 2520
+    },
+    {
+     "token": "kata",
+     "startMs": 2520,
+     "endMs": 3080
+    },
+    {
+     "token": "Bimo",
+     "startMs": 3080,
+     "endMs": 3580
+    },
+    {
+     "token": "ceria.",
+     "startMs": 3580,
+     "endMs": 4100
+    }
+   ]
+  },
+  {
+   "text": "Bimo mendorong truk, Dimas memasukkan daun kering ke baknya.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Bimo",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "mendorong",
+     "startMs": 540,
+     "endMs": 1020
+    },
+    {
+     "token": "truk,",
+     "startMs": 1020,
+     "endMs": 1480
+    },
+    {
+     "token": "Dimas",
+     "startMs": 1960,
+     "endMs": 2340
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 2340,
+     "endMs": 2940
+    },
+    {
+     "token": "daun",
+     "startMs": 2940,
+     "endMs": 3330
+    },
+    {
+     "token": "kering",
+     "startMs": 3330,
+     "endMs": 3720
+    },
+    {
+     "token": "ke",
+     "startMs": 3720,
+     "endMs": 4080
+    },
+    {
+     "token": "baknya.",
+     "startMs": 4080,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Truk merah melaju, mereka tertawa sambil bergantian mendorongnya.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Truk",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "merah",
+     "startMs": 280,
+     "endMs": 560
+    },
+    {
+     "token": "melaju,",
+     "startMs": 560,
+     "endMs": 1300
+    },
+    {
+     "token": "mereka",
+     "startMs": 1600,
+     "endMs": 1780
+    },
+    {
+     "token": "tertawa",
+     "startMs": 1780,
+     "endMs": 2540
+    },
+    {
+     "token": "sambil",
+     "startMs": 2540,
+     "endMs": 3100
+    },
+    {
+     "token": "bergantian",
+     "startMs": 3100,
+     "endMs": 3740
+    },
+    {
+     "token": "mendorongnya.",
+     "startMs": 3740,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Berbagi mainan membuat bermain bersama jauh lebih seru.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Berbagi",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "mainan",
+     "startMs": 640,
+     "endMs": 1240
+    },
+    {
+     "token": "membuat",
+     "startMs": 1240,
+     "endMs": 1740
+    },
+    {
+     "token": "bermain",
+     "startMs": 1740,
+     "endMs": 2360
+    },
+    {
+     "token": "bersama",
+     "startMs": 2360,
+     "endMs": 2900
+    },
+    {
+     "token": "jauh",
+     "startMs": 2900,
+     "endMs": 3740
+    },
+    {
+     "token": "lebih",
+     "startMs": 3740,
+     "endMs": 3840
+    },
+    {
+     "token": "seru.",
+     "startMs": 3840,
+     "endMs": 4240
+    }
+   ]
+  }
+ ]
+}
