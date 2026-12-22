@@ -1,0 +1,724 @@
+{
+ "version": 1,
+ "id": "tikus-kecil-dan-singa",
+ "title": "Tikus Kecil dan Singa",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di tepi hutan yang cerah, hiduplah seekor tikus kecil yang lincah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "tepi",
+     "startMs": 320,
+     "endMs": 740
+    },
+    {
+     "token": "hutan",
+     "startMs": 740,
+     "endMs": 1080
+    },
+    {
+     "token": "yang",
+     "startMs": 1080,
+     "endMs": 1280
+    },
+    {
+     "token": "cerah,",
+     "startMs": 1280,
+     "endMs": 1880
+    },
+    {
+     "token": "hiduplah",
+     "startMs": 2260,
+     "endMs": 2720
+    },
+    {
+     "token": "seekor",
+     "startMs": 2720,
+     "endMs": 2920
+    },
+    {
+     "token": "tikus",
+     "startMs": 2920,
+     "endMs": 3880
+    },
+    {
+     "token": "kecil",
+     "startMs": 3880,
+     "endMs": 4260
+    },
+    {
+     "token": "yang",
+     "startMs": 4260,
+     "endMs": 4440
+    },
+    {
+     "token": "lincah.",
+     "startMs": 4440,
+     "endMs": 4940
+    }
+   ]
+  },
+  {
+   "text": "Singa besar tidur nyenyak di bawah pohon akasia yang rindang.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Singa",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "besar",
+     "startMs": 440,
+     "endMs": 780
+    },
+    {
+     "token": "tidur",
+     "startMs": 780,
+     "endMs": 1720
+    },
+    {
+     "token": "nyenyak",
+     "startMs": 1720,
+     "endMs": 2140
+    },
+    {
+     "token": "di",
+     "startMs": 2140,
+     "endMs": 2360
+    },
+    {
+     "token": "bawah",
+     "startMs": 2360,
+     "endMs": 2720
+    },
+    {
+     "token": "pohon",
+     "startMs": 2720,
+     "endMs": 3040
+    },
+    {
+     "token": "akasia",
+     "startMs": 3040,
+     "endMs": 3620
+    },
+    {
+     "token": "yang",
+     "startMs": 3620,
+     "endMs": 3900
+    },
+    {
+     "token": "rindang.",
+     "startMs": 3900,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Tikus berlari melewati rumput, lalu tanpa sengaja menyentuh hidung singa.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Tikus",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "berlari",
+     "startMs": 460,
+     "endMs": 1060
+    },
+    {
+     "token": "melewati",
+     "startMs": 1060,
+     "endMs": 1520
+    },
+    {
+     "token": "rumput,",
+     "startMs": 1520,
+     "endMs": 2080
+    },
+    {
+     "token": "lalu",
+     "startMs": 2280,
+     "endMs": 2740
+    },
+    {
+     "token": "tanpa",
+     "startMs": 2740,
+     "endMs": 3380
+    },
+    {
+     "token": "sengaja",
+     "startMs": 3380,
+     "endMs": 3860
+    },
+    {
+     "token": "menyentuh",
+     "startMs": 3860,
+     "endMs": 4580
+    },
+    {
+     "token": "hidung",
+     "startMs": 4580,
+     "endMs": 4940
+    },
+    {
+     "token": "singa.",
+     "startMs": 4940,
+     "endMs": 5440
+    }
+   ]
+  },
+  {
+   "text": "Singa membuka mata. “Siapa yang mengganggu tidurku?” tanyanya dengan suara berat.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Singa",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "membuka",
+     "startMs": 480,
+     "endMs": 820
+    },
+    {
+     "token": "mata.",
+     "startMs": 820,
+     "endMs": 1200
+    },
+    {
+     "token": "“Siapa",
+     "startMs": 1800,
+     "endMs": 2280
+    },
+    {
+     "token": "yang",
+     "startMs": 2280,
+     "endMs": 2500
+    },
+    {
+     "token": "mengganggu",
+     "startMs": 2500,
+     "endMs": 2980
+    },
+    {
+     "token": "tidurku?”",
+     "startMs": 2980,
+     "endMs": 3540
+    },
+    {
+     "token": "tanyanya",
+     "startMs": 4060,
+     "endMs": 4520
+    },
+    {
+     "token": "dengan",
+     "startMs": 4520,
+     "endMs": 4840
+    },
+    {
+     "token": "suara",
+     "startMs": 4840,
+     "endMs": 5320
+    },
+    {
+     "token": "berat.",
+     "startMs": 5320,
+     "endMs": 5860
+    }
+   ]
+  },
+  {
+   "text": "Tikus gemetar. “Maafkan aku. Suatu hari, aku mungkin bisa menolongmu.”",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Tikus",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "gemetar.",
+     "startMs": 440,
+     "endMs": 1200
+    },
+    {
+     "token": "“Maafkan",
+     "startMs": 1680,
+     "endMs": 2300
+    },
+    {
+     "token": "aku.",
+     "startMs": 2300,
+     "endMs": 2700
+    },
+    {
+     "token": "Suatu",
+     "startMs": 2700,
+     "endMs": 3620
+    },
+    {
+     "token": "hari,",
+     "startMs": 3620,
+     "endMs": 3980
+    },
+    {
+     "token": "aku",
+     "startMs": 3980,
+     "endMs": 4600
+    },
+    {
+     "token": "mungkin",
+     "startMs": 4600,
+     "endMs": 4880
+    },
+    {
+     "token": "bisa",
+     "startMs": 4880,
+     "endMs": 5240
+    },
+    {
+     "token": "menolongmu.”",
+     "startMs": 5240,
+     "endMs": 6000
+    }
+   ]
+  },
+  {
+   "text": "Singa tersenyum geli, lalu membiarkan tikus kecil itu pergi dengan selamat.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Singa",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 480,
+     "endMs": 1060
+    },
+    {
+     "token": "geli,",
+     "startMs": 1060,
+     "endMs": 1460
+    },
+    {
+     "token": "lalu",
+     "startMs": 1860,
+     "endMs": 2160
+    },
+    {
+     "token": "membiarkan",
+     "startMs": 2160,
+     "endMs": 2740
+    },
+    {
+     "token": "tikus",
+     "startMs": 2740,
+     "endMs": 3240
+    },
+    {
+     "token": "kecil",
+     "startMs": 3240,
+     "endMs": 3580
+    },
+    {
+     "token": "itu",
+     "startMs": 3580,
+     "endMs": 3780
+    },
+    {
+     "token": "pergi",
+     "startMs": 3780,
+     "endMs": 4160
+    },
+    {
+     "token": "dengan",
+     "startMs": 4160,
+     "endMs": 4480
+    },
+    {
+     "token": "selamat.",
+     "startMs": 4480,
+     "endMs": 5060
+    }
+   ]
+  },
+  {
+   "text": "Beberapa hari kemudian, singa terjerat jaring tali cokelat yang kuat.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Beberapa",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "hari",
+     "startMs": 480,
+     "endMs": 760
+    },
+    {
+     "token": "kemudian,",
+     "startMs": 760,
+     "endMs": 1480
+    },
+    {
+     "token": "singa",
+     "startMs": 1900,
+     "endMs": 2280
+    },
+    {
+     "token": "terjerat",
+     "startMs": 2280,
+     "endMs": 3080
+    },
+    {
+     "token": "jaring",
+     "startMs": 3080,
+     "endMs": 3400
+    },
+    {
+     "token": "tali",
+     "startMs": 3400,
+     "endMs": 3820
+    },
+    {
+     "token": "cokelat",
+     "startMs": 3820,
+     "endMs": 4120
+    },
+    {
+     "token": "yang",
+     "startMs": 4120,
+     "endMs": 4400
+    },
+    {
+     "token": "kuat.",
+     "startMs": 4400,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Singa mengaum meminta tolong, tetapi jaring tetap mengikat tubuh dan kakinya.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Singa",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "mengaum",
+     "startMs": 520,
+     "endMs": 1020
+    },
+    {
+     "token": "meminta",
+     "startMs": 1020,
+     "endMs": 1500
+    },
+    {
+     "token": "tolong,",
+     "startMs": 1500,
+     "endMs": 2100
+    },
+    {
+     "token": "tetapi",
+     "startMs": 2100,
+     "endMs": 2700
+    },
+    {
+     "token": "jaring",
+     "startMs": 2700,
+     "endMs": 3440
+    },
+    {
+     "token": "tetap",
+     "startMs": 3440,
+     "endMs": 4120
+    },
+    {
+     "token": "mengikat",
+     "startMs": 4120,
+     "endMs": 4660
+    },
+    {
+     "token": "tubuh",
+     "startMs": 4660,
+     "endMs": 5020
+    },
+    {
+     "token": "dan",
+     "startMs": 5020,
+     "endMs": 5180
+    },
+    {
+     "token": "kakinya.",
+     "startMs": 5180,
+     "endMs": 5760
+    }
+   ]
+  },
+  {
+   "text": "Tikus mendengar auman itu, lalu berlari cepat menuju suara singa.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Tikus",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "mendengar",
+     "startMs": 420,
+     "endMs": 1080
+    },
+    {
+     "token": "auman",
+     "startMs": 1080,
+     "endMs": 1460
+    },
+    {
+     "token": "itu,",
+     "startMs": 1460,
+     "endMs": 1840
+    },
+    {
+     "token": "lalu",
+     "startMs": 2040,
+     "endMs": 2420
+    },
+    {
+     "token": "berlari",
+     "startMs": 2420,
+     "endMs": 3260
+    },
+    {
+     "token": "cepat",
+     "startMs": 3260,
+     "endMs": 3740
+    },
+    {
+     "token": "menuju",
+     "startMs": 3740,
+     "endMs": 4120
+    },
+    {
+     "token": "suara",
+     "startMs": 4120,
+     "endMs": 4480
+    },
+    {
+     "token": "singa.",
+     "startMs": 4480,
+     "endMs": 4940
+    }
+   ]
+  },
+  {
+   "text": "Tikus menggigit tali jaring satu demi satu dengan gigi kecilnya.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Tikus",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "menggigit",
+     "startMs": 480,
+     "endMs": 1160
+    },
+    {
+     "token": "tali",
+     "startMs": 1160,
+     "endMs": 1480
+    },
+    {
+     "token": "jaring",
+     "startMs": 1480,
+     "endMs": 1800
+    },
+    {
+     "token": "satu",
+     "startMs": 1800,
+     "endMs": 2340
+    },
+    {
+     "token": "demi",
+     "startMs": 2340,
+     "endMs": 2600
+    },
+    {
+     "token": "satu",
+     "startMs": 2600,
+     "endMs": 3020
+    },
+    {
+     "token": "dengan",
+     "startMs": 3020,
+     "endMs": 3540
+    },
+    {
+     "token": "gigi",
+     "startMs": 3540,
+     "endMs": 4180
+    },
+    {
+     "token": "kecilnya.",
+     "startMs": 4180,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Akhirnya jaring terlepas. “Terima kasih, teman kecilku yang berani,” kata singa.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Akhirnya",
+     "startMs": 0,
+     "endMs": 780
+    },
+    {
+     "token": "jaring",
+     "startMs": 780,
+     "endMs": 1360
+    },
+    {
+     "token": "terlepas.",
+     "startMs": 1360,
+     "endMs": 1980
+    },
+    {
+     "token": "“Terima",
+     "startMs": 2780,
+     "endMs": 3040
+    },
+    {
+     "token": "kasih,",
+     "startMs": 3040,
+     "endMs": 3380
+    },
+    {
+     "token": "teman",
+     "startMs": 3380,
+     "endMs": 3840
+    },
+    {
+     "token": "kecilku",
+     "startMs": 3840,
+     "endMs": 4320
+    },
+    {
+     "token": "yang",
+     "startMs": 4320,
+     "endMs": 4460
+    },
+    {
+     "token": "berani,”",
+     "startMs": 4460,
+     "endMs": 4900
+    },
+    {
+     "token": "kata",
+     "startMs": 5280,
+     "endMs": 5490
+    },
+    {
+     "token": "singa.",
+     "startMs": 5490,
+     "endMs": 5700
+    }
+   ]
+  },
+  {
+   "text": "Singa dan tikus tersenyum. Kebaikan kecil pun bisa menolong teman besar.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Singa",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "dan",
+     "startMs": 480,
+     "endMs": 660
+    },
+    {
+     "token": "tikus",
+     "startMs": 660,
+     "endMs": 1060
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 1060,
+     "endMs": 1720
+    },
+    {
+     "token": "Kebaikan",
+     "startMs": 2220,
+     "endMs": 2600
+    },
+    {
+     "token": "kecil",
+     "startMs": 2600,
+     "endMs": 2980
+    },
+    {
+     "token": "pun",
+     "startMs": 2980,
+     "endMs": 3300
+    },
+    {
+     "token": "bisa",
+     "startMs": 3300,
+     "endMs": 3740
+    },
+    {
+     "token": "menolong",
+     "startMs": 3740,
+     "endMs": 4280
+    },
+    {
+     "token": "teman",
+     "startMs": 4280,
+     "endMs": 4560
+    },
+    {
+     "token": "besar.",
+     "startMs": 4560,
+     "endMs": 4900
+    }
+   ]
+  }
+ ]
+}

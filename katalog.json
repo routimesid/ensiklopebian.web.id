@@ -1800,6 +1800,18 @@
     "description": "Pagi ini Dinda membaca buku cerita bergambar di pojok kelas."
   },
   {
+    "code": "tikus-kecil-dan-singa",
+    "id": "tikus-kecil-dan-singa",
+    "title": "Tikus Kecil dan Singa",
+    "category": "dongeng",
+    "label": "Cerita Rakyat dan Dongeng",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2725273,
+    "durationMs": 66336,
+    "description": "Di tepi hutan yang cerah, hiduplah seekor tikus kecil yang lincah."
+  },
+  {
     "code": "timun-mas",
     "id": "timun-mas",
     "title": "Timun Mas",
