@@ -684,6 +684,18 @@
     "description": "Sakina dan Naufal membawa layangan tosca-kuning ke lapangan festival."
   },
   {
+    "code": "hari-pertama-sekolah-baru",
+    "id": "hari-pertama-sekolah-baru",
+    "title": "Hari Pertama Sekolah Baru",
+    "category": "bergambar",
+    "label": "Cerita Bergambar",
+    "cover": "cover.webp",
+    "pages": 11,
+    "bytes": 2319663,
+    "durationMs": 47352,
+    "description": "Bian berdiri di gerbang sekolah barunya pagi ini."
+  },
+  {
     "code": "hemat-air-di-keran",
     "id": "hemat-air-di-keran",
     "title": "Hemat Air di Keran",

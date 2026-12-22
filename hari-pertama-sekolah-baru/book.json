@@ -1,0 +1,537 @@
+{
+ "version": 1,
+ "id": "hari-pertama-sekolah-baru",
+ "title": "Hari Pertama Sekolah Baru",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Bian berdiri di gerbang sekolah barunya pagi ini.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Bian",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "berdiri",
+     "startMs": 460,
+     "endMs": 1020
+    },
+    {
+     "token": "di",
+     "startMs": 1020,
+     "endMs": 1260
+    },
+    {
+     "token": "gerbang",
+     "startMs": 1260,
+     "endMs": 1720
+    },
+    {
+     "token": "sekolah",
+     "startMs": 1720,
+     "endMs": 2140
+    },
+    {
+     "token": "barunya",
+     "startMs": 2140,
+     "endMs": 2580
+    },
+    {
+     "token": "pagi",
+     "startMs": 2580,
+     "endMs": 3000
+    },
+    {
+     "token": "ini.",
+     "startMs": 3000,
+     "endMs": 3240
+    }
+   ]
+  },
+  {
+   "text": "Kedua tangannya memegang tali tas biru erat-erat sekali.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Kedua",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "tangannya",
+     "startMs": 400,
+     "endMs": 1000
+    },
+    {
+     "token": "memegang",
+     "startMs": 1000,
+     "endMs": 1740
+    },
+    {
+     "token": "tali",
+     "startMs": 1740,
+     "endMs": 2100
+    },
+    {
+     "token": "tas",
+     "startMs": 2100,
+     "endMs": 2460
+    },
+    {
+     "token": "biru",
+     "startMs": 2460,
+     "endMs": 3080
+    },
+    {
+     "token": "erat-erat",
+     "startMs": 3080,
+     "endMs": 3800
+    },
+    {
+     "token": "sekali.",
+     "startMs": 3800,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Ibu melambai sambil tersenyum hangat dari dekat gerbang sekolah.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "melambai",
+     "startMs": 420,
+     "endMs": 1220
+    },
+    {
+     "token": "sambil",
+     "startMs": 1380,
+     "endMs": 1840
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 1840,
+     "endMs": 2380
+    },
+    {
+     "token": "hangat",
+     "startMs": 2380,
+     "endMs": 2920
+    },
+    {
+     "token": "dari",
+     "startMs": 2920,
+     "endMs": 3220
+    },
+    {
+     "token": "dekat",
+     "startMs": 3220,
+     "endMs": 3680
+    },
+    {
+     "token": "gerbang",
+     "startMs": 3680,
+     "endMs": 4020
+    },
+    {
+     "token": "sekolah.",
+     "startMs": 4020,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Bu Guru menyambut Bian dengan ramah di depan kelas.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Bu",
+     "startMs": 0,
+     "endMs": 330
+    },
+    {
+     "token": "Guru",
+     "startMs": 330,
+     "endMs": 660
+    },
+    {
+     "token": "menyambut",
+     "startMs": 660,
+     "endMs": 1340
+    },
+    {
+     "token": "Bian",
+     "startMs": 1340,
+     "endMs": 1660
+    },
+    {
+     "token": "dengan",
+     "startMs": 1660,
+     "endMs": 1920
+    },
+    {
+     "token": "ramah",
+     "startMs": 1920,
+     "endMs": 2520
+    },
+    {
+     "token": "di",
+     "startMs": 2520,
+     "endMs": 2780
+    },
+    {
+     "token": "depan",
+     "startMs": 2780,
+     "endMs": 3060
+    },
+    {
+     "token": "kelas.",
+     "startMs": 3060,
+     "endMs": 3400
+    }
+   ]
+  },
+  {
+   "text": "Di dalam kelas, banyak wajah baru menatap Bian.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "dalam",
+     "startMs": 320,
+     "endMs": 660
+    },
+    {
+     "token": "kelas,",
+     "startMs": 660,
+     "endMs": 1380
+    },
+    {
+     "token": "banyak",
+     "startMs": 1760,
+     "endMs": 2100
+    },
+    {
+     "token": "wajah",
+     "startMs": 2100,
+     "endMs": 2600
+    },
+    {
+     "token": "baru",
+     "startMs": 2600,
+     "endMs": 3000
+    },
+    {
+     "token": "menatap",
+     "startMs": 3000,
+     "endMs": 3840
+    },
+    {
+     "token": "Bian.",
+     "startMs": 3840,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "“Duduk di sini saja, Bian,” kata Nara ramah.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "“Duduk",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "di",
+     "startMs": 480,
+     "endMs": 640
+    },
+    {
+     "token": "sini",
+     "startMs": 640,
+     "endMs": 1000
+    },
+    {
+     "token": "saja,",
+     "startMs": 1000,
+     "endMs": 1400
+    },
+    {
+     "token": "Bian,”",
+     "startMs": 1760,
+     "endMs": 1960
+    },
+    {
+     "token": "kata",
+     "startMs": 2360,
+     "endMs": 2840
+    },
+    {
+     "token": "Nara",
+     "startMs": 2840,
+     "endMs": 3500
+    },
+    {
+     "token": "ramah.",
+     "startMs": 3500,
+     "endMs": 3900
+    }
+   ]
+  },
+  {
+   "text": "Nara berhijab putih duduk di bangku sebelah Bian.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Nara",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "berhijab",
+     "startMs": 520,
+     "endMs": 1080
+    },
+    {
+     "token": "putih",
+     "startMs": 1080,
+     "endMs": 1640
+    },
+    {
+     "token": "duduk",
+     "startMs": 1640,
+     "endMs": 2500
+    },
+    {
+     "token": "di",
+     "startMs": 2500,
+     "endMs": 2660
+    },
+    {
+     "token": "bangku",
+     "startMs": 2660,
+     "endMs": 3280
+    },
+    {
+     "token": "sebelah",
+     "startMs": 3280,
+     "endMs": 3700
+    },
+    {
+     "token": "Bian.",
+     "startMs": 3700,
+     "endMs": 4080
+    }
+   ]
+  },
+  {
+   "text": "Mereka menggambar rumah dan pohon hijau bersama-sama di kelas.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Mereka",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "menggambar",
+     "startMs": 380,
+     "endMs": 1220
+    },
+    {
+     "token": "rumah",
+     "startMs": 1220,
+     "endMs": 1560
+    },
+    {
+     "token": "dan",
+     "startMs": 1560,
+     "endMs": 2040
+    },
+    {
+     "token": "pohon",
+     "startMs": 2040,
+     "endMs": 2520
+    },
+    {
+     "token": "hijau",
+     "startMs": 2520,
+     "endMs": 3040
+    },
+    {
+     "token": "bersama-sama",
+     "startMs": 3040,
+     "endMs": 3860
+    },
+    {
+     "token": "di",
+     "startMs": 3860,
+     "endMs": 4080
+    },
+    {
+     "token": "kelas.",
+     "startMs": 4080,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Saat istirahat, Nara mengajak Bian bermain bola.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "istirahat,",
+     "startMs": 440,
+     "endMs": 1100
+    },
+    {
+     "token": "Nara",
+     "startMs": 1340,
+     "endMs": 1720
+    },
+    {
+     "token": "mengajak",
+     "startMs": 1720,
+     "endMs": 2300
+    },
+    {
+     "token": "Bian",
+     "startMs": 2300,
+     "endMs": 2700
+    },
+    {
+     "token": "bermain",
+     "startMs": 2700,
+     "endMs": 3240
+    },
+    {
+     "token": "bola.",
+     "startMs": 3240,
+     "endMs": 3560
+    }
+   ]
+  },
+  {
+   "text": "Bian tertawa riang, rasa gugupnya perlahan mulai hilang.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Bian",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "tertawa",
+     "startMs": 440,
+     "endMs": 1260
+    },
+    {
+     "token": "riang,",
+     "startMs": 1260,
+     "endMs": 1660
+    },
+    {
+     "token": "rasa",
+     "startMs": 1660,
+     "endMs": 2320
+    },
+    {
+     "token": "gugupnya",
+     "startMs": 2320,
+     "endMs": 2980
+    },
+    {
+     "token": "perlahan",
+     "startMs": 2980,
+     "endMs": 3860
+    },
+    {
+     "token": "mulai",
+     "startMs": 3860,
+     "endMs": 4160
+    },
+    {
+     "token": "hilang.",
+     "startMs": 4160,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Pulang sekolah, Bian punya teman baru bernama Nara.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Pulang",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "sekolah,",
+     "startMs": 320,
+     "endMs": 880
+    },
+    {
+     "token": "Bian",
+     "startMs": 1240,
+     "endMs": 1500
+    },
+    {
+     "token": "punya",
+     "startMs": 1500,
+     "endMs": 1820
+    },
+    {
+     "token": "teman",
+     "startMs": 1820,
+     "endMs": 2240
+    },
+    {
+     "token": "baru",
+     "startMs": 2240,
+     "endMs": 2580
+    },
+    {
+     "token": "bernama",
+     "startMs": 2580,
+     "endMs": 3080
+    },
+    {
+     "token": "Nara.",
+     "startMs": 3080,
+     "endMs": 3640
+    }
+   ]
+  }
+ ]
+}
