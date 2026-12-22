@@ -1,0 +1,619 @@
+{
+ "version": 1,
+ "id": "joko-kendil",
+ "title": "Joko Kendil",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di desa dekat sawah hijau, hiduplah Joko Kendil yang mungil.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "desa",
+     "startMs": 340,
+     "endMs": 880
+    },
+    {
+     "token": "dekat",
+     "startMs": 880,
+     "endMs": 1160
+    },
+    {
+     "token": "sawah",
+     "startMs": 1160,
+     "endMs": 1420
+    },
+    {
+     "token": "hijau,",
+     "startMs": 1420,
+     "endMs": 2080
+    },
+    {
+     "token": "hiduplah",
+     "startMs": 2080,
+     "endMs": 2940
+    },
+    {
+     "token": "Joko",
+     "startMs": 2940,
+     "endMs": 3420
+    },
+    {
+     "token": "Kendil",
+     "startMs": 3420,
+     "endMs": 4020
+    },
+    {
+     "token": "yang",
+     "startMs": 4020,
+     "endMs": 4180
+    },
+    {
+     "token": "mungil.",
+     "startMs": 4180,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Ratri senang bermain bersama Joko di jalan desa.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ratri",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "senang",
+     "startMs": 600,
+     "endMs": 1240
+    },
+    {
+     "token": "bermain",
+     "startMs": 1240,
+     "endMs": 1600
+    },
+    {
+     "token": "bersama",
+     "startMs": 1600,
+     "endMs": 1980
+    },
+    {
+     "token": "Joko",
+     "startMs": 1980,
+     "endMs": 2400
+    },
+    {
+     "token": "di",
+     "startMs": 2400,
+     "endMs": 2780
+    },
+    {
+     "token": "jalan",
+     "startMs": 2780,
+     "endMs": 3200
+    },
+    {
+     "token": "desa.",
+     "startMs": 3200,
+     "endMs": 3620
+    }
+   ]
+  },
+  {
+   "text": "Suatu pagi, air parit berhenti mengalir ke sawah.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Suatu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "pagi,",
+     "startMs": 380,
+     "endMs": 1040
+    },
+    {
+     "token": "air",
+     "startMs": 1340,
+     "endMs": 1520
+    },
+    {
+     "token": "parit",
+     "startMs": 1520,
+     "endMs": 2000
+    },
+    {
+     "token": "berhenti",
+     "startMs": 2000,
+     "endMs": 2800
+    },
+    {
+     "token": "mengalir",
+     "startMs": 2800,
+     "endMs": 3500
+    },
+    {
+     "token": "ke",
+     "startMs": 3500,
+     "endMs": 3640
+    },
+    {
+     "token": "sawah.",
+     "startMs": 3640,
+     "endMs": 4060
+    }
+   ]
+  },
+  {
+   "text": "Daun padi mulai layu, warga desa tampak cemas.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Daun",
+     "startMs": 0,
+     "endMs": 450
+    },
+    {
+     "token": "padi",
+     "startMs": 450,
+     "endMs": 900
+    },
+    {
+     "token": "mulai",
+     "startMs": 900,
+     "endMs": 1240
+    },
+    {
+     "token": "layu,",
+     "startMs": 1240,
+     "endMs": 1840
+    },
+    {
+     "token": "warga",
+     "startMs": 2260,
+     "endMs": 2580
+    },
+    {
+     "token": "desa",
+     "startMs": 2580,
+     "endMs": 3180
+    },
+    {
+     "token": "tampak",
+     "startMs": 3180,
+     "endMs": 3740
+    },
+    {
+     "token": "cemas.",
+     "startMs": 3740,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Joko mendengar bunyi gemericik pelan di bawah jembatan bambu.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Joko",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "mendengar",
+     "startMs": 580,
+     "endMs": 1240
+    },
+    {
+     "token": "bunyi",
+     "startMs": 1240,
+     "endMs": 1860
+    },
+    {
+     "token": "gemericik",
+     "startMs": 1860,
+     "endMs": 2500
+    },
+    {
+     "token": "pelan",
+     "startMs": 2500,
+     "endMs": 3000
+    },
+    {
+     "token": "di",
+     "startMs": 3000,
+     "endMs": 3160
+    },
+    {
+     "token": "bawah",
+     "startMs": 3160,
+     "endMs": 3620
+    },
+    {
+     "token": "jembatan",
+     "startMs": 3620,
+     "endMs": 4060
+    },
+    {
+     "token": "bambu.",
+     "startMs": 4060,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "“Mungkin ada yang menyumbat air,” kata Joko sambil menunjuk.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "“Mungkin",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "ada",
+     "startMs": 520,
+     "endMs": 1140
+    },
+    {
+     "token": "yang",
+     "startMs": 1140,
+     "endMs": 1400
+    },
+    {
+     "token": "menyumbat",
+     "startMs": 1400,
+     "endMs": 1940
+    },
+    {
+     "token": "air,”",
+     "startMs": 1940,
+     "endMs": 2380
+    },
+    {
+     "token": "kata",
+     "startMs": 2760,
+     "endMs": 3060
+    },
+    {
+     "token": "Joko",
+     "startMs": 3060,
+     "endMs": 3580
+    },
+    {
+     "token": "sambil",
+     "startMs": 3580,
+     "endMs": 4140
+    },
+    {
+     "token": "menunjuk.",
+     "startMs": 4140,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "Orang dewasa terlalu besar, tetapi Joko bisa masuk hati-hati.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Orang",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "dewasa",
+     "startMs": 340,
+     "endMs": 960
+    },
+    {
+     "token": "terlalu",
+     "startMs": 960,
+     "endMs": 1500
+    },
+    {
+     "token": "besar,",
+     "startMs": 1500,
+     "endMs": 1920
+    },
+    {
+     "token": "tetapi",
+     "startMs": 2320,
+     "endMs": 2700
+    },
+    {
+     "token": "Joko",
+     "startMs": 2700,
+     "endMs": 3380
+    },
+    {
+     "token": "bisa",
+     "startMs": 3380,
+     "endMs": 3660
+    },
+    {
+     "token": "masuk",
+     "startMs": 3660,
+     "endMs": 4060
+    },
+    {
+     "token": "hati-hati.",
+     "startMs": 4060,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Di dalam celah, ranting dan daun menutup lubang air.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 220
+    },
+    {
+     "token": "dalam",
+     "startMs": 220,
+     "endMs": 440
+    },
+    {
+     "token": "celah,",
+     "startMs": 440,
+     "endMs": 1040
+    },
+    {
+     "token": "ranting",
+     "startMs": 1480,
+     "endMs": 1900
+    },
+    {
+     "token": "dan",
+     "startMs": 1900,
+     "endMs": 2280
+    },
+    {
+     "token": "daun",
+     "startMs": 2280,
+     "endMs": 2820
+    },
+    {
+     "token": "menutup",
+     "startMs": 2820,
+     "endMs": 3680
+    },
+    {
+     "token": "lubang",
+     "startMs": 3680,
+     "endMs": 3980
+    },
+    {
+     "token": "air.",
+     "startMs": 3980,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Joko mengikatkan tali merah pada ranting yang paling besar.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Joko",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "mengikatkan",
+     "startMs": 440,
+     "endMs": 1080
+    },
+    {
+     "token": "tali",
+     "startMs": 1080,
+     "endMs": 1620
+    },
+    {
+     "token": "merah",
+     "startMs": 1620,
+     "endMs": 2160
+    },
+    {
+     "token": "pada",
+     "startMs": 2160,
+     "endMs": 2460
+    },
+    {
+     "token": "ranting",
+     "startMs": 2460,
+     "endMs": 3180
+    },
+    {
+     "token": "yang",
+     "startMs": 3180,
+     "endMs": 3300
+    },
+    {
+     "token": "paling",
+     "startMs": 3300,
+     "endMs": 3780
+    },
+    {
+     "token": "besar.",
+     "startMs": 3780,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Warga menarik tali bersama-sama, ranting pun terangkat perlahan.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Warga",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "menarik",
+     "startMs": 500,
+     "endMs": 1140
+    },
+    {
+     "token": "tali",
+     "startMs": 1140,
+     "endMs": 1420
+    },
+    {
+     "token": "bersama-sama,",
+     "startMs": 1420,
+     "endMs": 2200
+    },
+    {
+     "token": "ranting",
+     "startMs": 2200,
+     "endMs": 3180
+    },
+    {
+     "token": "pun",
+     "startMs": 3180,
+     "endMs": 3500
+    },
+    {
+     "token": "terangkat",
+     "startMs": 3500,
+     "endMs": 4260
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 4260,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Air mengalir lagi, membasahi parit dan sawah yang haus.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Air",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "mengalir",
+     "startMs": 340,
+     "endMs": 960
+    },
+    {
+     "token": "lagi,",
+     "startMs": 960,
+     "endMs": 1340
+    },
+    {
+     "token": "membasahi",
+     "startMs": 1820,
+     "endMs": 2400
+    },
+    {
+     "token": "parit",
+     "startMs": 2400,
+     "endMs": 3120
+    },
+    {
+     "token": "dan",
+     "startMs": 3120,
+     "endMs": 3420
+    },
+    {
+     "token": "sawah",
+     "startMs": 3420,
+     "endMs": 3960
+    },
+    {
+     "token": "yang",
+     "startMs": 3960,
+     "endMs": 4140
+    },
+    {
+     "token": "haus.",
+     "startMs": 4140,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Joko tersenyum. “Tubuh kecil pun bisa menolong dengan berani.”",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Joko",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 380,
+     "endMs": 1000
+    },
+    {
+     "token": "“Tubuh",
+     "startMs": 1660,
+     "endMs": 2060
+    },
+    {
+     "token": "kecil",
+     "startMs": 2060,
+     "endMs": 2340
+    },
+    {
+     "token": "pun",
+     "startMs": 2340,
+     "endMs": 2660
+    },
+    {
+     "token": "bisa",
+     "startMs": 2660,
+     "endMs": 3060
+    },
+    {
+     "token": "menolong",
+     "startMs": 3060,
+     "endMs": 3760
+    },
+    {
+     "token": "dengan",
+     "startMs": 3760,
+     "endMs": 4020
+    },
+    {
+     "token": "berani.”",
+     "startMs": 4020,
+     "endMs": 4680
+    }
+   ]
+  }
+ ]
+}

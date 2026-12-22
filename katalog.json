@@ -792,6 +792,18 @@
     "description": "Dika melihat jaring berkilau di pagar bambu kebun."
   },
   {
+    "code": "joko-kendil",
+    "id": "joko-kendil",
+    "title": "Joko Kendil",
+    "category": "dongeng",
+    "label": "Cerita Rakyat dan Dongeng",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 3064658,
+    "durationMs": 57216,
+    "description": "Di desa dekat sawah hijau, hiduplah Joko Kendil yang mungil."
+  },
+  {
     "code": "jujur-itu-berani",
     "id": "jujur-itu-berani",
     "title": "Jujur Itu Berani",
