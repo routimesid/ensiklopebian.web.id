@@ -1308,6 +1308,18 @@
     "description": "Naila menatap gambar Ka'bah yang besar pada buku cerita bergambarnya."
   },
   {
+    "code": "nabi-musa-dan-laut-terbelah",
+    "id": "nabi-musa-dan-laut-terbelah",
+    "title": "Nabi Musa dan Laut Terbelah",
+    "category": "islam",
+    "label": "Anak Shaleh",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2542990,
+    "durationMs": 64368,
+    "description": "Lubna membuka buku kisah berwarna biru laut di dekat jendela kamarnya."
+  },
+  {
     "code": "nabi-yusuf-dan-mimpi-bintang",
     "id": "nabi-yusuf-dan-mimpi-bintang",
     "title": "Nabi Yusuf dan Mimpi Bintang",

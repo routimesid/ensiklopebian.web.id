@@ -1,0 +1,689 @@
+{
+ "version": 1,
+ "id": "nabi-musa-dan-laut-terbelah",
+ "title": "Nabi Musa dan Laut Terbelah",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Lubna membuka buku kisah berwarna biru laut di dekat jendela kamarnya.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Lubna",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "membuka",
+     "startMs": 500,
+     "endMs": 1040
+    },
+    {
+     "token": "buku",
+     "startMs": 1040,
+     "endMs": 1540
+    },
+    {
+     "token": "kisah",
+     "startMs": 1540,
+     "endMs": 2040
+    },
+    {
+     "token": "berwarna",
+     "startMs": 2040,
+     "endMs": 2580
+    },
+    {
+     "token": "biru",
+     "startMs": 2580,
+     "endMs": 3080
+    },
+    {
+     "token": "laut",
+     "startMs": 3080,
+     "endMs": 3340
+    },
+    {
+     "token": "di",
+     "startMs": 3340,
+     "endMs": 3720
+    },
+    {
+     "token": "dekat",
+     "startMs": 3720,
+     "endMs": 4140
+    },
+    {
+     "token": "jendela",
+     "startMs": 4140,
+     "endMs": 4540
+    },
+    {
+     "token": "kamarnya.",
+     "startMs": 4540,
+     "endMs": 5100
+    }
+   ]
+  },
+  {
+   "text": "Dahulu, Nabi Musa memimpin Bani Israil meninggalkan Mesir pada malam hari.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Dahulu,",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "Nabi",
+     "startMs": 940,
+     "endMs": 1160
+    },
+    {
+     "token": "Musa",
+     "startMs": 1160,
+     "endMs": 1620
+    },
+    {
+     "token": "memimpin",
+     "startMs": 1620,
+     "endMs": 2120
+    },
+    {
+     "token": "Bani",
+     "startMs": 2120,
+     "endMs": 2420
+    },
+    {
+     "token": "Israil",
+     "startMs": 2420,
+     "endMs": 2940
+    },
+    {
+     "token": "meninggalkan",
+     "startMs": 2940,
+     "endMs": 3820
+    },
+    {
+     "token": "Mesir",
+     "startMs": 3820,
+     "endMs": 4280
+    },
+    {
+     "token": "pada",
+     "startMs": 4280,
+     "endMs": 4580
+    },
+    {
+     "token": "malam",
+     "startMs": 4580,
+     "endMs": 5100
+    },
+    {
+     "token": "hari.",
+     "startMs": 5100,
+     "endMs": 5400
+    }
+   ]
+  },
+  {
+   "text": "Firaun dan tentaranya mengejar mereka dari belakang dengan tergesa-gesa.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Firaun",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "dan",
+     "startMs": 600,
+     "endMs": 900
+    },
+    {
+     "token": "tentaranya",
+     "startMs": 900,
+     "endMs": 1680
+    },
+    {
+     "token": "mengejar",
+     "startMs": 1680,
+     "endMs": 2460
+    },
+    {
+     "token": "mereka",
+     "startMs": 2460,
+     "endMs": 2680
+    },
+    {
+     "token": "dari",
+     "startMs": 2680,
+     "endMs": 3000
+    },
+    {
+     "token": "belakang",
+     "startMs": 3000,
+     "endMs": 3520
+    },
+    {
+     "token": "dengan",
+     "startMs": 3520,
+     "endMs": 3800
+    },
+    {
+     "token": "tergesa-gesa.",
+     "startMs": 3800,
+     "endMs": 5020
+    }
+   ]
+  },
+  {
+   "text": "Di depan mereka terbentang laut luas. Jalan lain tidak terlihat.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "depan",
+     "startMs": 320,
+     "endMs": 720
+    },
+    {
+     "token": "mereka",
+     "startMs": 720,
+     "endMs": 1120
+    },
+    {
+     "token": "terbentang",
+     "startMs": 1120,
+     "endMs": 2080
+    },
+    {
+     "token": "laut",
+     "startMs": 2080,
+     "endMs": 2440
+    },
+    {
+     "token": "luas.",
+     "startMs": 2440,
+     "endMs": 3080
+    },
+    {
+     "token": "Jalan",
+     "startMs": 3380,
+     "endMs": 3680
+    },
+    {
+     "token": "lain",
+     "startMs": 3680,
+     "endMs": 3980
+    },
+    {
+     "token": "tidak",
+     "startMs": 3980,
+     "endMs": 4420
+    },
+    {
+     "token": "terlihat.",
+     "startMs": 4420,
+     "endMs": 5020
+    }
+   ]
+  },
+  {
+   "text": "Pengikut Nabi Musa merasa takut. “Kita pasti tersusul!” kata mereka.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Pengikut",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "Nabi",
+     "startMs": 480,
+     "endMs": 700
+    },
+    {
+     "token": "Musa",
+     "startMs": 700,
+     "endMs": 1180
+    },
+    {
+     "token": "merasa",
+     "startMs": 1180,
+     "endMs": 1620
+    },
+    {
+     "token": "takut.",
+     "startMs": 1620,
+     "endMs": 2340
+    },
+    {
+     "token": "“Kita",
+     "startMs": 2600,
+     "endMs": 3100
+    },
+    {
+     "token": "pasti",
+     "startMs": 3100,
+     "endMs": 3640
+    },
+    {
+     "token": "tersusul!”",
+     "startMs": 3640,
+     "endMs": 4460
+    },
+    {
+     "token": "kata",
+     "startMs": 4680,
+     "endMs": 4980
+    },
+    {
+     "token": "mereka.",
+     "startMs": 4980,
+     "endMs": 5300
+    }
+   ]
+  },
+  {
+   "text": "Nabi Musa menjawab tenang, “Tidak. Tuhanku bersamaku dan akan memberi petunjuk.”",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Nabi",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "Musa",
+     "startMs": 320,
+     "endMs": 680
+    },
+    {
+     "token": "menjawab",
+     "startMs": 680,
+     "endMs": 1200
+    },
+    {
+     "token": "tenang,",
+     "startMs": 1200,
+     "endMs": 1640
+    },
+    {
+     "token": "“Tidak.",
+     "startMs": 2060,
+     "endMs": 2520
+    },
+    {
+     "token": "Tuhanku",
+     "startMs": 2980,
+     "endMs": 3460
+    },
+    {
+     "token": "bersamaku",
+     "startMs": 3460,
+     "endMs": 4140
+    },
+    {
+     "token": "dan",
+     "startMs": 4140,
+     "endMs": 4440
+    },
+    {
+     "token": "akan",
+     "startMs": 4440,
+     "endMs": 5000
+    },
+    {
+     "token": "memberi",
+     "startMs": 5000,
+     "endMs": 5440
+    },
+    {
+     "token": "petunjuk.”",
+     "startMs": 5440,
+     "endMs": 5920
+    }
+   ]
+  },
+  {
+   "text": "Allah memerintahkan Nabi Musa memukulkan tongkatnya ke laut itu.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Allah",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "memerintahkan",
+     "startMs": 320,
+     "endMs": 1180
+    },
+    {
+     "token": "Nabi",
+     "startMs": 1180,
+     "endMs": 1440
+    },
+    {
+     "token": "Musa",
+     "startMs": 1440,
+     "endMs": 1880
+    },
+    {
+     "token": "memukulkan",
+     "startMs": 2220,
+     "endMs": 2920
+    },
+    {
+     "token": "tongkatnya",
+     "startMs": 2920,
+     "endMs": 3700
+    },
+    {
+     "token": "ke",
+     "startMs": 3700,
+     "endMs": 3860
+    },
+    {
+     "token": "laut",
+     "startMs": 3860,
+     "endMs": 4140
+    },
+    {
+     "token": "itu.",
+     "startMs": 4140,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Seketika laut terbelah. Air berdiri tinggi seperti gunung besar.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Seketika",
+     "startMs": 0,
+     "endMs": 780
+    },
+    {
+     "token": "laut",
+     "startMs": 780,
+     "endMs": 1420
+    },
+    {
+     "token": "terbelah.",
+     "startMs": 1420,
+     "endMs": 2180
+    },
+    {
+     "token": "Air",
+     "startMs": 2460,
+     "endMs": 2660
+    },
+    {
+     "token": "berdiri",
+     "startMs": 2660,
+     "endMs": 3140
+    },
+    {
+     "token": "tinggi",
+     "startMs": 3140,
+     "endMs": 3720
+    },
+    {
+     "token": "seperti",
+     "startMs": 3720,
+     "endMs": 4120
+    },
+    {
+     "token": "gunung",
+     "startMs": 4120,
+     "endMs": 4600
+    },
+    {
+     "token": "besar.",
+     "startMs": 4600,
+     "endMs": 4940
+    }
+   ]
+  },
+  {
+   "text": "Di tengahnya tampak jalan kering yang bisa dilalui dengan aman.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "tengahnya",
+     "startMs": 260,
+     "endMs": 880
+    },
+    {
+     "token": "tampak",
+     "startMs": 880,
+     "endMs": 1420
+    },
+    {
+     "token": "jalan",
+     "startMs": 1420,
+     "endMs": 1740
+    },
+    {
+     "token": "kering",
+     "startMs": 1740,
+     "endMs": 2140
+    },
+    {
+     "token": "yang",
+     "startMs": 2140,
+     "endMs": 2380
+    },
+    {
+     "token": "bisa",
+     "startMs": 2380,
+     "endMs": 2800
+    },
+    {
+     "token": "dilalui",
+     "startMs": 2800,
+     "endMs": 3300
+    },
+    {
+     "token": "dengan",
+     "startMs": 3300,
+     "endMs": 3560
+    },
+    {
+     "token": "aman.",
+     "startMs": 3560,
+     "endMs": 4060
+    }
+   ]
+  },
+  {
+   "text": "Nabi Musa dan pengikutnya berjalan menyeberang sampai ke tepi seberang.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Nabi",
+     "startMs": 0,
+     "endMs": 390
+    },
+    {
+     "token": "Musa",
+     "startMs": 390,
+     "endMs": 780
+    },
+    {
+     "token": "dan",
+     "startMs": 780,
+     "endMs": 1100
+    },
+    {
+     "token": "pengikutnya",
+     "startMs": 1100,
+     "endMs": 1960
+    },
+    {
+     "token": "berjalan",
+     "startMs": 1960,
+     "endMs": 2640
+    },
+    {
+     "token": "menyeberang",
+     "startMs": 2640,
+     "endMs": 3320
+    },
+    {
+     "token": "sampai",
+     "startMs": 3320,
+     "endMs": 3960
+    },
+    {
+     "token": "ke",
+     "startMs": 3960,
+     "endMs": 4310
+    },
+    {
+     "token": "tepi",
+     "startMs": 4310,
+     "endMs": 4660
+    },
+    {
+     "token": "seberang.",
+     "startMs": 4660,
+     "endMs": 5040
+    }
+   ]
+  },
+  {
+   "text": "Allah menyelamatkan mereka semua. Laut kembali seperti semula sesudahnya.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Allah",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "menyelamatkan",
+     "startMs": 320,
+     "endMs": 1180
+    },
+    {
+     "token": "mereka",
+     "startMs": 1180,
+     "endMs": 1420
+    },
+    {
+     "token": "semua.",
+     "startMs": 1420,
+     "endMs": 1920
+    },
+    {
+     "token": "Laut",
+     "startMs": 2440,
+     "endMs": 2780
+    },
+    {
+     "token": "kembali",
+     "startMs": 2780,
+     "endMs": 3380
+    },
+    {
+     "token": "seperti",
+     "startMs": 3380,
+     "endMs": 3780
+    },
+    {
+     "token": "semula",
+     "startMs": 3780,
+     "endMs": 4380
+    },
+    {
+     "token": "sesudahnya.",
+     "startMs": 4380,
+     "endMs": 5080
+    }
+   ]
+  },
+  {
+   "text": "Lubna menutup bukunya. Allah selalu menolong hamba yang percaya kepada-Nya.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Lubna",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "menutup",
+     "startMs": 500,
+     "endMs": 1060
+    },
+    {
+     "token": "bukunya.",
+     "startMs": 1060,
+     "endMs": 1520
+    },
+    {
+     "token": "Allah",
+     "startMs": 2160,
+     "endMs": 2520
+    },
+    {
+     "token": "selalu",
+     "startMs": 2520,
+     "endMs": 3200
+    },
+    {
+     "token": "menolong",
+     "startMs": 3200,
+     "endMs": 3720
+    },
+    {
+     "token": "hamba",
+     "startMs": 3720,
+     "endMs": 4040
+    },
+    {
+     "token": "yang",
+     "startMs": 4040,
+     "endMs": 4300
+    },
+    {
+     "token": "percaya",
+     "startMs": 4300,
+     "endMs": 5020
+    },
+    {
+     "token": "kepada-Nya.",
+     "startMs": 5020,
+     "endMs": 5640
+    }
+   ]
+  }
+ ]
+}
