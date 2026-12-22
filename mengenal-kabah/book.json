@@ -1,0 +1,542 @@
+{
+ "version": 1,
+ "id": "mengenal-kabah",
+ "title": "Mengenal Ka'bah",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Tasya melihat foto Ka'bah bersama Ibu di ruang keluarga.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Tasya",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "melihat",
+     "startMs": 500,
+     "endMs": 980
+    },
+    {
+     "token": "foto",
+     "startMs": 980,
+     "endMs": 1760
+    },
+    {
+     "token": "Ka'bah",
+     "startMs": 1760,
+     "endMs": 2140
+    },
+    {
+     "token": "bersama",
+     "startMs": 2140,
+     "endMs": 2480
+    },
+    {
+     "token": "Ibu",
+     "startMs": 2480,
+     "endMs": 2880
+    },
+    {
+     "token": "di",
+     "startMs": 2880,
+     "endMs": 3160
+    },
+    {
+     "token": "ruang",
+     "startMs": 3160,
+     "endMs": 3660
+    },
+    {
+     "token": "keluarga.",
+     "startMs": 3660,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Ka'bah bangunan berbentuk kubus di Masjidil Haram, Makkah.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ka'bah",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "bangunan",
+     "startMs": 880,
+     "endMs": 1460
+    },
+    {
+     "token": "berbentuk",
+     "startMs": 1460,
+     "endMs": 2020
+    },
+    {
+     "token": "kubus",
+     "startMs": 2020,
+     "endMs": 2580
+    },
+    {
+     "token": "di",
+     "startMs": 2580,
+     "endMs": 2820
+    },
+    {
+     "token": "Masjidil",
+     "startMs": 2820,
+     "endMs": 3600
+    },
+    {
+     "token": "Haram,",
+     "startMs": 3600,
+     "endMs": 4180
+    },
+    {
+     "token": "Makkah.",
+     "startMs": 4180,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Kain hitam bersulaman emas menutupi dinding Ka'bah yang kokoh.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Kain",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "hitam",
+     "startMs": 340,
+     "endMs": 880
+    },
+    {
+     "token": "bersulaman",
+     "startMs": 880,
+     "endMs": 1540
+    },
+    {
+     "token": "emas",
+     "startMs": 1540,
+     "endMs": 1960
+    },
+    {
+     "token": "menutupi",
+     "startMs": 1960,
+     "endMs": 3260
+    },
+    {
+     "token": "dinding",
+     "startMs": 3260,
+     "endMs": 3600
+    },
+    {
+     "token": "Ka'bah",
+     "startMs": 3600,
+     "endMs": 4200
+    },
+    {
+     "token": "yang",
+     "startMs": 4200,
+     "endMs": 4360
+    },
+    {
+     "token": "kokoh.",
+     "startMs": 4360,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Umat Islam menghadap Ka'bah ketika menunaikan Sholat lima waktu.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Umat",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "Islam",
+     "startMs": 400,
+     "endMs": 760
+    },
+    {
+     "token": "menghadap",
+     "startMs": 760,
+     "endMs": 1560
+    },
+    {
+     "token": "Ka'bah",
+     "startMs": 1560,
+     "endMs": 2020
+    },
+    {
+     "token": "ketika",
+     "startMs": 2020,
+     "endMs": 2900
+    },
+    {
+     "token": "menunaikan",
+     "startMs": 2900,
+     "endMs": 4120
+    },
+    {
+     "token": "Sholat",
+     "startMs": 4120,
+     "endMs": 4240
+    },
+    {
+     "token": "lima",
+     "startMs": 4240,
+     "endMs": 4360
+    },
+    {
+     "token": "waktu.",
+     "startMs": 4360,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Arah menghadap Ka'bah itu disebut arah kiblat.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Arah",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "menghadap",
+     "startMs": 380,
+     "endMs": 920
+    },
+    {
+     "token": "Ka'bah",
+     "startMs": 920,
+     "endMs": 1420
+    },
+    {
+     "token": "itu",
+     "startMs": 1420,
+     "endMs": 1800
+    },
+    {
+     "token": "disebut",
+     "startMs": 1800,
+     "endMs": 2280
+    },
+    {
+     "token": "arah",
+     "startMs": 2280,
+     "endMs": 3100
+    },
+    {
+     "token": "kiblat.",
+     "startMs": 3100,
+     "endMs": 3520
+    }
+   ]
+  },
+  {
+   "text": "Dari Indonesia, kiblat umumnya ke arah barat laut.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Dari",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "Indonesia,",
+     "startMs": 460,
+     "endMs": 1380
+    },
+    {
+     "token": "kiblat",
+     "startMs": 1860,
+     "endMs": 2140
+    },
+    {
+     "token": "umumnya",
+     "startMs": 2140,
+     "endMs": 2720
+    },
+    {
+     "token": "ke",
+     "startMs": 2720,
+     "endMs": 2980
+    },
+    {
+     "token": "arah",
+     "startMs": 2980,
+     "endMs": 3500
+    },
+    {
+     "token": "barat",
+     "startMs": 3500,
+     "endMs": 3800
+    },
+    {
+     "token": "laut.",
+     "startMs": 3800,
+     "endMs": 4080
+    }
+   ]
+  },
+  {
+   "text": "Sajadah Tasya digelar menghadap arah kiblat di rumah.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Sajadah",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "Tasya",
+     "startMs": 600,
+     "endMs": 1040
+    },
+    {
+     "token": "digelar",
+     "startMs": 1040,
+     "endMs": 1940
+    },
+    {
+     "token": "menghadap",
+     "startMs": 1940,
+     "endMs": 2660
+    },
+    {
+     "token": "arah",
+     "startMs": 2660,
+     "endMs": 3100
+    },
+    {
+     "token": "kiblat",
+     "startMs": 3100,
+     "endMs": 3460
+    },
+    {
+     "token": "di",
+     "startMs": 3460,
+     "endMs": 3720
+    },
+    {
+     "token": "rumah.",
+     "startMs": 3720,
+     "endMs": 3980
+    }
+   ]
+  },
+  {
+   "text": "Nabi Ibrahim dan Ismail meninggikan fondasi Ka'bah dahulu.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Nabi",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "Ibrahim",
+     "startMs": 380,
+     "endMs": 900
+    },
+    {
+     "token": "dan",
+     "startMs": 900,
+     "endMs": 1320
+    },
+    {
+     "token": "Ismail",
+     "startMs": 1320,
+     "endMs": 2060
+    },
+    {
+     "token": "meninggikan",
+     "startMs": 2060,
+     "endMs": 3020
+    },
+    {
+     "token": "fondasi",
+     "startMs": 3020,
+     "endMs": 3700
+    },
+    {
+     "token": "Ka'bah",
+     "startMs": 3700,
+     "endMs": 4180
+    },
+    {
+     "token": "dahulu.",
+     "startMs": 4180,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Jamaah mengelilingi Ka'bah tujuh kali dalam ibadah tawaf.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Jamaah",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "mengelilingi",
+     "startMs": 600,
+     "endMs": 1460
+    },
+    {
+     "token": "Ka'bah",
+     "startMs": 1460,
+     "endMs": 2000
+    },
+    {
+     "token": "tujuh",
+     "startMs": 2000,
+     "endMs": 2660
+    },
+    {
+     "token": "kali",
+     "startMs": 2660,
+     "endMs": 2960
+    },
+    {
+     "token": "dalam",
+     "startMs": 2960,
+     "endMs": 3480
+    },
+    {
+     "token": "ibadah",
+     "startMs": 3480,
+     "endMs": 4220
+    },
+    {
+     "token": "tawaf.",
+     "startMs": 4220,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Mereka berdoa dengan tertib, saling menjaga, dan tidak berdesakan.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Mereka",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "berdoa",
+     "startMs": 420,
+     "endMs": 1180
+    },
+    {
+     "token": "dengan",
+     "startMs": 1180,
+     "endMs": 1380
+    },
+    {
+     "token": "tertib,",
+     "startMs": 1380,
+     "endMs": 2140
+    },
+    {
+     "token": "saling",
+     "startMs": 2440,
+     "endMs": 2680
+    },
+    {
+     "token": "menjaga,",
+     "startMs": 2680,
+     "endMs": 3280
+    },
+    {
+     "token": "dan",
+     "startMs": 3580,
+     "endMs": 3660
+    },
+    {
+     "token": "tidak",
+     "startMs": 3660,
+     "endMs": 4240
+    },
+    {
+     "token": "berdesakan.",
+     "startMs": 4240,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Tasya tersenyum, kini ia tahu arah kiblat Sholatnya.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Tasya",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 380,
+     "endMs": 1200
+    },
+    {
+     "token": "kini",
+     "startMs": 1640,
+     "endMs": 1900
+    },
+    {
+     "token": "ia",
+     "startMs": 1900,
+     "endMs": 2360
+    },
+    {
+     "token": "tahu",
+     "startMs": 2360,
+     "endMs": 2720
+    },
+    {
+     "token": "arah",
+     "startMs": 2720,
+     "endMs": 3280
+    },
+    {
+     "token": "kiblat",
+     "startMs": 3280,
+     "endMs": 3620
+    },
+    {
+     "token": "Sholatnya.",
+     "startMs": 3620,
+     "endMs": 4300
+    }
+   ]
+  }
+ ]
+}

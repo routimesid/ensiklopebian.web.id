@@ -1464,6 +1464,18 @@
     "description": "Dewi menggambar pohon besar di kertas putih kelasnya."
   },
   {
+    "code": "mengenal-kabah",
+    "id": "mengenal-kabah",
+    "title": "Mengenal Ka'bah",
+    "category": "islam",
+    "label": "Anak Shaleh",
+    "cover": "cover.webp",
+    "pages": 11,
+    "bytes": 2069266,
+    "durationMs": 52176,
+    "description": "Tasya melihat foto Ka'bah bersama Ibu di ruang keluarga."
+  },
+  {
     "code": "menghormati-guru",
     "id": "menghormati-guru",
     "title": "Menghormati Guru",
