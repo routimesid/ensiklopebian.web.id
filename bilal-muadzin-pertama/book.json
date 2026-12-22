@@ -1,0 +1,552 @@
+{
+ "version": 1,
+ "id": "bilal-muadzin-pertama",
+ "title": "Bilal, Muadzin Pertama",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Safa mendengar adzan Shubuh dari masjid dekat rumahnya.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Safa",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "mendengar",
+     "startMs": 680,
+     "endMs": 1340
+    },
+    {
+     "token": "adzan",
+     "startMs": 1340,
+     "endMs": 1780
+    },
+    {
+     "token": "Shubuh",
+     "startMs": 1780,
+     "endMs": 2300
+    },
+    {
+     "token": "dari",
+     "startMs": 2300,
+     "endMs": 2600
+    },
+    {
+     "token": "masjid",
+     "startMs": 2600,
+     "endMs": 3340
+    },
+    {
+     "token": "dekat",
+     "startMs": 3340,
+     "endMs": 3600
+    },
+    {
+     "token": "rumahnya.",
+     "startMs": 3600,
+     "endMs": 4100
+    }
+   ]
+  },
+  {
+   "text": "Kakek bercerita tentang Bilal, muadzin pertama Rasulullah dahulu.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Kakek",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "bercerita",
+     "startMs": 380,
+     "endMs": 1040
+    },
+    {
+     "token": "tentang",
+     "startMs": 1040,
+     "endMs": 1420
+    },
+    {
+     "token": "Bilal,",
+     "startMs": 1420,
+     "endMs": 2360
+    },
+    {
+     "token": "muadzin",
+     "startMs": 2620,
+     "endMs": 3080
+    },
+    {
+     "token": "pertama",
+     "startMs": 3080,
+     "endMs": 3500
+    },
+    {
+     "token": "Rasulullah",
+     "startMs": 3500,
+     "endMs": 4300
+    },
+    {
+     "token": "dahulu.",
+     "startMs": 4300,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Bilal sahabat Nabi yang teguh menjaga imannya kepada Allah.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Bilal",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "sahabat",
+     "startMs": 900,
+     "endMs": 1320
+    },
+    {
+     "token": "Nabi",
+     "startMs": 1320,
+     "endMs": 1720
+    },
+    {
+     "token": "yang",
+     "startMs": 1720,
+     "endMs": 2020
+    },
+    {
+     "token": "teguh",
+     "startMs": 2020,
+     "endMs": 2640
+    },
+    {
+     "token": "menjaga",
+     "startMs": 2640,
+     "endMs": 3060
+    },
+    {
+     "token": "imannya",
+     "startMs": 3060,
+     "endMs": 3620
+    },
+    {
+     "token": "kepada",
+     "startMs": 3620,
+     "endMs": 3880
+    },
+    {
+     "token": "Allah.",
+     "startMs": 3880,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Abu Bakar membebaskan Bilal karena Allah dengan penuh kasih.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Abu",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "Bakar",
+     "startMs": 340,
+     "endMs": 820
+    },
+    {
+     "token": "membebaskan",
+     "startMs": 820,
+     "endMs": 1640
+    },
+    {
+     "token": "Bilal",
+     "startMs": 1640,
+     "endMs": 2200
+    },
+    {
+     "token": "karena",
+     "startMs": 2200,
+     "endMs": 2580
+    },
+    {
+     "token": "Allah",
+     "startMs": 2580,
+     "endMs": 3320
+    },
+    {
+     "token": "dengan",
+     "startMs": 3320,
+     "endMs": 3700
+    },
+    {
+     "token": "penuh",
+     "startMs": 3700,
+     "endMs": 4320
+    },
+    {
+     "token": "kasih.",
+     "startMs": 4320,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Bilal ikut hijrah ke Madinah bersama kaum Muslimin.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Bilal",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "ikut",
+     "startMs": 560,
+     "endMs": 960
+    },
+    {
+     "token": "hijrah",
+     "startMs": 960,
+     "endMs": 1340
+    },
+    {
+     "token": "ke",
+     "startMs": 1340,
+     "endMs": 1580
+    },
+    {
+     "token": "Madinah",
+     "startMs": 1580,
+     "endMs": 2180
+    },
+    {
+     "token": "bersama",
+     "startMs": 2180,
+     "endMs": 2820
+    },
+    {
+     "token": "kaum",
+     "startMs": 2820,
+     "endMs": 3160
+    },
+    {
+     "token": "Muslimin.",
+     "startMs": 3160,
+     "endMs": 3840
+    }
+   ]
+  },
+  {
+   "text": "Di Madinah, umat Islam memerlukan panggilan untuk Sholat berjamaah.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "Madinah,",
+     "startMs": 300,
+     "endMs": 840
+    },
+    {
+     "token": "umat",
+     "startMs": 1280,
+     "endMs": 1540
+    },
+    {
+     "token": "Islam",
+     "startMs": 1540,
+     "endMs": 1860
+    },
+    {
+     "token": "memerlukan",
+     "startMs": 1860,
+     "endMs": 2640
+    },
+    {
+     "token": "panggilan",
+     "startMs": 2640,
+     "endMs": 3400
+    },
+    {
+     "token": "untuk",
+     "startMs": 3400,
+     "endMs": 3860
+    },
+    {
+     "token": "Sholat",
+     "startMs": 3860,
+     "endMs": 4400
+    },
+    {
+     "token": "berjamaah.",
+     "startMs": 4400,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Abdullah bin Zaid bermimpi kalimat adzan yang indah.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Abdullah",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "bin",
+     "startMs": 480,
+     "endMs": 800
+    },
+    {
+     "token": "Zaid",
+     "startMs": 800,
+     "endMs": 1400
+    },
+    {
+     "token": "bermimpi",
+     "startMs": 1400,
+     "endMs": 2280
+    },
+    {
+     "token": "kalimat",
+     "startMs": 2280,
+     "endMs": 2820
+    },
+    {
+     "token": "adzan",
+     "startMs": 2820,
+     "endMs": 3480
+    },
+    {
+     "token": "yang",
+     "startMs": 3480,
+     "endMs": 3660
+    },
+    {
+     "token": "indah.",
+     "startMs": 3660,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Rasulullah menyuruh Abdullah mengajarkan kalimat itu kepada Bilal.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Rasulullah",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "menyuruh",
+     "startMs": 640,
+     "endMs": 1160
+    },
+    {
+     "token": "Abdullah",
+     "startMs": 1160,
+     "endMs": 1580
+    },
+    {
+     "token": "mengajarkan",
+     "startMs": 1980,
+     "endMs": 2580
+    },
+    {
+     "token": "kalimat",
+     "startMs": 2580,
+     "endMs": 3100
+    },
+    {
+     "token": "itu",
+     "startMs": 3100,
+     "endMs": 3520
+    },
+    {
+     "token": "kepada",
+     "startMs": 3520,
+     "endMs": 3820
+    },
+    {
+     "token": "Bilal.",
+     "startMs": 3820,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Suara Bilal lantang, terdengar jauh ke seluruh Madinah.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Suara",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "Bilal",
+     "startMs": 400,
+     "endMs": 780
+    },
+    {
+     "token": "lantang,",
+     "startMs": 780,
+     "endMs": 1840
+    },
+    {
+     "token": "terdengar",
+     "startMs": 1840,
+     "endMs": 2460
+    },
+    {
+     "token": "jauh",
+     "startMs": 2460,
+     "endMs": 3160
+    },
+    {
+     "token": "ke",
+     "startMs": 3160,
+     "endMs": 3320
+    },
+    {
+     "token": "seluruh",
+     "startMs": 3320,
+     "endMs": 4040
+    },
+    {
+     "token": "Madinah.",
+     "startMs": 4040,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "“Allahu Akbar, Allahu Akbar,” Bilal memanggil orang untuk Sholat.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "“Allahu",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "Akbar,",
+     "startMs": 620,
+     "endMs": 900
+    },
+    {
+     "token": "Allahu",
+     "startMs": 1340,
+     "endMs": 1840
+    },
+    {
+     "token": "Akbar,”",
+     "startMs": 1840,
+     "endMs": 2200
+    },
+    {
+     "token": "Bilal",
+     "startMs": 2860,
+     "endMs": 3360
+    },
+    {
+     "token": "memanggil",
+     "startMs": 3360,
+     "endMs": 3920
+    },
+    {
+     "token": "orang",
+     "startMs": 3920,
+     "endMs": 4200
+    },
+    {
+     "token": "untuk",
+     "startMs": 4200,
+     "endMs": 4480
+    },
+    {
+     "token": "Sholat.",
+     "startMs": 4480,
+     "endMs": 5080
+    }
+   ]
+  },
+  {
+   "text": "Sekarang Safa tahu, adzan mengajak kita Sholat tepat waktu.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Sekarang",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "Safa",
+     "startMs": 680,
+     "endMs": 1260
+    },
+    {
+     "token": "tahu,",
+     "startMs": 1260,
+     "endMs": 1620
+    },
+    {
+     "token": "adzan",
+     "startMs": 1980,
+     "endMs": 2340
+    },
+    {
+     "token": "mengajak",
+     "startMs": 2340,
+     "endMs": 3020
+    },
+    {
+     "token": "kita",
+     "startMs": 3020,
+     "endMs": 3300
+    },
+    {
+     "token": "Sholat",
+     "startMs": 3300,
+     "endMs": 4000
+    },
+    {
+     "token": "tepat",
+     "startMs": 4000,
+     "endMs": 4500
+    },
+    {
+     "token": "waktu.",
+     "startMs": 4500,
+     "endMs": 4840
+    }
+   ]
+  }
+ ]
+}

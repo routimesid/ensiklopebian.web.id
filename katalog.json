@@ -516,6 +516,18 @@
     "description": "Nadia dan Fajar datang ke taman membawa bola merah dan bola biru."
   },
   {
+    "code": "bilal-muadzin-pertama",
+    "id": "bilal-muadzin-pertama",
+    "title": "Bilal, Muadzin Pertama",
+    "category": "islam",
+    "label": "Anak Shaleh",
+    "cover": "cover.webp",
+    "pages": 11,
+    "bytes": 2316152,
+    "durationMs": 52920,
+    "description": "Safa mendengar adzan Shubuh dari masjid dekat rumahnya."
+  },
+  {
     "code": "bintang-ada-di-siang-hari",
     "id": "bintang-ada-di-siang-hari",
     "title": "Bintang Ada di Siang Hari",
@@ -1618,6 +1630,18 @@
     "bytes": 2320212,
     "durationMs": 49920,
     "description": "Pagi cerah, Tuti melihat mangga kuning bergelantungan di pohon halaman."
+  },
+  {
+    "code": "panjang-dan-pendek",
+    "id": "panjang-dan-pendek",
+    "title": "Panjang dan Pendek",
+    "category": "calistung",
+    "label": "Baca Tulis dan Hitung",
+    "cover": "cover.webp",
+    "pages": 10,
+    "bytes": 1821499,
+    "durationMs": 46632,
+    "description": "Di meja kelas, Iqbal melihat pita merah dan pensil biru."
   },
   {
     "code": "pasang-dan-surut-air-laut",

@@ -1,0 +1,500 @@
+{
+ "version": 1,
+ "id": "panjang-dan-pendek",
+ "title": "Panjang dan Pendek",
+ "locale": "id-ID",
+ "category": "calistung",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di meja kelas, Iqbal melihat pita merah dan pensil biru.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "meja",
+     "startMs": 300,
+     "endMs": 740
+    },
+    {
+     "token": "kelas,",
+     "startMs": 740,
+     "endMs": 1320
+    },
+    {
+     "token": "Iqbal",
+     "startMs": 1640,
+     "endMs": 1980
+    },
+    {
+     "token": "melihat",
+     "startMs": 1980,
+     "endMs": 2580
+    },
+    {
+     "token": "pita",
+     "startMs": 2580,
+     "endMs": 2990
+    },
+    {
+     "token": "merah",
+     "startMs": 2990,
+     "endMs": 3400
+    },
+    {
+     "token": "dan",
+     "startMs": 3400,
+     "endMs": 3900
+    },
+    {
+     "token": "pensil",
+     "startMs": 3900,
+     "endMs": 4540
+    },
+    {
+     "token": "biru.",
+     "startMs": 4540,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Nadia duduk di samping Iqbal sambil tersenyum ramah.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Nadia",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "duduk",
+     "startMs": 560,
+     "endMs": 1080
+    },
+    {
+     "token": "di",
+     "startMs": 1080,
+     "endMs": 1200
+    },
+    {
+     "token": "samping",
+     "startMs": 1200,
+     "endMs": 1580
+    },
+    {
+     "token": "Iqbal",
+     "startMs": 1580,
+     "endMs": 2120
+    },
+    {
+     "token": "sambil",
+     "startMs": 2120,
+     "endMs": 2940
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 2940,
+     "endMs": 3720
+    },
+    {
+     "token": "ramah.",
+     "startMs": 3720,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Iqbal meletakkan pita dan pensil berdampingan dengan rapi.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Iqbal",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 460,
+     "endMs": 1320
+    },
+    {
+     "token": "pita",
+     "startMs": 1320,
+     "endMs": 1840
+    },
+    {
+     "token": "dan",
+     "startMs": 1840,
+     "endMs": 2240
+    },
+    {
+     "token": "pensil",
+     "startMs": 2240,
+     "endMs": 2700
+    },
+    {
+     "token": "berdampingan",
+     "startMs": 2700,
+     "endMs": 3880
+    },
+    {
+     "token": "dengan",
+     "startMs": 3880,
+     "endMs": 4120
+    },
+    {
+     "token": "rapi.",
+     "startMs": 4120,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Ujung kiri pita dan pensil mulai dari garis sama.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ujung",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "kiri",
+     "startMs": 320,
+     "endMs": 660
+    },
+    {
+     "token": "pita",
+     "startMs": 660,
+     "endMs": 1120
+    },
+    {
+     "token": "dan",
+     "startMs": 1120,
+     "endMs": 1400
+    },
+    {
+     "token": "pensil",
+     "startMs": 1400,
+     "endMs": 1940
+    },
+    {
+     "token": "mulai",
+     "startMs": 1940,
+     "endMs": 2720
+    },
+    {
+     "token": "dari",
+     "startMs": 2720,
+     "endMs": 3060
+    },
+    {
+     "token": "garis",
+     "startMs": 3060,
+     "endMs": 3740
+    },
+    {
+     "token": "sama.",
+     "startMs": 3740,
+     "endMs": 4020
+    }
+   ]
+  },
+  {
+   "text": "Pita merah menjulur jauh, pensil biru berhenti lebih cepat.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Pita",
+     "startMs": 0,
+     "endMs": 310
+    },
+    {
+     "token": "merah",
+     "startMs": 310,
+     "endMs": 620
+    },
+    {
+     "token": "menjulur",
+     "startMs": 620,
+     "endMs": 1280
+    },
+    {
+     "token": "jauh,",
+     "startMs": 1280,
+     "endMs": 1820
+    },
+    {
+     "token": "pensil",
+     "startMs": 2160,
+     "endMs": 2500
+    },
+    {
+     "token": "biru",
+     "startMs": 2500,
+     "endMs": 2980
+    },
+    {
+     "token": "berhenti",
+     "startMs": 2980,
+     "endMs": 3560
+    },
+    {
+     "token": "lebih",
+     "startMs": 3560,
+     "endMs": 4040
+    },
+    {
+     "token": "cepat.",
+     "startMs": 4040,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "“Pita ini panjang, pensil ini pendek,” kata Iqbal.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "“Pita",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "ini",
+     "startMs": 380,
+     "endMs": 600
+    },
+    {
+     "token": "panjang,",
+     "startMs": 600,
+     "endMs": 1260
+    },
+    {
+     "token": "pensil",
+     "startMs": 1560,
+     "endMs": 1880
+    },
+    {
+     "token": "ini",
+     "startMs": 1880,
+     "endMs": 2200
+    },
+    {
+     "token": "pendek,”",
+     "startMs": 2200,
+     "endMs": 2940
+    },
+    {
+     "token": "kata",
+     "startMs": 3100,
+     "endMs": 3540
+    },
+    {
+     "token": "Iqbal.",
+     "startMs": 3540,
+     "endMs": 4100
+    }
+   ]
+  },
+  {
+   "text": "Nadia membandingkan tali kuning dengan krayon hijau kecil.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Nadia",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "membandingkan",
+     "startMs": 600,
+     "endMs": 1580
+    },
+    {
+     "token": "tali",
+     "startMs": 1580,
+     "endMs": 2060
+    },
+    {
+     "token": "kuning",
+     "startMs": 2060,
+     "endMs": 2480
+    },
+    {
+     "token": "dengan",
+     "startMs": 2480,
+     "endMs": 2840
+    },
+    {
+     "token": "krayon",
+     "startMs": 2840,
+     "endMs": 3780
+    },
+    {
+     "token": "hijau",
+     "startMs": 3780,
+     "endMs": 4140
+    },
+    {
+     "token": "kecil.",
+     "startMs": 4140,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Tali kuning lebih panjang daripada krayon hijau itu.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Tali",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "kuning",
+     "startMs": 380,
+     "endMs": 980
+    },
+    {
+     "token": "lebih",
+     "startMs": 980,
+     "endMs": 1420
+    },
+    {
+     "token": "panjang",
+     "startMs": 1420,
+     "endMs": 2260
+    },
+    {
+     "token": "daripada",
+     "startMs": 2260,
+     "endMs": 3000
+    },
+    {
+     "token": "krayon",
+     "startMs": 3000,
+     "endMs": 3720
+    },
+    {
+     "token": "hijau",
+     "startMs": 3720,
+     "endMs": 4180
+    },
+    {
+     "token": "itu.",
+     "startMs": 4180,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Iqbal mengukur pita memakai penggaris kayu di meja.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Iqbal",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "mengukur",
+     "startMs": 540,
+     "endMs": 1240
+    },
+    {
+     "token": "pita",
+     "startMs": 1240,
+     "endMs": 1740
+    },
+    {
+     "token": "memakai",
+     "startMs": 1740,
+     "endMs": 2600
+    },
+    {
+     "token": "penggaris",
+     "startMs": 2600,
+     "endMs": 3260
+    },
+    {
+     "token": "kayu",
+     "startMs": 3260,
+     "endMs": 3680
+    },
+    {
+     "token": "di",
+     "startMs": 3680,
+     "endMs": 3840
+    },
+    {
+     "token": "meja.",
+     "startMs": 3840,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Sekarang Iqbal tahu mana yang panjang dan pendek.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Sekarang",
+     "startMs": 0,
+     "endMs": 740
+    },
+    {
+     "token": "Iqbal",
+     "startMs": 740,
+     "endMs": 1260
+    },
+    {
+     "token": "tahu",
+     "startMs": 1260,
+     "endMs": 1640
+    },
+    {
+     "token": "mana",
+     "startMs": 1640,
+     "endMs": 2160
+    },
+    {
+     "token": "yang",
+     "startMs": 2160,
+     "endMs": 2420
+    },
+    {
+     "token": "panjang",
+     "startMs": 2420,
+     "endMs": 3040
+    },
+    {
+     "token": "dan",
+     "startMs": 3040,
+     "endMs": 3460
+    },
+    {
+     "token": "pendek.",
+     "startMs": 3460,
+     "endMs": 4280
+    }
+   ]
+  }
+ ]
+}
