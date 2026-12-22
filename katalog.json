@@ -1284,6 +1284,18 @@
     "description": "Citra ingin membuat roti isi sehat bersama Ibu di dapur."
   },
   {
+    "code": "memilah-sampah-di-rumah",
+    "id": "memilah-sampah-di-rumah",
+    "title": "Memilah Sampah di Rumah",
+    "category": "akhlak",
+    "label": "Akhlak dan Kebiasaan Baik",
+    "cover": "cover.webp",
+    "pages": 11,
+    "bytes": 2741166,
+    "durationMs": 47496,
+    "description": "Laras melihat kulit pisang dan botol plastik di dapur."
+  },
+  {
     "code": "menanam-kacang-hijau",
     "id": "menanam-kacang-hijau",
     "title": "Menanam Kacang Hijau",

@@ -1,0 +1,537 @@
+{
+ "version": 1,
+ "id": "memilah-sampah-di-rumah",
+ "title": "Memilah Sampah di Rumah",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Laras melihat kulit pisang dan botol plastik di dapur.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Laras",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "melihat",
+     "startMs": 580,
+     "endMs": 1080
+    },
+    {
+     "token": "kulit",
+     "startMs": 1080,
+     "endMs": 1580
+    },
+    {
+     "token": "pisang",
+     "startMs": 1580,
+     "endMs": 2220
+    },
+    {
+     "token": "dan",
+     "startMs": 2220,
+     "endMs": 2480
+    },
+    {
+     "token": "botol",
+     "startMs": 2480,
+     "endMs": 3060
+    },
+    {
+     "token": "plastik",
+     "startMs": 3060,
+     "endMs": 3620
+    },
+    {
+     "token": "di",
+     "startMs": 3620,
+     "endMs": 3930
+    },
+    {
+     "token": "dapur.",
+     "startMs": 3930,
+     "endMs": 4240
+    }
+   ]
+  },
+  {
+   "text": "“Ayo pilah sampahnya bersama, Laras,” ajak Ibu tersenyum.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Ayo",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "pilah",
+     "startMs": 640,
+     "endMs": 900
+    },
+    {
+     "token": "sampahnya",
+     "startMs": 900,
+     "endMs": 1420
+    },
+    {
+     "token": "bersama,",
+     "startMs": 1420,
+     "endMs": 1900
+    },
+    {
+     "token": "Laras,”",
+     "startMs": 1900,
+     "endMs": 2680
+    },
+    {
+     "token": "ajak",
+     "startMs": 3180,
+     "endMs": 3440
+    },
+    {
+     "token": "Ibu",
+     "startMs": 3440,
+     "endMs": 3780
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 3780,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Dua wadah besar berdiri berdampingan, hijau dan kuning.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Dua",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "wadah",
+     "startMs": 360,
+     "endMs": 780
+    },
+    {
+     "token": "besar",
+     "startMs": 780,
+     "endMs": 1120
+    },
+    {
+     "token": "berdiri",
+     "startMs": 1120,
+     "endMs": 1760
+    },
+    {
+     "token": "berdampingan,",
+     "startMs": 1760,
+     "endMs": 2720
+    },
+    {
+     "token": "hijau",
+     "startMs": 3140,
+     "endMs": 3580
+    },
+    {
+     "token": "dan",
+     "startMs": 3580,
+     "endMs": 3860
+    },
+    {
+     "token": "kuning.",
+     "startMs": 3860,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Kulit pisang dan daun kering masuk wadah hijau.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Kulit",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "pisang",
+     "startMs": 380,
+     "endMs": 960
+    },
+    {
+     "token": "dan",
+     "startMs": 960,
+     "endMs": 1420
+    },
+    {
+     "token": "daun",
+     "startMs": 1420,
+     "endMs": 1790
+    },
+    {
+     "token": "kering",
+     "startMs": 1790,
+     "endMs": 2160
+    },
+    {
+     "token": "masuk",
+     "startMs": 2160,
+     "endMs": 2920
+    },
+    {
+     "token": "wadah",
+     "startMs": 2920,
+     "endMs": 3600
+    },
+    {
+     "token": "hijau.",
+     "startMs": 3600,
+     "endMs": 4100
+    }
+   ]
+  },
+  {
+   "text": "Botol plastik kosong masuk wadah kuning yang bersih.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Botol",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "plastik",
+     "startMs": 580,
+     "endMs": 1120
+    },
+    {
+     "token": "kosong",
+     "startMs": 1120,
+     "endMs": 1640
+    },
+    {
+     "token": "masuk",
+     "startMs": 1980,
+     "endMs": 2260
+    },
+    {
+     "token": "wadah",
+     "startMs": 2260,
+     "endMs": 2980
+    },
+    {
+     "token": "kuning",
+     "startMs": 2980,
+     "endMs": 3400
+    },
+    {
+     "token": "yang",
+     "startMs": 3400,
+     "endMs": 3540
+    },
+    {
+     "token": "bersih.",
+     "startMs": 3540,
+     "endMs": 4060
+    }
+   ]
+  },
+  {
+   "text": "“Plastik tidak cepat hancur di dalam tanah,” kata Ibu.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "“Plastik",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "tidak",
+     "startMs": 620,
+     "endMs": 980
+    },
+    {
+     "token": "cepat",
+     "startMs": 980,
+     "endMs": 1480
+    },
+    {
+     "token": "hancur",
+     "startMs": 1480,
+     "endMs": 2000
+    },
+    {
+     "token": "di",
+     "startMs": 2000,
+     "endMs": 2160
+    },
+    {
+     "token": "dalam",
+     "startMs": 2160,
+     "endMs": 2400
+    },
+    {
+     "token": "tanah,”",
+     "startMs": 2400,
+     "endMs": 2820
+    },
+    {
+     "token": "kata",
+     "startMs": 3220,
+     "endMs": 3500
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 3500,
+     "endMs": 3800
+    }
+   ]
+  },
+  {
+   "text": "Sampah hijau lama-lama bisa berubah menjadi pupuk tanaman.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Sampah",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "hijau",
+     "startMs": 480,
+     "endMs": 1020
+    },
+    {
+     "token": "lama-lama",
+     "startMs": 1260,
+     "endMs": 1740
+    },
+    {
+     "token": "bisa",
+     "startMs": 1740,
+     "endMs": 2140
+    },
+    {
+     "token": "berubah",
+     "startMs": 2140,
+     "endMs": 2720
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2720,
+     "endMs": 3060
+    },
+    {
+     "token": "pupuk",
+     "startMs": 3060,
+     "endMs": 3680
+    },
+    {
+     "token": "tanaman.",
+     "startMs": 3680,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Botol di wadah kuning dikumpulkan untuk didaur ulang.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Botol",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "di",
+     "startMs": 560,
+     "endMs": 760
+    },
+    {
+     "token": "wadah",
+     "startMs": 760,
+     "endMs": 1160
+    },
+    {
+     "token": "kuning",
+     "startMs": 1160,
+     "endMs": 1680
+    },
+    {
+     "token": "dikumpulkan",
+     "startMs": 1900,
+     "endMs": 2500
+    },
+    {
+     "token": "untuk",
+     "startMs": 2500,
+     "endMs": 2780
+    },
+    {
+     "token": "didaur",
+     "startMs": 2780,
+     "endMs": 3540
+    },
+    {
+     "token": "ulang.",
+     "startMs": 3540,
+     "endMs": 3960
+    }
+   ]
+  },
+  {
+   "text": "Laras mencuci kedua tangannya dengan sabun sampai bersih.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Laras",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "mencuci",
+     "startMs": 580,
+     "endMs": 1180
+    },
+    {
+     "token": "kedua",
+     "startMs": 1180,
+     "endMs": 1560
+    },
+    {
+     "token": "tangannya",
+     "startMs": 1560,
+     "endMs": 2100
+    },
+    {
+     "token": "dengan",
+     "startMs": 2100,
+     "endMs": 2340
+    },
+    {
+     "token": "sabun",
+     "startMs": 2340,
+     "endMs": 3020
+    },
+    {
+     "token": "sampai",
+     "startMs": 3020,
+     "endMs": 3540
+    },
+    {
+     "token": "bersih.",
+     "startMs": 3540,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Ibu dan Laras menyiram tanaman cabai di halaman.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "dan",
+     "startMs": 380,
+     "endMs": 560
+    },
+    {
+     "token": "Laras",
+     "startMs": 560,
+     "endMs": 1100
+    },
+    {
+     "token": "menyiram",
+     "startMs": 1100,
+     "endMs": 1560
+    },
+    {
+     "token": "tanaman",
+     "startMs": 1560,
+     "endMs": 2020
+    },
+    {
+     "token": "cabai",
+     "startMs": 2020,
+     "endMs": 2480
+    },
+    {
+     "token": "di",
+     "startMs": 2480,
+     "endMs": 2740
+    },
+    {
+     "token": "halaman.",
+     "startMs": 2740,
+     "endMs": 3380
+    }
+   ]
+  },
+  {
+   "text": "“Rumah bersih, bumi pun ikut senang,” kata Laras.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "“Rumah",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "bersih,",
+     "startMs": 440,
+     "endMs": 980
+    },
+    {
+     "token": "bumi",
+     "startMs": 1360,
+     "endMs": 1700
+    },
+    {
+     "token": "pun",
+     "startMs": 1700,
+     "endMs": 1900
+    },
+    {
+     "token": "ikut",
+     "startMs": 1900,
+     "endMs": 2400
+    },
+    {
+     "token": "senang,”",
+     "startMs": 2400,
+     "endMs": 2880
+    },
+    {
+     "token": "kata",
+     "startMs": 3240,
+     "endMs": 3640
+    },
+    {
+     "token": "Laras.",
+     "startMs": 3640,
+     "endMs": 4040
+    }
+   ]
+  }
+ ]
+}
