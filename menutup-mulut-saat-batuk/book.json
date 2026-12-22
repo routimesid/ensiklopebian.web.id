@@ -1,0 +1,542 @@
+{
+ "version": 1,
+ "id": "menutup-mulut-saat-batuk",
+ "title": "Menutup Mulut Saat Batuk",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Raka duduk di kelas, tenggorokannya terasa gatal sekali.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Raka",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "duduk",
+     "startMs": 400,
+     "endMs": 800
+    },
+    {
+     "token": "di",
+     "startMs": 800,
+     "endMs": 880
+    },
+    {
+     "token": "kelas,",
+     "startMs": 880,
+     "endMs": 1340
+    },
+    {
+     "token": "tenggorokannya",
+     "startMs": 1820,
+     "endMs": 2440
+    },
+    {
+     "token": "terasa",
+     "startMs": 2440,
+     "endMs": 2920
+    },
+    {
+     "token": "gatal",
+     "startMs": 2920,
+     "endMs": 3740
+    },
+    {
+     "token": "sekali.",
+     "startMs": 3740,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Uhuk! Raka batuk dan percikan kecil beterbangan ke udara.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Uhuk!",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "Raka",
+     "startMs": 960,
+     "endMs": 1300
+    },
+    {
+     "token": "batuk",
+     "startMs": 1300,
+     "endMs": 1760
+    },
+    {
+     "token": "dan",
+     "startMs": 1760,
+     "endMs": 2100
+    },
+    {
+     "token": "percikan",
+     "startMs": 2100,
+     "endMs": 2700
+    },
+    {
+     "token": "kecil",
+     "startMs": 2700,
+     "endMs": 3160
+    },
+    {
+     "token": "beterbangan",
+     "startMs": 3160,
+     "endMs": 3940
+    },
+    {
+     "token": "ke",
+     "startMs": 3940,
+     "endMs": 4160
+    },
+    {
+     "token": "udara.",
+     "startMs": 4160,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Nadia menunjuk siku, “Batuk ke sini, Raka, ya!”",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Nadia",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "menunjuk",
+     "startMs": 520,
+     "endMs": 1000
+    },
+    {
+     "token": "siku,",
+     "startMs": 1000,
+     "endMs": 1420
+    },
+    {
+     "token": "“Batuk",
+     "startMs": 2080,
+     "endMs": 2520
+    },
+    {
+     "token": "ke",
+     "startMs": 2520,
+     "endMs": 2780
+    },
+    {
+     "token": "sini,",
+     "startMs": 2780,
+     "endMs": 3040
+    },
+    {
+     "token": "Raka,",
+     "startMs": 3040,
+     "endMs": 3540
+    },
+    {
+     "token": "ya!”",
+     "startMs": 3540,
+     "endMs": 3960
+    }
+   ]
+  },
+  {
+   "text": "Raka berbalik menjauhi teman, lalu batuk ke sikunya.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Raka",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "berbalik",
+     "startMs": 440,
+     "endMs": 1140
+    },
+    {
+     "token": "menjauhi",
+     "startMs": 1140,
+     "endMs": 1700
+    },
+    {
+     "token": "teman,",
+     "startMs": 1700,
+     "endMs": 2140
+    },
+    {
+     "token": "lalu",
+     "startMs": 2140,
+     "endMs": 2900
+    },
+    {
+     "token": "batuk",
+     "startMs": 2900,
+     "endMs": 3620
+    },
+    {
+     "token": "ke",
+     "startMs": 3620,
+     "endMs": 3960
+    },
+    {
+     "token": "sikunya.",
+     "startMs": 3960,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Siku menahan percikan agar tidak menyebar ke teman.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Siku",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "menahan",
+     "startMs": 480,
+     "endMs": 920
+    },
+    {
+     "token": "percikan",
+     "startMs": 920,
+     "endMs": 1620
+    },
+    {
+     "token": "agar",
+     "startMs": 1620,
+     "endMs": 2400
+    },
+    {
+     "token": "tidak",
+     "startMs": 2400,
+     "endMs": 2800
+    },
+    {
+     "token": "menyebar",
+     "startMs": 2800,
+     "endMs": 3360
+    },
+    {
+     "token": "ke",
+     "startMs": 3360,
+     "endMs": 3560
+    },
+    {
+     "token": "teman.",
+     "startMs": 3560,
+     "endMs": 3960
+    }
+   ]
+  },
+  {
+   "text": "Raka mengambil satu tisu dari kotak biru di meja.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Raka",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "mengambil",
+     "startMs": 480,
+     "endMs": 1180
+    },
+    {
+     "token": "satu",
+     "startMs": 1180,
+     "endMs": 1540
+    },
+    {
+     "token": "tisu",
+     "startMs": 1540,
+     "endMs": 2060
+    },
+    {
+     "token": "dari",
+     "startMs": 2060,
+     "endMs": 2480
+    },
+    {
+     "token": "kotak",
+     "startMs": 2480,
+     "endMs": 3160
+    },
+    {
+     "token": "biru",
+     "startMs": 3160,
+     "endMs": 3580
+    },
+    {
+     "token": "di",
+     "startMs": 3580,
+     "endMs": 3700
+    },
+    {
+     "token": "meja.",
+     "startMs": 3700,
+     "endMs": 4120
+    }
+   ]
+  },
+  {
+   "text": "Tisu bekas dibuang Raka ke tempat sampah hijau.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Tisu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "bekas",
+     "startMs": 380,
+     "endMs": 900
+    },
+    {
+     "token": "dibuang",
+     "startMs": 900,
+     "endMs": 1340
+    },
+    {
+     "token": "Raka",
+     "startMs": 1340,
+     "endMs": 1800
+    },
+    {
+     "token": "ke",
+     "startMs": 1800,
+     "endMs": 2140
+    },
+    {
+     "token": "tempat",
+     "startMs": 2140,
+     "endMs": 2560
+    },
+    {
+     "token": "sampah",
+     "startMs": 2560,
+     "endMs": 2900
+    },
+    {
+     "token": "hijau.",
+     "startMs": 2900,
+     "endMs": 3280
+    }
+   ]
+  },
+  {
+   "text": "Kemudian Raka mencuci tangan memakai sabun dan air bersih.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Kemudian",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "Raka",
+     "startMs": 920,
+     "endMs": 1300
+    },
+    {
+     "token": "mencuci",
+     "startMs": 1300,
+     "endMs": 1810
+    },
+    {
+     "token": "tangan",
+     "startMs": 1810,
+     "endMs": 2320
+    },
+    {
+     "token": "memakai",
+     "startMs": 2320,
+     "endMs": 3000
+    },
+    {
+     "token": "sabun",
+     "startMs": 3000,
+     "endMs": 3600
+    },
+    {
+     "token": "dan",
+     "startMs": 3600,
+     "endMs": 3820
+    },
+    {
+     "token": "air",
+     "startMs": 3820,
+     "endMs": 4380
+    },
+    {
+     "token": "bersih.",
+     "startMs": 4380,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Nadia tersenyum, “Terima kasih sudah menjaga kami, Raka.”",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Nadia",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 440,
+     "endMs": 1060
+    },
+    {
+     "token": "“Terima",
+     "startMs": 1620,
+     "endMs": 1900
+    },
+    {
+     "token": "kasih",
+     "startMs": 1900,
+     "endMs": 2260
+    },
+    {
+     "token": "sudah",
+     "startMs": 2260,
+     "endMs": 2620
+    },
+    {
+     "token": "menjaga",
+     "startMs": 2620,
+     "endMs": 3060
+    },
+    {
+     "token": "kami,",
+     "startMs": 3060,
+     "endMs": 3500
+    },
+    {
+     "token": "Raka.”",
+     "startMs": 3780,
+     "endMs": 3980
+    }
+   ]
+  },
+  {
+   "text": "Saat bersin pun, Raka menutup mulut dengan siku.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "bersin",
+     "startMs": 500,
+     "endMs": 940
+    },
+    {
+     "token": "pun,",
+     "startMs": 940,
+     "endMs": 1220
+    },
+    {
+     "token": "Raka",
+     "startMs": 1600,
+     "endMs": 2000
+    },
+    {
+     "token": "menutup",
+     "startMs": 2000,
+     "endMs": 2720
+    },
+    {
+     "token": "mulut",
+     "startMs": 2720,
+     "endMs": 3180
+    },
+    {
+     "token": "dengan",
+     "startMs": 3180,
+     "endMs": 3400
+    },
+    {
+     "token": "siku.",
+     "startMs": 3400,
+     "endMs": 4040
+    }
+   ]
+  },
+  {
+   "text": "Teman sehat, kelas nyaman, Raka pun tersenyum bangga.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Teman",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "sehat,",
+     "startMs": 320,
+     "endMs": 980
+    },
+    {
+     "token": "kelas",
+     "startMs": 1220,
+     "endMs": 1420
+    },
+    {
+     "token": "nyaman,",
+     "startMs": 1420,
+     "endMs": 1860
+    },
+    {
+     "token": "Raka",
+     "startMs": 2560,
+     "endMs": 2880
+    },
+    {
+     "token": "pun",
+     "startMs": 2880,
+     "endMs": 3200
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 3200,
+     "endMs": 3720
+    },
+    {
+     "token": "bangga.",
+     "startMs": 3720,
+     "endMs": 4380
+    }
+   ]
+  }
+ ]
+}

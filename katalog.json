@@ -1524,6 +1524,18 @@
     "description": "Sinta berlari kecil menuju taman sekolah yang cerah."
   },
   {
+    "code": "menutup-mulut-saat-batuk",
+    "id": "menutup-mulut-saat-batuk",
+    "title": "Menutup Mulut Saat Batuk",
+    "category": "akhlak",
+    "label": "Akhlak dan Kebiasaan Baik",
+    "cover": "cover.webp",
+    "pages": 11,
+    "bytes": 1986675,
+    "durationMs": 48984,
+    "description": "Raka duduk di kelas, tenggorokannya terasa gatal sekali."
+  },
+  {
     "code": "menyapa-tetangga",
     "id": "menyapa-tetangga",
     "title": "Menyapa Tetangga",
