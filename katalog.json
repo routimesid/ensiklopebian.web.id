@@ -1272,6 +1272,18 @@
     "description": "Ibu memasak sup sayur di dapur pagi ini."
   },
   {
+    "code": "membuat-jus-mangga",
+    "id": "membuat-jus-mangga",
+    "title": "Membuat Jus Mangga",
+    "category": "aktivitas",
+    "label": "Aktivitas",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2564097,
+    "durationMs": 55920,
+    "description": "Di meja dapur, Mira melihat satu mangga besar yang matang."
+  },
+  {
     "code": "membuat-roti-isi-sehat",
     "id": "membuat-roti-isi-sehat",
     "title": "Membuat Roti Isi Sehat",
