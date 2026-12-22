@@ -648,6 +648,18 @@
     "description": "Bimo menyikat gigi pagi ini di kamar mandi."
   },
   {
+    "code": "hijrah-ke-madinah",
+    "id": "hijrah-ke-madinah",
+    "title": "Hijrah ke Madinah",
+    "category": "islam",
+    "label": "Anak Shaleh",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2945795,
+    "durationMs": 59328,
+    "description": "Salwa duduk di teras mendengarkan Ibu bercerita tentang hijrah."
+  },
+  {
     "code": "hujan-pertama-rani",
     "id": "hujan-pertama-rani",
     "title": "Hujan Pertama Rani",
