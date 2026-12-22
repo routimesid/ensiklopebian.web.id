@@ -468,6 +468,18 @@
     "description": "Rani makan permen stroberi sambil berjalan di taman kota."
   },
   {
+    "code": "burung-gagak-dan-kendi",
+    "id": "burung-gagak-dan-kendi",
+    "title": "Burung Gagak dan Kendi",
+    "category": "dongeng",
+    "label": "Cerita Rakyat dan Dongeng",
+    "cover": "cover.webp",
+    "pages": 11,
+    "bytes": 2903563,
+    "durationMs": 64080,
+    "description": "Musim kemarau panjang. Tanah retak dan daun-daun kering berguguran di halaman."
+  },
+  {
     "code": "cicak-menempel-di-dinding",
     "id": "cicak-menempel-di-dinding",
     "title": "Cicak Menempel di Dinding",

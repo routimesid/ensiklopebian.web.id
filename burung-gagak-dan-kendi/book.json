@@ -1,0 +1,692 @@
+{
+ "version": 1,
+ "id": "burung-gagak-dan-kendi",
+ "title": "Burung Gagak dan Kendi",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Musim kemarau panjang. Tanah retak dan daun-daun kering berguguran di halaman.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Musim",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "kemarau",
+     "startMs": 620,
+     "endMs": 1120
+    },
+    {
+     "token": "panjang.",
+     "startMs": 1120,
+     "endMs": 1600
+    },
+    {
+     "token": "Tanah",
+     "startMs": 2020,
+     "endMs": 2400
+    },
+    {
+     "token": "retak",
+     "startMs": 2400,
+     "endMs": 2960
+    },
+    {
+     "token": "dan",
+     "startMs": 2960,
+     "endMs": 3380
+    },
+    {
+     "token": "daun-daun",
+     "startMs": 3380,
+     "endMs": 4100
+    },
+    {
+     "token": "kering",
+     "startMs": 4100,
+     "endMs": 4420
+    },
+    {
+     "token": "berguguran",
+     "startMs": 4420,
+     "endMs": 5320
+    },
+    {
+     "token": "di",
+     "startMs": 5320,
+     "endMs": 5560
+    },
+    {
+     "token": "halaman.",
+     "startMs": 5560,
+     "endMs": 6000
+    }
+   ]
+  },
+  {
+   "text": "Seekor gagak hitam terbang mencari air. Tenggorokannya kering dan sayapnya lelah.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Seekor",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "gagak",
+     "startMs": 620,
+     "endMs": 1080
+    },
+    {
+     "token": "hitam",
+     "startMs": 1080,
+     "endMs": 1600
+    },
+    {
+     "token": "terbang",
+     "startMs": 1840,
+     "endMs": 2180
+    },
+    {
+     "token": "mencari",
+     "startMs": 2180,
+     "endMs": 2720
+    },
+    {
+     "token": "air.",
+     "startMs": 2720,
+     "endMs": 3060
+    },
+    {
+     "token": "Tenggorokannya",
+     "startMs": 3780,
+     "endMs": 4380
+    },
+    {
+     "token": "kering",
+     "startMs": 4380,
+     "endMs": 4800
+    },
+    {
+     "token": "dan",
+     "startMs": 4800,
+     "endMs": 5240
+    },
+    {
+     "token": "sayapnya",
+     "startMs": 5240,
+     "endMs": 6160
+    },
+    {
+     "token": "lelah.",
+     "startMs": 6160,
+     "endMs": 6640
+    }
+   ]
+  },
+  {
+   "text": "Di bawah pohon mangga, gagak melihat kendi tanah liat cokelat.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "bawah",
+     "startMs": 320,
+     "endMs": 800
+    },
+    {
+     "token": "pohon",
+     "startMs": 800,
+     "endMs": 1080
+    },
+    {
+     "token": "mangga,",
+     "startMs": 1080,
+     "endMs": 1460
+    },
+    {
+     "token": "gagak",
+     "startMs": 2040,
+     "endMs": 2400
+    },
+    {
+     "token": "melihat",
+     "startMs": 2400,
+     "endMs": 2900
+    },
+    {
+     "token": "kendi",
+     "startMs": 2900,
+     "endMs": 3400
+    },
+    {
+     "token": "tanah",
+     "startMs": 3400,
+     "endMs": 3900
+    },
+    {
+     "token": "liat",
+     "startMs": 3900,
+     "endMs": 4280
+    },
+    {
+     "token": "cokelat.",
+     "startMs": 4280,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Ia hinggap di bibir kendi dan menengok ke dalam. Ada air di dasarnya!",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "hinggap",
+     "startMs": 280,
+     "endMs": 700
+    },
+    {
+     "token": "di",
+     "startMs": 700,
+     "endMs": 960
+    },
+    {
+     "token": "bibir",
+     "startMs": 960,
+     "endMs": 1440
+    },
+    {
+     "token": "kendi",
+     "startMs": 1440,
+     "endMs": 1780
+    },
+    {
+     "token": "dan",
+     "startMs": 1780,
+     "endMs": 2080
+    },
+    {
+     "token": "menengok",
+     "startMs": 2080,
+     "endMs": 2740
+    },
+    {
+     "token": "ke",
+     "startMs": 2740,
+     "endMs": 3000
+    },
+    {
+     "token": "dalam.",
+     "startMs": 3000,
+     "endMs": 3260
+    },
+    {
+     "token": "Ada",
+     "startMs": 3600,
+     "endMs": 3840
+    },
+    {
+     "token": "air",
+     "startMs": 3840,
+     "endMs": 4260
+    },
+    {
+     "token": "di",
+     "startMs": 4260,
+     "endMs": 4420
+    },
+    {
+     "token": "dasarnya!",
+     "startMs": 4420,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Gagak menjulurkan paruhnya, tetapi air itu terlalu jauh untuk dicapai.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Gagak",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "menjulurkan",
+     "startMs": 480,
+     "endMs": 1300
+    },
+    {
+     "token": "paruhnya,",
+     "startMs": 1300,
+     "endMs": 2000
+    },
+    {
+     "token": "tetapi",
+     "startMs": 2360,
+     "endMs": 2800
+    },
+    {
+     "token": "air",
+     "startMs": 2800,
+     "endMs": 3460
+    },
+    {
+     "token": "itu",
+     "startMs": 3460,
+     "endMs": 3760
+    },
+    {
+     "token": "terlalu",
+     "startMs": 3760,
+     "endMs": 4500
+    },
+    {
+     "token": "jauh",
+     "startMs": 4500,
+     "endMs": 5000
+    },
+    {
+     "token": "untuk",
+     "startMs": 5000,
+     "endMs": 5200
+    },
+    {
+     "token": "dicapai.",
+     "startMs": 5200,
+     "endMs": 5900
+    }
+   ]
+  },
+  {
+   "text": "Ia mencoba memiringkan kendi, tetapi kendi itu berat dan tidak bergeser.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "mencoba",
+     "startMs": 360,
+     "endMs": 760
+    },
+    {
+     "token": "memiringkan",
+     "startMs": 760,
+     "endMs": 1520
+    },
+    {
+     "token": "kendi,",
+     "startMs": 1520,
+     "endMs": 1940
+    },
+    {
+     "token": "tetapi",
+     "startMs": 2340,
+     "endMs": 2780
+    },
+    {
+     "token": "kendi",
+     "startMs": 2780,
+     "endMs": 3420
+    },
+    {
+     "token": "itu",
+     "startMs": 3420,
+     "endMs": 3700
+    },
+    {
+     "token": "berat",
+     "startMs": 3700,
+     "endMs": 4320
+    },
+    {
+     "token": "dan",
+     "startMs": 4320,
+     "endMs": 4520
+    },
+    {
+     "token": "tidak",
+     "startMs": 4520,
+     "endMs": 4960
+    },
+    {
+     "token": "bergeser.",
+     "startMs": 4960,
+     "endMs": 5740
+    }
+   ]
+  },
+  {
+   "text": "Gagak melihat batu-batu kecil abu-abu di tanah dekat pohon mangga.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Gagak",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "melihat",
+     "startMs": 480,
+     "endMs": 1040
+    },
+    {
+     "token": "batu-batu",
+     "startMs": 1040,
+     "endMs": 1760
+    },
+    {
+     "token": "kecil",
+     "startMs": 1760,
+     "endMs": 2080
+    },
+    {
+     "token": "abu-abu",
+     "startMs": 2080,
+     "endMs": 2860
+    },
+    {
+     "token": "di",
+     "startMs": 2860,
+     "endMs": 3060
+    },
+    {
+     "token": "tanah",
+     "startMs": 3060,
+     "endMs": 3720
+    },
+    {
+     "token": "dekat",
+     "startMs": 3720,
+     "endMs": 4000
+    },
+    {
+     "token": "pohon",
+     "startMs": 4000,
+     "endMs": 4280
+    },
+    {
+     "token": "mangga.",
+     "startMs": 4280,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "“Aku punya ide!” katanya. Ia mengambil satu batu dengan paruhnya.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "“Aku",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "punya",
+     "startMs": 360,
+     "endMs": 660
+    },
+    {
+     "token": "ide!”",
+     "startMs": 660,
+     "endMs": 1000
+    },
+    {
+     "token": "katanya.",
+     "startMs": 1340,
+     "endMs": 1740
+    },
+    {
+     "token": "Ia",
+     "startMs": 2560,
+     "endMs": 2780
+    },
+    {
+     "token": "mengambil",
+     "startMs": 2780,
+     "endMs": 3460
+    },
+    {
+     "token": "satu",
+     "startMs": 3460,
+     "endMs": 3800
+    },
+    {
+     "token": "batu",
+     "startMs": 3800,
+     "endMs": 4280
+    },
+    {
+     "token": "dengan",
+     "startMs": 4280,
+     "endMs": 4540
+    },
+    {
+     "token": "paruhnya.",
+     "startMs": 4540,
+     "endMs": 5160
+    }
+   ]
+  },
+  {
+   "text": "Plung! Batu jatuh ke kendi. Air di dalamnya naik sedikit.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Plung!",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "Batu",
+     "startMs": 460,
+     "endMs": 1300
+    },
+    {
+     "token": "jatuh",
+     "startMs": 1300,
+     "endMs": 1740
+    },
+    {
+     "token": "ke",
+     "startMs": 1740,
+     "endMs": 1880
+    },
+    {
+     "token": "kendi.",
+     "startMs": 1880,
+     "endMs": 2260
+    },
+    {
+     "token": "Air",
+     "startMs": 2860,
+     "endMs": 3080
+    },
+    {
+     "token": "di",
+     "startMs": 3080,
+     "endMs": 3260
+    },
+    {
+     "token": "dalamnya",
+     "startMs": 3260,
+     "endMs": 3760
+    },
+    {
+     "token": "naik",
+     "startMs": 3760,
+     "endMs": 4340
+    },
+    {
+     "token": "sedikit.",
+     "startMs": 4340,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "Gagak memasukkan batu lagi dan lagi. Air naik makin dekat ke bibir kendi.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Gagak",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 480,
+     "endMs": 1040
+    },
+    {
+     "token": "batu",
+     "startMs": 1040,
+     "endMs": 1580
+    },
+    {
+     "token": "lagi",
+     "startMs": 1580,
+     "endMs": 2060
+    },
+    {
+     "token": "dan",
+     "startMs": 2060,
+     "endMs": 2380
+    },
+    {
+     "token": "lagi.",
+     "startMs": 2380,
+     "endMs": 2800
+    },
+    {
+     "token": "Air",
+     "startMs": 3480,
+     "endMs": 3760
+    },
+    {
+     "token": "naik",
+     "startMs": 3760,
+     "endMs": 4040
+    },
+    {
+     "token": "makin",
+     "startMs": 4040,
+     "endMs": 4780
+    },
+    {
+     "token": "dekat",
+     "startMs": 4780,
+     "endMs": 5100
+    },
+    {
+     "token": "ke",
+     "startMs": 5100,
+     "endMs": 5380
+    },
+    {
+     "token": "bibir",
+     "startMs": 5380,
+     "endMs": 5660
+    },
+    {
+     "token": "kendi.",
+     "startMs": 5660,
+     "endMs": 5900
+    }
+   ]
+  },
+  {
+   "text": "Akhirnya gagak bisa minum dengan puas. Berpikir dan sabar membantunya menemukan jalan.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Akhirnya",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "gagak",
+     "startMs": 620,
+     "endMs": 1260
+    },
+    {
+     "token": "bisa",
+     "startMs": 1260,
+     "endMs": 1520
+    },
+    {
+     "token": "minum",
+     "startMs": 1520,
+     "endMs": 1900
+    },
+    {
+     "token": "dengan",
+     "startMs": 1900,
+     "endMs": 2160
+    },
+    {
+     "token": "puas.",
+     "startMs": 2160,
+     "endMs": 2700
+    },
+    {
+     "token": "Berpikir",
+     "startMs": 3280,
+     "endMs": 3840
+    },
+    {
+     "token": "dan",
+     "startMs": 3840,
+     "endMs": 4020
+    },
+    {
+     "token": "sabar",
+     "startMs": 4020,
+     "endMs": 4680
+    },
+    {
+     "token": "membantunya",
+     "startMs": 4680,
+     "endMs": 5360
+    },
+    {
+     "token": "menemukan",
+     "startMs": 5360,
+     "endMs": 5820
+    },
+    {
+     "token": "jalan.",
+     "startMs": 5820,
+     "endMs": 6260
+    }
+   ]
+  }
+ ]
+}
