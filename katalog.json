@@ -360,6 +360,18 @@
     "description": "Pagi cerah, Raisa berlari kecil di lapangan. Bayangan gelap mengikutinya di rumput hijau."
   },
   {
+    "code": "bebek-di-danau",
+    "id": "bebek-di-danau",
+    "title": "Bebek di Danau",
+    "category": "bergambar",
+    "label": "Cerita Bergambar",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2916461,
+    "durationMs": 61560,
+    "description": "Pagi cerah, Kiran berdiri di tepi danau desa yang tenang."
+  },
+  {
     "code": "bengkel-sepeda-pak-darto",
     "id": "bengkel-sepeda-pak-darto",
     "title": "Bengkel Sepeda Pak Darto",
