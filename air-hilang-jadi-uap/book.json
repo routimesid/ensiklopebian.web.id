@@ -1,0 +1,530 @@
+{
+ "version": 1,
+ "id": "air-hilang-jadi-uap",
+ "title": "Air Hilang Jadi Uap",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Rania melihat Ibu mengisi panci merah dengan air bersih.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Rania",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "melihat",
+     "startMs": 540,
+     "endMs": 1180
+    },
+    {
+     "token": "Ibu",
+     "startMs": 1180,
+     "endMs": 1580
+    },
+    {
+     "token": "mengisi",
+     "startMs": 1580,
+     "endMs": 2200
+    },
+    {
+     "token": "panci",
+     "startMs": 2200,
+     "endMs": 2760
+    },
+    {
+     "token": "merah",
+     "startMs": 2760,
+     "endMs": 3260
+    },
+    {
+     "token": "dengan",
+     "startMs": 3260,
+     "endMs": 3560
+    },
+    {
+     "token": "air",
+     "startMs": 3560,
+     "endMs": 4120
+    },
+    {
+     "token": "bersih.",
+     "startMs": 4120,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Ibu meletakkan panci itu di atas kompor dapur rumah.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 420,
+     "endMs": 1320
+    },
+    {
+     "token": "panci",
+     "startMs": 1320,
+     "endMs": 1820
+    },
+    {
+     "token": "itu",
+     "startMs": 1820,
+     "endMs": 2280
+    },
+    {
+     "token": "di",
+     "startMs": 2280,
+     "endMs": 2560
+    },
+    {
+     "token": "atas",
+     "startMs": 2560,
+     "endMs": 3160
+    },
+    {
+     "token": "kompor",
+     "startMs": 3160,
+     "endMs": 3700
+    },
+    {
+     "token": "dapur",
+     "startMs": 3700,
+     "endMs": 4140
+    },
+    {
+     "token": "rumah.",
+     "startMs": 4140,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Rania berdiri di belakang meja sambil memperhatikan gelembung kecil.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Rania",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "berdiri",
+     "startMs": 660,
+     "endMs": 1140
+    },
+    {
+     "token": "di",
+     "startMs": 1140,
+     "endMs": 1300
+    },
+    {
+     "token": "belakang",
+     "startMs": 1300,
+     "endMs": 1660
+    },
+    {
+     "token": "meja",
+     "startMs": 1660,
+     "endMs": 2140
+    },
+    {
+     "token": "sambil",
+     "startMs": 2400,
+     "endMs": 3020
+    },
+    {
+     "token": "memperhatikan",
+     "startMs": 3020,
+     "endMs": 3860
+    },
+    {
+     "token": "gelembung",
+     "startMs": 3860,
+     "endMs": 4460
+    },
+    {
+     "token": "kecil.",
+     "startMs": 4460,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Gelembung naik semakin banyak ketika air menjadi sangat panas.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Gelembung",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "naik",
+     "startMs": 640,
+     "endMs": 1040
+    },
+    {
+     "token": "semakin",
+     "startMs": 1040,
+     "endMs": 1460
+    },
+    {
+     "token": "banyak",
+     "startMs": 1460,
+     "endMs": 2000
+    },
+    {
+     "token": "ketika",
+     "startMs": 2220,
+     "endMs": 2660
+    },
+    {
+     "token": "air",
+     "startMs": 2660,
+     "endMs": 3180
+    },
+    {
+     "token": "menjadi",
+     "startMs": 3180,
+     "endMs": 3480
+    },
+    {
+     "token": "sangat",
+     "startMs": 3480,
+     "endMs": 4100
+    },
+    {
+     "token": "panas.",
+     "startMs": 4100,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Kepulan putih melayang keluar dari permukaan air yang panas.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Kepulan",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "putih",
+     "startMs": 480,
+     "endMs": 1080
+    },
+    {
+     "token": "melayang",
+     "startMs": 1080,
+     "endMs": 1900
+    },
+    {
+     "token": "keluar",
+     "startMs": 1900,
+     "endMs": 2440
+    },
+    {
+     "token": "dari",
+     "startMs": 2440,
+     "endMs": 2780
+    },
+    {
+     "token": "permukaan",
+     "startMs": 2780,
+     "endMs": 3620
+    },
+    {
+     "token": "air",
+     "startMs": 3620,
+     "endMs": 3860
+    },
+    {
+     "token": "yang",
+     "startMs": 3860,
+     "endMs": 4080
+    },
+    {
+     "token": "panas.",
+     "startMs": 4080,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "“Itu uap air,” kata Ibu sambil tersenyum kepada Rania.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "“Itu",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "uap",
+     "startMs": 460,
+     "endMs": 960
+    },
+    {
+     "token": "air,”",
+     "startMs": 960,
+     "endMs": 1360
+    },
+    {
+     "token": "kata",
+     "startMs": 1680,
+     "endMs": 1920
+    },
+    {
+     "token": "Ibu",
+     "startMs": 1920,
+     "endMs": 2300
+    },
+    {
+     "token": "sambil",
+     "startMs": 2300,
+     "endMs": 3020
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 3020,
+     "endMs": 3600
+    },
+    {
+     "token": "kepada",
+     "startMs": 3600,
+     "endMs": 4360
+    },
+    {
+     "token": "Rania.",
+     "startMs": 4360,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Uap air sebenarnya tidak terlihat; kepulan putih adalah tetesan kecil.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Uap",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "air",
+     "startMs": 340,
+     "endMs": 620
+    },
+    {
+     "token": "sebenarnya",
+     "startMs": 620,
+     "endMs": 1260
+    },
+    {
+     "token": "tidak",
+     "startMs": 1260,
+     "endMs": 1560
+    },
+    {
+     "token": "terlihat;",
+     "startMs": 1560,
+     "endMs": 2280
+    },
+    {
+     "token": "kepulan",
+     "startMs": 2580,
+     "endMs": 2860
+    },
+    {
+     "token": "putih",
+     "startMs": 2860,
+     "endMs": 3420
+    },
+    {
+     "token": "adalah",
+     "startMs": 3420,
+     "endMs": 3740
+    },
+    {
+     "token": "tetesan",
+     "startMs": 3740,
+     "endMs": 4540
+    },
+    {
+     "token": "kecil.",
+     "startMs": 4540,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Sebagian air berubah menjadi uap dan melayang ke udara.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Sebagian",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "air",
+     "startMs": 520,
+     "endMs": 880
+    },
+    {
+     "token": "berubah",
+     "startMs": 880,
+     "endMs": 1540
+    },
+    {
+     "token": "menjadi",
+     "startMs": 1540,
+     "endMs": 1840
+    },
+    {
+     "token": "uap",
+     "startMs": 1840,
+     "endMs": 2500
+    },
+    {
+     "token": "dan",
+     "startMs": 2500,
+     "endMs": 2940
+    },
+    {
+     "token": "melayang",
+     "startMs": 2940,
+     "endMs": 3920
+    },
+    {
+     "token": "ke",
+     "startMs": 3920,
+     "endMs": 4060
+    },
+    {
+     "token": "udara.",
+     "startMs": 4060,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Lama-lama, air di dalam panci merah terlihat berkurang.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Lama-lama,",
+     "startMs": 0,
+     "endMs": 900
+    },
+    {
+     "token": "air",
+     "startMs": 1220,
+     "endMs": 1640
+    },
+    {
+     "token": "di",
+     "startMs": 1640,
+     "endMs": 1860
+    },
+    {
+     "token": "dalam",
+     "startMs": 1860,
+     "endMs": 2100
+    },
+    {
+     "token": "panci",
+     "startMs": 2100,
+     "endMs": 2500
+    },
+    {
+     "token": "merah",
+     "startMs": 2500,
+     "endMs": 3020
+    },
+    {
+     "token": "terlihat",
+     "startMs": 3020,
+     "endMs": 3640
+    },
+    {
+     "token": "berkurang.",
+     "startMs": 3640,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Rania tersenyum; air tidak hilang, hanya berubah menjadi uap.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Rania",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "tersenyum;",
+     "startMs": 480,
+     "endMs": 1080
+    },
+    {
+     "token": "air",
+     "startMs": 1560,
+     "endMs": 1840
+    },
+    {
+     "token": "tidak",
+     "startMs": 1840,
+     "endMs": 2260
+    },
+    {
+     "token": "hilang,",
+     "startMs": 2260,
+     "endMs": 2880
+    },
+    {
+     "token": "hanya",
+     "startMs": 2880,
+     "endMs": 3400
+    },
+    {
+     "token": "berubah",
+     "startMs": 3400,
+     "endMs": 4040
+    },
+    {
+     "token": "menjadi",
+     "startMs": 4040,
+     "endMs": 4360
+    },
+    {
+     "token": "uap.",
+     "startMs": 4360,
+     "endMs": 4840
+    }
+   ]
+  }
+ ]
+}
