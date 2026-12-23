@@ -2052,6 +2052,18 @@
     "description": "Di teras rumah, Kila mendengar suara meong yang pelan."
   },
   {
+    "code": "sedekah-senyum-dan-berbagi",
+    "id": "sedekah-senyum-dan-berbagi",
+    "title": "Sedekah Senyum dan Berbagi",
+    "category": "islam",
+    "label": "Anak Shaleh",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2699977,
+    "durationMs": 58392,
+    "description": "Pagi cerah, Rizal berangkat sekolah membawa tas merahnya."
+  },
+  {
     "code": "semut-bekerja-sama",
     "id": "semut-bekerja-sama",
     "title": "Semut Bekerja Sama",

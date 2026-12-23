@@ -1,0 +1,619 @@
+{
+ "version": 1,
+ "id": "sedekah-senyum-dan-berbagi",
+ "title": "Sedekah Senyum dan Berbagi",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi cerah, Rizal berangkat sekolah membawa tas merahnya.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "cerah,",
+     "startMs": 300,
+     "endMs": 680
+    },
+    {
+     "token": "Rizal",
+     "startMs": 1200,
+     "endMs": 1720
+    },
+    {
+     "token": "berangkat",
+     "startMs": 1720,
+     "endMs": 2220
+    },
+    {
+     "token": "sekolah",
+     "startMs": 2220,
+     "endMs": 2600
+    },
+    {
+     "token": "membawa",
+     "startMs": 2600,
+     "endMs": 3200
+    },
+    {
+     "token": "tas",
+     "startMs": 3200,
+     "endMs": 3540
+    },
+    {
+     "token": "merahnya.",
+     "startMs": 3540,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Di gerbang sekolah, Rizal tersenyum menyapa Nadia dengan ramah.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "gerbang",
+     "startMs": 380,
+     "endMs": 800
+    },
+    {
+     "token": "sekolah,",
+     "startMs": 800,
+     "endMs": 1500
+    },
+    {
+     "token": "Rizal",
+     "startMs": 1860,
+     "endMs": 2280
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 2280,
+     "endMs": 2960
+    },
+    {
+     "token": "menyapa",
+     "startMs": 2960,
+     "endMs": 3620
+    },
+    {
+     "token": "Nadia",
+     "startMs": 3620,
+     "endMs": 4100
+    },
+    {
+     "token": "dengan",
+     "startMs": 4100,
+     "endMs": 4360
+    },
+    {
+     "token": "ramah.",
+     "startMs": 4360,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Nadia tersenyum kembali, hatinya terasa hangat dan gembira.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Nadia",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 480,
+     "endMs": 1040
+    },
+    {
+     "token": "kembali,",
+     "startMs": 1040,
+     "endMs": 1540
+    },
+    {
+     "token": "hatinya",
+     "startMs": 1980,
+     "endMs": 2340
+    },
+    {
+     "token": "terasa",
+     "startMs": 2340,
+     "endMs": 2740
+    },
+    {
+     "token": "hangat",
+     "startMs": 2740,
+     "endMs": 3460
+    },
+    {
+     "token": "dan",
+     "startMs": 3460,
+     "endMs": 3680
+    },
+    {
+     "token": "gembira.",
+     "startMs": 3680,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Guru berkata, “Senyum kepada teman juga termasuk sedekah.”",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Guru",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "berkata,",
+     "startMs": 360,
+     "endMs": 880
+    },
+    {
+     "token": "“Senyum",
+     "startMs": 1400,
+     "endMs": 1840
+    },
+    {
+     "token": "kepada",
+     "startMs": 1840,
+     "endMs": 2140
+    },
+    {
+     "token": "teman",
+     "startMs": 2140,
+     "endMs": 2620
+    },
+    {
+     "token": "juga",
+     "startMs": 2620,
+     "endMs": 3020
+    },
+    {
+     "token": "termasuk",
+     "startMs": 3020,
+     "endMs": 3820
+    },
+    {
+     "token": "sedekah.”",
+     "startMs": 3820,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Rizal membantu Nadia mengangkat kotak pensil biru yang terjatuh.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Rizal",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "membantu",
+     "startMs": 600,
+     "endMs": 1060
+    },
+    {
+     "token": "Nadia",
+     "startMs": 1060,
+     "endMs": 1640
+    },
+    {
+     "token": "mengangkat",
+     "startMs": 1640,
+     "endMs": 2420
+    },
+    {
+     "token": "kotak",
+     "startMs": 2420,
+     "endMs": 2840
+    },
+    {
+     "token": "pensil",
+     "startMs": 2840,
+     "endMs": 3260
+    },
+    {
+     "token": "biru",
+     "startMs": 3260,
+     "endMs": 3660
+    },
+    {
+     "token": "yang",
+     "startMs": 3660,
+     "endMs": 3820
+    },
+    {
+     "token": "terjatuh.",
+     "startMs": 3820,
+     "endMs": 4640
+    }
+   ]
+  },
+  {
+   "text": "Di halaman, Rizal menyingkirkan ranting kecil dari jalan setapak.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "halaman,",
+     "startMs": 260,
+     "endMs": 940
+    },
+    {
+     "token": "Rizal",
+     "startMs": 1280,
+     "endMs": 1700
+    },
+    {
+     "token": "menyingkirkan",
+     "startMs": 1700,
+     "endMs": 2460
+    },
+    {
+     "token": "ranting",
+     "startMs": 2460,
+     "endMs": 2840
+    },
+    {
+     "token": "kecil",
+     "startMs": 2840,
+     "endMs": 3360
+    },
+    {
+     "token": "dari",
+     "startMs": 3360,
+     "endMs": 3660
+    },
+    {
+     "token": "jalan",
+     "startMs": 3660,
+     "endMs": 4100
+    },
+    {
+     "token": "setapak.",
+     "startMs": 4100,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Saat istirahat, Rizal membuka kotak bekal kuningnya perlahan sekali.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "istirahat,",
+     "startMs": 400,
+     "endMs": 1100
+    },
+    {
+     "token": "Rizal",
+     "startMs": 1440,
+     "endMs": 1820
+    },
+    {
+     "token": "membuka",
+     "startMs": 1820,
+     "endMs": 2240
+    },
+    {
+     "token": "kotak",
+     "startMs": 2240,
+     "endMs": 2720
+    },
+    {
+     "token": "bekal",
+     "startMs": 2720,
+     "endMs": 3040
+    },
+    {
+     "token": "kuningnya",
+     "startMs": 3040,
+     "endMs": 3620
+    },
+    {
+     "token": "perlahan",
+     "startMs": 3620,
+     "endMs": 4290
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4290,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Ada dua kue pisang lembut buatan Ibu di dalamnya.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ada",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "dua",
+     "startMs": 320,
+     "endMs": 1000
+    },
+    {
+     "token": "kue",
+     "startMs": 1000,
+     "endMs": 1350
+    },
+    {
+     "token": "pisang",
+     "startMs": 1350,
+     "endMs": 1700
+    },
+    {
+     "token": "lembut",
+     "startMs": 1700,
+     "endMs": 2180
+    },
+    {
+     "token": "buatan",
+     "startMs": 2180,
+     "endMs": 2640
+    },
+    {
+     "token": "Ibu",
+     "startMs": 2640,
+     "endMs": 2940
+    },
+    {
+     "token": "di",
+     "startMs": 2940,
+     "endMs": 3120
+    },
+    {
+     "token": "dalamnya.",
+     "startMs": 3120,
+     "endMs": 3620
+    }
+   ]
+  },
+  {
+   "text": "Rizal memberikan satu kue pisang kepada Nadia dengan senyum.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Rizal",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "memberikan",
+     "startMs": 620,
+     "endMs": 1200
+    },
+    {
+     "token": "satu",
+     "startMs": 1200,
+     "endMs": 1800
+    },
+    {
+     "token": "kue",
+     "startMs": 1800,
+     "endMs": 2100
+    },
+    {
+     "token": "pisang",
+     "startMs": 2100,
+     "endMs": 2620
+    },
+    {
+     "token": "kepada",
+     "startMs": 2620,
+     "endMs": 2860
+    },
+    {
+     "token": "Nadia",
+     "startMs": 2860,
+     "endMs": 3480
+    },
+    {
+     "token": "dengan",
+     "startMs": 3480,
+     "endMs": 3980
+    },
+    {
+     "token": "senyum.",
+     "startMs": 3980,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "“Terima kasih, Rizal,” kata Nadia sambil tersenyum lebar sekali.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "“Terima",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "kasih,",
+     "startMs": 280,
+     "endMs": 620
+    },
+    {
+     "token": "Rizal,”",
+     "startMs": 880,
+     "endMs": 1260
+    },
+    {
+     "token": "kata",
+     "startMs": 1660,
+     "endMs": 1900
+    },
+    {
+     "token": "Nadia",
+     "startMs": 1900,
+     "endMs": 2460
+    },
+    {
+     "token": "sambil",
+     "startMs": 2460,
+     "endMs": 3000
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 3000,
+     "endMs": 3720
+    },
+    {
+     "token": "lebar",
+     "startMs": 3720,
+     "endMs": 4240
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4240,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Sedekah bisa berupa senyum, bantuan, dan makanan yang dibagikan.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Sedekah",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "bisa",
+     "startMs": 540,
+     "endMs": 840
+    },
+    {
+     "token": "berupa",
+     "startMs": 840,
+     "endMs": 1280
+    },
+    {
+     "token": "senyum,",
+     "startMs": 1280,
+     "endMs": 2080
+    },
+    {
+     "token": "bantuan,",
+     "startMs": 2260,
+     "endMs": 2820
+    },
+    {
+     "token": "dan",
+     "startMs": 3180,
+     "endMs": 3300
+    },
+    {
+     "token": "makanan",
+     "startMs": 3300,
+     "endMs": 4020
+    },
+    {
+     "token": "yang",
+     "startMs": 4020,
+     "endMs": 4220
+    },
+    {
+     "token": "dibagikan.",
+     "startMs": 4220,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Hati Rizal gembira karena berbagi membuat teman ikut bahagia.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Hati",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "Rizal",
+     "startMs": 380,
+     "endMs": 900
+    },
+    {
+     "token": "gembira",
+     "startMs": 900,
+     "endMs": 1440
+    },
+    {
+     "token": "karena",
+     "startMs": 1720,
+     "endMs": 2000
+    },
+    {
+     "token": "berbagi",
+     "startMs": 2000,
+     "endMs": 2920
+    },
+    {
+     "token": "membuat",
+     "startMs": 2920,
+     "endMs": 3340
+    },
+    {
+     "token": "teman",
+     "startMs": 3340,
+     "endMs": 3880
+    },
+    {
+     "token": "ikut",
+     "startMs": 3880,
+     "endMs": 4260
+    },
+    {
+     "token": "bahagia.",
+     "startMs": 4260,
+     "endMs": 4900
+    }
+   ]
+  }
+ ]
+}
