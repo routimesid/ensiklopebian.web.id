@@ -708,6 +708,18 @@
     "description": "Kirana dan Pak Darma tiba di mulut gua pagi ini."
   },
   {
+    "code": "gigi-susu-berganti",
+    "id": "gigi-susu-berganti",
+    "title": "Gigi Susu Berganti",
+    "category": "fakta",
+    "label": "Ensiklopedia dan Fakta",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2034540,
+    "durationMs": 51384,
+    "description": "Sekar menggoyang satu gigi depan yang terasa longgar."
+  },
+  {
     "code": "haji-perjalanan-suci",
     "id": "haji-perjalanan-suci",
     "title": "Haji, Perjalanan Suci",

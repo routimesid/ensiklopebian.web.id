@@ -1,0 +1,589 @@
+{
+ "version": 1,
+ "id": "gigi-susu-berganti",
+ "title": "Gigi Susu Berganti",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Sekar menggoyang satu gigi depan yang terasa longgar.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Sekar",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "menggoyang",
+     "startMs": 560,
+     "endMs": 1260
+    },
+    {
+     "token": "satu",
+     "startMs": 1260,
+     "endMs": 1620
+    },
+    {
+     "token": "gigi",
+     "startMs": 1620,
+     "endMs": 2040
+    },
+    {
+     "token": "depan",
+     "startMs": 2040,
+     "endMs": 2400
+    },
+    {
+     "token": "yang",
+     "startMs": 2400,
+     "endMs": 2580
+    },
+    {
+     "token": "terasa",
+     "startMs": 2580,
+     "endMs": 3040
+    },
+    {
+     "token": "longgar.",
+     "startMs": 3040,
+     "endMs": 3680
+    }
+   ]
+  },
+  {
+   "text": "“Kenapa gigiku goyang?” tanya Sekar kepada Ibu pagi ini.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Kenapa",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "gigiku",
+     "startMs": 520,
+     "endMs": 1240
+    },
+    {
+     "token": "goyang?”",
+     "startMs": 1240,
+     "endMs": 1700
+    },
+    {
+     "token": "tanya",
+     "startMs": 2200,
+     "endMs": 2520
+    },
+    {
+     "token": "Sekar",
+     "startMs": 2520,
+     "endMs": 3120
+    },
+    {
+     "token": "kepada",
+     "startMs": 3120,
+     "endMs": 3580
+    },
+    {
+     "token": "Ibu",
+     "startMs": 3580,
+     "endMs": 4000
+    },
+    {
+     "token": "pagi",
+     "startMs": 4000,
+     "endMs": 4360
+    },
+    {
+     "token": "ini.",
+     "startMs": 4360,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Gigi susu membantumu mengunyah sejak kamu masih kecil.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Gigi",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "susu",
+     "startMs": 380,
+     "endMs": 960
+    },
+    {
+     "token": "membantumu",
+     "startMs": 960,
+     "endMs": 1520
+    },
+    {
+     "token": "mengunyah",
+     "startMs": 1520,
+     "endMs": 2120
+    },
+    {
+     "token": "sejak",
+     "startMs": 2120,
+     "endMs": 2520
+    },
+    {
+     "token": "kamu",
+     "startMs": 2520,
+     "endMs": 2880
+    },
+    {
+     "token": "masih",
+     "startMs": 2880,
+     "endMs": 3100
+    },
+    {
+     "token": "kecil.",
+     "startMs": 3100,
+     "endMs": 3500
+    }
+   ]
+  },
+  {
+   "text": "Di bawah gusi, gigi tetap tumbuh perlahan-lahan diam-diam.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "bawah",
+     "startMs": 260,
+     "endMs": 600
+    },
+    {
+     "token": "gusi,",
+     "startMs": 600,
+     "endMs": 1000
+    },
+    {
+     "token": "gigi",
+     "startMs": 1480,
+     "endMs": 1900
+    },
+    {
+     "token": "tetap",
+     "startMs": 1900,
+     "endMs": 2160
+    },
+    {
+     "token": "tumbuh",
+     "startMs": 2160,
+     "endMs": 2680
+    },
+    {
+     "token": "perlahan-lahan",
+     "startMs": 2680,
+     "endMs": 3640
+    },
+    {
+     "token": "diam-diam.",
+     "startMs": 3640,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Gigi tetap mendorong akar gigi susu hingga melemah.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Gigi",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "tetap",
+     "startMs": 420,
+     "endMs": 960
+    },
+    {
+     "token": "mendorong",
+     "startMs": 960,
+     "endMs": 1520
+    },
+    {
+     "token": "akar",
+     "startMs": 1520,
+     "endMs": 1860
+    },
+    {
+     "token": "gigi",
+     "startMs": 1860,
+     "endMs": 2140
+    },
+    {
+     "token": "susu",
+     "startMs": 2140,
+     "endMs": 2620
+    },
+    {
+     "token": "hingga",
+     "startMs": 2620,
+     "endMs": 3020
+    },
+    {
+     "token": "melemah.",
+     "startMs": 3020,
+     "endMs": 3500
+    }
+   ]
+  },
+  {
+   "text": "Karena akarnya melemah, gigi susu menjadi goyang sendiri.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Karena",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "akarnya",
+     "startMs": 380,
+     "endMs": 1060
+    },
+    {
+     "token": "melemah,",
+     "startMs": 1060,
+     "endMs": 1720
+    },
+    {
+     "token": "gigi",
+     "startMs": 1980,
+     "endMs": 2180
+    },
+    {
+     "token": "susu",
+     "startMs": 2180,
+     "endMs": 2640
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2640,
+     "endMs": 2980
+    },
+    {
+     "token": "goyang",
+     "startMs": 2980,
+     "endMs": 3620
+    },
+    {
+     "token": "sendiri.",
+     "startMs": 3620,
+     "endMs": 4080
+    }
+   ]
+  },
+  {
+   "text": "Jangan menarik paksa gigi yang masih terasa sakit.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Jangan",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "menarik",
+     "startMs": 520,
+     "endMs": 1120
+    },
+    {
+     "token": "paksa",
+     "startMs": 1120,
+     "endMs": 1540
+    },
+    {
+     "token": "gigi",
+     "startMs": 1540,
+     "endMs": 1980
+    },
+    {
+     "token": "yang",
+     "startMs": 1980,
+     "endMs": 2160
+    },
+    {
+     "token": "masih",
+     "startMs": 2160,
+     "endMs": 2660
+    },
+    {
+     "token": "terasa",
+     "startMs": 2660,
+     "endMs": 3180
+    },
+    {
+     "token": "sakit.",
+     "startMs": 3180,
+     "endMs": 3840
+    }
+   ]
+  },
+  {
+   "text": "Suatu pagi, gigi susu Sekar lepas saat sarapan.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Suatu",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "pagi,",
+     "startMs": 400,
+     "endMs": 1060
+    },
+    {
+     "token": "gigi",
+     "startMs": 1220,
+     "endMs": 1620
+    },
+    {
+     "token": "susu",
+     "startMs": 1620,
+     "endMs": 1960
+    },
+    {
+     "token": "Sekar",
+     "startMs": 1960,
+     "endMs": 2340
+    },
+    {
+     "token": "lepas",
+     "startMs": 2340,
+     "endMs": 3100
+    },
+    {
+     "token": "saat",
+     "startMs": 3100,
+     "endMs": 3460
+    },
+    {
+     "token": "sarapan.",
+     "startMs": 3460,
+     "endMs": 4080
+    }
+   ]
+  },
+  {
+   "text": "Sekar berkumur lembut, lalu menyimpan giginya di kotak biru.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Sekar",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "berkumur",
+     "startMs": 520,
+     "endMs": 1160
+    },
+    {
+     "token": "lembut,",
+     "startMs": 1160,
+     "endMs": 1740
+    },
+    {
+     "token": "lalu",
+     "startMs": 2220,
+     "endMs": 2560
+    },
+    {
+     "token": "menyimpan",
+     "startMs": 2560,
+     "endMs": 3160
+    },
+    {
+     "token": "giginya",
+     "startMs": 3160,
+     "endMs": 3740
+    },
+    {
+     "token": "di",
+     "startMs": 3740,
+     "endMs": 4000
+    },
+    {
+     "token": "kotak",
+     "startMs": 4000,
+     "endMs": 4500
+    },
+    {
+     "token": "biru.",
+     "startMs": 4500,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Di tempat kosong itu, gigi tetap mulai muncul.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "tempat",
+     "startMs": 300,
+     "endMs": 720
+    },
+    {
+     "token": "kosong",
+     "startMs": 720,
+     "endMs": 1080
+    },
+    {
+     "token": "itu,",
+     "startMs": 1080,
+     "endMs": 1440
+    },
+    {
+     "token": "gigi",
+     "startMs": 2040,
+     "endMs": 2360
+    },
+    {
+     "token": "tetap",
+     "startMs": 2360,
+     "endMs": 2800
+    },
+    {
+     "token": "mulai",
+     "startMs": 2800,
+     "endMs": 3080
+    },
+    {
+     "token": "muncul.",
+     "startMs": 3080,
+     "endMs": 3500
+    }
+   ]
+  },
+  {
+   "text": "Gigi tetap lebih besar dan kuat untuk mengunyah.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Gigi",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "tetap",
+     "startMs": 380,
+     "endMs": 880
+    },
+    {
+     "token": "lebih",
+     "startMs": 880,
+     "endMs": 1120
+    },
+    {
+     "token": "besar",
+     "startMs": 1120,
+     "endMs": 1540
+    },
+    {
+     "token": "dan",
+     "startMs": 1540,
+     "endMs": 1840
+    },
+    {
+     "token": "kuat",
+     "startMs": 1840,
+     "endMs": 2400
+    },
+    {
+     "token": "untuk",
+     "startMs": 2400,
+     "endMs": 2620
+    },
+    {
+     "token": "mengunyah.",
+     "startMs": 2620,
+     "endMs": 3160
+    }
+   ]
+  },
+  {
+   "text": "Dokter gigi memeriksa gigi baru Sekar dan tersenyum bangga.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Dokter",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "gigi",
+     "startMs": 580,
+     "endMs": 840
+    },
+    {
+     "token": "memeriksa",
+     "startMs": 840,
+     "endMs": 1500
+    },
+    {
+     "token": "gigi",
+     "startMs": 1500,
+     "endMs": 2020
+    },
+    {
+     "token": "baru",
+     "startMs": 2020,
+     "endMs": 2280
+    },
+    {
+     "token": "Sekar",
+     "startMs": 2280,
+     "endMs": 2800
+    },
+    {
+     "token": "dan",
+     "startMs": 2800,
+     "endMs": 3300
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 3300,
+     "endMs": 4140
+    },
+    {
+     "token": "bangga.",
+     "startMs": 4140,
+     "endMs": 4680
+    }
+   ]
+  }
+ ]
+}
