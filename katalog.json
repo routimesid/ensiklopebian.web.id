@@ -876,6 +876,18 @@
     "description": "Di tepi danau jernih, Ibu Itik menjaga lima telur putih."
   },
   {
+    "code": "jack-dan-kacang-ajaib",
+    "id": "jack-dan-kacang-ajaib",
+    "title": "Jack dan Kacang Ajaib",
+    "category": "dongeng",
+    "label": "Cerita Rakyat dan Dongeng",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 3051138,
+    "durationMs": 61008,
+    "description": "Jack dan Ibu tinggal di pondok kecil bersama sapi kesayangan."
+  },
+  {
     "code": "jaka-tarub",
     "id": "jaka-tarub",
     "title": "Jaka Tarub",

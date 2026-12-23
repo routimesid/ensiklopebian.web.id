@@ -1,0 +1,649 @@
+{
+ "version": 1,
+ "id": "jack-dan-kacang-ajaib",
+ "title": "Jack dan Kacang Ajaib",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Jack dan Ibu tinggal di pondok kecil bersama sapi kesayangan.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Jack",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "dan",
+     "startMs": 400,
+     "endMs": 660
+    },
+    {
+     "token": "Ibu",
+     "startMs": 660,
+     "endMs": 1120
+    },
+    {
+     "token": "tinggal",
+     "startMs": 1120,
+     "endMs": 1620
+    },
+    {
+     "token": "di",
+     "startMs": 1620,
+     "endMs": 1840
+    },
+    {
+     "token": "pondok",
+     "startMs": 1840,
+     "endMs": 2340
+    },
+    {
+     "token": "kecil",
+     "startMs": 2340,
+     "endMs": 2780
+    },
+    {
+     "token": "bersama",
+     "startMs": 2780,
+     "endMs": 3340
+    },
+    {
+     "token": "sapi",
+     "startMs": 3340,
+     "endMs": 3820
+    },
+    {
+     "token": "kesayangan.",
+     "startMs": 3820,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Pagi itu, Jack mengantar sapinya berjalan menuju desa.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "itu,",
+     "startMs": 300,
+     "endMs": 720
+    },
+    {
+     "token": "Jack",
+     "startMs": 1060,
+     "endMs": 1320
+    },
+    {
+     "token": "mengantar",
+     "startMs": 1320,
+     "endMs": 1920
+    },
+    {
+     "token": "sapinya",
+     "startMs": 1920,
+     "endMs": 2460
+    },
+    {
+     "token": "berjalan",
+     "startMs": 2460,
+     "endMs": 3160
+    },
+    {
+     "token": "menuju",
+     "startMs": 3160,
+     "endMs": 3660
+    },
+    {
+     "token": "desa.",
+     "startMs": 3660,
+     "endMs": 4120
+    }
+   ]
+  },
+  {
+   "text": "Jack menolong kakek membawa keranjang, lalu menerima lima kacang berkilau.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Jack",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "menolong",
+     "startMs": 380,
+     "endMs": 960
+    },
+    {
+     "token": "kakek",
+     "startMs": 960,
+     "endMs": 1380
+    },
+    {
+     "token": "membawa",
+     "startMs": 1380,
+     "endMs": 1720
+    },
+    {
+     "token": "keranjang,",
+     "startMs": 1720,
+     "endMs": 2280
+    },
+    {
+     "token": "lalu",
+     "startMs": 2720,
+     "endMs": 2980
+    },
+    {
+     "token": "menerima",
+     "startMs": 2980,
+     "endMs": 3500
+    },
+    {
+     "token": "lima",
+     "startMs": 3500,
+     "endMs": 4080
+    },
+    {
+     "token": "kacang",
+     "startMs": 4080,
+     "endMs": 4500
+    },
+    {
+     "token": "berkilau.",
+     "startMs": 4500,
+     "endMs": 5160
+    }
+   ]
+  },
+  {
+   "text": "Sesampai di rumah, Jack dan Ibu menanam kacang itu bersama.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Sesampai",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "di",
+     "startMs": 620,
+     "endMs": 720
+    },
+    {
+     "token": "rumah,",
+     "startMs": 720,
+     "endMs": 1000
+    },
+    {
+     "token": "Jack",
+     "startMs": 1680,
+     "endMs": 1800
+    },
+    {
+     "token": "dan",
+     "startMs": 1800,
+     "endMs": 2260
+    },
+    {
+     "token": "Ibu",
+     "startMs": 2260,
+     "endMs": 2680
+    },
+    {
+     "token": "menanam",
+     "startMs": 2680,
+     "endMs": 3480
+    },
+    {
+     "token": "kacang",
+     "startMs": 3480,
+     "endMs": 3900
+    },
+    {
+     "token": "itu",
+     "startMs": 3900,
+     "endMs": 4100
+    },
+    {
+     "token": "bersama.",
+     "startMs": 4100,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Pagi berikutnya, pohon kacang raksasa menjulang menembus awan putih.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "berikutnya,",
+     "startMs": 380,
+     "endMs": 940
+    },
+    {
+     "token": "pohon",
+     "startMs": 1240,
+     "endMs": 1560
+    },
+    {
+     "token": "kacang",
+     "startMs": 1560,
+     "endMs": 1920
+    },
+    {
+     "token": "raksasa",
+     "startMs": 1920,
+     "endMs": 2660
+    },
+    {
+     "token": "menjulang",
+     "startMs": 2660,
+     "endMs": 3560
+    },
+    {
+     "token": "menembus",
+     "startMs": 3560,
+     "endMs": 3980
+    },
+    {
+     "token": "awan",
+     "startMs": 3980,
+     "endMs": 4320
+    },
+    {
+     "token": "putih.",
+     "startMs": 4320,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Jack memanjat perlahan, berpegangan kuat pada batang dan daunnya.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Jack",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "memanjat",
+     "startMs": 480,
+     "endMs": 1140
+    },
+    {
+     "token": "perlahan,",
+     "startMs": 1140,
+     "endMs": 2000
+    },
+    {
+     "token": "berpegangan",
+     "startMs": 2260,
+     "endMs": 2960
+    },
+    {
+     "token": "kuat",
+     "startMs": 2960,
+     "endMs": 3440
+    },
+    {
+     "token": "pada",
+     "startMs": 3440,
+     "endMs": 3660
+    },
+    {
+     "token": "batang",
+     "startMs": 3660,
+     "endMs": 4260
+    },
+    {
+     "token": "dan",
+     "startMs": 4260,
+     "endMs": 4460
+    },
+    {
+     "token": "daunnya.",
+     "startMs": 4460,
+     "endMs": 5040
+    }
+   ]
+  },
+  {
+   "text": "Di atas awan, raksasa ramah melambai menyambut kedatangan Jack.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "atas",
+     "startMs": 380,
+     "endMs": 940
+    },
+    {
+     "token": "awan,",
+     "startMs": 940,
+     "endMs": 1480
+    },
+    {
+     "token": "raksasa",
+     "startMs": 1840,
+     "endMs": 2380
+    },
+    {
+     "token": "ramah",
+     "startMs": 2380,
+     "endMs": 2800
+    },
+    {
+     "token": "melambai",
+     "startMs": 2800,
+     "endMs": 3660
+    },
+    {
+     "token": "menyambut",
+     "startMs": 3660,
+     "endMs": 4300
+    },
+    {
+     "token": "kedatangan",
+     "startMs": 4300,
+     "endMs": 4800
+    },
+    {
+     "token": "Jack.",
+     "startMs": 4800,
+     "endMs": 5180
+    }
+   ]
+  },
+  {
+   "text": "Raksasa bercerita, ayam putihnya bertelur emas setiap pagi cerah.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Raksasa",
+     "startMs": 0,
+     "endMs": 780
+    },
+    {
+     "token": "bercerita,",
+     "startMs": 780,
+     "endMs": 1340
+    },
+    {
+     "token": "ayam",
+     "startMs": 1940,
+     "endMs": 2260
+    },
+    {
+     "token": "putihnya",
+     "startMs": 2260,
+     "endMs": 2880
+    },
+    {
+     "token": "bertelur",
+     "startMs": 2880,
+     "endMs": 3580
+    },
+    {
+     "token": "emas",
+     "startMs": 3580,
+     "endMs": 3940
+    },
+    {
+     "token": "setiap",
+     "startMs": 3940,
+     "endMs": 4800
+    },
+    {
+     "token": "pagi",
+     "startMs": 4800,
+     "endMs": 5100
+    },
+    {
+     "token": "cerah.",
+     "startMs": 5100,
+     "endMs": 5360
+    }
+   ]
+  },
+  {
+   "text": "Jack membantu raksasa memetik buah oranye di kebun awan.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Jack",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "membantu",
+     "startMs": 340,
+     "endMs": 980
+    },
+    {
+     "token": "raksasa",
+     "startMs": 980,
+     "endMs": 1920
+    },
+    {
+     "token": "memetik",
+     "startMs": 1920,
+     "endMs": 2520
+    },
+    {
+     "token": "buah",
+     "startMs": 2520,
+     "endMs": 2860
+    },
+    {
+     "token": "oranye",
+     "startMs": 2860,
+     "endMs": 3300
+    },
+    {
+     "token": "di",
+     "startMs": 3300,
+     "endMs": 3600
+    },
+    {
+     "token": "kebun",
+     "startMs": 3600,
+     "endMs": 4060
+    },
+    {
+     "token": "awan.",
+     "startMs": 4060,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Sebagai terima kasih, raksasa memberikan satu telur emas kepada Jack.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Sebagai",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "terima",
+     "startMs": 460,
+     "endMs": 900
+    },
+    {
+     "token": "kasih,",
+     "startMs": 900,
+     "endMs": 1340
+    },
+    {
+     "token": "raksasa",
+     "startMs": 1840,
+     "endMs": 2460
+    },
+    {
+     "token": "memberikan",
+     "startMs": 2460,
+     "endMs": 2940
+    },
+    {
+     "token": "satu",
+     "startMs": 2940,
+     "endMs": 3580
+    },
+    {
+     "token": "telur",
+     "startMs": 3580,
+     "endMs": 4020
+    },
+    {
+     "token": "emas",
+     "startMs": 4020,
+     "endMs": 4460
+    },
+    {
+     "token": "kepada",
+     "startMs": 4460,
+     "endMs": 4740
+    },
+    {
+     "token": "Jack.",
+     "startMs": 4740,
+     "endMs": 5120
+    }
+   ]
+  },
+  {
+   "text": "Jack turun hati-hati, telur emas aman di dalam tasnya.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Jack",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "turun",
+     "startMs": 380,
+     "endMs": 900
+    },
+    {
+     "token": "hati-hati,",
+     "startMs": 900,
+     "endMs": 1560
+    },
+    {
+     "token": "telur",
+     "startMs": 1560,
+     "endMs": 2440
+    },
+    {
+     "token": "emas",
+     "startMs": 2440,
+     "endMs": 2720
+    },
+    {
+     "token": "aman",
+     "startMs": 2720,
+     "endMs": 3380
+    },
+    {
+     "token": "di",
+     "startMs": 3380,
+     "endMs": 3700
+    },
+    {
+     "token": "dalam",
+     "startMs": 3700,
+     "endMs": 3900
+    },
+    {
+     "token": "tasnya.",
+     "startMs": 3900,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Ibu tersenyum bangga; keberanian dan kebaikan Jack membawa berkah.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 380,
+     "endMs": 940
+    },
+    {
+     "token": "bangga;",
+     "startMs": 940,
+     "endMs": 1440
+    },
+    {
+     "token": "keberanian",
+     "startMs": 1820,
+     "endMs": 2640
+    },
+    {
+     "token": "dan",
+     "startMs": 2640,
+     "endMs": 2860
+    },
+    {
+     "token": "kebaikan",
+     "startMs": 2860,
+     "endMs": 3460
+    },
+    {
+     "token": "Jack",
+     "startMs": 3460,
+     "endMs": 3840
+    },
+    {
+     "token": "membawa",
+     "startMs": 3840,
+     "endMs": 4440
+    },
+    {
+     "token": "berkah.",
+     "startMs": 4440,
+     "endMs": 4840
+    }
+   ]
+  }
+ ]
+}
