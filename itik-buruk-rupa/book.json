@@ -1,0 +1,639 @@
+{
+ "version": 1,
+ "id": "itik-buruk-rupa",
+ "title": "Itik Buruk Rupa",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di tepi danau jernih, Ibu Itik menjaga lima telur putih.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "tepi",
+     "startMs": 320,
+     "endMs": 760
+    },
+    {
+     "token": "danau",
+     "startMs": 760,
+     "endMs": 1040
+    },
+    {
+     "token": "jernih,",
+     "startMs": 1040,
+     "endMs": 1680
+    },
+    {
+     "token": "Ibu",
+     "startMs": 2020,
+     "endMs": 2240
+    },
+    {
+     "token": "Itik",
+     "startMs": 2240,
+     "endMs": 2620
+    },
+    {
+     "token": "menjaga",
+     "startMs": 2620,
+     "endMs": 3180
+    },
+    {
+     "token": "lima",
+     "startMs": 3180,
+     "endMs": 4020
+    },
+    {
+     "token": "telur",
+     "startMs": 4020,
+     "endMs": 4320
+    },
+    {
+     "token": "putih.",
+     "startMs": 4320,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Satu telur terbesar menetas paling akhir pada pagi yang cerah.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Satu",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "telur",
+     "startMs": 460,
+     "endMs": 840
+    },
+    {
+     "token": "terbesar",
+     "startMs": 840,
+     "endMs": 1560
+    },
+    {
+     "token": "menetas",
+     "startMs": 1560,
+     "endMs": 2240
+    },
+    {
+     "token": "paling",
+     "startMs": 2240,
+     "endMs": 2700
+    },
+    {
+     "token": "akhir",
+     "startMs": 2700,
+     "endMs": 3160
+    },
+    {
+     "token": "pada",
+     "startMs": 3160,
+     "endMs": 3500
+    },
+    {
+     "token": "pagi",
+     "startMs": 3500,
+     "endMs": 4100
+    },
+    {
+     "token": "yang",
+     "startMs": 4100,
+     "endMs": 4180
+    },
+    {
+     "token": "cerah.",
+     "startMs": 4180,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "Empat anak itik kuning berenang mengikuti Ibu dengan riang.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Empat",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "anak",
+     "startMs": 420,
+     "endMs": 860
+    },
+    {
+     "token": "itik",
+     "startMs": 860,
+     "endMs": 1300
+    },
+    {
+     "token": "kuning",
+     "startMs": 1300,
+     "endMs": 1800
+    },
+    {
+     "token": "berenang",
+     "startMs": 2080,
+     "endMs": 2560
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 2560,
+     "endMs": 3100
+    },
+    {
+     "token": "Ibu",
+     "startMs": 3100,
+     "endMs": 3500
+    },
+    {
+     "token": "dengan",
+     "startMs": 3500,
+     "endMs": 3840
+    },
+    {
+     "token": "riang.",
+     "startMs": 3840,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Anak itik abu-abu berenang paling belakang sambil tersenyum malu.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Anak",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "itik",
+     "startMs": 260,
+     "endMs": 800
+    },
+    {
+     "token": "abu-abu",
+     "startMs": 800,
+     "endMs": 1500
+    },
+    {
+     "token": "berenang",
+     "startMs": 1560,
+     "endMs": 2140
+    },
+    {
+     "token": "paling",
+     "startMs": 2140,
+     "endMs": 2540
+    },
+    {
+     "token": "belakang",
+     "startMs": 2540,
+     "endMs": 3180
+    },
+    {
+     "token": "sambil",
+     "startMs": 3180,
+     "endMs": 3740
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 3740,
+     "endMs": 4340
+    },
+    {
+     "token": "malu.",
+     "startMs": 4340,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "“Ayo, kamu bisa!” kata Ibu Itik dengan lembut sekali.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "“Ayo,",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "kamu",
+     "startMs": 740,
+     "endMs": 900
+    },
+    {
+     "token": "bisa!”",
+     "startMs": 900,
+     "endMs": 1360
+    },
+    {
+     "token": "kata",
+     "startMs": 1360,
+     "endMs": 2040
+    },
+    {
+     "token": "Ibu",
+     "startMs": 2040,
+     "endMs": 2320
+    },
+    {
+     "token": "Itik",
+     "startMs": 2320,
+     "endMs": 2740
+    },
+    {
+     "token": "dengan",
+     "startMs": 2740,
+     "endMs": 3020
+    },
+    {
+     "token": "lembut",
+     "startMs": 3020,
+     "endMs": 3860
+    },
+    {
+     "token": "sekali.",
+     "startMs": 3860,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Anak itik abu-abu berlatih mengepakkan sayap kecilnya setiap hari.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Anak",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "itik",
+     "startMs": 320,
+     "endMs": 960
+    },
+    {
+     "token": "abu-abu",
+     "startMs": 960,
+     "endMs": 1760
+    },
+    {
+     "token": "berlatih",
+     "startMs": 1760,
+     "endMs": 2540
+    },
+    {
+     "token": "mengepakkan",
+     "startMs": 2540,
+     "endMs": 3460
+    },
+    {
+     "token": "sayap",
+     "startMs": 3460,
+     "endMs": 3740
+    },
+    {
+     "token": "kecilnya",
+     "startMs": 3740,
+     "endMs": 4460
+    },
+    {
+     "token": "setiap",
+     "startMs": 4460,
+     "endMs": 5260
+    },
+    {
+     "token": "hari.",
+     "startMs": 5260,
+     "endMs": 5540
+    }
+   ]
+  },
+  {
+   "text": "Daun teratai hijau menjadi tempatnya beristirahat dan berteduh sejenak.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Daun",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "teratai",
+     "startMs": 380,
+     "endMs": 1120
+    },
+    {
+     "token": "hijau",
+     "startMs": 1120,
+     "endMs": 1660
+    },
+    {
+     "token": "menjadi",
+     "startMs": 1660,
+     "endMs": 2000
+    },
+    {
+     "token": "tempatnya",
+     "startMs": 2000,
+     "endMs": 2820
+    },
+    {
+     "token": "beristirahat",
+     "startMs": 2820,
+     "endMs": 3800
+    },
+    {
+     "token": "dan",
+     "startMs": 3800,
+     "endMs": 3980
+    },
+    {
+     "token": "berteduh",
+     "startMs": 3980,
+     "endMs": 4700
+    },
+    {
+     "token": "sejenak.",
+     "startMs": 4700,
+     "endMs": 5340
+    }
+   ]
+  },
+  {
+   "text": "Hujan turun perlahan, danau berkilau seperti cermin biru besar.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Hujan",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "turun",
+     "startMs": 560,
+     "endMs": 980
+    },
+    {
+     "token": "perlahan,",
+     "startMs": 980,
+     "endMs": 1900
+    },
+    {
+     "token": "danau",
+     "startMs": 1900,
+     "endMs": 2600
+    },
+    {
+     "token": "berkilau",
+     "startMs": 2600,
+     "endMs": 3280
+    },
+    {
+     "token": "seperti",
+     "startMs": 3280,
+     "endMs": 3580
+    },
+    {
+     "token": "cermin",
+     "startMs": 3580,
+     "endMs": 4200
+    },
+    {
+     "token": "biru",
+     "startMs": 4200,
+     "endMs": 4680
+    },
+    {
+     "token": "besar.",
+     "startMs": 4680,
+     "endMs": 4980
+    }
+   ]
+  },
+  {
+   "text": "Musim berganti, leher anak itik abu-abu tumbuh semakin panjang.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Musim",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "berganti,",
+     "startMs": 580,
+     "endMs": 1180
+    },
+    {
+     "token": "leher",
+     "startMs": 1820,
+     "endMs": 2160
+    },
+    {
+     "token": "anak",
+     "startMs": 2160,
+     "endMs": 2440
+    },
+    {
+     "token": "itik",
+     "startMs": 2440,
+     "endMs": 2880
+    },
+    {
+     "token": "abu-abu",
+     "startMs": 2880,
+     "endMs": 3420
+    },
+    {
+     "token": "tumbuh",
+     "startMs": 3420,
+     "endMs": 3960
+    },
+    {
+     "token": "semakin",
+     "startMs": 3960,
+     "endMs": 4540
+    },
+    {
+     "token": "panjang.",
+     "startMs": 4540,
+     "endMs": 5080
+    }
+   ]
+  },
+  {
+   "text": "Bulu putih bersih perlahan menggantikan bulu abu-abunya yang kusam.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Bulu",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "putih",
+     "startMs": 360,
+     "endMs": 840
+    },
+    {
+     "token": "bersih",
+     "startMs": 840,
+     "endMs": 1580
+    },
+    {
+     "token": "perlahan",
+     "startMs": 1700,
+     "endMs": 2420
+    },
+    {
+     "token": "menggantikan",
+     "startMs": 2420,
+     "endMs": 3080
+    },
+    {
+     "token": "bulu",
+     "startMs": 3080,
+     "endMs": 3520
+    },
+    {
+     "token": "abu-abunya",
+     "startMs": 3520,
+     "endMs": 4200
+    },
+    {
+     "token": "yang",
+     "startMs": 4200,
+     "endMs": 4420
+    },
+    {
+     "token": "kusam.",
+     "startMs": 4420,
+     "endMs": 5080
+    }
+   ]
+  },
+  {
+   "text": "Di air jernih, ia melihat angsa putih yang anggun.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "air",
+     "startMs": 340,
+     "endMs": 780
+    },
+    {
+     "token": "jernih,",
+     "startMs": 780,
+     "endMs": 1220
+    },
+    {
+     "token": "ia",
+     "startMs": 1760,
+     "endMs": 1820
+    },
+    {
+     "token": "melihat",
+     "startMs": 1820,
+     "endMs": 2220
+    },
+    {
+     "token": "angsa",
+     "startMs": 2220,
+     "endMs": 2840
+    },
+    {
+     "token": "putih",
+     "startMs": 2840,
+     "endMs": 3440
+    },
+    {
+     "token": "yang",
+     "startMs": 3440,
+     "endMs": 3640
+    },
+    {
+     "token": "anggun.",
+     "startMs": 3640,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Ia tersenyum bahagia dan berenang bersama keluarga tercintanya.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 500,
+     "endMs": 960
+    },
+    {
+     "token": "bahagia",
+     "startMs": 960,
+     "endMs": 1600
+    },
+    {
+     "token": "dan",
+     "startMs": 1600,
+     "endMs": 1920
+    },
+    {
+     "token": "berenang",
+     "startMs": 1920,
+     "endMs": 2640
+    },
+    {
+     "token": "bersama",
+     "startMs": 2640,
+     "endMs": 3160
+    },
+    {
+     "token": "keluarga",
+     "startMs": 3160,
+     "endMs": 3720
+    },
+    {
+     "token": "tercintanya.",
+     "startMs": 3720,
+     "endMs": 4400
+    }
+   ]
+  }
+ ]
+}

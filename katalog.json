@@ -840,6 +840,18 @@
     "description": "Pagi Idul Fitri, Zidan memakai baju koko putih bersih."
   },
   {
+    "code": "itik-buruk-rupa",
+    "id": "itik-buruk-rupa",
+    "title": "Itik Buruk Rupa",
+    "category": "dongeng",
+    "label": "Cerita Rakyat dan Dongeng",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 3060220,
+    "durationMs": 60984,
+    "description": "Di tepi danau jernih, Ibu Itik menjaga lima telur putih."
+  },
+  {
     "code": "jaka-tarub",
     "id": "jaka-tarub",
     "title": "Jaka Tarub",
