@@ -1896,6 +1896,18 @@
     "description": "Di Lombok yang indah, Putri Mandalika suka menolong dan tersenyum ramah."
   },
   {
+    "code": "putri-tangguk",
+    "id": "putri-tangguk",
+    "title": "Putri Tangguk",
+    "category": "dongeng",
+    "label": "Cerita Rakyat dan Dongeng",
+    "cover": "cover.webp",
+    "pages": 11,
+    "bytes": 2872793,
+    "durationMs": 51768,
+    "description": "Di desa Jambi, Putri Tangguk mempunyai lumbung padi yang penuh."
+  },
+  {
     "code": "roro-jonggrang",
     "id": "roro-jonggrang",
     "title": "Roro Jonggrang",

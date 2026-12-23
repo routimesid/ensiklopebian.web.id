@@ -1,0 +1,567 @@
+{
+ "version": 1,
+ "id": "putri-tangguk",
+ "title": "Putri Tangguk",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di desa Jambi, Putri Tangguk mempunyai lumbung padi yang penuh.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "desa",
+     "startMs": 260,
+     "endMs": 660
+    },
+    {
+     "token": "Jambi,",
+     "startMs": 660,
+     "endMs": 1240
+    },
+    {
+     "token": "Putri",
+     "startMs": 1440,
+     "endMs": 1840
+    },
+    {
+     "token": "Tangguk",
+     "startMs": 1840,
+     "endMs": 2400
+    },
+    {
+     "token": "mempunyai",
+     "startMs": 2400,
+     "endMs": 3100
+    },
+    {
+     "token": "lumbung",
+     "startMs": 3100,
+     "endMs": 3680
+    },
+    {
+     "token": "padi",
+     "startMs": 3680,
+     "endMs": 4040
+    },
+    {
+     "token": "yang",
+     "startMs": 4040,
+     "endMs": 4240
+    },
+    {
+     "token": "penuh.",
+     "startMs": 4240,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Setiap hari, ia makan nasi hangat di rumah kayunya.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Setiap",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "hari,",
+     "startMs": 560,
+     "endMs": 860
+    },
+    {
+     "token": "ia",
+     "startMs": 1180,
+     "endMs": 1300
+    },
+    {
+     "token": "makan",
+     "startMs": 1300,
+     "endMs": 1620
+    },
+    {
+     "token": "nasi",
+     "startMs": 1620,
+     "endMs": 2140
+    },
+    {
+     "token": "hangat",
+     "startMs": 2140,
+     "endMs": 2600
+    },
+    {
+     "token": "di",
+     "startMs": 2600,
+     "endMs": 2780
+    },
+    {
+     "token": "rumah",
+     "startMs": 2780,
+     "endMs": 3100
+    },
+    {
+     "token": "kayunya.",
+     "startMs": 3100,
+     "endMs": 3740
+    }
+   ]
+  },
+  {
+   "text": "Suatu pagi, jalan menuju lumbung becek karena hujan semalam.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Suatu",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "pagi,",
+     "startMs": 360,
+     "endMs": 940
+    },
+    {
+     "token": "jalan",
+     "startMs": 1320,
+     "endMs": 1680
+    },
+    {
+     "token": "menuju",
+     "startMs": 1680,
+     "endMs": 2200
+    },
+    {
+     "token": "lumbung",
+     "startMs": 2200,
+     "endMs": 2840
+    },
+    {
+     "token": "becek",
+     "startMs": 2840,
+     "endMs": 3440
+    },
+    {
+     "token": "karena",
+     "startMs": 3440,
+     "endMs": 3900
+    },
+    {
+     "token": "hujan",
+     "startMs": 3900,
+     "endMs": 4380
+    },
+    {
+     "token": "semalam.",
+     "startMs": 4380,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Putri Tangguk tidak mau sepatunya kotor oleh lumpur.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Putri",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "Tangguk",
+     "startMs": 400,
+     "endMs": 1000
+    },
+    {
+     "token": "tidak",
+     "startMs": 1000,
+     "endMs": 1380
+    },
+    {
+     "token": "mau",
+     "startMs": 1380,
+     "endMs": 1980
+    },
+    {
+     "token": "sepatunya",
+     "startMs": 1980,
+     "endMs": 2640
+    },
+    {
+     "token": "kotor",
+     "startMs": 2640,
+     "endMs": 3300
+    },
+    {
+     "token": "oleh",
+     "startMs": 3300,
+     "endMs": 3480
+    },
+    {
+     "token": "lumpur.",
+     "startMs": 3480,
+     "endMs": 4120
+    }
+   ]
+  },
+  {
+   "text": "Ia menaburkan padi di jalan agar kakinya tetap bersih.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "menaburkan",
+     "startMs": 640,
+     "endMs": 1320
+    },
+    {
+     "token": "padi",
+     "startMs": 1320,
+     "endMs": 1840
+    },
+    {
+     "token": "di",
+     "startMs": 1840,
+     "endMs": 1980
+    },
+    {
+     "token": "jalan",
+     "startMs": 1980,
+     "endMs": 2500
+    },
+    {
+     "token": "agar",
+     "startMs": 2500,
+     "endMs": 3240
+    },
+    {
+     "token": "kakinya",
+     "startMs": 3240,
+     "endMs": 3780
+    },
+    {
+     "token": "tetap",
+     "startMs": 3780,
+     "endMs": 4120
+    },
+    {
+     "token": "bersih.",
+     "startMs": 4120,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Butir-butir padi terinjak dan hilang di dalam lumpur.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Butir-butir",
+     "startMs": 0,
+     "endMs": 900
+    },
+    {
+     "token": "padi",
+     "startMs": 900,
+     "endMs": 1340
+    },
+    {
+     "token": "terinjak",
+     "startMs": 1340,
+     "endMs": 2260
+    },
+    {
+     "token": "dan",
+     "startMs": 2260,
+     "endMs": 2540
+    },
+    {
+     "token": "hilang",
+     "startMs": 2540,
+     "endMs": 3280
+    },
+    {
+     "token": "di",
+     "startMs": 3280,
+     "endMs": 3440
+    },
+    {
+     "token": "dalam",
+     "startMs": 3440,
+     "endMs": 3680
+    },
+    {
+     "token": "lumpur.",
+     "startMs": 3680,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Tetangganya berkata lembut, “Padi itu makanan berharga, Putri.”",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Tetangganya",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "berkata",
+     "startMs": 720,
+     "endMs": 1140
+    },
+    {
+     "token": "lembut,",
+     "startMs": 1140,
+     "endMs": 1540
+    },
+    {
+     "token": "“Padi",
+     "startMs": 2260,
+     "endMs": 2720
+    },
+    {
+     "token": "itu",
+     "startMs": 2720,
+     "endMs": 3040
+    },
+    {
+     "token": "makanan",
+     "startMs": 3040,
+     "endMs": 3560
+    },
+    {
+     "token": "berharga,",
+     "startMs": 3560,
+     "endMs": 4240
+    },
+    {
+     "token": "Putri.”",
+     "startMs": 4240,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Putri Tangguk tersenyum saja dan terus menaburkan padi.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Putri",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "Tangguk",
+     "startMs": 340,
+     "endMs": 800
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 800,
+     "endMs": 1420
+    },
+    {
+     "token": "saja",
+     "startMs": 1420,
+     "endMs": 1880
+    },
+    {
+     "token": "dan",
+     "startMs": 1880,
+     "endMs": 2320
+    },
+    {
+     "token": "terus",
+     "startMs": 2320,
+     "endMs": 2880
+    },
+    {
+     "token": "menaburkan",
+     "startMs": 2880,
+     "endMs": 3560
+    },
+    {
+     "token": "padi.",
+     "startMs": 3560,
+     "endMs": 4040
+    }
+   ]
+  },
+  {
+   "text": "Lama-lama, lumbungnya kosong dan tidak ada beras untuk dimasak.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Lama-lama,",
+     "startMs": 0,
+     "endMs": 840
+    },
+    {
+     "token": "lumbungnya",
+     "startMs": 1300,
+     "endMs": 1820
+    },
+    {
+     "token": "kosong",
+     "startMs": 1820,
+     "endMs": 2420
+    },
+    {
+     "token": "dan",
+     "startMs": 2420,
+     "endMs": 2640
+    },
+    {
+     "token": "tidak",
+     "startMs": 2640,
+     "endMs": 3280
+    },
+    {
+     "token": "ada",
+     "startMs": 3280,
+     "endMs": 3540
+    },
+    {
+     "token": "beras",
+     "startMs": 3540,
+     "endMs": 3980
+    },
+    {
+     "token": "untuk",
+     "startMs": 3980,
+     "endMs": 4180
+    },
+    {
+     "token": "dimasak.",
+     "startMs": 4180,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Putri Tangguk menyesal dan meminta maaf kepada Mak Inah.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Putri",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "Tangguk",
+     "startMs": 380,
+     "endMs": 860
+    },
+    {
+     "token": "menyesal",
+     "startMs": 860,
+     "endMs": 1640
+    },
+    {
+     "token": "dan",
+     "startMs": 1640,
+     "endMs": 1920
+    },
+    {
+     "token": "meminta",
+     "startMs": 1920,
+     "endMs": 2580
+    },
+    {
+     "token": "maaf",
+     "startMs": 2580,
+     "endMs": 3160
+    },
+    {
+     "token": "kepada",
+     "startMs": 3160,
+     "endMs": 3520
+    },
+    {
+     "token": "Mak",
+     "startMs": 3520,
+     "endMs": 3870
+    },
+    {
+     "token": "Inah.",
+     "startMs": 3870,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Ia bekerja menanam padi dan menghargai setiap butir makanan.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "bekerja",
+     "startMs": 460,
+     "endMs": 900
+    },
+    {
+     "token": "menanam",
+     "startMs": 900,
+     "endMs": 1360
+    },
+    {
+     "token": "padi",
+     "startMs": 1360,
+     "endMs": 1820
+    },
+    {
+     "token": "dan",
+     "startMs": 1820,
+     "endMs": 2220
+    },
+    {
+     "token": "menghargai",
+     "startMs": 2220,
+     "endMs": 3260
+    },
+    {
+     "token": "setiap",
+     "startMs": 3260,
+     "endMs": 3920
+    },
+    {
+     "token": "butir",
+     "startMs": 3920,
+     "endMs": 4260
+    },
+    {
+     "token": "makanan.",
+     "startMs": 4260,
+     "endMs": 4740
+    }
+   ]
+  }
+ ]
+}
