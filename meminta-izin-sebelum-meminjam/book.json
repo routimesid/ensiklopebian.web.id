@@ -1,0 +1,584 @@
+{
+ "version": 1,
+ "id": "meminta-izin-sebelum-meminjam",
+ "title": "Meminta Izin Sebelum Meminjam",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Faris menggambar matahari besar di kertas putihnya pagi ini.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Faris",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "menggambar",
+     "startMs": 460,
+     "endMs": 1220
+    },
+    {
+     "token": "matahari",
+     "startMs": 1220,
+     "endMs": 1760
+    },
+    {
+     "token": "besar",
+     "startMs": 1760,
+     "endMs": 2180
+    },
+    {
+     "token": "di",
+     "startMs": 2180,
+     "endMs": 2600
+    },
+    {
+     "token": "kertas",
+     "startMs": 2600,
+     "endMs": 3040
+    },
+    {
+     "token": "putihnya",
+     "startMs": 3040,
+     "endMs": 3640
+    },
+    {
+     "token": "pagi",
+     "startMs": 3640,
+     "endMs": 4000
+    },
+    {
+     "token": "ini.",
+     "startMs": 4000,
+     "endMs": 4240
+    }
+   ]
+  },
+  {
+   "text": "Pensil oranye Faris patah dan menjadi sangat pendek.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Pensil",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "oranye",
+     "startMs": 500,
+     "endMs": 1080
+    },
+    {
+     "token": "Faris",
+     "startMs": 1080,
+     "endMs": 1540
+    },
+    {
+     "token": "patah",
+     "startMs": 1540,
+     "endMs": 2140
+    },
+    {
+     "token": "dan",
+     "startMs": 2140,
+     "endMs": 2500
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2500,
+     "endMs": 3120
+    },
+    {
+     "token": "sangat",
+     "startMs": 3120,
+     "endMs": 3740
+    },
+    {
+     "token": "pendek.",
+     "startMs": 3740,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Di meja Kayla ada pensil oranye yang panjang.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "meja",
+     "startMs": 340,
+     "endMs": 760
+    },
+    {
+     "token": "Kayla",
+     "startMs": 760,
+     "endMs": 1400
+    },
+    {
+     "token": "ada",
+     "startMs": 1400,
+     "endMs": 1680
+    },
+    {
+     "token": "pensil",
+     "startMs": 1680,
+     "endMs": 2260
+    },
+    {
+     "token": "oranye",
+     "startMs": 2260,
+     "endMs": 2780
+    },
+    {
+     "token": "yang",
+     "startMs": 2780,
+     "endMs": 3080
+    },
+    {
+     "token": "panjang.",
+     "startMs": 3080,
+     "endMs": 3680
+    }
+   ]
+  },
+  {
+   "text": "Tangan Faris hampir mengambil pensil itu tanpa bertanya.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Tangan",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "Faris",
+     "startMs": 300,
+     "endMs": 840
+    },
+    {
+     "token": "hampir",
+     "startMs": 1000,
+     "endMs": 1440
+    },
+    {
+     "token": "mengambil",
+     "startMs": 1440,
+     "endMs": 1860
+    },
+    {
+     "token": "pensil",
+     "startMs": 1860,
+     "endMs": 2160
+    },
+    {
+     "token": "itu",
+     "startMs": 2160,
+     "endMs": 2540
+    },
+    {
+     "token": "tanpa",
+     "startMs": 2540,
+     "endMs": 3120
+    },
+    {
+     "token": "bertanya.",
+     "startMs": 3120,
+     "endMs": 3620
+    }
+   ]
+  },
+  {
+   "text": "Faris berhenti. Itu pensil Kayla, pikirnya dalam hati.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Faris",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "berhenti.",
+     "startMs": 380,
+     "endMs": 840
+    },
+    {
+     "token": "Itu",
+     "startMs": 1520,
+     "endMs": 1920
+    },
+    {
+     "token": "pensil",
+     "startMs": 1920,
+     "endMs": 2260
+    },
+    {
+     "token": "Kayla,",
+     "startMs": 2260,
+     "endMs": 2840
+    },
+    {
+     "token": "pikirnya",
+     "startMs": 2840,
+     "endMs": 3660
+    },
+    {
+     "token": "dalam",
+     "startMs": 3660,
+     "endMs": 3920
+    },
+    {
+     "token": "hati.",
+     "startMs": 3920,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "“Kayla, bolehkah aku meminjam pensil oranyemu?” tanya Faris sopan.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "“Kayla,",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "bolehkah",
+     "startMs": 820,
+     "endMs": 1320
+    },
+    {
+     "token": "aku",
+     "startMs": 1440,
+     "endMs": 1680
+    },
+    {
+     "token": "meminjam",
+     "startMs": 1680,
+     "endMs": 2360
+    },
+    {
+     "token": "pensil",
+     "startMs": 2360,
+     "endMs": 3020
+    },
+    {
+     "token": "oranyemu?”",
+     "startMs": 3020,
+     "endMs": 3600
+    },
+    {
+     "token": "tanya",
+     "startMs": 4160,
+     "endMs": 4440
+    },
+    {
+     "token": "Faris",
+     "startMs": 4440,
+     "endMs": 5060
+    },
+    {
+     "token": "sopan.",
+     "startMs": 5060,
+     "endMs": 5500
+    }
+   ]
+  },
+  {
+   "text": "Kayla tersenyum. “Boleh, pakailah dengan hati-hati ya,” jawabnya.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Kayla",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 480,
+     "endMs": 1140
+    },
+    {
+     "token": "“Boleh,",
+     "startMs": 1640,
+     "endMs": 2520
+    },
+    {
+     "token": "pakailah",
+     "startMs": 2520,
+     "endMs": 3040
+    },
+    {
+     "token": "dengan",
+     "startMs": 3040,
+     "endMs": 3360
+    },
+    {
+     "token": "hati-hati",
+     "startMs": 3360,
+     "endMs": 4320
+    },
+    {
+     "token": "ya,”",
+     "startMs": 4320,
+     "endMs": 4560
+    },
+    {
+     "token": "jawabnya.",
+     "startMs": 5020,
+     "endMs": 5500
+    }
+   ]
+  },
+  {
+   "text": "Faris mewarnai matahari sampai kuning oranye cerah sekali.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Faris",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "mewarnai",
+     "startMs": 600,
+     "endMs": 1100
+    },
+    {
+     "token": "matahari",
+     "startMs": 1100,
+     "endMs": 1680
+    },
+    {
+     "token": "sampai",
+     "startMs": 1680,
+     "endMs": 2100
+    },
+    {
+     "token": "kuning",
+     "startMs": 2100,
+     "endMs": 2940
+    },
+    {
+     "token": "oranye",
+     "startMs": 2940,
+     "endMs": 3520
+    },
+    {
+     "token": "cerah",
+     "startMs": 3900,
+     "endMs": 4320
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4320,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "Sesudah selesai, Faris mengembalikan pensil itu kepada Kayla.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Sesudah",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "selesai,",
+     "startMs": 540,
+     "endMs": 1140
+    },
+    {
+     "token": "Faris",
+     "startMs": 1420,
+     "endMs": 1860
+    },
+    {
+     "token": "mengembalikan",
+     "startMs": 1860,
+     "endMs": 2660
+    },
+    {
+     "token": "pensil",
+     "startMs": 2660,
+     "endMs": 3160
+    },
+    {
+     "token": "itu",
+     "startMs": 3160,
+     "endMs": 3600
+    },
+    {
+     "token": "kepada",
+     "startMs": 3600,
+     "endMs": 4000
+    },
+    {
+     "token": "Kayla.",
+     "startMs": 4000,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "“Terima kasih sudah meminjamkan pensilmu,” kata Faris gembira.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "“Terima",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "kasih",
+     "startMs": 280,
+     "endMs": 620
+    },
+    {
+     "token": "sudah",
+     "startMs": 620,
+     "endMs": 1120
+    },
+    {
+     "token": "meminjamkan",
+     "startMs": 1120,
+     "endMs": 2060
+    },
+    {
+     "token": "pensilmu,”",
+     "startMs": 2060,
+     "endMs": 2760
+    },
+    {
+     "token": "kata",
+     "startMs": 2760,
+     "endMs": 3420
+    },
+    {
+     "token": "Faris",
+     "startMs": 3420,
+     "endMs": 4020
+    },
+    {
+     "token": "gembira.",
+     "startMs": 4020,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Kayla meletakkan pensil oranye kembali ke kotak pensilnya.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Kayla",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 460,
+     "endMs": 1260
+    },
+    {
+     "token": "pensil",
+     "startMs": 1260,
+     "endMs": 1780
+    },
+    {
+     "token": "oranye",
+     "startMs": 1780,
+     "endMs": 2420
+    },
+    {
+     "token": "kembali",
+     "startMs": 2720,
+     "endMs": 3240
+    },
+    {
+     "token": "ke",
+     "startMs": 3240,
+     "endMs": 3580
+    },
+    {
+     "token": "kotak",
+     "startMs": 3580,
+     "endMs": 4120
+    },
+    {
+     "token": "pensilnya.",
+     "startMs": 4120,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Meminta izin membuat teman merasa dihargai dan senang.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Meminta",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "izin",
+     "startMs": 500,
+     "endMs": 1180
+    },
+    {
+     "token": "membuat",
+     "startMs": 1180,
+     "endMs": 1620
+    },
+    {
+     "token": "teman",
+     "startMs": 1620,
+     "endMs": 2140
+    },
+    {
+     "token": "merasa",
+     "startMs": 2140,
+     "endMs": 2600
+    },
+    {
+     "token": "dihargai",
+     "startMs": 2600,
+     "endMs": 3700
+    },
+    {
+     "token": "dan",
+     "startMs": 3700,
+     "endMs": 4040
+    },
+    {
+     "token": "senang.",
+     "startMs": 4040,
+     "endMs": 4700
+    }
+   ]
+  }
+ ]
+}

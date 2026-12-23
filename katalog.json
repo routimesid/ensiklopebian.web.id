@@ -1560,6 +1560,18 @@
     "description": "Laras melihat kulit pisang dan botol plastik di dapur."
   },
   {
+    "code": "meminta-izin-sebelum-meminjam",
+    "id": "meminta-izin-sebelum-meminjam",
+    "title": "Meminta Izin Sebelum Meminjam",
+    "category": "akhlak",
+    "label": "Akhlak dan Kebiasaan Baik",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2586718,
+    "durationMs": 58080,
+    "description": "Faris menggambar matahari besar di kertas putihnya pagi ini."
+  },
+  {
     "code": "menabung-sedikit-demi-sedikit",
     "id": "menabung-sedikit-demi-sedikit",
     "title": "Menabung Sedikit demi Sedikit",
