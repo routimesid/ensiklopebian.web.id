@@ -1,0 +1,664 @@
+{
+ "version": 1,
+ "id": "boneka-beruang-yang-hilang",
+ "title": "Boneka Beruang yang Hilang",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Kirana membawa boneka beruang cokelat kesayangannya ke taman pagi ini.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Kirana",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "membawa",
+     "startMs": 500,
+     "endMs": 1180
+    },
+    {
+     "token": "boneka",
+     "startMs": 1180,
+     "endMs": 1800
+    },
+    {
+     "token": "beruang",
+     "startMs": 1800,
+     "endMs": 2260
+    },
+    {
+     "token": "cokelat",
+     "startMs": 2260,
+     "endMs": 2660
+    },
+    {
+     "token": "kesayangannya",
+     "startMs": 2660,
+     "endMs": 3580
+    },
+    {
+     "token": "ke",
+     "startMs": 3580,
+     "endMs": 3900
+    },
+    {
+     "token": "taman",
+     "startMs": 3900,
+     "endMs": 4360
+    },
+    {
+     "token": "pagi",
+     "startMs": 4360,
+     "endMs": 4820
+    },
+    {
+     "token": "ini.",
+     "startMs": 4820,
+     "endMs": 5040
+    }
+   ]
+  },
+  {
+   "text": "Ia duduk di bangku kayu sambil memeluk boneka beruangnya erat.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "duduk",
+     "startMs": 580,
+     "endMs": 940
+    },
+    {
+     "token": "di",
+     "startMs": 940,
+     "endMs": 1140
+    },
+    {
+     "token": "bangku",
+     "startMs": 1140,
+     "endMs": 1380
+    },
+    {
+     "token": "kayu",
+     "startMs": 1380,
+     "endMs": 2120
+    },
+    {
+     "token": "sambil",
+     "startMs": 2300,
+     "endMs": 2740
+    },
+    {
+     "token": "memeluk",
+     "startMs": 2740,
+     "endMs": 3260
+    },
+    {
+     "token": "boneka",
+     "startMs": 3260,
+     "endMs": 3660
+    },
+    {
+     "token": "beruangnya",
+     "startMs": 3660,
+     "endMs": 4260
+    },
+    {
+     "token": "erat.",
+     "startMs": 4260,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Kupu-kupu kuning terbang, Kirana berlari mengejarnya dengan gembira sekali.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Kupu-kupu",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "kuning",
+     "startMs": 520,
+     "endMs": 1040
+    },
+    {
+     "token": "terbang,",
+     "startMs": 1040,
+     "endMs": 1680
+    },
+    {
+     "token": "Kirana",
+     "startMs": 2220,
+     "endMs": 2640
+    },
+    {
+     "token": "berlari",
+     "startMs": 2640,
+     "endMs": 3460
+    },
+    {
+     "token": "mengejarnya",
+     "startMs": 3460,
+     "endMs": 4140
+    },
+    {
+     "token": "dengan",
+     "startMs": 4140,
+     "endMs": 4520
+    },
+    {
+     "token": "gembira",
+     "startMs": 4520,
+     "endMs": 5380
+    },
+    {
+     "token": "sekali.",
+     "startMs": 5380,
+     "endMs": 5860
+    }
+   ]
+  },
+  {
+   "text": "Tiba-tiba Kirana berhenti, boneka beruangnya tidak ada di pelukannya.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Tiba-tiba",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "Kirana",
+     "startMs": 980,
+     "endMs": 1320
+    },
+    {
+     "token": "berhenti,",
+     "startMs": 1320,
+     "endMs": 1780
+    },
+    {
+     "token": "boneka",
+     "startMs": 2500,
+     "endMs": 2800
+    },
+    {
+     "token": "beruangnya",
+     "startMs": 2800,
+     "endMs": 3400
+    },
+    {
+     "token": "tidak",
+     "startMs": 3400,
+     "endMs": 3780
+    },
+    {
+     "token": "ada",
+     "startMs": 3780,
+     "endMs": 4160
+    },
+    {
+     "token": "di",
+     "startMs": 4160,
+     "endMs": 4300
+    },
+    {
+     "token": "pelukannya.",
+     "startMs": 4300,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "“Di mana beruangku?” tanya Kirana sambil menoleh ke kiri kanan.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "“Di",
+     "startMs": 0,
+     "endMs": 350
+    },
+    {
+     "token": "mana",
+     "startMs": 350,
+     "endMs": 700
+    },
+    {
+     "token": "beruangku?”",
+     "startMs": 700,
+     "endMs": 1520
+    },
+    {
+     "token": "tanya",
+     "startMs": 1980,
+     "endMs": 2240
+    },
+    {
+     "token": "Kirana",
+     "startMs": 2240,
+     "endMs": 2800
+    },
+    {
+     "token": "sambil",
+     "startMs": 2800,
+     "endMs": 3480
+    },
+    {
+     "token": "menoleh",
+     "startMs": 3480,
+     "endMs": 4080
+    },
+    {
+     "token": "ke",
+     "startMs": 4080,
+     "endMs": 4240
+    },
+    {
+     "token": "kiri",
+     "startMs": 4240,
+     "endMs": 4600
+    },
+    {
+     "token": "kanan.",
+     "startMs": 4600,
+     "endMs": 5080
+    }
+   ]
+  },
+  {
+   "text": "Ia mencari di rumput hijau dekat pohon besar yang rindang.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "mencari",
+     "startMs": 260,
+     "endMs": 960
+    },
+    {
+     "token": "di",
+     "startMs": 960,
+     "endMs": 1300
+    },
+    {
+     "token": "rumput",
+     "startMs": 1300,
+     "endMs": 1980
+    },
+    {
+     "token": "hijau",
+     "startMs": 1980,
+     "endMs": 2580
+    },
+    {
+     "token": "dekat",
+     "startMs": 2580,
+     "endMs": 3080
+    },
+    {
+     "token": "pohon",
+     "startMs": 3080,
+     "endMs": 3420
+    },
+    {
+     "token": "besar",
+     "startMs": 3420,
+     "endMs": 3820
+    },
+    {
+     "token": "yang",
+     "startMs": 3820,
+     "endMs": 4100
+    },
+    {
+     "token": "rindang.",
+     "startMs": 4100,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Ibu membantu mencari di dekat ayunan merah taman itu.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "membantu",
+     "startMs": 400,
+     "endMs": 1000
+    },
+    {
+     "token": "mencari",
+     "startMs": 1000,
+     "endMs": 1540
+    },
+    {
+     "token": "di",
+     "startMs": 1540,
+     "endMs": 1780
+    },
+    {
+     "token": "dekat",
+     "startMs": 1780,
+     "endMs": 2340
+    },
+    {
+     "token": "ayunan",
+     "startMs": 2340,
+     "endMs": 2900
+    },
+    {
+     "token": "merah",
+     "startMs": 2900,
+     "endMs": 3260
+    },
+    {
+     "token": "taman",
+     "startMs": 3260,
+     "endMs": 3620
+    },
+    {
+     "token": "itu.",
+     "startMs": 3620,
+     "endMs": 3980
+    }
+   ]
+  },
+  {
+   "text": "Kirana memeriksa tas ungunya, tetapi boneka beruang tidak ada.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Kirana",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "memeriksa",
+     "startMs": 540,
+     "endMs": 1100
+    },
+    {
+     "token": "tas",
+     "startMs": 1100,
+     "endMs": 1540
+    },
+    {
+     "token": "ungunya,",
+     "startMs": 1540,
+     "endMs": 1980
+    },
+    {
+     "token": "tetapi",
+     "startMs": 2360,
+     "endMs": 2900
+    },
+    {
+     "token": "boneka",
+     "startMs": 2900,
+     "endMs": 3640
+    },
+    {
+     "token": "beruang",
+     "startMs": 3640,
+     "endMs": 4060
+    },
+    {
+     "token": "tidak",
+     "startMs": 4060,
+     "endMs": 4340
+    },
+    {
+     "token": "ada.",
+     "startMs": 4340,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Lalu ia kembali ke bangku kayu tempat duduk tadi pagi.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Lalu",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "ia",
+     "startMs": 420,
+     "endMs": 700
+    },
+    {
+     "token": "kembali",
+     "startMs": 700,
+     "endMs": 1260
+    },
+    {
+     "token": "ke",
+     "startMs": 1260,
+     "endMs": 1480
+    },
+    {
+     "token": "bangku",
+     "startMs": 1480,
+     "endMs": 1920
+    },
+    {
+     "token": "kayu",
+     "startMs": 1920,
+     "endMs": 2320
+    },
+    {
+     "token": "tempat",
+     "startMs": 2320,
+     "endMs": 2600
+    },
+    {
+     "token": "duduk",
+     "startMs": 2600,
+     "endMs": 2980
+    },
+    {
+     "token": "tadi",
+     "startMs": 2980,
+     "endMs": 3140
+    },
+    {
+     "token": "pagi.",
+     "startMs": 3140,
+     "endMs": 3640
+    }
+   ]
+  },
+  {
+   "text": "Di bawah bangku, boneka beruang cokelat tergeletak diam saja.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "bawah",
+     "startMs": 260,
+     "endMs": 560
+    },
+    {
+     "token": "bangku,",
+     "startMs": 560,
+     "endMs": 1100
+    },
+    {
+     "token": "boneka",
+     "startMs": 1480,
+     "endMs": 1880
+    },
+    {
+     "token": "beruang",
+     "startMs": 1880,
+     "endMs": 2280
+    },
+    {
+     "token": "cokelat",
+     "startMs": 2280,
+     "endMs": 2700
+    },
+    {
+     "token": "tergeletak",
+     "startMs": 2700,
+     "endMs": 3560
+    },
+    {
+     "token": "diam",
+     "startMs": 3560,
+     "endMs": 3840
+    },
+    {
+     "token": "saja.",
+     "startMs": 3840,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Kirana memeluknya lagi, “Ketemu! Kamu bersembunyi di sini rupanya.”",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Kirana",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "memeluknya",
+     "startMs": 420,
+     "endMs": 1020
+    },
+    {
+     "token": "lagi,",
+     "startMs": 1020,
+     "endMs": 1340
+    },
+    {
+     "token": "“Ketemu!",
+     "startMs": 1940,
+     "endMs": 2500
+    },
+    {
+     "token": "Kamu",
+     "startMs": 2500,
+     "endMs": 3080
+    },
+    {
+     "token": "bersembunyi",
+     "startMs": 3080,
+     "endMs": 3760
+    },
+    {
+     "token": "di",
+     "startMs": 3760,
+     "endMs": 3860
+    },
+    {
+     "token": "sini",
+     "startMs": 3860,
+     "endMs": 4200
+    },
+    {
+     "token": "rupanya.”",
+     "startMs": 4200,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Sejak itu, Kirana selalu memeriksa pelukannya sebelum berlari bermain lagi.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Sejak",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "itu,",
+     "startMs": 360,
+     "endMs": 780
+    },
+    {
+     "token": "Kirana",
+     "startMs": 1140,
+     "endMs": 1540
+    },
+    {
+     "token": "selalu",
+     "startMs": 1540,
+     "endMs": 2200
+    },
+    {
+     "token": "memeriksa",
+     "startMs": 2200,
+     "endMs": 2740
+    },
+    {
+     "token": "pelukannya",
+     "startMs": 2740,
+     "endMs": 3380
+    },
+    {
+     "token": "sebelum",
+     "startMs": 3380,
+     "endMs": 4120
+    },
+    {
+     "token": "berlari",
+     "startMs": 4120,
+     "endMs": 4760
+    },
+    {
+     "token": "bermain",
+     "startMs": 4760,
+     "endMs": 5160
+    },
+    {
+     "token": "lagi.",
+     "startMs": 5160,
+     "endMs": 5520
+    }
+   ]
+  }
+ ]
+}

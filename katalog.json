@@ -576,6 +576,18 @@
     "description": "Danu menatap langit biru siang, mencari bintang yang hilang."
   },
   {
+    "code": "boneka-beruang-yang-hilang",
+    "id": "boneka-beruang-yang-hilang",
+    "title": "Boneka Beruang yang Hilang",
+    "category": "bergambar",
+    "label": "Cerita Bergambar",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 3179600,
+    "durationMs": 60696,
+    "description": "Kirana membawa boneka beruang cokelat kesayangannya ke taman pagi ini."
+  },
+  {
     "code": "buang-sampah-pada-tempatnya",
     "id": "buang-sampah-pada-tempatnya",
     "title": "Buang Sampah pada Tempatnya",
@@ -634,6 +646,18 @@
     "bytes": 2344100,
     "durationMs": 52440,
     "description": "Hujan turun membasahi halaman rumah Bimo pada sore hari."
+  },
+  {
+    "code": "dari-padi-menjadi-nasi",
+    "id": "dari-padi-menjadi-nasi",
+    "title": "Dari Padi Menjadi Nasi",
+    "category": "fakta",
+    "label": "Ensiklopedia dan Fakta",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2744479,
+    "durationMs": 53808,
+    "description": "Wulan melihat sawah padi menguning luas di pagi cerah."
   },
   {
     "code": "doa-bangun-tidur",

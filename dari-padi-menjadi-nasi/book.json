@@ -1,0 +1,594 @@
+{
+ "version": 1,
+ "id": "dari-padi-menjadi-nasi",
+ "title": "Dari Padi Menjadi Nasi",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Wulan melihat sawah padi menguning luas di pagi cerah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Wulan",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "melihat",
+     "startMs": 440,
+     "endMs": 960
+    },
+    {
+     "token": "sawah",
+     "startMs": 960,
+     "endMs": 1460
+    },
+    {
+     "token": "padi",
+     "startMs": 1460,
+     "endMs": 1860
+    },
+    {
+     "token": "menguning",
+     "startMs": 1860,
+     "endMs": 2460
+    },
+    {
+     "token": "luas",
+     "startMs": 2460,
+     "endMs": 2940
+    },
+    {
+     "token": "di",
+     "startMs": 2940,
+     "endMs": 3180
+    },
+    {
+     "token": "pagi",
+     "startMs": 3180,
+     "endMs": 3700
+    },
+    {
+     "token": "cerah.",
+     "startMs": 3700,
+     "endMs": 4080
+    }
+   ]
+  },
+  {
+   "text": "Bulir padi berat berisi, tanda siap dipanen petani.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Bulir",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "padi",
+     "startMs": 380,
+     "endMs": 820
+    },
+    {
+     "token": "berat",
+     "startMs": 820,
+     "endMs": 1420
+    },
+    {
+     "token": "berisi,",
+     "startMs": 1420,
+     "endMs": 1900
+    },
+    {
+     "token": "tanda",
+     "startMs": 2340,
+     "endMs": 2720
+    },
+    {
+     "token": "siap",
+     "startMs": 2720,
+     "endMs": 3260
+    },
+    {
+     "token": "dipanen",
+     "startMs": 3260,
+     "endMs": 3740
+    },
+    {
+     "token": "petani.",
+     "startMs": 3740,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Petani memotong batang padi dengan sabit secara hati-hati.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Petani",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "memotong",
+     "startMs": 500,
+     "endMs": 1140
+    },
+    {
+     "token": "batang",
+     "startMs": 1140,
+     "endMs": 1520
+    },
+    {
+     "token": "padi",
+     "startMs": 1520,
+     "endMs": 1980
+    },
+    {
+     "token": "dengan",
+     "startMs": 1980,
+     "endMs": 2220
+    },
+    {
+     "token": "sabit",
+     "startMs": 2220,
+     "endMs": 2980
+    },
+    {
+     "token": "secara",
+     "startMs": 2980,
+     "endMs": 3540
+    },
+    {
+     "token": "hati-hati.",
+     "startMs": 3540,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Padi dirontokkan agar bulirnya lepas dari batang kering.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Padi",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "dirontokkan",
+     "startMs": 380,
+     "endMs": 1440
+    },
+    {
+     "token": "agar",
+     "startMs": 1440,
+     "endMs": 2120
+    },
+    {
+     "token": "bulirnya",
+     "startMs": 2120,
+     "endMs": 2740
+    },
+    {
+     "token": "lepas",
+     "startMs": 2740,
+     "endMs": 3280
+    },
+    {
+     "token": "dari",
+     "startMs": 3280,
+     "endMs": 3560
+    },
+    {
+     "token": "batang",
+     "startMs": 3560,
+     "endMs": 4060
+    },
+    {
+     "token": "kering.",
+     "startMs": 4060,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Bulir padi dijemur di tikar sampai benar-benar kering.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Bulir",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "padi",
+     "startMs": 460,
+     "endMs": 960
+    },
+    {
+     "token": "dijemur",
+     "startMs": 960,
+     "endMs": 1760
+    },
+    {
+     "token": "di",
+     "startMs": 1760,
+     "endMs": 1900
+    },
+    {
+     "token": "tikar",
+     "startMs": 1900,
+     "endMs": 2420
+    },
+    {
+     "token": "sampai",
+     "startMs": 2420,
+     "endMs": 2760
+    },
+    {
+     "token": "benar-benar",
+     "startMs": 2760,
+     "endMs": 3780
+    },
+    {
+     "token": "kering.",
+     "startMs": 3780,
+     "endMs": 4060
+    }
+   ]
+  },
+  {
+   "text": "Padi kering dimasukkan ke dalam karung goni cokelat besar.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Padi",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "kering",
+     "startMs": 320,
+     "endMs": 760
+    },
+    {
+     "token": "dimasukkan",
+     "startMs": 760,
+     "endMs": 1480
+    },
+    {
+     "token": "ke",
+     "startMs": 1480,
+     "endMs": 1720
+    },
+    {
+     "token": "dalam",
+     "startMs": 1720,
+     "endMs": 1980
+    },
+    {
+     "token": "karung",
+     "startMs": 1980,
+     "endMs": 2660
+    },
+    {
+     "token": "goni",
+     "startMs": 2660,
+     "endMs": 3020
+    },
+    {
+     "token": "cokelat",
+     "startMs": 3020,
+     "endMs": 3500
+    },
+    {
+     "token": "besar.",
+     "startMs": 3500,
+     "endMs": 4020
+    }
+   ]
+  },
+  {
+   "text": "Di penggilingan, kulit padi dilepas oleh mesin penggiling.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "penggilingan,",
+     "startMs": 300,
+     "endMs": 1220
+    },
+    {
+     "token": "kulit",
+     "startMs": 1220,
+     "endMs": 1860
+    },
+    {
+     "token": "padi",
+     "startMs": 1860,
+     "endMs": 2340
+    },
+    {
+     "token": "dilepas",
+     "startMs": 2340,
+     "endMs": 2980
+    },
+    {
+     "token": "oleh",
+     "startMs": 2980,
+     "endMs": 3480
+    },
+    {
+     "token": "mesin",
+     "startMs": 3480,
+     "endMs": 4080
+    },
+    {
+     "token": "penggiling.",
+     "startMs": 4080,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Beras putih bersih keluar, siap dimasak menjadi nasi.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Beras",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "putih",
+     "startMs": 440,
+     "endMs": 820
+    },
+    {
+     "token": "bersih",
+     "startMs": 820,
+     "endMs": 1300
+    },
+    {
+     "token": "keluar,",
+     "startMs": 1300,
+     "endMs": 1740
+    },
+    {
+     "token": "siap",
+     "startMs": 2260,
+     "endMs": 2560
+    },
+    {
+     "token": "dimasak",
+     "startMs": 2560,
+     "endMs": 3120
+    },
+    {
+     "token": "menjadi",
+     "startMs": 3120,
+     "endMs": 3440
+    },
+    {
+     "token": "nasi.",
+     "startMs": 3440,
+     "endMs": 4240
+    }
+   ]
+  },
+  {
+   "text": "Bu Sari mencuci beras dengan air bersih di dapur.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Bu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "Sari",
+     "startMs": 380,
+     "endMs": 760
+    },
+    {
+     "token": "mencuci",
+     "startMs": 760,
+     "endMs": 1580
+    },
+    {
+     "token": "beras",
+     "startMs": 1580,
+     "endMs": 2080
+    },
+    {
+     "token": "dengan",
+     "startMs": 2080,
+     "endMs": 2380
+    },
+    {
+     "token": "air",
+     "startMs": 2380,
+     "endMs": 2900
+    },
+    {
+     "token": "bersih",
+     "startMs": 2900,
+     "endMs": 3420
+    },
+    {
+     "token": "di",
+     "startMs": 3420,
+     "endMs": 3560
+    },
+    {
+     "token": "dapur.",
+     "startMs": 3560,
+     "endMs": 4040
+    }
+   ]
+  },
+  {
+   "text": "Beras dan air dimasak di penanak nasi merah.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Beras",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "dan",
+     "startMs": 620,
+     "endMs": 880
+    },
+    {
+     "token": "air",
+     "startMs": 880,
+     "endMs": 1540
+    },
+    {
+     "token": "dimasak",
+     "startMs": 1540,
+     "endMs": 2480
+    },
+    {
+     "token": "di",
+     "startMs": 2480,
+     "endMs": 2740
+    },
+    {
+     "token": "penanak",
+     "startMs": 2740,
+     "endMs": 3420
+    },
+    {
+     "token": "nasi",
+     "startMs": 3420,
+     "endMs": 3780
+    },
+    {
+     "token": "merah.",
+     "startMs": 3780,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Uap harum naik, nasi putih pulen sudah matang.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Uap",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "harum",
+     "startMs": 440,
+     "endMs": 760
+    },
+    {
+     "token": "naik,",
+     "startMs": 760,
+     "endMs": 1240
+    },
+    {
+     "token": "nasi",
+     "startMs": 1560,
+     "endMs": 1940
+    },
+    {
+     "token": "putih",
+     "startMs": 1940,
+     "endMs": 2300
+    },
+    {
+     "token": "pulen",
+     "startMs": 2300,
+     "endMs": 2900
+    },
+    {
+     "token": "sudah",
+     "startMs": 2900,
+     "endMs": 3400
+    },
+    {
+     "token": "matang.",
+     "startMs": 3400,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Wulan makan nasi hangat, berterima kasih kepada Bu Sari.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Wulan",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "makan",
+     "startMs": 440,
+     "endMs": 820
+    },
+    {
+     "token": "nasi",
+     "startMs": 820,
+     "endMs": 1360
+    },
+    {
+     "token": "hangat,",
+     "startMs": 1360,
+     "endMs": 1920
+    },
+    {
+     "token": "berterima",
+     "startMs": 2100,
+     "endMs": 2560
+    },
+    {
+     "token": "kasih",
+     "startMs": 2560,
+     "endMs": 3020
+    },
+    {
+     "token": "kepada",
+     "startMs": 3020,
+     "endMs": 3240
+    },
+    {
+     "token": "Bu",
+     "startMs": 3240,
+     "endMs": 3700
+    },
+    {
+     "token": "Sari.",
+     "startMs": 3700,
+     "endMs": 4160
+    }
+   ]
+  }
+ ]
+}
