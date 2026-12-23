@@ -1,0 +1,594 @@
+{
+ "version": 1,
+ "id": "menabung-sedikit-demi-sedikit",
+ "title": "Menabung Sedikit demi Sedikit",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Ratri memandang buku cerita laut di etalase toko buku.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Ratri",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "memandang",
+     "startMs": 580,
+     "endMs": 1360
+    },
+    {
+     "token": "buku",
+     "startMs": 1360,
+     "endMs": 1700
+    },
+    {
+     "token": "cerita",
+     "startMs": 1700,
+     "endMs": 2080
+    },
+    {
+     "token": "laut",
+     "startMs": 2080,
+     "endMs": 2400
+    },
+    {
+     "token": "di",
+     "startMs": 2400,
+     "endMs": 2920
+    },
+    {
+     "token": "etalase",
+     "startMs": 2920,
+     "endMs": 3760
+    },
+    {
+     "token": "toko",
+     "startMs": 3760,
+     "endMs": 4150
+    },
+    {
+     "token": "buku.",
+     "startMs": 4150,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "“Aku ingin membelinya dengan tabunganku sendiri,” kata Ratri.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Aku",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "ingin",
+     "startMs": 360,
+     "endMs": 720
+    },
+    {
+     "token": "membelinya",
+     "startMs": 720,
+     "endMs": 1300
+    },
+    {
+     "token": "dengan",
+     "startMs": 1300,
+     "endMs": 1780
+    },
+    {
+     "token": "tabunganku",
+     "startMs": 1780,
+     "endMs": 2500
+    },
+    {
+     "token": "sendiri,”",
+     "startMs": 2500,
+     "endMs": 3140
+    },
+    {
+     "token": "kata",
+     "startMs": 3580,
+     "endMs": 3860
+    },
+    {
+     "token": "Ratri.",
+     "startMs": 3860,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Di kamar, celengan ayam oranye menunggu di atas meja.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 220
+    },
+    {
+     "token": "kamar,",
+     "startMs": 220,
+     "endMs": 760
+    },
+    {
+     "token": "celengan",
+     "startMs": 1080,
+     "endMs": 1500
+    },
+    {
+     "token": "ayam",
+     "startMs": 1500,
+     "endMs": 1880
+    },
+    {
+     "token": "oranye",
+     "startMs": 1880,
+     "endMs": 2320
+    },
+    {
+     "token": "menunggu",
+     "startMs": 2320,
+     "endMs": 3060
+    },
+    {
+     "token": "di",
+     "startMs": 3060,
+     "endMs": 3240
+    },
+    {
+     "token": "atas",
+     "startMs": 3240,
+     "endMs": 3680
+    },
+    {
+     "token": "meja.",
+     "startMs": 3680,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Ratri memasukkan satu koin emas. Kring! Bunyinya nyaring sekali.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ratri",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 560,
+     "endMs": 1180
+    },
+    {
+     "token": "satu",
+     "startMs": 1180,
+     "endMs": 1820
+    },
+    {
+     "token": "koin",
+     "startMs": 1820,
+     "endMs": 2240
+    },
+    {
+     "token": "emas.",
+     "startMs": 2240,
+     "endMs": 2740
+    },
+    {
+     "token": "Kring!",
+     "startMs": 3200,
+     "endMs": 3460
+    },
+    {
+     "token": "Bunyinya",
+     "startMs": 3460,
+     "endMs": 4500
+    },
+    {
+     "token": "nyaring",
+     "startMs": 4500,
+     "endMs": 5100
+    },
+    {
+     "token": "sekali.",
+     "startMs": 5100,
+     "endMs": 5600
+    }
+   ]
+  },
+  {
+   "text": "Setiap pagi, Ratri menyisihkan sebagian uang jajannya dahulu.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Setiap",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "pagi,",
+     "startMs": 540,
+     "endMs": 1040
+    },
+    {
+     "token": "Ratri",
+     "startMs": 1340,
+     "endMs": 1820
+    },
+    {
+     "token": "menyisihkan",
+     "startMs": 1820,
+     "endMs": 2760
+    },
+    {
+     "token": "sebagian",
+     "startMs": 2760,
+     "endMs": 3580
+    },
+    {
+     "token": "uang",
+     "startMs": 3580,
+     "endMs": 3880
+    },
+    {
+     "token": "jajannya",
+     "startMs": 3880,
+     "endMs": 4360
+    },
+    {
+     "token": "dahulu.",
+     "startMs": 4360,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Kadang Ratri ingin membeli permen warna-warni yang manis.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Kadang",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "Ratri",
+     "startMs": 840,
+     "endMs": 1300
+    },
+    {
+     "token": "ingin",
+     "startMs": 1300,
+     "endMs": 1600
+    },
+    {
+     "token": "membeli",
+     "startMs": 1600,
+     "endMs": 2120
+    },
+    {
+     "token": "permen",
+     "startMs": 2120,
+     "endMs": 2960
+    },
+    {
+     "token": "warna-warni",
+     "startMs": 2960,
+     "endMs": 3420
+    },
+    {
+     "token": "yang",
+     "startMs": 3420,
+     "endMs": 3540
+    },
+    {
+     "token": "manis.",
+     "startMs": 3540,
+     "endMs": 4240
+    }
+   ]
+  },
+  {
+   "text": "Ia bernapas pelan, lalu memilih satu permen saja.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "bernapas",
+     "startMs": 320,
+     "endMs": 1060
+    },
+    {
+     "token": "pelan,",
+     "startMs": 1060,
+     "endMs": 1900
+    },
+    {
+     "token": "lalu",
+     "startMs": 2040,
+     "endMs": 2380
+    },
+    {
+     "token": "memilih",
+     "startMs": 2380,
+     "endMs": 3080
+    },
+    {
+     "token": "satu",
+     "startMs": 3080,
+     "endMs": 3360
+    },
+    {
+     "token": "permen",
+     "startMs": 3360,
+     "endMs": 3780
+    },
+    {
+     "token": "saja.",
+     "startMs": 3780,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Sisa uangnya tetap masuk ke celengan ayam oranye.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Sisa",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "uangnya",
+     "startMs": 380,
+     "endMs": 900
+    },
+    {
+     "token": "tetap",
+     "startMs": 900,
+     "endMs": 1400
+    },
+    {
+     "token": "masuk",
+     "startMs": 1400,
+     "endMs": 1700
+    },
+    {
+     "token": "ke",
+     "startMs": 1700,
+     "endMs": 2080
+    },
+    {
+     "token": "celengan",
+     "startMs": 2080,
+     "endMs": 2680
+    },
+    {
+     "token": "ayam",
+     "startMs": 2680,
+     "endMs": 3080
+    },
+    {
+     "token": "oranye.",
+     "startMs": 3080,
+     "endMs": 3480
+    }
+   ]
+  },
+  {
+   "text": "Hari berganti, celengan terasa makin berat di tangan Ratri.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Hari",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "berganti,",
+     "startMs": 360,
+     "endMs": 1080
+    },
+    {
+     "token": "celengan",
+     "startMs": 1580,
+     "endMs": 2000
+    },
+    {
+     "token": "terasa",
+     "startMs": 2000,
+     "endMs": 2440
+    },
+    {
+     "token": "makin",
+     "startMs": 2440,
+     "endMs": 3160
+    },
+    {
+     "token": "berat",
+     "startMs": 3160,
+     "endMs": 3680
+    },
+    {
+     "token": "di",
+     "startMs": 3680,
+     "endMs": 3840
+    },
+    {
+     "token": "tangan",
+     "startMs": 3840,
+     "endMs": 4160
+    },
+    {
+     "token": "Ratri.",
+     "startMs": 4160,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Ibu tersenyum, “Sedikit demi sedikit, akhirnya menjadi banyak.”",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 340,
+     "endMs": 1000
+    },
+    {
+     "token": "“Sedikit",
+     "startMs": 1560,
+     "endMs": 2020
+    },
+    {
+     "token": "demi",
+     "startMs": 2020,
+     "endMs": 2340
+    },
+    {
+     "token": "sedikit,",
+     "startMs": 2340,
+     "endMs": 2820
+    },
+    {
+     "token": "akhirnya",
+     "startMs": 2820,
+     "endMs": 4060
+    },
+    {
+     "token": "menjadi",
+     "startMs": 4060,
+     "endMs": 4440
+    },
+    {
+     "token": "banyak.”",
+     "startMs": 4440,
+     "endMs": 5020
+    }
+   ]
+  },
+  {
+   "text": "Bersama Ibu, Ratri membuka celengan dan menghitung koinnya.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Bersama",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "Ibu,",
+     "startMs": 520,
+     "endMs": 1000
+    },
+    {
+     "token": "Ratri",
+     "startMs": 1440,
+     "endMs": 1800
+    },
+    {
+     "token": "membuka",
+     "startMs": 1800,
+     "endMs": 2340
+    },
+    {
+     "token": "celengan",
+     "startMs": 2340,
+     "endMs": 3000
+    },
+    {
+     "token": "dan",
+     "startMs": 3000,
+     "endMs": 3440
+    },
+    {
+     "token": "menghitung",
+     "startMs": 3440,
+     "endMs": 4060
+    },
+    {
+     "token": "koinnya.",
+     "startMs": 4060,
+     "endMs": 4800
+    }
+   ]
+  },
+  {
+   "text": "Ratri membeli buku itu, lalu mulai menabung lagi.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Ratri",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "membeli",
+     "startMs": 480,
+     "endMs": 920
+    },
+    {
+     "token": "buku",
+     "startMs": 920,
+     "endMs": 1180
+    },
+    {
+     "token": "itu,",
+     "startMs": 1180,
+     "endMs": 1560
+    },
+    {
+     "token": "lalu",
+     "startMs": 1560,
+     "endMs": 2160
+    },
+    {
+     "token": "mulai",
+     "startMs": 2160,
+     "endMs": 2700
+    },
+    {
+     "token": "menabung",
+     "startMs": 2700,
+     "endMs": 3180
+    },
+    {
+     "token": "lagi.",
+     "startMs": 3180,
+     "endMs": 3620
+    }
+   ]
+  }
+ ]
+}
