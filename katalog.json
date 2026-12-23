@@ -264,6 +264,18 @@
     "description": "Yusuf memakai tas birunya, siap berangkat ke sekolah pagi."
   },
   {
+    "code": "atas-bawah-kanan-kiri",
+    "id": "atas-bawah-kanan-kiri",
+    "title": "Atas Bawah Kanan Kiri",
+    "category": "calistung",
+    "label": "Baca Tulis dan Hitung",
+    "cover": "cover.webp",
+    "pages": 11,
+    "bytes": 2649996,
+    "durationMs": 51672,
+    "description": "Fajar dan Lulu bermain arah di lapangan sekolah pagi ini."
+  },
+  {
     "code": "ayo-berwudhu",
     "id": "ayo-berwudhu",
     "title": "Ayo Berwudhu",

@@ -1,0 +1,592 @@
+{
+ "version": 1,
+ "id": "atas-bawah-kanan-kiri",
+ "title": "Atas Bawah Kanan Kiri",
+ "locale": "id-ID",
+ "category": "calistung",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Fajar dan Lulu bermain arah di lapangan sekolah pagi ini.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Fajar",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "dan",
+     "startMs": 500,
+     "endMs": 720
+    },
+    {
+     "token": "Lulu",
+     "startMs": 720,
+     "endMs": 1300
+    },
+    {
+     "token": "bermain",
+     "startMs": 1300,
+     "endMs": 1880
+    },
+    {
+     "token": "arah",
+     "startMs": 1880,
+     "endMs": 2420
+    },
+    {
+     "token": "di",
+     "startMs": 2420,
+     "endMs": 2600
+    },
+    {
+     "token": "lapangan",
+     "startMs": 2600,
+     "endMs": 3200
+    },
+    {
+     "token": "sekolah",
+     "startMs": 3200,
+     "endMs": 3720
+    },
+    {
+     "token": "pagi",
+     "startMs": 3720,
+     "endMs": 4040
+    },
+    {
+     "token": "ini.",
+     "startMs": 4040,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Lulu berkata, “Tangan ke atas, sentuh langit biru yang cerah!”",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Lulu",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "berkata,",
+     "startMs": 340,
+     "endMs": 960
+    },
+    {
+     "token": "“Tangan",
+     "startMs": 1300,
+     "endMs": 1680
+    },
+    {
+     "token": "ke",
+     "startMs": 1680,
+     "endMs": 1800
+    },
+    {
+     "token": "atas,",
+     "startMs": 1800,
+     "endMs": 2400
+    },
+    {
+     "token": "sentuh",
+     "startMs": 2400,
+     "endMs": 3140
+    },
+    {
+     "token": "langit",
+     "startMs": 3140,
+     "endMs": 3560
+    },
+    {
+     "token": "biru",
+     "startMs": 3560,
+     "endMs": 3960
+    },
+    {
+     "token": "yang",
+     "startMs": 3960,
+     "endMs": 4100
+    },
+    {
+     "token": "cerah!”",
+     "startMs": 4100,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Fajar menunduk ke bawah, lalu menyentuh ujung sepatu putihnya.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Fajar",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "menunduk",
+     "startMs": 660,
+     "endMs": 1300
+    },
+    {
+     "token": "ke",
+     "startMs": 1300,
+     "endMs": 1540
+    },
+    {
+     "token": "bawah,",
+     "startMs": 1540,
+     "endMs": 1780
+    },
+    {
+     "token": "lalu",
+     "startMs": 2240,
+     "endMs": 2600
+    },
+    {
+     "token": "menyentuh",
+     "startMs": 2600,
+     "endMs": 3460
+    },
+    {
+     "token": "ujung",
+     "startMs": 3460,
+     "endMs": 3820
+    },
+    {
+     "token": "sepatu",
+     "startMs": 3820,
+     "endMs": 4420
+    },
+    {
+     "token": "putihnya.",
+     "startMs": 4420,
+     "endMs": 5020
+    }
+   ]
+  },
+  {
+   "text": "“Langkah ke kanan,” kata Lulu menuju pohon mangga besar.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "“Langkah",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "ke",
+     "startMs": 500,
+     "endMs": 680
+    },
+    {
+     "token": "kanan,”",
+     "startMs": 680,
+     "endMs": 1280
+    },
+    {
+     "token": "kata",
+     "startMs": 1280,
+     "endMs": 1640
+    },
+    {
+     "token": "Lulu",
+     "startMs": 1640,
+     "endMs": 2000
+    },
+    {
+     "token": "menuju",
+     "startMs": 2000,
+     "endMs": 2660
+    },
+    {
+     "token": "pohon",
+     "startMs": 2660,
+     "endMs": 3180
+    },
+    {
+     "token": "mangga",
+     "startMs": 3180,
+     "endMs": 3520
+    },
+    {
+     "token": "besar.",
+     "startMs": 3520,
+     "endMs": 3860
+    }
+   ]
+  },
+  {
+   "text": "Fajar melangkah ke kiri mengikuti arah langkah Lulu tadi.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Fajar",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "melangkah",
+     "startMs": 480,
+     "endMs": 1000
+    },
+    {
+     "token": "ke",
+     "startMs": 1000,
+     "endMs": 1270
+    },
+    {
+     "token": "kiri",
+     "startMs": 1270,
+     "endMs": 1540
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 1540,
+     "endMs": 2340
+    },
+    {
+     "token": "arah",
+     "startMs": 2340,
+     "endMs": 2840
+    },
+    {
+     "token": "langkah",
+     "startMs": 2840,
+     "endMs": 3180
+    },
+    {
+     "token": "Lulu",
+     "startMs": 3180,
+     "endMs": 3480
+    },
+    {
+     "token": "tadi.",
+     "startMs": 3480,
+     "endMs": 3800
+    }
+   ]
+  },
+  {
+   "text": "Lulu mengangkat bola merah ke atas keranjang rotan cokelat.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Lulu",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "mengangkat",
+     "startMs": 400,
+     "endMs": 1060
+    },
+    {
+     "token": "bola",
+     "startMs": 1060,
+     "endMs": 1360
+    },
+    {
+     "token": "merah",
+     "startMs": 1360,
+     "endMs": 1960
+    },
+    {
+     "token": "ke",
+     "startMs": 1960,
+     "endMs": 2180
+    },
+    {
+     "token": "atas",
+     "startMs": 2180,
+     "endMs": 2780
+    },
+    {
+     "token": "keranjang",
+     "startMs": 2780,
+     "endMs": 3300
+    },
+    {
+     "token": "rotan",
+     "startMs": 3300,
+     "endMs": 3760
+    },
+    {
+     "token": "cokelat.",
+     "startMs": 3760,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Bola merah turun ke bawah, berhenti di rumput hijau.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Bola",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "merah",
+     "startMs": 380,
+     "endMs": 760
+    },
+    {
+     "token": "turun",
+     "startMs": 760,
+     "endMs": 1380
+    },
+    {
+     "token": "ke",
+     "startMs": 1380,
+     "endMs": 1460
+    },
+    {
+     "token": "bawah,",
+     "startMs": 1460,
+     "endMs": 2020
+    },
+    {
+     "token": "berhenti",
+     "startMs": 2380,
+     "endMs": 2820
+    },
+    {
+     "token": "di",
+     "startMs": 2820,
+     "endMs": 3100
+    },
+    {
+     "token": "rumput",
+     "startMs": 3100,
+     "endMs": 3760
+    },
+    {
+     "token": "hijau.",
+     "startMs": 3760,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Lulu menaruh bola merah di kanan keranjang rotan cokelat.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Lulu",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "menaruh",
+     "startMs": 480,
+     "endMs": 1120
+    },
+    {
+     "token": "bola",
+     "startMs": 1120,
+     "endMs": 1360
+    },
+    {
+     "token": "merah",
+     "startMs": 1360,
+     "endMs": 1940
+    },
+    {
+     "token": "di",
+     "startMs": 1940,
+     "endMs": 2140
+    },
+    {
+     "token": "kanan",
+     "startMs": 2140,
+     "endMs": 2800
+    },
+    {
+     "token": "keranjang",
+     "startMs": 2800,
+     "endMs": 3300
+    },
+    {
+     "token": "rotan",
+     "startMs": 3300,
+     "endMs": 3800
+    },
+    {
+     "token": "cokelat.",
+     "startMs": 3800,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Fajar memindah bola merah ke kiri keranjang rotan cokelat.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Fajar",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "memindah",
+     "startMs": 660,
+     "endMs": 1400
+    },
+    {
+     "token": "bola",
+     "startMs": 1400,
+     "endMs": 1640
+    },
+    {
+     "token": "merah",
+     "startMs": 1640,
+     "endMs": 2240
+    },
+    {
+     "token": "ke",
+     "startMs": 2240,
+     "endMs": 2420
+    },
+    {
+     "token": "kiri",
+     "startMs": 2420,
+     "endMs": 3180
+    },
+    {
+     "token": "keranjang",
+     "startMs": 3180,
+     "endMs": 3760
+    },
+    {
+     "token": "rotan",
+     "startMs": 3760,
+     "endMs": 4240
+    },
+    {
+     "token": "cokelat.",
+     "startMs": 4240,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Sekarang giliranmu, atas bawah kanan kiri, ayo ikut bergerak!",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Sekarang",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "giliranmu,",
+     "startMs": 580,
+     "endMs": 1280
+    },
+    {
+     "token": "atas",
+     "startMs": 1640,
+     "endMs": 2100
+    },
+    {
+     "token": "bawah",
+     "startMs": 2100,
+     "endMs": 2560
+    },
+    {
+     "token": "kanan",
+     "startMs": 2560,
+     "endMs": 3100
+    },
+    {
+     "token": "kiri,",
+     "startMs": 3100,
+     "endMs": 3420
+    },
+    {
+     "token": "ayo",
+     "startMs": 3840,
+     "endMs": 4060
+    },
+    {
+     "token": "ikut",
+     "startMs": 4260,
+     "endMs": 4420
+    },
+    {
+     "token": "bergerak!",
+     "startMs": 4420,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Fajar dan Lulu tertawa, permainan arah selesai dengan gembira.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Fajar",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "dan",
+     "startMs": 500,
+     "endMs": 700
+    },
+    {
+     "token": "Lulu",
+     "startMs": 700,
+     "endMs": 1100
+    },
+    {
+     "token": "tertawa,",
+     "startMs": 1100,
+     "endMs": 1760
+    },
+    {
+     "token": "permainan",
+     "startMs": 1760,
+     "endMs": 2660
+    },
+    {
+     "token": "arah",
+     "startMs": 2660,
+     "endMs": 3060
+    },
+    {
+     "token": "selesai",
+     "startMs": 3060,
+     "endMs": 3620
+    },
+    {
+     "token": "dengan",
+     "startMs": 3620,
+     "endMs": 3860
+    },
+    {
+     "token": "gembira.",
+     "startMs": 3860,
+     "endMs": 4400
+    }
+   ]
+  }
+ ]
+}
