@@ -1,0 +1,594 @@
+{
+ "version": 1,
+ "id": "iman-kepada-allah-yang-maha-esa",
+ "title": "Iman kepada Allah yang Maha Esa",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Sore ini, Noura berjalan di taman dekat rumahnya.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Sore",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "ini,",
+     "startMs": 360,
+     "endMs": 760
+    },
+    {
+     "token": "Noura",
+     "startMs": 1080,
+     "endMs": 1580
+    },
+    {
+     "token": "berjalan",
+     "startMs": 1580,
+     "endMs": 2260
+    },
+    {
+     "token": "di",
+     "startMs": 2260,
+     "endMs": 2580
+    },
+    {
+     "token": "taman",
+     "startMs": 2580,
+     "endMs": 3100
+    },
+    {
+     "token": "dekat",
+     "startMs": 3100,
+     "endMs": 3500
+    },
+    {
+     "token": "rumahnya.",
+     "startMs": 3500,
+     "endMs": 4040
+    }
+   ]
+  },
+  {
+   "text": "Ia memakai hijab lavender dan membawa keranjang kecil cokelat.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "memakai",
+     "startMs": 320,
+     "endMs": 940
+    },
+    {
+     "token": "hijab",
+     "startMs": 940,
+     "endMs": 1420
+    },
+    {
+     "token": "lavender",
+     "startMs": 1420,
+     "endMs": 1900
+    },
+    {
+     "token": "dan",
+     "startMs": 1900,
+     "endMs": 2600
+    },
+    {
+     "token": "membawa",
+     "startMs": 2600,
+     "endMs": 3280
+    },
+    {
+     "token": "keranjang",
+     "startMs": 3280,
+     "endMs": 3860
+    },
+    {
+     "token": "kecil",
+     "startMs": 3860,
+     "endMs": 4260
+    },
+    {
+     "token": "cokelat.",
+     "startMs": 4260,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "Langit jingga, burung-burung pulang menuju pohon besar hijau.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Langit",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "jingga,",
+     "startMs": 600,
+     "endMs": 1240
+    },
+    {
+     "token": "burung-burung",
+     "startMs": 1660,
+     "endMs": 2360
+    },
+    {
+     "token": "pulang",
+     "startMs": 2360,
+     "endMs": 2860
+    },
+    {
+     "token": "menuju",
+     "startMs": 2860,
+     "endMs": 3380
+    },
+    {
+     "token": "pohon",
+     "startMs": 3380,
+     "endMs": 4000
+    },
+    {
+     "token": "besar",
+     "startMs": 4000,
+     "endMs": 4300
+    },
+    {
+     "token": "hijau.",
+     "startMs": 4300,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Noura bertanya, “Siapa yang menciptakan semua keindahan ini?”",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Noura",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "bertanya,",
+     "startMs": 420,
+     "endMs": 960
+    },
+    {
+     "token": "“Siapa",
+     "startMs": 1600,
+     "endMs": 2120
+    },
+    {
+     "token": "yang",
+     "startMs": 2120,
+     "endMs": 2420
+    },
+    {
+     "token": "menciptakan",
+     "startMs": 2420,
+     "endMs": 3120
+    },
+    {
+     "token": "semua",
+     "startMs": 3120,
+     "endMs": 3740
+    },
+    {
+     "token": "keindahan",
+     "startMs": 3740,
+     "endMs": 4360
+    },
+    {
+     "token": "ini?”",
+     "startMs": 4360,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "Ibu tersenyum, “Allah menciptakan langit, bumi, dan kita.”",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 340,
+     "endMs": 960
+    },
+    {
+     "token": "“Allah",
+     "startMs": 1540,
+     "endMs": 1880
+    },
+    {
+     "token": "menciptakan",
+     "startMs": 1880,
+     "endMs": 2580
+    },
+    {
+     "token": "langit,",
+     "startMs": 2580,
+     "endMs": 3420
+    },
+    {
+     "token": "bumi,",
+     "startMs": 3620,
+     "endMs": 4020
+    },
+    {
+     "token": "dan",
+     "startMs": 4020,
+     "endMs": 4400
+    },
+    {
+     "token": "kita.”",
+     "startMs": 4400,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Allah itu Maha Esa, tidak ada tuhan selain Dia.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Allah",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "itu",
+     "startMs": 400,
+     "endMs": 860
+    },
+    {
+     "token": "Maha",
+     "startMs": 860,
+     "endMs": 1430
+    },
+    {
+     "token": "Esa,",
+     "startMs": 1430,
+     "endMs": 2000
+    },
+    {
+     "token": "tidak",
+     "startMs": 2400,
+     "endMs": 2640
+    },
+    {
+     "token": "ada",
+     "startMs": 2640,
+     "endMs": 2980
+    },
+    {
+     "token": "tuhan",
+     "startMs": 2980,
+     "endMs": 3480
+    },
+    {
+     "token": "selain",
+     "startMs": 3480,
+     "endMs": 4020
+    },
+    {
+     "token": "Dia.",
+     "startMs": 4020,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Surah Al-Ikhlas mengajarkan Allah tidak beranak dan tidak diperanakkan.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Surah",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "Al-Ikhlas",
+     "startMs": 460,
+     "endMs": 1200
+    },
+    {
+     "token": "mengajarkan",
+     "startMs": 1200,
+     "endMs": 1840
+    },
+    {
+     "token": "Allah",
+     "startMs": 1840,
+     "endMs": 2560
+    },
+    {
+     "token": "tidak",
+     "startMs": 2560,
+     "endMs": 3060
+    },
+    {
+     "token": "beranak",
+     "startMs": 3060,
+     "endMs": 3780
+    },
+    {
+     "token": "dan",
+     "startMs": 3780,
+     "endMs": 3980
+    },
+    {
+     "token": "tidak",
+     "startMs": 3980,
+     "endMs": 4500
+    },
+    {
+     "token": "diperanakkan.",
+     "startMs": 4500,
+     "endMs": 5380
+    }
+   ]
+  },
+  {
+   "text": "Tidak ada sesuatu pun yang setara dengan Allah.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Tidak",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "ada",
+     "startMs": 400,
+     "endMs": 600
+    },
+    {
+     "token": "sesuatu",
+     "startMs": 600,
+     "endMs": 1240
+    },
+    {
+     "token": "pun",
+     "startMs": 1240,
+     "endMs": 1680
+    },
+    {
+     "token": "yang",
+     "startMs": 1680,
+     "endMs": 1960
+    },
+    {
+     "token": "setara",
+     "startMs": 1960,
+     "endMs": 2620
+    },
+    {
+     "token": "dengan",
+     "startMs": 2620,
+     "endMs": 2920
+    },
+    {
+     "token": "Allah.",
+     "startMs": 2920,
+     "endMs": 3340
+    }
+   ]
+  },
+  {
+   "text": "Semua makhluk bergantung dan meminta pertolongan kepada Allah.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Semua",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "makhluk",
+     "startMs": 480,
+     "endMs": 1020
+    },
+    {
+     "token": "bergantung",
+     "startMs": 1020,
+     "endMs": 1880
+    },
+    {
+     "token": "dan",
+     "startMs": 1880,
+     "endMs": 2080
+    },
+    {
+     "token": "meminta",
+     "startMs": 2080,
+     "endMs": 2740
+    },
+    {
+     "token": "pertolongan",
+     "startMs": 2740,
+     "endMs": 3500
+    },
+    {
+     "token": "kepada",
+     "startMs": 3500,
+     "endMs": 3780
+    },
+    {
+     "token": "Allah.",
+     "startMs": 3780,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Noura melihat bunga, kupu-kupu, dan matahari terbenam perlahan.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Noura",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "melihat",
+     "startMs": 440,
+     "endMs": 840
+    },
+    {
+     "token": "bunga,",
+     "startMs": 840,
+     "endMs": 1600
+    },
+    {
+     "token": "kupu-kupu,",
+     "startMs": 1800,
+     "endMs": 2640
+    },
+    {
+     "token": "dan",
+     "startMs": 2760,
+     "endMs": 2880
+    },
+    {
+     "token": "matahari",
+     "startMs": 2880,
+     "endMs": 3560
+    },
+    {
+     "token": "terbenam",
+     "startMs": 3560,
+     "endMs": 4060
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 4060,
+     "endMs": 4800
+    }
+   ]
+  },
+  {
+   "text": "Ia mengangkat tangan kecilnya dan berdoa dengan khusyuk.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "mengangkat",
+     "startMs": 620,
+     "endMs": 1200
+    },
+    {
+     "token": "tangan",
+     "startMs": 1200,
+     "endMs": 1560
+    },
+    {
+     "token": "kecilnya",
+     "startMs": 1560,
+     "endMs": 2220
+    },
+    {
+     "token": "dan",
+     "startMs": 2220,
+     "endMs": 2520
+    },
+    {
+     "token": "berdoa",
+     "startMs": 2520,
+     "endMs": 3460
+    },
+    {
+     "token": "dengan",
+     "startMs": 3460,
+     "endMs": 3760
+    },
+    {
+     "token": "khusyuk.",
+     "startMs": 3760,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "“Terima kasih, ya Allah, atas semua ciptaan-Mu yang indah.”",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "“Terima",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "kasih,",
+     "startMs": 360,
+     "endMs": 780
+    },
+    {
+     "token": "ya",
+     "startMs": 1020,
+     "endMs": 1120
+    },
+    {
+     "token": "Allah,",
+     "startMs": 1120,
+     "endMs": 1480
+    },
+    {
+     "token": "atas",
+     "startMs": 1860,
+     "endMs": 2260
+    },
+    {
+     "token": "semua",
+     "startMs": 2260,
+     "endMs": 2680
+    },
+    {
+     "token": "ciptaan-Mu",
+     "startMs": 2680,
+     "endMs": 3540
+    },
+    {
+     "token": "yang",
+     "startMs": 3540,
+     "endMs": 3760
+    },
+    {
+     "token": "indah.”",
+     "startMs": 3760,
+     "endMs": 4320
+    }
+   ]
+  }
+ ]
+}

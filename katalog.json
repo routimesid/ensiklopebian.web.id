@@ -888,6 +888,18 @@
     "description": "Pagi Idul Fitri, Zidan memakai baju koko putih bersih."
   },
   {
+    "code": "iman-kepada-allah-yang-maha-esa",
+    "id": "iman-kepada-allah-yang-maha-esa",
+    "title": "Iman kepada Allah yang Maha Esa",
+    "category": "islam",
+    "label": "Anak Shaleh",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2435859,
+    "durationMs": 57336,
+    "description": "Sore ini, Noura berjalan di taman dekat rumahnya."
+  },
+  {
     "code": "itik-buruk-rupa",
     "id": "itik-buruk-rupa",
     "title": "Itik Buruk Rupa",
