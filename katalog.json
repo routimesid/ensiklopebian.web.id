@@ -1200,6 +1200,18 @@
     "description": "Bimo menatap langit biru cerah dari teras pesisir."
   },
   {
+    "code": "kenapa-perut-berbunyi-saat-lapar",
+    "id": "kenapa-perut-berbunyi-saat-lapar",
+    "title": "Kenapa Perut Berbunyi Saat Lapar?",
+    "category": "fakta",
+    "label": "Ensiklopedia dan Fakta",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2286885,
+    "durationMs": 56568,
+    "description": "Menjelang siang, Galih menunggu makan siang di dapur rumah."
+  },
+  {
     "code": "kenapa-pesawat-bisa-terbang",
     "id": "kenapa-pesawat-bisa-terbang",
     "title": "Kenapa Pesawat Bisa Terbang?",

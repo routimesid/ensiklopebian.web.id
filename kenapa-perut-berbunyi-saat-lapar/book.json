@@ -1,0 +1,599 @@
+{
+ "version": 1,
+ "id": "kenapa-perut-berbunyi-saat-lapar",
+ "title": "Kenapa Perut Berbunyi Saat Lapar?",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Menjelang siang, Galih menunggu makan siang di dapur rumah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Menjelang",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "siang,",
+     "startMs": 520,
+     "endMs": 960
+    },
+    {
+     "token": "Galih",
+     "startMs": 1360,
+     "endMs": 1700
+    },
+    {
+     "token": "menunggu",
+     "startMs": 1700,
+     "endMs": 2280
+    },
+    {
+     "token": "makan",
+     "startMs": 2280,
+     "endMs": 2580
+    },
+    {
+     "token": "siang",
+     "startMs": 2580,
+     "endMs": 3140
+    },
+    {
+     "token": "di",
+     "startMs": 3140,
+     "endMs": 3400
+    },
+    {
+     "token": "dapur",
+     "startMs": 3400,
+     "endMs": 4040
+    },
+    {
+     "token": "rumah.",
+     "startMs": 4040,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Tiba-tiba perut Galih berbunyi pelan, “Krucuk, krucuk!” lagi.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Tiba-tiba",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "perut",
+     "startMs": 600,
+     "endMs": 1200
+    },
+    {
+     "token": "Galih",
+     "startMs": 1200,
+     "endMs": 1540
+    },
+    {
+     "token": "berbunyi",
+     "startMs": 1540,
+     "endMs": 2040
+    },
+    {
+     "token": "pelan,",
+     "startMs": 2040,
+     "endMs": 2500
+    },
+    {
+     "token": "“Krucuk,",
+     "startMs": 2900,
+     "endMs": 3600
+    },
+    {
+     "token": "krucuk!”",
+     "startMs": 3600,
+     "endMs": 4260
+    },
+    {
+     "token": "lagi.",
+     "startMs": 4260,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Galih tertawa sambil memegang perutnya yang terasa kosong.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Galih",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "tertawa",
+     "startMs": 460,
+     "endMs": 1240
+    },
+    {
+     "token": "sambil",
+     "startMs": 1240,
+     "endMs": 1900
+    },
+    {
+     "token": "memegang",
+     "startMs": 1900,
+     "endMs": 2420
+    },
+    {
+     "token": "perutnya",
+     "startMs": 2420,
+     "endMs": 2900
+    },
+    {
+     "token": "yang",
+     "startMs": 2900,
+     "endMs": 3160
+    },
+    {
+     "token": "terasa",
+     "startMs": 3160,
+     "endMs": 3640
+    },
+    {
+     "token": "kosong.",
+     "startMs": 3640,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Ibu tersenyum dan berkata, “Itu bunyi perut lapar.”",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 340,
+     "endMs": 1040
+    },
+    {
+     "token": "dan",
+     "startMs": 1040,
+     "endMs": 1280
+    },
+    {
+     "token": "berkata,",
+     "startMs": 1280,
+     "endMs": 1820
+    },
+    {
+     "token": "“Itu",
+     "startMs": 2640,
+     "endMs": 3020
+    },
+    {
+     "token": "bunyi",
+     "startMs": 3020,
+     "endMs": 3600
+    },
+    {
+     "token": "perut",
+     "startMs": 3600,
+     "endMs": 3940
+    },
+    {
+     "token": "lapar.”",
+     "startMs": 3940,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Di dalam perut ada lambung dan usus panjang.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 240
+    },
+    {
+     "token": "dalam",
+     "startMs": 240,
+     "endMs": 500
+    },
+    {
+     "token": "perut",
+     "startMs": 500,
+     "endMs": 1040
+    },
+    {
+     "token": "ada",
+     "startMs": 1200,
+     "endMs": 1420
+    },
+    {
+     "token": "lambung",
+     "startMs": 1420,
+     "endMs": 2220
+    },
+    {
+     "token": "dan",
+     "startMs": 2220,
+     "endMs": 2500
+    },
+    {
+     "token": "usus",
+     "startMs": 2500,
+     "endMs": 3080
+    },
+    {
+     "token": "panjang.",
+     "startMs": 3080,
+     "endMs": 3580
+    }
+   ]
+  },
+  {
+   "text": "Otot-ototnya bergerak meremas, mendorong makanan dan minuman perlahan.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Otot-ototnya",
+     "startMs": 0,
+     "endMs": 960
+    },
+    {
+     "token": "bergerak",
+     "startMs": 960,
+     "endMs": 1700
+    },
+    {
+     "token": "meremas,",
+     "startMs": 1700,
+     "endMs": 2340
+    },
+    {
+     "token": "mendorong",
+     "startMs": 2560,
+     "endMs": 3100
+    },
+    {
+     "token": "makanan",
+     "startMs": 3100,
+     "endMs": 3620
+    },
+    {
+     "token": "dan",
+     "startMs": 3620,
+     "endMs": 3900
+    },
+    {
+     "token": "minuman",
+     "startMs": 3900,
+     "endMs": 4420
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 4420,
+     "endMs": 5240
+    }
+   ]
+  },
+  {
+   "text": "Gerakan itu juga mendorong udara dan cairan di dalamnya.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Gerakan",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "itu",
+     "startMs": 440,
+     "endMs": 740
+    },
+    {
+     "token": "juga",
+     "startMs": 740,
+     "endMs": 1040
+    },
+    {
+     "token": "mendorong",
+     "startMs": 1040,
+     "endMs": 1680
+    },
+    {
+     "token": "udara",
+     "startMs": 1680,
+     "endMs": 2180
+    },
+    {
+     "token": "dan",
+     "startMs": 2180,
+     "endMs": 2560
+    },
+    {
+     "token": "cairan",
+     "startMs": 2560,
+     "endMs": 3140
+    },
+    {
+     "token": "di",
+     "startMs": 3140,
+     "endMs": 3450
+    },
+    {
+     "token": "dalamnya.",
+     "startMs": 3450,
+     "endMs": 3760
+    }
+   ]
+  },
+  {
+   "text": "Saat perut kosong, bunyi gerakan itu terdengar lebih jelas.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "perut",
+     "startMs": 460,
+     "endMs": 800
+    },
+    {
+     "token": "kosong,",
+     "startMs": 800,
+     "endMs": 1380
+    },
+    {
+     "token": "bunyi",
+     "startMs": 1700,
+     "endMs": 2080
+    },
+    {
+     "token": "gerakan",
+     "startMs": 2080,
+     "endMs": 2420
+    },
+    {
+     "token": "itu",
+     "startMs": 2420,
+     "endMs": 2720
+    },
+    {
+     "token": "terdengar",
+     "startMs": 2720,
+     "endMs": 3540
+    },
+    {
+     "token": "lebih",
+     "startMs": 3540,
+     "endMs": 3920
+    },
+    {
+     "token": "jelas.",
+     "startMs": 3920,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Jadi, bunyi krucuk bukan berarti ada hewan di perut.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Jadi,",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "bunyi",
+     "startMs": 1000,
+     "endMs": 1360
+    },
+    {
+     "token": "krucuk",
+     "startMs": 1360,
+     "endMs": 2000
+    },
+    {
+     "token": "bukan",
+     "startMs": 2000,
+     "endMs": 2500
+    },
+    {
+     "token": "berarti",
+     "startMs": 2500,
+     "endMs": 3160
+    },
+    {
+     "token": "ada",
+     "startMs": 3160,
+     "endMs": 3540
+    },
+    {
+     "token": "hewan",
+     "startMs": 3540,
+     "endMs": 4060
+    },
+    {
+     "token": "di",
+     "startMs": 4060,
+     "endMs": 4300
+    },
+    {
+     "token": "perut.",
+     "startMs": 4300,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Perut berbunyi karena tubuh sedang bekerja seperti biasa.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Perut",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "berbunyi",
+     "startMs": 360,
+     "endMs": 1060
+    },
+    {
+     "token": "karena",
+     "startMs": 1060,
+     "endMs": 1460
+    },
+    {
+     "token": "tubuh",
+     "startMs": 1460,
+     "endMs": 2200
+    },
+    {
+     "token": "sedang",
+     "startMs": 2200,
+     "endMs": 2560
+    },
+    {
+     "token": "bekerja",
+     "startMs": 2560,
+     "endMs": 3160
+    },
+    {
+     "token": "seperti",
+     "startMs": 3160,
+     "endMs": 3520
+    },
+    {
+     "token": "biasa.",
+     "startMs": 3520,
+     "endMs": 4100
+    }
+   ]
+  },
+  {
+   "text": "Tidak lama kemudian, Ibu menyajikan nasi dan sayur hangat.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Tidak",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "lama",
+     "startMs": 300,
+     "endMs": 500
+    },
+    {
+     "token": "kemudian,",
+     "startMs": 500,
+     "endMs": 1240
+    },
+    {
+     "token": "Ibu",
+     "startMs": 1600,
+     "endMs": 1900
+    },
+    {
+     "token": "menyajikan",
+     "startMs": 1900,
+     "endMs": 2620
+    },
+    {
+     "token": "nasi",
+     "startMs": 2620,
+     "endMs": 3360
+    },
+    {
+     "token": "dan",
+     "startMs": 3360,
+     "endMs": 3640
+    },
+    {
+     "token": "sayur",
+     "startMs": 3640,
+     "endMs": 4320
+    },
+    {
+     "token": "hangat.",
+     "startMs": 4320,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Galih makan perlahan, dan perutnya terasa kenyang sekarang.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Galih",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "makan",
+     "startMs": 420,
+     "endMs": 740
+    },
+    {
+     "token": "perlahan,",
+     "startMs": 740,
+     "endMs": 1720
+    },
+    {
+     "token": "dan",
+     "startMs": 1880,
+     "endMs": 2080
+    },
+    {
+     "token": "perutnya",
+     "startMs": 2080,
+     "endMs": 2920
+    },
+    {
+     "token": "terasa",
+     "startMs": 2920,
+     "endMs": 3440
+    },
+    {
+     "token": "kenyang",
+     "startMs": 3440,
+     "endMs": 3980
+    },
+    {
+     "token": "sekarang.",
+     "startMs": 3980,
+     "endMs": 4500
+    }
+   ]
+  }
+ ]
+}
