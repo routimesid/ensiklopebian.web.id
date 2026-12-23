@@ -1392,6 +1392,18 @@
     "description": "Ibu meletakkan piring sayur warna-warni di meja makan."
   },
   {
+    "code": "malam-kunang-kunang",
+    "id": "malam-kunang-kunang",
+    "title": "Malam Kunang-Kunang",
+    "category": "bergambar",
+    "label": "Cerita Bergambar",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2823894,
+    "durationMs": 57384,
+    "description": "Senja turun, Wening duduk di tikar biru bersama Ayah Ibu."
+  },
+  {
     "code": "malin-kundang",
     "id": "malin-kundang",
     "title": "Malin Kundang",

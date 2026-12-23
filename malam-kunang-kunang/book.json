@@ -1,0 +1,604 @@
+{
+ "version": 1,
+ "id": "malam-kunang-kunang",
+ "title": "Malam Kunang-Kunang",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Senja turun, Wening duduk di tikar biru bersama Ayah Ibu.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Senja",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "turun,",
+     "startMs": 480,
+     "endMs": 960
+    },
+    {
+     "token": "Wening",
+     "startMs": 1340,
+     "endMs": 1720
+    },
+    {
+     "token": "duduk",
+     "startMs": 1720,
+     "endMs": 2200
+    },
+    {
+     "token": "di",
+     "startMs": 2200,
+     "endMs": 2420
+    },
+    {
+     "token": "tikar",
+     "startMs": 2420,
+     "endMs": 2860
+    },
+    {
+     "token": "biru",
+     "startMs": 2860,
+     "endMs": 3240
+    },
+    {
+     "token": "bersama",
+     "startMs": 3240,
+     "endMs": 3800
+    },
+    {
+     "token": "Ayah",
+     "startMs": 3800,
+     "endMs": 4240
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 4240,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Di tepi sawah hijau, langit berubah oranye lalu ungu.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "tepi",
+     "startMs": 360,
+     "endMs": 800
+    },
+    {
+     "token": "sawah",
+     "startMs": 800,
+     "endMs": 1120
+    },
+    {
+     "token": "hijau,",
+     "startMs": 1120,
+     "endMs": 1660
+    },
+    {
+     "token": "langit",
+     "startMs": 2100,
+     "endMs": 2400
+    },
+    {
+     "token": "berubah",
+     "startMs": 2400,
+     "endMs": 2880
+    },
+    {
+     "token": "oranye",
+     "startMs": 2880,
+     "endMs": 3520
+    },
+    {
+     "token": "lalu",
+     "startMs": 3520,
+     "endMs": 4060
+    },
+    {
+     "token": "ungu.",
+     "startMs": 4060,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "“Lihat, titik cahaya kecil berkelip di semak,” bisik Wening.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Lihat,",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "titik",
+     "startMs": 920,
+     "endMs": 1300
+    },
+    {
+     "token": "cahaya",
+     "startMs": 1300,
+     "endMs": 1600
+    },
+    {
+     "token": "kecil",
+     "startMs": 1600,
+     "endMs": 2000
+    },
+    {
+     "token": "berkelip",
+     "startMs": 2000,
+     "endMs": 2780
+    },
+    {
+     "token": "di",
+     "startMs": 2780,
+     "endMs": 2920
+    },
+    {
+     "token": "semak,”",
+     "startMs": 2920,
+     "endMs": 3180
+    },
+    {
+     "token": "bisik",
+     "startMs": 3720,
+     "endMs": 4000
+    },
+    {
+     "token": "Wening.",
+     "startMs": 4000,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Ayah mematikan senter kuning agar kunang-kunang tidak terganggu.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ayah",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "mematikan",
+     "startMs": 480,
+     "endMs": 1100
+    },
+    {
+     "token": "senter",
+     "startMs": 1100,
+     "endMs": 1580
+    },
+    {
+     "token": "kuning",
+     "startMs": 1580,
+     "endMs": 2180
+    },
+    {
+     "token": "agar",
+     "startMs": 2180,
+     "endMs": 2860
+    },
+    {
+     "token": "kunang-kunang",
+     "startMs": 2860,
+     "endMs": 3600
+    },
+    {
+     "token": "tidak",
+     "startMs": 3600,
+     "endMs": 4020
+    },
+    {
+     "token": "terganggu.",
+     "startMs": 4020,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Satu kunang-kunang terbang pelan melewati padi yang bergoyang.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Satu",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "kunang-kunang",
+     "startMs": 500,
+     "endMs": 1340
+    },
+    {
+     "token": "terbang",
+     "startMs": 1460,
+     "endMs": 1760
+    },
+    {
+     "token": "pelan",
+     "startMs": 1760,
+     "endMs": 2580
+    },
+    {
+     "token": "melewati",
+     "startMs": 2720,
+     "endMs": 3140
+    },
+    {
+     "token": "padi",
+     "startMs": 3140,
+     "endMs": 3740
+    },
+    {
+     "token": "yang",
+     "startMs": 3740,
+     "endMs": 3840
+    },
+    {
+     "token": "bergoyang.",
+     "startMs": 3840,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Lalu cahaya kecil lain muncul di dekat pohon mangga.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Lalu",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "cahaya",
+     "startMs": 640,
+     "endMs": 1100
+    },
+    {
+     "token": "kecil",
+     "startMs": 1100,
+     "endMs": 1380
+    },
+    {
+     "token": "lain",
+     "startMs": 1380,
+     "endMs": 1660
+    },
+    {
+     "token": "muncul",
+     "startMs": 1660,
+     "endMs": 2220
+    },
+    {
+     "token": "di",
+     "startMs": 2220,
+     "endMs": 2460
+    },
+    {
+     "token": "dekat",
+     "startMs": 2460,
+     "endMs": 2860
+    },
+    {
+     "token": "pohon",
+     "startMs": 2860,
+     "endMs": 3160
+    },
+    {
+     "token": "mangga.",
+     "startMs": 3160,
+     "endMs": 3500
+    }
+   ]
+  },
+  {
+   "text": "Wening menghitung kelip cahaya sambil tersenyum lebar sekali.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Wening",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "menghitung",
+     "startMs": 500,
+     "endMs": 1040
+    },
+    {
+     "token": "kelip",
+     "startMs": 1040,
+     "endMs": 1580
+    },
+    {
+     "token": "cahaya",
+     "startMs": 1580,
+     "endMs": 2180
+    },
+    {
+     "token": "sambil",
+     "startMs": 2180,
+     "endMs": 2960
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 2960,
+     "endMs": 3660
+    },
+    {
+     "token": "lebar",
+     "startMs": 3660,
+     "endMs": 4300
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4300,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "Ibu mengingatkan, “Kita menonton saja, jangan menangkap mereka, ya.”",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "mengingatkan,",
+     "startMs": 380,
+     "endMs": 1280
+    },
+    {
+     "token": "“Kita",
+     "startMs": 1700,
+     "endMs": 2020
+    },
+    {
+     "token": "menonton",
+     "startMs": 2020,
+     "endMs": 2460
+    },
+    {
+     "token": "saja,",
+     "startMs": 2460,
+     "endMs": 2900
+    },
+    {
+     "token": "jangan",
+     "startMs": 3440,
+     "endMs": 3600
+    },
+    {
+     "token": "menangkap",
+     "startMs": 3600,
+     "endMs": 4120
+    },
+    {
+     "token": "mereka,",
+     "startMs": 4120,
+     "endMs": 4400
+    },
+    {
+     "token": "ya.”",
+     "startMs": 4400,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Kunang-kunang menari di atas sawah seperti bintang rendah.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Kunang-kunang",
+     "startMs": 0,
+     "endMs": 920
+    },
+    {
+     "token": "menari",
+     "startMs": 920,
+     "endMs": 1640
+    },
+    {
+     "token": "di",
+     "startMs": 1640,
+     "endMs": 1760
+    },
+    {
+     "token": "atas",
+     "startMs": 1760,
+     "endMs": 2100
+    },
+    {
+     "token": "sawah",
+     "startMs": 2100,
+     "endMs": 2500
+    },
+    {
+     "token": "seperti",
+     "startMs": 2500,
+     "endMs": 3180
+    },
+    {
+     "token": "bintang",
+     "startMs": 3180,
+     "endMs": 4240
+    },
+    {
+     "token": "rendah.",
+     "startMs": 4240,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Wening melambaikan tangan, kunang-kunang tetap bebas terbang berkeliling.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Wening",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "melambaikan",
+     "startMs": 500,
+     "endMs": 1120
+    },
+    {
+     "token": "tangan,",
+     "startMs": 1120,
+     "endMs": 1720
+    },
+    {
+     "token": "kunang-kunang",
+     "startMs": 2160,
+     "endMs": 2720
+    },
+    {
+     "token": "tetap",
+     "startMs": 2720,
+     "endMs": 3200
+    },
+    {
+     "token": "bebas",
+     "startMs": 3200,
+     "endMs": 3760
+    },
+    {
+     "token": "terbang",
+     "startMs": 3760,
+     "endMs": 4180
+    },
+    {
+     "token": "berkeliling.",
+     "startMs": 4180,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Malam makin gelap, kelip cahaya tampak semakin terang.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Malam",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "makin",
+     "startMs": 540,
+     "endMs": 880
+    },
+    {
+     "token": "gelap,",
+     "startMs": 880,
+     "endMs": 1320
+    },
+    {
+     "token": "kelip",
+     "startMs": 1760,
+     "endMs": 2020
+    },
+    {
+     "token": "cahaya",
+     "startMs": 2020,
+     "endMs": 2520
+    },
+    {
+     "token": "tampak",
+     "startMs": 2520,
+     "endMs": 3100
+    },
+    {
+     "token": "semakin",
+     "startMs": 3100,
+     "endMs": 3800
+    },
+    {
+     "token": "terang.",
+     "startMs": 3800,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "“Sampai jumpa, kunang-kunang,” kata Wening sambil berjalan pulang.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "“Sampai",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "jumpa,",
+     "startMs": 420,
+     "endMs": 940
+    },
+    {
+     "token": "kunang-kunang,”",
+     "startMs": 940,
+     "endMs": 1760
+    },
+    {
+     "token": "kata",
+     "startMs": 2040,
+     "endMs": 2440
+    },
+    {
+     "token": "Wening",
+     "startMs": 2440,
+     "endMs": 2880
+    },
+    {
+     "token": "sambil",
+     "startMs": 2880,
+     "endMs": 3620
+    },
+    {
+     "token": "berjalan",
+     "startMs": 3620,
+     "endMs": 4100
+    },
+    {
+     "token": "pulang.",
+     "startMs": 4100,
+     "endMs": 4660
+    }
+   ]
+  }
+ ]
+}
