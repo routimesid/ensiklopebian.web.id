@@ -1,0 +1,555 @@
+{
+ "version": 1,
+ "id": "bagaimana-lidah-merasakan-rasa",
+ "title": "Bagaimana Lidah Merasakan Rasa?",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di meja makan, Prita melihat piring putih berisi potongan buah warna-warni.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "meja",
+     "startMs": 260,
+     "endMs": 710
+    },
+    {
+     "token": "makan,",
+     "startMs": 710,
+     "endMs": 1160
+    },
+    {
+     "token": "Prita",
+     "startMs": 1440,
+     "endMs": 1760
+    },
+    {
+     "token": "melihat",
+     "startMs": 1760,
+     "endMs": 2120
+    },
+    {
+     "token": "piring",
+     "startMs": 2120,
+     "endMs": 2500
+    },
+    {
+     "token": "putih",
+     "startMs": 2500,
+     "endMs": 3100
+    },
+    {
+     "token": "berisi",
+     "startMs": 3100,
+     "endMs": 3560
+    },
+    {
+     "token": "potongan",
+     "startMs": 3560,
+     "endMs": 4140
+    },
+    {
+     "token": "buah",
+     "startMs": 4140,
+     "endMs": 4440
+    },
+    {
+     "token": "warna-warni.",
+     "startMs": 4440,
+     "endMs": 5200
+    }
+   ]
+  },
+  {
+   "text": "Prita mencicipi sepotong mangga kuning. Rasanya manis dan segar sekali!",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Prita",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "mencicipi",
+     "startMs": 460,
+     "endMs": 1260
+    },
+    {
+     "token": "sepotong",
+     "startMs": 1260,
+     "endMs": 1820
+    },
+    {
+     "token": "mangga",
+     "startMs": 1820,
+     "endMs": 2140
+    },
+    {
+     "token": "kuning.",
+     "startMs": 2140,
+     "endMs": 2620
+    },
+    {
+     "token": "Rasanya",
+     "startMs": 3100,
+     "endMs": 3640
+    },
+    {
+     "token": "manis",
+     "startMs": 3640,
+     "endMs": 4380
+    },
+    {
+     "token": "dan",
+     "startMs": 4380,
+     "endMs": 4660
+    },
+    {
+     "token": "segar",
+     "startMs": 4660,
+     "endMs": 5360
+    },
+    {
+     "token": "sekali!",
+     "startMs": 5360,
+     "endMs": 5860
+    }
+   ]
+  },
+  {
+   "text": "Di permukaan lidah ada banyak bintil kecil yang lembut.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "permukaan",
+     "startMs": 360,
+     "endMs": 1020
+    },
+    {
+     "token": "lidah",
+     "startMs": 1020,
+     "endMs": 1560
+    },
+    {
+     "token": "ada",
+     "startMs": 1740,
+     "endMs": 2020
+    },
+    {
+     "token": "banyak",
+     "startMs": 2020,
+     "endMs": 2640
+    },
+    {
+     "token": "bintil",
+     "startMs": 2640,
+     "endMs": 3220
+    },
+    {
+     "token": "kecil",
+     "startMs": 3220,
+     "endMs": 3560
+    },
+    {
+     "token": "yang",
+     "startMs": 3560,
+     "endMs": 3860
+    },
+    {
+     "token": "lembut.",
+     "startMs": 3860,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Di dalam bintil itu ada kuncup pengecap yang sangat kecil.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "dalam",
+     "startMs": 340,
+     "endMs": 760
+    },
+    {
+     "token": "bintil",
+     "startMs": 760,
+     "endMs": 1300
+    },
+    {
+     "token": "itu",
+     "startMs": 1300,
+     "endMs": 1660
+    },
+    {
+     "token": "ada",
+     "startMs": 1980,
+     "endMs": 2220
+    },
+    {
+     "token": "kuncup",
+     "startMs": 2220,
+     "endMs": 2980
+    },
+    {
+     "token": "pengecap",
+     "startMs": 2980,
+     "endMs": 3420
+    },
+    {
+     "token": "yang",
+     "startMs": 3420,
+     "endMs": 3780
+    },
+    {
+     "token": "sangat",
+     "startMs": 3780,
+     "endMs": 4420
+    },
+    {
+     "token": "kecil.",
+     "startMs": 4420,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Air liur membantu melarutkan rasa dari makanan di mulut.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Air",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "liur",
+     "startMs": 260,
+     "endMs": 780
+    },
+    {
+     "token": "membantu",
+     "startMs": 780,
+     "endMs": 1400
+    },
+    {
+     "token": "melarutkan",
+     "startMs": 1400,
+     "endMs": 2100
+    },
+    {
+     "token": "rasa",
+     "startMs": 2100,
+     "endMs": 2580
+    },
+    {
+     "token": "dari",
+     "startMs": 2580,
+     "endMs": 2900
+    },
+    {
+     "token": "makanan",
+     "startMs": 2900,
+     "endMs": 3460
+    },
+    {
+     "token": "di",
+     "startMs": 3460,
+     "endMs": 3870
+    },
+    {
+     "token": "mulut.",
+     "startMs": 3870,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Kuncup pengecap menangkap rasa lalu mengirim pesan ke otak.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Kuncup",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "pengecap",
+     "startMs": 540,
+     "endMs": 1060
+    },
+    {
+     "token": "menangkap",
+     "startMs": 1060,
+     "endMs": 1540
+    },
+    {
+     "token": "rasa",
+     "startMs": 1540,
+     "endMs": 2060
+    },
+    {
+     "token": "lalu",
+     "startMs": 2060,
+     "endMs": 2740
+    },
+    {
+     "token": "mengirim",
+     "startMs": 2740,
+     "endMs": 3300
+    },
+    {
+     "token": "pesan",
+     "startMs": 3300,
+     "endMs": 3840
+    },
+    {
+     "token": "ke",
+     "startMs": 3840,
+     "endMs": 3960
+    },
+    {
+     "token": "otak.",
+     "startMs": 3960,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Otak mengenali rasa manis, asin, asam, pahit, dan gurih.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Otak",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "mengenali",
+     "startMs": 420,
+     "endMs": 960
+    },
+    {
+     "token": "rasa",
+     "startMs": 960,
+     "endMs": 1400
+    },
+    {
+     "token": "manis,",
+     "startMs": 1400,
+     "endMs": 2140
+    },
+    {
+     "token": "asin,",
+     "startMs": 2280,
+     "endMs": 2920
+    },
+    {
+     "token": "asam,",
+     "startMs": 3200,
+     "endMs": 3840
+    },
+    {
+     "token": "pahit,",
+     "startMs": 3980,
+     "endMs": 4520
+    },
+    {
+     "token": "dan",
+     "startMs": 4520,
+     "endMs": 4800
+    },
+    {
+     "token": "gurih.",
+     "startMs": 4800,
+     "endMs": 5320
+    }
+   ]
+  },
+  {
+   "text": "Jeruk terasa asam, sedangkan pare terasa pahit di lidah.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Jeruk",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "terasa",
+     "startMs": 560,
+     "endMs": 920
+    },
+    {
+     "token": "asam,",
+     "startMs": 920,
+     "endMs": 1540
+    },
+    {
+     "token": "sedangkan",
+     "startMs": 1740,
+     "endMs": 2220
+    },
+    {
+     "token": "pare",
+     "startMs": 2220,
+     "endMs": 2900
+    },
+    {
+     "token": "terasa",
+     "startMs": 2900,
+     "endMs": 3400
+    },
+    {
+     "token": "pahit",
+     "startMs": 3400,
+     "endMs": 4100
+    },
+    {
+     "token": "di",
+     "startMs": 4100,
+     "endMs": 4200
+    },
+    {
+     "token": "lidah.",
+     "startMs": 4200,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Hidung juga membantu, karena bau makanan ikut memberi rasa.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Hidung",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "juga",
+     "startMs": 460,
+     "endMs": 720
+    },
+    {
+     "token": "membantu,",
+     "startMs": 720,
+     "endMs": 1300
+    },
+    {
+     "token": "karena",
+     "startMs": 1300,
+     "endMs": 2000
+    },
+    {
+     "token": "bau",
+     "startMs": 2000,
+     "endMs": 2580
+    },
+    {
+     "token": "makanan",
+     "startMs": 2580,
+     "endMs": 3120
+    },
+    {
+     "token": "ikut",
+     "startMs": 3120,
+     "endMs": 3780
+    },
+    {
+     "token": "memberi",
+     "startMs": 3780,
+     "endMs": 4220
+    },
+    {
+     "token": "rasa.",
+     "startMs": 4220,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Sekarang Prita tahu, lidah dan otak bekerja sama merasakan makanan.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Sekarang",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "Prita",
+     "startMs": 800,
+     "endMs": 1150
+    },
+    {
+     "token": "tahu,",
+     "startMs": 1150,
+     "endMs": 1500
+    },
+    {
+     "token": "lidah",
+     "startMs": 1900,
+     "endMs": 2280
+    },
+    {
+     "token": "dan",
+     "startMs": 2280,
+     "endMs": 2520
+    },
+    {
+     "token": "otak",
+     "startMs": 2520,
+     "endMs": 2960
+    },
+    {
+     "token": "bekerja",
+     "startMs": 2960,
+     "endMs": 3580
+    },
+    {
+     "token": "sama",
+     "startMs": 3580,
+     "endMs": 4140
+    },
+    {
+     "token": "merasakan",
+     "startMs": 4140,
+     "endMs": 5060
+    },
+    {
+     "token": "makanan.",
+     "startMs": 5060,
+     "endMs": 5660
+    }
+   ]
+  }
+ ]
+}
