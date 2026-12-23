@@ -756,6 +756,18 @@
     "description": "Kirana dan Pak Darma tiba di mulut gua pagi ini."
   },
   {
+    "code": "gerobak-bakso-yang-rodanya-macet",
+    "id": "gerobak-bakso-yang-rodanya-macet",
+    "title": "Gerobak Bakso yang Rodanya Macet",
+    "category": "bergambar",
+    "label": "Cerita Bergambar",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2717803,
+    "durationMs": 57792,
+    "description": "Pagi ini Galih membantu Pakde Man menyiapkan gerobak bakso."
+  },
+  {
     "code": "gigi-susu-berganti",
     "id": "gigi-susu-berganti",
     "title": "Gigi Susu Berganti",

@@ -1,0 +1,599 @@
+{
+ "version": 1,
+ "id": "gerobak-bakso-yang-rodanya-macet",
+ "title": "Gerobak Bakso yang Rodanya Macet",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi ini Galih membantu Pakde Man menyiapkan gerobak bakso.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "ini",
+     "startMs": 300,
+     "endMs": 720
+    },
+    {
+     "token": "Galih",
+     "startMs": 980,
+     "endMs": 1360
+    },
+    {
+     "token": "membantu",
+     "startMs": 1360,
+     "endMs": 2020
+    },
+    {
+     "token": "Pakde",
+     "startMs": 2020,
+     "endMs": 2860
+    },
+    {
+     "token": "Man",
+     "startMs": 2860,
+     "endMs": 3240
+    },
+    {
+     "token": "menyiapkan",
+     "startMs": 3240,
+     "endMs": 3620
+    },
+    {
+     "token": "gerobak",
+     "startMs": 3620,
+     "endMs": 4100
+    },
+    {
+     "token": "bakso.",
+     "startMs": 4100,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Pakde Man memeriksa panci besar dan mangkuk-mangkuk bersih.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Pakde",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "Man",
+     "startMs": 260,
+     "endMs": 800
+    },
+    {
+     "token": "memeriksa",
+     "startMs": 800,
+     "endMs": 1440
+    },
+    {
+     "token": "panci",
+     "startMs": 1440,
+     "endMs": 1900
+    },
+    {
+     "token": "besar",
+     "startMs": 1900,
+     "endMs": 2280
+    },
+    {
+     "token": "dan",
+     "startMs": 2280,
+     "endMs": 2740
+    },
+    {
+     "token": "mangkuk-mangkuk",
+     "startMs": 2740,
+     "endMs": 3740
+    },
+    {
+     "token": "bersih.",
+     "startMs": 3740,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "“Kita berangkat sekarang supaya sampai tepat waktu,” kata Pakde.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Kita",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "berangkat",
+     "startMs": 340,
+     "endMs": 940
+    },
+    {
+     "token": "sekarang",
+     "startMs": 940,
+     "endMs": 1380
+    },
+    {
+     "token": "supaya",
+     "startMs": 1380,
+     "endMs": 2100
+    },
+    {
+     "token": "sampai",
+     "startMs": 2100,
+     "endMs": 2580
+    },
+    {
+     "token": "tepat",
+     "startMs": 2580,
+     "endMs": 3060
+    },
+    {
+     "token": "waktu,”",
+     "startMs": 3060,
+     "endMs": 3520
+    },
+    {
+     "token": "kata",
+     "startMs": 3520,
+     "endMs": 4100
+    },
+    {
+     "token": "Pakde.",
+     "startMs": 4100,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Galih mendorong gerobak perlahan menyusuri gang kampung yang sempit.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Galih",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "mendorong",
+     "startMs": 480,
+     "endMs": 1220
+    },
+    {
+     "token": "gerobak",
+     "startMs": 1220,
+     "endMs": 1960
+    },
+    {
+     "token": "perlahan",
+     "startMs": 2160,
+     "endMs": 2900
+    },
+    {
+     "token": "menyusuri",
+     "startMs": 2900,
+     "endMs": 3420
+    },
+    {
+     "token": "gang",
+     "startMs": 3420,
+     "endMs": 3720
+    },
+    {
+     "token": "kampung",
+     "startMs": 3720,
+     "endMs": 4340
+    },
+    {
+     "token": "yang",
+     "startMs": 4340,
+     "endMs": 4480
+    },
+    {
+     "token": "sempit.",
+     "startMs": 4480,
+     "endMs": 5240
+    }
+   ]
+  },
+  {
+   "text": "Tiba-tiba gerobak berhenti dan rodanya tidak mau berputar.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Tiba-tiba",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "gerobak",
+     "startMs": 1080,
+     "endMs": 1340
+    },
+    {
+     "token": "berhenti",
+     "startMs": 1340,
+     "endMs": 1900
+    },
+    {
+     "token": "dan",
+     "startMs": 1900,
+     "endMs": 2440
+    },
+    {
+     "token": "rodanya",
+     "startMs": 2440,
+     "endMs": 3140
+    },
+    {
+     "token": "tidak",
+     "startMs": 3140,
+     "endMs": 3600
+    },
+    {
+     "token": "mau",
+     "startMs": 3600,
+     "endMs": 3940
+    },
+    {
+     "token": "berputar.",
+     "startMs": 3940,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "“Ada apa, Pakde?” tanya Galih sambil menunduk melihat roda.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "“Ada",
+     "startMs": 0,
+     "endMs": 240
+    },
+    {
+     "token": "apa,",
+     "startMs": 240,
+     "endMs": 600
+    },
+    {
+     "token": "Pakde?”",
+     "startMs": 880,
+     "endMs": 1140
+    },
+    {
+     "token": "tanya",
+     "startMs": 1660,
+     "endMs": 2000
+    },
+    {
+     "token": "Galih",
+     "startMs": 2000,
+     "endMs": 2420
+    },
+    {
+     "token": "sambil",
+     "startMs": 2420,
+     "endMs": 3060
+    },
+    {
+     "token": "menunduk",
+     "startMs": 3060,
+     "endMs": 3740
+    },
+    {
+     "token": "melihat",
+     "startMs": 3740,
+     "endMs": 4100
+    },
+    {
+     "token": "roda.",
+     "startMs": 4100,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Sebuah batu abu-abu tersangkut di antara jari-jari roda gerobak.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Sebuah",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "batu",
+     "startMs": 620,
+     "endMs": 1060
+    },
+    {
+     "token": "abu-abu",
+     "startMs": 1060,
+     "endMs": 1640
+    },
+    {
+     "token": "tersangkut",
+     "startMs": 1640,
+     "endMs": 2420
+    },
+    {
+     "token": "di",
+     "startMs": 2420,
+     "endMs": 2560
+    },
+    {
+     "token": "antara",
+     "startMs": 2560,
+     "endMs": 3000
+    },
+    {
+     "token": "jari-jari",
+     "startMs": 3000,
+     "endMs": 3760
+    },
+    {
+     "token": "roda",
+     "startMs": 3760,
+     "endMs": 4140
+    },
+    {
+     "token": "gerobak.",
+     "startMs": 4140,
+     "endMs": 4640
+    }
+   ]
+  },
+  {
+   "text": "Pakde Man menahan gerobak agar tidak bergerak mundur.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Pakde",
+     "startMs": 0,
+     "endMs": 200
+    },
+    {
+     "token": "Man",
+     "startMs": 200,
+     "endMs": 820
+    },
+    {
+     "token": "menahan",
+     "startMs": 820,
+     "endMs": 1380
+    },
+    {
+     "token": "gerobak",
+     "startMs": 1380,
+     "endMs": 1980
+    },
+    {
+     "token": "agar",
+     "startMs": 1980,
+     "endMs": 2860
+    },
+    {
+     "token": "tidak",
+     "startMs": 2860,
+     "endMs": 3220
+    },
+    {
+     "token": "bergerak",
+     "startMs": 3220,
+     "endMs": 3800
+    },
+    {
+     "token": "mundur.",
+     "startMs": 3800,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Galih mengambil batu itu perlahan dengan kedua tangannya.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Galih",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "mengambil",
+     "startMs": 480,
+     "endMs": 1180
+    },
+    {
+     "token": "batu",
+     "startMs": 1180,
+     "endMs": 1600
+    },
+    {
+     "token": "itu",
+     "startMs": 1600,
+     "endMs": 1780
+    },
+    {
+     "token": "perlahan",
+     "startMs": 1780,
+     "endMs": 2640
+    },
+    {
+     "token": "dengan",
+     "startMs": 2640,
+     "endMs": 2920
+    },
+    {
+     "token": "kedua",
+     "startMs": 2920,
+     "endMs": 3700
+    },
+    {
+     "token": "tangannya.",
+     "startMs": 3700,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Batu terlepas, lalu Galih meletakkannya di pinggir gang.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Batu",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "terlepas,",
+     "startMs": 520,
+     "endMs": 1280
+    },
+    {
+     "token": "lalu",
+     "startMs": 1540,
+     "endMs": 2100
+    },
+    {
+     "token": "Galih",
+     "startMs": 2100,
+     "endMs": 2620
+    },
+    {
+     "token": "meletakkannya",
+     "startMs": 2620,
+     "endMs": 3560
+    },
+    {
+     "token": "di",
+     "startMs": 3560,
+     "endMs": 3840
+    },
+    {
+     "token": "pinggir",
+     "startMs": 3840,
+     "endMs": 4360
+    },
+    {
+     "token": "gang.",
+     "startMs": 4360,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Roda berputar lagi dan gerobak meluncur dengan ringan.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Roda",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "berputar",
+     "startMs": 600,
+     "endMs": 1200
+    },
+    {
+     "token": "lagi",
+     "startMs": 1200,
+     "endMs": 1600
+    },
+    {
+     "token": "dan",
+     "startMs": 1600,
+     "endMs": 2280
+    },
+    {
+     "token": "gerobak",
+     "startMs": 2280,
+     "endMs": 2980
+    },
+    {
+     "token": "meluncur",
+     "startMs": 2980,
+     "endMs": 3520
+    },
+    {
+     "token": "dengan",
+     "startMs": 3520,
+     "endMs": 3840
+    },
+    {
+     "token": "ringan.",
+     "startMs": 3840,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Galih tersenyum bangga karena mereka berangkat tepat waktu.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Galih",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 420,
+     "endMs": 1160
+    },
+    {
+     "token": "bangga",
+     "startMs": 1160,
+     "endMs": 1720
+    },
+    {
+     "token": "karena",
+     "startMs": 1980,
+     "endMs": 2260
+    },
+    {
+     "token": "mereka",
+     "startMs": 2260,
+     "endMs": 2860
+    },
+    {
+     "token": "berangkat",
+     "startMs": 2860,
+     "endMs": 3520
+    },
+    {
+     "token": "tepat",
+     "startMs": 3520,
+     "endMs": 4040
+    },
+    {
+     "token": "waktu.",
+     "startMs": 4040,
+     "endMs": 4400
+    }
+   ]
+  }
+ ]
+}
