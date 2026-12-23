@@ -1,0 +1,552 @@
+{
+ "version": 1,
+ "id": "menghargai-teman-yang-berbeda",
+ "title": "Menghargai Teman yang Berbeda",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Puspita melihat teman baru duduk sendiri di bangku sekolah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Puspita",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "melihat",
+     "startMs": 640,
+     "endMs": 1100
+    },
+    {
+     "token": "teman",
+     "startMs": 1100,
+     "endMs": 1560
+    },
+    {
+     "token": "baru",
+     "startMs": 1560,
+     "endMs": 1980
+    },
+    {
+     "token": "duduk",
+     "startMs": 1980,
+     "endMs": 2540
+    },
+    {
+     "token": "sendiri",
+     "startMs": 2540,
+     "endMs": 2920
+    },
+    {
+     "token": "di",
+     "startMs": 2920,
+     "endMs": 3260
+    },
+    {
+     "token": "bangku",
+     "startMs": 3260,
+     "endMs": 3700
+    },
+    {
+     "token": "sekolah.",
+     "startMs": 3700,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "“Halo, namaku Puspita. Siapa namamu?” tanyanya sambil tersenyum.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "“Halo,",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "namaku",
+     "startMs": 720,
+     "endMs": 1160
+    },
+    {
+     "token": "Puspita.",
+     "startMs": 1160,
+     "endMs": 1900
+    },
+    {
+     "token": "Siapa",
+     "startMs": 2540,
+     "endMs": 2840
+    },
+    {
+     "token": "namamu?”",
+     "startMs": 2840,
+     "endMs": 3540
+    },
+    {
+     "token": "tanyanya",
+     "startMs": 3940,
+     "endMs": 4400
+    },
+    {
+     "token": "sambil",
+     "startMs": 4400,
+     "endMs": 4900
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 4900,
+     "endMs": 5460
+    }
+   ]
+  },
+  {
+   "text": "“Namaku Putu. Aku baru pindah ke sini,” jawabnya pelan.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "“Namaku",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "Putu.",
+     "startMs": 600,
+     "endMs": 1360
+    },
+    {
+     "token": "Aku",
+     "startMs": 1540,
+     "endMs": 1980
+    },
+    {
+     "token": "baru",
+     "startMs": 1980,
+     "endMs": 2400
+    },
+    {
+     "token": "pindah",
+     "startMs": 2400,
+     "endMs": 2900
+    },
+    {
+     "token": "ke",
+     "startMs": 2900,
+     "endMs": 3000
+    },
+    {
+     "token": "sini,”",
+     "startMs": 3000,
+     "endMs": 3300
+    },
+    {
+     "token": "jawabnya",
+     "startMs": 3700,
+     "endMs": 4160
+    },
+    {
+     "token": "pelan.",
+     "startMs": 4160,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Saat pensilnya jatuh, Puspita mengambilkan pensil kuning itu.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "pensilnya",
+     "startMs": 540,
+     "endMs": 1040
+    },
+    {
+     "token": "jatuh,",
+     "startMs": 1040,
+     "endMs": 1540
+    },
+    {
+     "token": "Puspita",
+     "startMs": 1980,
+     "endMs": 2520
+    },
+    {
+     "token": "mengambilkan",
+     "startMs": 2520,
+     "endMs": 3660
+    },
+    {
+     "token": "pensil",
+     "startMs": 3660,
+     "endMs": 4080
+    },
+    {
+     "token": "kuning",
+     "startMs": 4080,
+     "endMs": 4500
+    },
+    {
+     "token": "itu.",
+     "startMs": 4500,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "“Suksma,” kata Putu sambil tersenyum malu-malu kepada Puspita.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "“Suksma,”",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "kata",
+     "startMs": 660,
+     "endMs": 1240
+    },
+    {
+     "token": "Putu",
+     "startMs": 1240,
+     "endMs": 1590
+    },
+    {
+     "token": "sambil",
+     "startMs": 1590,
+     "endMs": 1940
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 1940,
+     "endMs": 2880
+    },
+    {
+     "token": "malu-malu",
+     "startMs": 2880,
+     "endMs": 3800
+    },
+    {
+     "token": "kepada",
+     "startMs": 3800,
+     "endMs": 4120
+    },
+    {
+     "token": "Puspita.",
+     "startMs": 4120,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Puspita belum tahu artinya, tetapi ia tidak menertawakan Putu.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Puspita",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "belum",
+     "startMs": 640,
+     "endMs": 1080
+    },
+    {
+     "token": "tahu",
+     "startMs": 1080,
+     "endMs": 1420
+    },
+    {
+     "token": "artinya,",
+     "startMs": 1420,
+     "endMs": 2040
+    },
+    {
+     "token": "tetapi",
+     "startMs": 2400,
+     "endMs": 2860
+    },
+    {
+     "token": "ia",
+     "startMs": 2860,
+     "endMs": 3640
+    },
+    {
+     "token": "tidak",
+     "startMs": 3640,
+     "endMs": 4100
+    },
+    {
+     "token": "menertawakan",
+     "startMs": 4100,
+     "endMs": 5020
+    },
+    {
+     "token": "Putu.",
+     "startMs": 5020,
+     "endMs": 5480
+    }
+   ]
+  },
+  {
+   "text": "“Suksma artinya terima kasih dalam bahasa Bali,” jelas Putu.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "“Suksma",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "artinya",
+     "startMs": 860,
+     "endMs": 1300
+    },
+    {
+     "token": "terima",
+     "startMs": 1300,
+     "endMs": 1820
+    },
+    {
+     "token": "kasih",
+     "startMs": 1820,
+     "endMs": 2240
+    },
+    {
+     "token": "dalam",
+     "startMs": 2240,
+     "endMs": 2620
+    },
+    {
+     "token": "bahasa",
+     "startMs": 2620,
+     "endMs": 3020
+    },
+    {
+     "token": "Bali,”",
+     "startMs": 3020,
+     "endMs": 3460
+    },
+    {
+     "token": "jelas",
+     "startMs": 3800,
+     "endMs": 4040
+    },
+    {
+     "token": "Putu.",
+     "startMs": 4040,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "“Suksma, Putu!” Puspita mencoba mengucapkannya pelan-pelan dengan hati-hati.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "“Suksma,",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "Putu!”",
+     "startMs": 680,
+     "endMs": 1280
+    },
+    {
+     "token": "Puspita",
+     "startMs": 1840,
+     "endMs": 2460
+    },
+    {
+     "token": "mencoba",
+     "startMs": 2460,
+     "endMs": 3000
+    },
+    {
+     "token": "mengucapkannya",
+     "startMs": 3000,
+     "endMs": 3880
+    },
+    {
+     "token": "pelan-pelan",
+     "startMs": 3880,
+     "endMs": 4700
+    },
+    {
+     "token": "dengan",
+     "startMs": 4700,
+     "endMs": 5040
+    },
+    {
+     "token": "hati-hati.",
+     "startMs": 5040,
+     "endMs": 5860
+    }
+   ]
+  },
+  {
+   "text": "Putu tersenyum lebar. Matanya kini berbinar gembira sekali.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Putu",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 500,
+     "endMs": 1100
+    },
+    {
+     "token": "lebar.",
+     "startMs": 1100,
+     "endMs": 1480
+    },
+    {
+     "token": "Matanya",
+     "startMs": 2080,
+     "endMs": 2440
+    },
+    {
+     "token": "kini",
+     "startMs": 2440,
+     "endMs": 2720
+    },
+    {
+     "token": "berbinar",
+     "startMs": 2720,
+     "endMs": 3460
+    },
+    {
+     "token": "gembira",
+     "startMs": 3460,
+     "endMs": 4260
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4260,
+     "endMs": 4800
+    }
+   ]
+  },
+  {
+   "text": "Mereka bermain bola merah bersama teman-teman di lapangan sekolah.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Mereka",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "bermain",
+     "startMs": 440,
+     "endMs": 1200
+    },
+    {
+     "token": "bola",
+     "startMs": 1200,
+     "endMs": 1460
+    },
+    {
+     "token": "merah",
+     "startMs": 1460,
+     "endMs": 2060
+    },
+    {
+     "token": "bersama",
+     "startMs": 2060,
+     "endMs": 2660
+    },
+    {
+     "token": "teman-teman",
+     "startMs": 2660,
+     "endMs": 3300
+    },
+    {
+     "token": "di",
+     "startMs": 3300,
+     "endMs": 3620
+    },
+    {
+     "token": "lapangan",
+     "startMs": 3620,
+     "endMs": 4160
+    },
+    {
+     "token": "sekolah.",
+     "startMs": 4160,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Berbeda bahasa tetap bisa berteman dengan saling menghargai.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Berbeda",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "bahasa",
+     "startMs": 540,
+     "endMs": 1100
+    },
+    {
+     "token": "tetap",
+     "startMs": 1100,
+     "endMs": 1800
+    },
+    {
+     "token": "bisa",
+     "startMs": 1800,
+     "endMs": 2020
+    },
+    {
+     "token": "berteman",
+     "startMs": 2020,
+     "endMs": 2560
+    },
+    {
+     "token": "dengan",
+     "startMs": 2560,
+     "endMs": 2980
+    },
+    {
+     "token": "saling",
+     "startMs": 2980,
+     "endMs": 3720
+    },
+    {
+     "token": "menghargai.",
+     "startMs": 3720,
+     "endMs": 4400
+    }
+   ]
+  }
+ ]
+}

@@ -1524,6 +1524,18 @@
     "description": "Tasya melihat foto Ka'bah bersama Ibu di ruang keluarga."
   },
   {
+    "code": "menghargai-teman-yang-berbeda",
+    "id": "menghargai-teman-yang-berbeda",
+    "title": "Menghargai Teman yang Berbeda",
+    "category": "akhlak",
+    "label": "Akhlak dan Kebiasaan Baik",
+    "cover": "cover.webp",
+    "pages": 11,
+    "bytes": 2692180,
+    "durationMs": 56256,
+    "description": "Puspita melihat teman baru duduk sendiri di bangku sekolah."
+  },
+  {
     "code": "menghormati-guru",
     "id": "menghormati-guru",
     "title": "Menghormati Guru",
