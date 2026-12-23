@@ -1,0 +1,579 @@
+{
+ "version": 1,
+ "id": "lima-rukun-islam",
+ "title": "Lima Rukun Islam",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Bian dan Zahra datang ke TPA sore ini.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Bian",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "dan",
+     "startMs": 440,
+     "endMs": 680
+    },
+    {
+     "token": "Zahra",
+     "startMs": 680,
+     "endMs": 1380
+    },
+    {
+     "token": "datang",
+     "startMs": 1380,
+     "endMs": 1920
+    },
+    {
+     "token": "ke",
+     "startMs": 1920,
+     "endMs": 2100
+    },
+    {
+     "token": "TPA",
+     "startMs": 2100,
+     "endMs": 2680
+    },
+    {
+     "token": "sore",
+     "startMs": 2900,
+     "endMs": 3040
+    },
+    {
+     "token": "ini.",
+     "startMs": 3040,
+     "endMs": 3340
+    }
+   ]
+  },
+  {
+   "text": "Ustaz Hamzah tersenyum. Islam dibangun di atas lima rukun.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ustaz",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "Hamzah",
+     "startMs": 440,
+     "endMs": 880
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 880,
+     "endMs": 1780
+    },
+    {
+     "token": "Islam",
+     "startMs": 2420,
+     "endMs": 2860
+    },
+    {
+     "token": "dibangun",
+     "startMs": 2860,
+     "endMs": 3840
+    },
+    {
+     "token": "di",
+     "startMs": 3840,
+     "endMs": 3980
+    },
+    {
+     "token": "atas",
+     "startMs": 3980,
+     "endMs": 4400
+    },
+    {
+     "token": "lima",
+     "startMs": 4400,
+     "endMs": 5080
+    },
+    {
+     "token": "rukun.",
+     "startMs": 5080,
+     "endMs": 5520
+    }
+   ]
+  },
+  {
+   "text": "Pertama, syahadat, bersaksi tiada Tuhan selain Allah semata.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Pertama,",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "syahadat,",
+     "startMs": 840,
+     "endMs": 1500
+    },
+    {
+     "token": "bersaksi",
+     "startMs": 1820,
+     "endMs": 2360
+    },
+    {
+     "token": "tiada",
+     "startMs": 2360,
+     "endMs": 3040
+    },
+    {
+     "token": "Tuhan",
+     "startMs": 3040,
+     "endMs": 3440
+    },
+    {
+     "token": "selain",
+     "startMs": 3440,
+     "endMs": 3920
+    },
+    {
+     "token": "Allah",
+     "startMs": 3920,
+     "endMs": 4440
+    },
+    {
+     "token": "semata.",
+     "startMs": 4440,
+     "endMs": 5000
+    }
+   ]
+  },
+  {
+   "text": "Juga bersaksi Nabi Muhammad adalah utusan Allah tercinta.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Juga",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "bersaksi",
+     "startMs": 360,
+     "endMs": 920
+    },
+    {
+     "token": "Nabi",
+     "startMs": 920,
+     "endMs": 1600
+    },
+    {
+     "token": "Muhammad",
+     "startMs": 1600,
+     "endMs": 2100
+    },
+    {
+     "token": "adalah",
+     "startMs": 2100,
+     "endMs": 2740
+    },
+    {
+     "token": "utusan",
+     "startMs": 2740,
+     "endMs": 3320
+    },
+    {
+     "token": "Allah",
+     "startMs": 3320,
+     "endMs": 3660
+    },
+    {
+     "token": "tercinta.",
+     "startMs": 3660,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Kedua, mendirikan Sholat lima waktu dalam sehari semalam.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Kedua,",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "mendirikan",
+     "startMs": 940,
+     "endMs": 1480
+    },
+    {
+     "token": "Sholat",
+     "startMs": 1480,
+     "endMs": 2160
+    },
+    {
+     "token": "lima",
+     "startMs": 2160,
+     "endMs": 2500
+    },
+    {
+     "token": "waktu",
+     "startMs": 2500,
+     "endMs": 2820
+    },
+    {
+     "token": "dalam",
+     "startMs": 2820,
+     "endMs": 3300
+    },
+    {
+     "token": "sehari",
+     "startMs": 3300,
+     "endMs": 4060
+    },
+    {
+     "token": "semalam.",
+     "startMs": 4060,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Sholat membuat hati dekat kepada Allah dengan khusyuk.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Sholat",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "membuat",
+     "startMs": 500,
+     "endMs": 860
+    },
+    {
+     "token": "hati",
+     "startMs": 860,
+     "endMs": 1360
+    },
+    {
+     "token": "dekat",
+     "startMs": 1360,
+     "endMs": 1760
+    },
+    {
+     "token": "kepada",
+     "startMs": 1760,
+     "endMs": 2040
+    },
+    {
+     "token": "Allah",
+     "startMs": 2040,
+     "endMs": 2460
+    },
+    {
+     "token": "dengan",
+     "startMs": 2460,
+     "endMs": 2800
+    },
+    {
+     "token": "khusyuk.",
+     "startMs": 2800,
+     "endMs": 3420
+    }
+   ]
+  },
+  {
+   "text": "Ketiga, menunaikan zakat bagi orang yang berhak menerimanya.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ketiga,",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "menunaikan",
+     "startMs": 500,
+     "endMs": 1500
+    },
+    {
+     "token": "zakat",
+     "startMs": 1500,
+     "endMs": 2360
+    },
+    {
+     "token": "bagi",
+     "startMs": 2360,
+     "endMs": 2900
+    },
+    {
+     "token": "orang",
+     "startMs": 2900,
+     "endMs": 3200
+    },
+    {
+     "token": "yang",
+     "startMs": 3200,
+     "endMs": 3540
+    },
+    {
+     "token": "berhak",
+     "startMs": 3540,
+     "endMs": 3980
+    },
+    {
+     "token": "menerimanya.",
+     "startMs": 3980,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Zakat membersihkan harta dan menolong sesama yang membutuhkan.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Zakat",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "membersihkan",
+     "startMs": 480,
+     "endMs": 1360
+    },
+    {
+     "token": "harta",
+     "startMs": 1360,
+     "endMs": 1760
+    },
+    {
+     "token": "dan",
+     "startMs": 2100,
+     "endMs": 2200
+    },
+    {
+     "token": "menolong",
+     "startMs": 2200,
+     "endMs": 3080
+    },
+    {
+     "token": "sesama",
+     "startMs": 3080,
+     "endMs": 3560
+    },
+    {
+     "token": "yang",
+     "startMs": 3560,
+     "endMs": 3780
+    },
+    {
+     "token": "membutuhkan.",
+     "startMs": 3780,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Keempat, berpuasa sebulan penuh pada bulan Ramadan mulia.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Keempat,",
+     "startMs": 0,
+     "endMs": 740
+    },
+    {
+     "token": "berpuasa",
+     "startMs": 740,
+     "endMs": 1760
+    },
+    {
+     "token": "sebulan",
+     "startMs": 1760,
+     "endMs": 2500
+    },
+    {
+     "token": "penuh",
+     "startMs": 2500,
+     "endMs": 2880
+    },
+    {
+     "token": "pada",
+     "startMs": 2880,
+     "endMs": 3240
+    },
+    {
+     "token": "bulan",
+     "startMs": 3240,
+     "endMs": 3740
+    },
+    {
+     "token": "Ramadan",
+     "startMs": 3740,
+     "endMs": 4160
+    },
+    {
+     "token": "mulia.",
+     "startMs": 4160,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Puasa melatih sabar sejak fajar hingga Maghrib tiba.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Puasa",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "melatih",
+     "startMs": 600,
+     "endMs": 1120
+    },
+    {
+     "token": "sabar",
+     "startMs": 1120,
+     "endMs": 1780
+    },
+    {
+     "token": "sejak",
+     "startMs": 2040,
+     "endMs": 2460
+    },
+    {
+     "token": "fajar",
+     "startMs": 2460,
+     "endMs": 3020
+    },
+    {
+     "token": "hingga",
+     "startMs": 3020,
+     "endMs": 3500
+    },
+    {
+     "token": "Maghrib",
+     "startMs": 3500,
+     "endMs": 3950
+    },
+    {
+     "token": "tiba.",
+     "startMs": 3950,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Kelima, berhaji ke Baitullah bagi yang mampu berangkat.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Kelima,",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "berhaji",
+     "startMs": 980,
+     "endMs": 1440
+    },
+    {
+     "token": "ke",
+     "startMs": 1440,
+     "endMs": 1740
+    },
+    {
+     "token": "Baitullah",
+     "startMs": 1740,
+     "endMs": 2420
+    },
+    {
+     "token": "bagi",
+     "startMs": 2420,
+     "endMs": 2810
+    },
+    {
+     "token": "yang",
+     "startMs": 2810,
+     "endMs": 3200
+    },
+    {
+     "token": "mampu",
+     "startMs": 3200,
+     "endMs": 3780
+    },
+    {
+     "token": "berangkat.",
+     "startMs": 3780,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Bian dan Zahra menghafal lima rukun dengan gembira.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Bian",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "dan",
+     "startMs": 440,
+     "endMs": 700
+    },
+    {
+     "token": "Zahra",
+     "startMs": 700,
+     "endMs": 1460
+    },
+    {
+     "token": "menghafal",
+     "startMs": 1460,
+     "endMs": 2100
+    },
+    {
+     "token": "lima",
+     "startMs": 2100,
+     "endMs": 2800
+    },
+    {
+     "token": "rukun",
+     "startMs": 2800,
+     "endMs": 3320
+    },
+    {
+     "token": "dengan",
+     "startMs": 3320,
+     "endMs": 3660
+    },
+    {
+     "token": "gembira.",
+     "startMs": 3660,
+     "endMs": 4580
+    }
+   ]
+  }
+ ]
+}
