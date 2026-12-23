@@ -204,6 +204,18 @@
     "description": "Pita berdiri di bukit sambil memegang layangan kuningnya."
   },
   {
+    "code": "angka-nol-di-keranjang-kosong",
+    "id": "angka-nol-di-keranjang-kosong",
+    "title": "Angka Nol di Keranjang Kosong",
+    "category": "calistung",
+    "label": "Baca Tulis dan Hitung",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 1939453,
+    "durationMs": 47808,
+    "description": "Pagi ini Wahyu membawa keranjang berisi tiga apel merah."
+  },
+  {
     "code": "angka-satu-sampai-sepuluh-di-pasar",
     "id": "angka-satu-sampai-sepuluh-di-pasar",
     "title": "Angka Satu sampai Sepuluh di Pasar",

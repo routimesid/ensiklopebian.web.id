@@ -1,0 +1,574 @@
+{
+ "version": 1,
+ "id": "angka-nol-di-keranjang-kosong",
+ "title": "Angka Nol di Keranjang Kosong",
+ "locale": "id-ID",
+ "category": "calistung",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi ini Wahyu membawa keranjang berisi tiga apel merah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "ini",
+     "startMs": 280,
+     "endMs": 600
+    },
+    {
+     "token": "Wahyu",
+     "startMs": 960,
+     "endMs": 1320
+    },
+    {
+     "token": "membawa",
+     "startMs": 1320,
+     "endMs": 1680
+    },
+    {
+     "token": "keranjang",
+     "startMs": 1680,
+     "endMs": 2240
+    },
+    {
+     "token": "berisi",
+     "startMs": 2240,
+     "endMs": 2760
+    },
+    {
+     "token": "tiga",
+     "startMs": 2760,
+     "endMs": 3440
+    },
+    {
+     "token": "apel",
+     "startMs": 3440,
+     "endMs": 3860
+    },
+    {
+     "token": "merah.",
+     "startMs": 3860,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Ia meletakkan keranjang cokelat itu di atas meja kelas.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 360,
+     "endMs": 1380
+    },
+    {
+     "token": "keranjang",
+     "startMs": 1380,
+     "endMs": 1940
+    },
+    {
+     "token": "cokelat",
+     "startMs": 1940,
+     "endMs": 2340
+    },
+    {
+     "token": "itu",
+     "startMs": 2340,
+     "endMs": 2840
+    },
+    {
+     "token": "di",
+     "startMs": 2840,
+     "endMs": 3200
+    },
+    {
+     "token": "atas",
+     "startMs": 3200,
+     "endMs": 3720
+    },
+    {
+     "token": "meja",
+     "startMs": 3720,
+     "endMs": 4080
+    },
+    {
+     "token": "kelas.",
+     "startMs": 4080,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Wahyu memindahkan satu apel ke piring biru kosong.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Wahyu",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "memindahkan",
+     "startMs": 540,
+     "endMs": 1200
+    },
+    {
+     "token": "satu",
+     "startMs": 1200,
+     "endMs": 1600
+    },
+    {
+     "token": "apel",
+     "startMs": 1600,
+     "endMs": 1980
+    },
+    {
+     "token": "ke",
+     "startMs": 1980,
+     "endMs": 2340
+    },
+    {
+     "token": "piring",
+     "startMs": 2340,
+     "endMs": 2800
+    },
+    {
+     "token": "biru",
+     "startMs": 2800,
+     "endMs": 3160
+    },
+    {
+     "token": "kosong.",
+     "startMs": 3160,
+     "endMs": 3640
+    }
+   ]
+  },
+  {
+   "text": "Sekarang di keranjang tinggal dua apel merah saja.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Sekarang",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "di",
+     "startMs": 660,
+     "endMs": 840
+    },
+    {
+     "token": "keranjang",
+     "startMs": 840,
+     "endMs": 1440
+    },
+    {
+     "token": "tinggal",
+     "startMs": 1440,
+     "endMs": 1920
+    },
+    {
+     "token": "dua",
+     "startMs": 1920,
+     "endMs": 2360
+    },
+    {
+     "token": "apel",
+     "startMs": 2360,
+     "endMs": 2800
+    },
+    {
+     "token": "merah",
+     "startMs": 2800,
+     "endMs": 3140
+    },
+    {
+     "token": "saja.",
+     "startMs": 3140,
+     "endMs": 3500
+    }
+   ]
+  },
+  {
+   "text": "Ia memindahkan satu apel lagi ke piring biru.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "memindahkan",
+     "startMs": 260,
+     "endMs": 1000
+    },
+    {
+     "token": "satu",
+     "startMs": 1000,
+     "endMs": 1440
+    },
+    {
+     "token": "apel",
+     "startMs": 1440,
+     "endMs": 1900
+    },
+    {
+     "token": "lagi",
+     "startMs": 1900,
+     "endMs": 2180
+    },
+    {
+     "token": "ke",
+     "startMs": 2180,
+     "endMs": 2560
+    },
+    {
+     "token": "piring",
+     "startMs": 2560,
+     "endMs": 2960
+    },
+    {
+     "token": "biru.",
+     "startMs": 2960,
+     "endMs": 3400
+    }
+   ]
+  },
+  {
+   "text": "Kini di keranjang tinggal satu apel merah saja.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Kini",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "di",
+     "startMs": 320,
+     "endMs": 580
+    },
+    {
+     "token": "keranjang",
+     "startMs": 580,
+     "endMs": 1260
+    },
+    {
+     "token": "tinggal",
+     "startMs": 1260,
+     "endMs": 1780
+    },
+    {
+     "token": "satu",
+     "startMs": 1780,
+     "endMs": 2360
+    },
+    {
+     "token": "apel",
+     "startMs": 2360,
+     "endMs": 2780
+    },
+    {
+     "token": "merah",
+     "startMs": 2780,
+     "endMs": 3140
+    },
+    {
+     "token": "saja.",
+     "startMs": 3140,
+     "endMs": 3500
+    }
+   ]
+  },
+  {
+   "text": "Wahyu memindahkan apel terakhir ke piring biru.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Wahyu",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "memindahkan",
+     "startMs": 600,
+     "endMs": 1380
+    },
+    {
+     "token": "apel",
+     "startMs": 1380,
+     "endMs": 1820
+    },
+    {
+     "token": "terakhir",
+     "startMs": 1820,
+     "endMs": 2300
+    },
+    {
+     "token": "ke",
+     "startMs": 2300,
+     "endMs": 2620
+    },
+    {
+     "token": "piring",
+     "startMs": 2620,
+     "endMs": 3060
+    },
+    {
+     "token": "biru.",
+     "startMs": 3060,
+     "endMs": 3480
+    }
+   ]
+  },
+  {
+   "text": "Keranjang itu kosong, tidak ada apel di dalamnya.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Keranjang",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "itu",
+     "startMs": 480,
+     "endMs": 680
+    },
+    {
+     "token": "kosong,",
+     "startMs": 680,
+     "endMs": 1200
+    },
+    {
+     "token": "tidak",
+     "startMs": 1540,
+     "endMs": 1740
+    },
+    {
+     "token": "ada",
+     "startMs": 1740,
+     "endMs": 2000
+    },
+    {
+     "token": "apel",
+     "startMs": 2000,
+     "endMs": 2460
+    },
+    {
+     "token": "di",
+     "startMs": 2460,
+     "endMs": 2750
+    },
+    {
+     "token": "dalamnya.",
+     "startMs": 2750,
+     "endMs": 3040
+    }
+   ]
+  },
+  {
+   "text": "Wahyu menengok ke dalam keranjang yang kosong itu.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Wahyu",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "menengok",
+     "startMs": 580,
+     "endMs": 1180
+    },
+    {
+     "token": "ke",
+     "startMs": 1180,
+     "endMs": 1320
+    },
+    {
+     "token": "dalam",
+     "startMs": 1320,
+     "endMs": 1580
+    },
+    {
+     "token": "keranjang",
+     "startMs": 1580,
+     "endMs": 2220
+    },
+    {
+     "token": "yang",
+     "startMs": 2220,
+     "endMs": 2500
+    },
+    {
+     "token": "kosong",
+     "startMs": 2500,
+     "endMs": 3100
+    },
+    {
+     "token": "itu.",
+     "startMs": 3100,
+     "endMs": 3360
+    }
+   ]
+  },
+  {
+   "text": "Ibu guru menunjukkan kartu angka nol kepada Wahyu.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "guru",
+     "startMs": 300,
+     "endMs": 620
+    },
+    {
+     "token": "menunjukkan",
+     "startMs": 620,
+     "endMs": 1540
+    },
+    {
+     "token": "kartu",
+     "startMs": 1540,
+     "endMs": 2100
+    },
+    {
+     "token": "angka",
+     "startMs": 2100,
+     "endMs": 2420
+    },
+    {
+     "token": "nol",
+     "startMs": 2420,
+     "endMs": 2800
+    },
+    {
+     "token": "kepada",
+     "startMs": 2800,
+     "endMs": 3200
+    },
+    {
+     "token": "Wahyu.",
+     "startMs": 3200,
+     "endMs": 3960
+    }
+   ]
+  },
+  {
+   "text": "Nol berarti tidak ada benda di dalam keranjang.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Nol",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "berarti",
+     "startMs": 540,
+     "endMs": 1160
+    },
+    {
+     "token": "tidak",
+     "startMs": 1160,
+     "endMs": 1760
+    },
+    {
+     "token": "ada",
+     "startMs": 1760,
+     "endMs": 2080
+    },
+    {
+     "token": "benda",
+     "startMs": 2080,
+     "endMs": 2480
+    },
+    {
+     "token": "di",
+     "startMs": 2480,
+     "endMs": 2760
+    },
+    {
+     "token": "dalam",
+     "startMs": 2760,
+     "endMs": 3040
+    },
+    {
+     "token": "keranjang.",
+     "startMs": 3040,
+     "endMs": 3620
+    }
+   ]
+  },
+  {
+   "text": "Wahyu mengangkat keranjang kosong sambil tersenyum gembira.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Wahyu",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "mengangkat",
+     "startMs": 620,
+     "endMs": 1300
+    },
+    {
+     "token": "keranjang",
+     "startMs": 1300,
+     "endMs": 1720
+    },
+    {
+     "token": "kosong",
+     "startMs": 1720,
+     "endMs": 2360
+    },
+    {
+     "token": "sambil",
+     "startMs": 2360,
+     "endMs": 3020
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 3020,
+     "endMs": 3820
+    },
+    {
+     "token": "gembira.",
+     "startMs": 3820,
+     "endMs": 4380
+    }
+   ]
+  }
+ ]
+}
