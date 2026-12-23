@@ -1512,6 +1512,18 @@
     "description": "Ibu meletakkan piring sayur warna-warni di meja makan."
   },
   {
+    "code": "malaikat-allah-yang-selalu-taat",
+    "id": "malaikat-allah-yang-selalu-taat",
+    "title": "Malaikat Allah yang Selalu Taat",
+    "category": "islam",
+    "label": "Anak Shaleh",
+    "cover": "cover.webp",
+    "pages": 9,
+    "bytes": 1896182,
+    "durationMs": 45816,
+    "description": "Laila memandang langit senja dari teras masjid bersama Ibu."
+  },
+  {
     "code": "malam-kunang-kunang",
     "id": "malam-kunang-kunang",
     "title": "Malam Kunang-Kunang",

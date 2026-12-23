@@ -1,0 +1,468 @@
+{
+ "version": 1,
+ "id": "malaikat-allah-yang-selalu-taat",
+ "title": "Malaikat Allah yang Selalu Taat",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Laila memandang langit senja dari teras masjid bersama Ibu.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Laila",
+     "startMs": 0,
+     "endMs": 700
+    },
+    {
+     "token": "memandang",
+     "startMs": 700,
+     "endMs": 1320
+    },
+    {
+     "token": "langit",
+     "startMs": 1320,
+     "endMs": 1680
+    },
+    {
+     "token": "senja",
+     "startMs": 1680,
+     "endMs": 2160
+    },
+    {
+     "token": "dari",
+     "startMs": 2160,
+     "endMs": 2600
+    },
+    {
+     "token": "teras",
+     "startMs": 2600,
+     "endMs": 3140
+    },
+    {
+     "token": "masjid",
+     "startMs": 3140,
+     "endMs": 3720
+    },
+    {
+     "token": "bersama",
+     "startMs": 3720,
+     "endMs": 4100
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 4100,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "\"Malaikat itu seperti apa, Bu?\" tanya Laila penasaran.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "\"Malaikat",
+     "startMs": 0,
+     "endMs": 740
+    },
+    {
+     "token": "itu",
+     "startMs": 740,
+     "endMs": 1060
+    },
+    {
+     "token": "seperti",
+     "startMs": 1060,
+     "endMs": 1480
+    },
+    {
+     "token": "apa,",
+     "startMs": 1480,
+     "endMs": 1940
+    },
+    {
+     "token": "Bu?\"",
+     "startMs": 1940,
+     "endMs": 2180
+    },
+    {
+     "token": "tanya",
+     "startMs": 2720,
+     "endMs": 3100
+    },
+    {
+     "token": "Laila",
+     "startMs": 3100,
+     "endMs": 3800
+    },
+    {
+     "token": "penasaran.",
+     "startMs": 3800,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Ibu tersenyum. \"Malaikat makhluk Allah yang diciptakan dari cahaya.\"",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 300,
+     "endMs": 920
+    },
+    {
+     "token": "\"Malaikat",
+     "startMs": 1500,
+     "endMs": 2260
+    },
+    {
+     "token": "makhluk",
+     "startMs": 2260,
+     "endMs": 3000
+    },
+    {
+     "token": "Allah",
+     "startMs": 3000,
+     "endMs": 3380
+    },
+    {
+     "token": "yang",
+     "startMs": 3380,
+     "endMs": 3800
+    },
+    {
+     "token": "diciptakan",
+     "startMs": 3800,
+     "endMs": 4620
+    },
+    {
+     "token": "dari",
+     "startMs": 4620,
+     "endMs": 4980
+    },
+    {
+     "token": "cahaya.\"",
+     "startMs": 4980,
+     "endMs": 5660
+    }
+   ]
+  },
+  {
+   "text": "Malaikat selalu taat dan menjalankan perintah Allah dengan sungguh-sungguh.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Malaikat",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "selalu",
+     "startMs": 600,
+     "endMs": 1220
+    },
+    {
+     "token": "taat",
+     "startMs": 1220,
+     "endMs": 1880
+    },
+    {
+     "token": "dan",
+     "startMs": 1880,
+     "endMs": 2240
+    },
+    {
+     "token": "menjalankan",
+     "startMs": 2240,
+     "endMs": 3100
+    },
+    {
+     "token": "perintah",
+     "startMs": 3100,
+     "endMs": 3480
+    },
+    {
+     "token": "Allah",
+     "startMs": 3480,
+     "endMs": 3740
+    },
+    {
+     "token": "dengan",
+     "startMs": 3740,
+     "endMs": 4000
+    },
+    {
+     "token": "sungguh-sungguh.",
+     "startMs": 4000,
+     "endMs": 5220
+    }
+   ]
+  },
+  {
+   "text": "Malaikat Jibril menyampaikan wahyu Allah kepada para nabi dan rasul.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Malaikat",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "Jibril",
+     "startMs": 600,
+     "endMs": 1200
+    },
+    {
+     "token": "menyampaikan",
+     "startMs": 1200,
+     "endMs": 1980
+    },
+    {
+     "token": "wahyu",
+     "startMs": 1980,
+     "endMs": 2460
+    },
+    {
+     "token": "Allah",
+     "startMs": 2460,
+     "endMs": 2800
+    },
+    {
+     "token": "kepada",
+     "startMs": 2800,
+     "endMs": 3200
+    },
+    {
+     "token": "para",
+     "startMs": 3200,
+     "endMs": 3800
+    },
+    {
+     "token": "nabi",
+     "startMs": 3800,
+     "endMs": 4280
+    },
+    {
+     "token": "dan",
+     "startMs": 4280,
+     "endMs": 4520
+    },
+    {
+     "token": "rasul.",
+     "startMs": 4520,
+     "endMs": 5080
+    }
+   ]
+  },
+  {
+   "text": "Atas perintah Allah, Malaikat Mikail mengurus hujan untuk bumi.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Atas",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "perintah",
+     "startMs": 420,
+     "endMs": 880
+    },
+    {
+     "token": "Allah,",
+     "startMs": 880,
+     "endMs": 1220
+    },
+    {
+     "token": "Malaikat",
+     "startMs": 1740,
+     "endMs": 2180
+    },
+    {
+     "token": "Mikail",
+     "startMs": 2180,
+     "endMs": 2760
+    },
+    {
+     "token": "mengurus",
+     "startMs": 2760,
+     "endMs": 3420
+    },
+    {
+     "token": "hujan",
+     "startMs": 3420,
+     "endMs": 3900
+    },
+    {
+     "token": "untuk",
+     "startMs": 3900,
+     "endMs": 4300
+    },
+    {
+     "token": "bumi.",
+     "startMs": 4300,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Ada malaikat yang mencatat perbuatan manusia dengan sangat teliti.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ada",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "malaikat",
+     "startMs": 300,
+     "endMs": 1120
+    },
+    {
+     "token": "yang",
+     "startMs": 1120,
+     "endMs": 1360
+    },
+    {
+     "token": "mencatat",
+     "startMs": 1360,
+     "endMs": 1960
+    },
+    {
+     "token": "perbuatan",
+     "startMs": 1960,
+     "endMs": 2480
+    },
+    {
+     "token": "manusia",
+     "startMs": 2480,
+     "endMs": 3060
+    },
+    {
+     "token": "dengan",
+     "startMs": 3060,
+     "endMs": 3320
+    },
+    {
+     "token": "sangat",
+     "startMs": 3320,
+     "endMs": 4060
+    },
+    {
+     "token": "teliti.",
+     "startMs": 4060,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Malaikat senantiasa bertasbih memuji Allah, siang dan malam.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Malaikat",
+     "startMs": 0,
+     "endMs": 760
+    },
+    {
+     "token": "senantiasa",
+     "startMs": 880,
+     "endMs": 1360
+    },
+    {
+     "token": "bertasbih",
+     "startMs": 1360,
+     "endMs": 2420
+    },
+    {
+     "token": "memuji",
+     "startMs": 2420,
+     "endMs": 2780
+    },
+    {
+     "token": "Allah,",
+     "startMs": 2780,
+     "endMs": 3140
+    },
+    {
+     "token": "siang",
+     "startMs": 3560,
+     "endMs": 3960
+    },
+    {
+     "token": "dan",
+     "startMs": 3960,
+     "endMs": 4180
+    },
+    {
+     "token": "malam.",
+     "startMs": 4180,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Laila berdoa, lalu pulang sambil berjanji berbuat baik.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Laila",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "berdoa,",
+     "startMs": 560,
+     "endMs": 1280
+    },
+    {
+     "token": "lalu",
+     "startMs": 1520,
+     "endMs": 1900
+    },
+    {
+     "token": "pulang",
+     "startMs": 1900,
+     "endMs": 2460
+    },
+    {
+     "token": "sambil",
+     "startMs": 2460,
+     "endMs": 2960
+    },
+    {
+     "token": "berjanji",
+     "startMs": 2960,
+     "endMs": 3660
+    },
+    {
+     "token": "berbuat",
+     "startMs": 3660,
+     "endMs": 4060
+    },
+    {
+     "token": "baik.",
+     "startMs": 4060,
+     "endMs": 4380
+    }
+   ]
+  }
+ ]
+}
