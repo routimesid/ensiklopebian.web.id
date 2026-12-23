@@ -2304,6 +2304,18 @@
     "description": "Sore ini Nadira bersiap Sholat Ashar bersama Ibu."
   },
   {
+    "code": "sampuraga-yang-menyesal",
+    "id": "sampuraga-yang-menyesal",
+    "title": "Sampuraga yang Menyesal",
+    "category": "dongeng",
+    "label": "Cerita Rakyat dan Dongeng",
+    "cover": "cover.webp",
+    "pages": 11,
+    "bytes": 2458810,
+    "durationMs": 56160,
+    "description": "Di kampung Mandailing, Sampuraga pamit merantau membawa koper cokelatnya."
+  },
+  {
     "code": "sangkuriang",
     "id": "sangkuriang",
     "title": "Sangkuriang",

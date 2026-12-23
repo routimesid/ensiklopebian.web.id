@@ -1,0 +1,617 @@
+{
+ "version": 1,
+ "id": "sampuraga-yang-menyesal",
+ "title": "Sampuraga yang Menyesal",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di kampung Mandailing, Sampuraga pamit merantau membawa koper cokelatnya.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "kampung",
+     "startMs": 320,
+     "endMs": 840
+    },
+    {
+     "token": "Mandailing,",
+     "startMs": 840,
+     "endMs": 1400
+    },
+    {
+     "token": "Sampuraga",
+     "startMs": 1840,
+     "endMs": 2400
+    },
+    {
+     "token": "pamit",
+     "startMs": 2400,
+     "endMs": 3020
+    },
+    {
+     "token": "merantau",
+     "startMs": 3020,
+     "endMs": 3600
+    },
+    {
+     "token": "membawa",
+     "startMs": 3600,
+     "endMs": 4080
+    },
+    {
+     "token": "koper",
+     "startMs": 4080,
+     "endMs": 4560
+    },
+    {
+     "token": "cokelatnya.",
+     "startMs": 4560,
+     "endMs": 5220
+    }
+   ]
+  },
+  {
+   "text": "Ibu memberi kain ulos merah dan berpesan agar rajin berkabar.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "memberi",
+     "startMs": 380,
+     "endMs": 960
+    },
+    {
+     "token": "kain",
+     "startMs": 960,
+     "endMs": 1340
+    },
+    {
+     "token": "ulos",
+     "startMs": 1340,
+     "endMs": 1760
+    },
+    {
+     "token": "merah",
+     "startMs": 1760,
+     "endMs": 2340
+    },
+    {
+     "token": "dan",
+     "startMs": 2340,
+     "endMs": 2640
+    },
+    {
+     "token": "berpesan",
+     "startMs": 2640,
+     "endMs": 3540
+    },
+    {
+     "token": "agar",
+     "startMs": 3540,
+     "endMs": 4040
+    },
+    {
+     "token": "rajin",
+     "startMs": 4040,
+     "endMs": 4600
+    },
+    {
+     "token": "berkabar.",
+     "startMs": 4600,
+     "endMs": 5260
+    }
+   ]
+  },
+  {
+   "text": "Di kota jauh, Sampuraga bekerja tekun di sebuah toko kain.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "kota",
+     "startMs": 340,
+     "endMs": 720
+    },
+    {
+     "token": "jauh,",
+     "startMs": 720,
+     "endMs": 1400
+    },
+    {
+     "token": "Sampuraga",
+     "startMs": 1660,
+     "endMs": 2320
+    },
+    {
+     "token": "bekerja",
+     "startMs": 2320,
+     "endMs": 2960
+    },
+    {
+     "token": "tekun",
+     "startMs": 2960,
+     "endMs": 3520
+    },
+    {
+     "token": "di",
+     "startMs": 3520,
+     "endMs": 3900
+    },
+    {
+     "token": "sebuah",
+     "startMs": 3900,
+     "endMs": 4360
+    },
+    {
+     "token": "toko",
+     "startMs": 4360,
+     "endMs": 4660
+    },
+    {
+     "token": "kain.",
+     "startMs": 4660,
+     "endMs": 4960
+    }
+   ]
+  },
+  {
+   "text": "Toko makin ramai, tetapi Sampuraga lupa menulis surat untuk Ibu.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Toko",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "makin",
+     "startMs": 340,
+     "endMs": 720
+    },
+    {
+     "token": "ramai,",
+     "startMs": 720,
+     "endMs": 1260
+    },
+    {
+     "token": "tetapi",
+     "startMs": 1540,
+     "endMs": 1940
+    },
+    {
+     "token": "Sampuraga",
+     "startMs": 2280,
+     "endMs": 2940
+    },
+    {
+     "token": "lupa",
+     "startMs": 2940,
+     "endMs": 3440
+    },
+    {
+     "token": "menulis",
+     "startMs": 3440,
+     "endMs": 4020
+    },
+    {
+     "token": "surat",
+     "startMs": 4020,
+     "endMs": 4320
+    },
+    {
+     "token": "untuk",
+     "startMs": 4320,
+     "endMs": 4500
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 4500,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Di rumah kayu, Ibu menunggu kabar sambil merawat kebun cabai.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "rumah",
+     "startMs": 300,
+     "endMs": 560
+    },
+    {
+     "token": "kayu,",
+     "startMs": 560,
+     "endMs": 1240
+    },
+    {
+     "token": "Ibu",
+     "startMs": 1520,
+     "endMs": 1800
+    },
+    {
+     "token": "menunggu",
+     "startMs": 1800,
+     "endMs": 2220
+    },
+    {
+     "token": "kabar",
+     "startMs": 2220,
+     "endMs": 2780
+    },
+    {
+     "token": "sambil",
+     "startMs": 2780,
+     "endMs": 3340
+    },
+    {
+     "token": "merawat",
+     "startMs": 3340,
+     "endMs": 3760
+    },
+    {
+     "token": "kebun",
+     "startMs": 3760,
+     "endMs": 4130
+    },
+    {
+     "token": "cabai.",
+     "startMs": 4130,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Suatu malam, Sampuraga menemukan kain ulos merah pemberian Ibu.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Suatu",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "malam,",
+     "startMs": 400,
+     "endMs": 940
+    },
+    {
+     "token": "Sampuraga",
+     "startMs": 1180,
+     "endMs": 1740
+    },
+    {
+     "token": "menemukan",
+     "startMs": 1740,
+     "endMs": 2400
+    },
+    {
+     "token": "kain",
+     "startMs": 2400,
+     "endMs": 3020
+    },
+    {
+     "token": "ulos",
+     "startMs": 3020,
+     "endMs": 3480
+    },
+    {
+     "token": "merah",
+     "startMs": 3480,
+     "endMs": 4000
+    },
+    {
+     "token": "pemberian",
+     "startMs": 4000,
+     "endMs": 4540
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 4540,
+     "endMs": 4940
+    }
+   ]
+  },
+  {
+   "text": "Ia teringat doa Ibu dan merasa sangat menyesal telah lupa.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "teringat",
+     "startMs": 560,
+     "endMs": 1060
+    },
+    {
+     "token": "doa",
+     "startMs": 1060,
+     "endMs": 1380
+    },
+    {
+     "token": "Ibu",
+     "startMs": 1380,
+     "endMs": 1740
+    },
+    {
+     "token": "dan",
+     "startMs": 1740,
+     "endMs": 2040
+    },
+    {
+     "token": "merasa",
+     "startMs": 2040,
+     "endMs": 2620
+    },
+    {
+     "token": "sangat",
+     "startMs": 2620,
+     "endMs": 3120
+    },
+    {
+     "token": "menyesal",
+     "startMs": 3120,
+     "endMs": 3800
+    },
+    {
+     "token": "telah",
+     "startMs": 3800,
+     "endMs": 4100
+    },
+    {
+     "token": "lupa.",
+     "startMs": 4100,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Besok pagi, Sampuraga pulang membawa koper cokelat ke kampungnya.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Besok",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "pagi,",
+     "startMs": 460,
+     "endMs": 980
+    },
+    {
+     "token": "Sampuraga",
+     "startMs": 1180,
+     "endMs": 1800
+    },
+    {
+     "token": "pulang",
+     "startMs": 1800,
+     "endMs": 2480
+    },
+    {
+     "token": "membawa",
+     "startMs": 2480,
+     "endMs": 2960
+    },
+    {
+     "token": "koper",
+     "startMs": 2960,
+     "endMs": 3360
+    },
+    {
+     "token": "cokelat",
+     "startMs": 3360,
+     "endMs": 3900
+    },
+    {
+     "token": "ke",
+     "startMs": 3900,
+     "endMs": 4260
+    },
+    {
+     "token": "kampungnya.",
+     "startMs": 4260,
+     "endMs": 4940
+    }
+   ]
+  },
+  {
+   "text": "Di depan rumah kayu, Sampuraga memeluk Ibu dan meminta maaf.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "depan",
+     "startMs": 260,
+     "endMs": 640
+    },
+    {
+     "token": "rumah",
+     "startMs": 640,
+     "endMs": 840
+    },
+    {
+     "token": "kayu,",
+     "startMs": 840,
+     "endMs": 1380
+    },
+    {
+     "token": "Sampuraga",
+     "startMs": 1660,
+     "endMs": 2360
+    },
+    {
+     "token": "memeluk",
+     "startMs": 2360,
+     "endMs": 2920
+    },
+    {
+     "token": "Ibu",
+     "startMs": 2920,
+     "endMs": 3320
+    },
+    {
+     "token": "dan",
+     "startMs": 3320,
+     "endMs": 3620
+    },
+    {
+     "token": "meminta",
+     "startMs": 3620,
+     "endMs": 4400
+    },
+    {
+     "token": "maaf.",
+     "startMs": 4400,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "Ibu tersenyum memaafkan, lalu mereka makan bersama dengan gembira.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 360,
+     "endMs": 960
+    },
+    {
+     "token": "memaafkan,",
+     "startMs": 960,
+     "endMs": 1920
+    },
+    {
+     "token": "lalu",
+     "startMs": 2200,
+     "endMs": 2600
+    },
+    {
+     "token": "mereka",
+     "startMs": 2600,
+     "endMs": 2960
+    },
+    {
+     "token": "makan",
+     "startMs": 2960,
+     "endMs": 3440
+    },
+    {
+     "token": "bersama",
+     "startMs": 3440,
+     "endMs": 4020
+    },
+    {
+     "token": "dengan",
+     "startMs": 4020,
+     "endMs": 4280
+    },
+    {
+     "token": "gembira.",
+     "startMs": 4280,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Sampuraga membuka toko kain kecil di kampung, dekat rumah Ibu.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Sampuraga",
+     "startMs": 0,
+     "endMs": 760
+    },
+    {
+     "token": "membuka",
+     "startMs": 760,
+     "endMs": 1400
+    },
+    {
+     "token": "toko",
+     "startMs": 1400,
+     "endMs": 1820
+    },
+    {
+     "token": "kain",
+     "startMs": 1820,
+     "endMs": 2240
+    },
+    {
+     "token": "kecil",
+     "startMs": 2240,
+     "endMs": 2660
+    },
+    {
+     "token": "di",
+     "startMs": 2660,
+     "endMs": 2840
+    },
+    {
+     "token": "kampung,",
+     "startMs": 2840,
+     "endMs": 3420
+    },
+    {
+     "token": "dekat",
+     "startMs": 3620,
+     "endMs": 3900
+    },
+    {
+     "token": "rumah",
+     "startMs": 3900,
+     "endMs": 4180
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 4180,
+     "endMs": 4560
+    }
+   ]
+  }
+ ]
+}
