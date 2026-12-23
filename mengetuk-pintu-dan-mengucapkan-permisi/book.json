@@ -1,0 +1,624 @@
+{
+ "version": 1,
+ "id": "mengetuk-pintu-dan-mengucapkan-permisi",
+ "title": "Mengetuk Pintu dan Mengucapkan Permisi",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Sinta membawa buku gambar menuju ruang guru pagi ini.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "membawa",
+     "startMs": 540,
+     "endMs": 1140
+    },
+    {
+     "token": "buku",
+     "startMs": 1140,
+     "endMs": 1580
+    },
+    {
+     "token": "gambar",
+     "startMs": 1580,
+     "endMs": 2200
+    },
+    {
+     "token": "menuju",
+     "startMs": 2200,
+     "endMs": 2800
+    },
+    {
+     "token": "ruang",
+     "startMs": 2800,
+     "endMs": 3360
+    },
+    {
+     "token": "guru",
+     "startMs": 3360,
+     "endMs": 3700
+    },
+    {
+     "token": "pagi",
+     "startMs": 3700,
+     "endMs": 4160
+    },
+    {
+     "token": "ini.",
+     "startMs": 4160,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Ia ingin menunjukkan gambar gunung buatannya kepada Bu Rani.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "ingin",
+     "startMs": 520,
+     "endMs": 900
+    },
+    {
+     "token": "menunjukkan",
+     "startMs": 900,
+     "endMs": 1560
+    },
+    {
+     "token": "gambar",
+     "startMs": 1560,
+     "endMs": 2040
+    },
+    {
+     "token": "gunung",
+     "startMs": 2040,
+     "endMs": 2460
+    },
+    {
+     "token": "buatannya",
+     "startMs": 2460,
+     "endMs": 3040
+    },
+    {
+     "token": "kepada",
+     "startMs": 3040,
+     "endMs": 3420
+    },
+    {
+     "token": "Bu",
+     "startMs": 3420,
+     "endMs": 3900
+    },
+    {
+     "token": "Rani.",
+     "startMs": 3900,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Pintu kayu cokelat ruang guru tertutup rapat sekali.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Pintu",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "kayu",
+     "startMs": 480,
+     "endMs": 820
+    },
+    {
+     "token": "cokelat",
+     "startMs": 820,
+     "endMs": 1220
+    },
+    {
+     "token": "ruang",
+     "startMs": 1220,
+     "endMs": 1620
+    },
+    {
+     "token": "guru",
+     "startMs": 1620,
+     "endMs": 1920
+    },
+    {
+     "token": "tertutup",
+     "startMs": 1920,
+     "endMs": 2800
+    },
+    {
+     "token": "rapat",
+     "startMs": 2800,
+     "endMs": 3620
+    },
+    {
+     "token": "sekali.",
+     "startMs": 3620,
+     "endMs": 4040
+    }
+   ]
+  },
+  {
+   "text": "Sinta berhenti di depan pintu dan menarik napas pelan.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "berhenti",
+     "startMs": 480,
+     "endMs": 980
+    },
+    {
+     "token": "di",
+     "startMs": 980,
+     "endMs": 1160
+    },
+    {
+     "token": "depan",
+     "startMs": 1160,
+     "endMs": 1440
+    },
+    {
+     "token": "pintu",
+     "startMs": 1440,
+     "endMs": 2060
+    },
+    {
+     "token": "dan",
+     "startMs": 2060,
+     "endMs": 2360
+    },
+    {
+     "token": "menarik",
+     "startMs": 2360,
+     "endMs": 3340
+    },
+    {
+     "token": "napas",
+     "startMs": 3340,
+     "endMs": 3780
+    },
+    {
+     "token": "pelan.",
+     "startMs": 3780,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Tok, tok, tok! Sinta mengetuk pintu dengan lembut.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Tok,",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "tok,",
+     "startMs": 420,
+     "endMs": 560
+    },
+    {
+     "token": "tok!",
+     "startMs": 660,
+     "endMs": 980
+    },
+    {
+     "token": "Sinta",
+     "startMs": 1160,
+     "endMs": 1820
+    },
+    {
+     "token": "mengetuk",
+     "startMs": 1820,
+     "endMs": 2260
+    },
+    {
+     "token": "pintu",
+     "startMs": 2260,
+     "endMs": 2720
+    },
+    {
+     "token": "dengan",
+     "startMs": 2720,
+     "endMs": 3060
+    },
+    {
+     "token": "lembut.",
+     "startMs": 3060,
+     "endMs": 3700
+    }
+   ]
+  },
+  {
+   "text": "“Permisi, Bu Rani, bolehkah Sinta masuk?” tanya Sinta sopan.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "“Permisi,",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "Bu",
+     "startMs": 540,
+     "endMs": 960
+    },
+    {
+     "token": "Rani,",
+     "startMs": 960,
+     "endMs": 1380
+    },
+    {
+     "token": "bolehkah",
+     "startMs": 1380,
+     "endMs": 2240
+    },
+    {
+     "token": "Sinta",
+     "startMs": 2240,
+     "endMs": 2740
+    },
+    {
+     "token": "masuk?”",
+     "startMs": 2740,
+     "endMs": 3100
+    },
+    {
+     "token": "tanya",
+     "startMs": 3100,
+     "endMs": 3920
+    },
+    {
+     "token": "Sinta",
+     "startMs": 3920,
+     "endMs": 4380
+    },
+    {
+     "token": "sopan.",
+     "startMs": 4380,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Ia menunggu di luar sambil memegang buku gambarnya erat.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "menunggu",
+     "startMs": 300,
+     "endMs": 760
+    },
+    {
+     "token": "di",
+     "startMs": 760,
+     "endMs": 920
+    },
+    {
+     "token": "luar",
+     "startMs": 920,
+     "endMs": 1480
+    },
+    {
+     "token": "sambil",
+     "startMs": 1700,
+     "endMs": 2160
+    },
+    {
+     "token": "memegang",
+     "startMs": 2160,
+     "endMs": 2780
+    },
+    {
+     "token": "buku",
+     "startMs": 2780,
+     "endMs": 3100
+    },
+    {
+     "token": "gambarnya",
+     "startMs": 3100,
+     "endMs": 3700
+    },
+    {
+     "token": "erat.",
+     "startMs": 3700,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Dari dalam, terdengar suara Bu Rani, “Silakan masuk, Sinta.”",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Dari",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "dalam,",
+     "startMs": 300,
+     "endMs": 720
+    },
+    {
+     "token": "terdengar",
+     "startMs": 1140,
+     "endMs": 1600
+    },
+    {
+     "token": "suara",
+     "startMs": 1600,
+     "endMs": 1940
+    },
+    {
+     "token": "Bu",
+     "startMs": 1940,
+     "endMs": 2270
+    },
+    {
+     "token": "Rani,",
+     "startMs": 2270,
+     "endMs": 2600
+    },
+    {
+     "token": "“Silakan",
+     "startMs": 3260,
+     "endMs": 3540
+    },
+    {
+     "token": "masuk,",
+     "startMs": 3540,
+     "endMs": 3920
+    },
+    {
+     "token": "Sinta.”",
+     "startMs": 3920,
+     "endMs": 4380
+    }
+   ]
+  },
+  {
+   "text": "Sinta membuka pintu perlahan dan melangkah masuk dengan hati-hati.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Sinta",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "membuka",
+     "startMs": 500,
+     "endMs": 1080
+    },
+    {
+     "token": "pintu",
+     "startMs": 1080,
+     "endMs": 1600
+    },
+    {
+     "token": "perlahan",
+     "startMs": 1600,
+     "endMs": 2340
+    },
+    {
+     "token": "dan",
+     "startMs": 2340,
+     "endMs": 2600
+    },
+    {
+     "token": "melangkah",
+     "startMs": 2600,
+     "endMs": 3460
+    },
+    {
+     "token": "masuk",
+     "startMs": 3460,
+     "endMs": 3840
+    },
+    {
+     "token": "dengan",
+     "startMs": 3840,
+     "endMs": 4160
+    },
+    {
+     "token": "hati-hati.",
+     "startMs": 4160,
+     "endMs": 5080
+    }
+   ]
+  },
+  {
+   "text": "Ia tersenyum dan menunjukkan gambar gunungnya kepada Bu Rani.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 320,
+     "endMs": 1160
+    },
+    {
+     "token": "dan",
+     "startMs": 1160,
+     "endMs": 1440
+    },
+    {
+     "token": "menunjukkan",
+     "startMs": 1440,
+     "endMs": 2420
+    },
+    {
+     "token": "gambar",
+     "startMs": 2420,
+     "endMs": 2900
+    },
+    {
+     "token": "gunungnya",
+     "startMs": 2900,
+     "endMs": 3480
+    },
+    {
+     "token": "kepada",
+     "startMs": 3480,
+     "endMs": 3820
+    },
+    {
+     "token": "Bu",
+     "startMs": 3820,
+     "endMs": 4220
+    },
+    {
+     "token": "Rani.",
+     "startMs": 4220,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Bu Rani memuji gambar itu dan berterima kasih kepadanya.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Bu",
+     "startMs": 0,
+     "endMs": 370
+    },
+    {
+     "token": "Rani",
+     "startMs": 370,
+     "endMs": 740
+    },
+    {
+     "token": "memuji",
+     "startMs": 740,
+     "endMs": 1460
+    },
+    {
+     "token": "gambar",
+     "startMs": 1460,
+     "endMs": 1880
+    },
+    {
+     "token": "itu",
+     "startMs": 1880,
+     "endMs": 2220
+    },
+    {
+     "token": "dan",
+     "startMs": 2220,
+     "endMs": 2540
+    },
+    {
+     "token": "berterima",
+     "startMs": 2540,
+     "endMs": 3260
+    },
+    {
+     "token": "kasih",
+     "startMs": 3260,
+     "endMs": 3980
+    },
+    {
+     "token": "kepadanya.",
+     "startMs": 3980,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Mengetuk pintu dan mengucapkan permisi membuat orang merasa dihargai.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Mengetuk",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "pintu",
+     "startMs": 580,
+     "endMs": 1200
+    },
+    {
+     "token": "dan",
+     "startMs": 1200,
+     "endMs": 1400
+    },
+    {
+     "token": "mengucapkan",
+     "startMs": 1400,
+     "endMs": 2180
+    },
+    {
+     "token": "permisi",
+     "startMs": 2180,
+     "endMs": 2780
+    },
+    {
+     "token": "membuat",
+     "startMs": 2780,
+     "endMs": 3420
+    },
+    {
+     "token": "orang",
+     "startMs": 3420,
+     "endMs": 3800
+    },
+    {
+     "token": "merasa",
+     "startMs": 3800,
+     "endMs": 4300
+    },
+    {
+     "token": "dihargai.",
+     "startMs": 4300,
+     "endMs": 5120
+    }
+   ]
+  }
+ ]
+}

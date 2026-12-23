@@ -1728,6 +1728,18 @@
     "description": "Tasya melihat foto Ka'bah bersama Ibu di ruang keluarga."
   },
   {
+    "code": "mengetuk-pintu-dan-mengucapkan-permisi",
+    "id": "mengetuk-pintu-dan-mengucapkan-permisi",
+    "title": "Mengetuk Pintu dan Mengucapkan Permisi",
+    "category": "akhlak",
+    "label": "Akhlak dan Kebiasaan Baik",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 1957644,
+    "durationMs": 57096,
+    "description": "Sinta membawa buku gambar menuju ruang guru pagi ini."
+  },
+  {
     "code": "menggambar-keluarga",
     "id": "menggambar-keluarga",
     "title": "Menggambar Keluarga",
