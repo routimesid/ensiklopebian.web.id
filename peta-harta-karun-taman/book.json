@@ -1,0 +1,587 @@
+{
+ "version": 1,
+ "id": "peta-harta-karun-taman",
+ "title": "Peta Harta Karun Taman",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di taman pagi, Bunga menemukan peta di bawah bangku hijau.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "taman",
+     "startMs": 320,
+     "endMs": 700
+    },
+    {
+     "token": "pagi,",
+     "startMs": 700,
+     "endMs": 1480
+    },
+    {
+     "token": "Bunga",
+     "startMs": 1740,
+     "endMs": 2160
+    },
+    {
+     "token": "menemukan",
+     "startMs": 2160,
+     "endMs": 2620
+    },
+    {
+     "token": "peta",
+     "startMs": 2620,
+     "endMs": 3280
+    },
+    {
+     "token": "di",
+     "startMs": 3280,
+     "endMs": 3620
+    },
+    {
+     "token": "bawah",
+     "startMs": 3620,
+     "endMs": 4100
+    },
+    {
+     "token": "bangku",
+     "startMs": 4100,
+     "endMs": 4500
+    },
+    {
+     "token": "hijau.",
+     "startMs": 4500,
+     "endMs": 5000
+    }
+   ]
+  },
+  {
+   "text": "Garis putus-putus merah menuntunnya menuju pohon beringin yang rindang.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Garis",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "putus-putus",
+     "startMs": 480,
+     "endMs": 1140
+    },
+    {
+     "token": "merah",
+     "startMs": 1140,
+     "endMs": 1620
+    },
+    {
+     "token": "menuntunnya",
+     "startMs": 1620,
+     "endMs": 2540
+    },
+    {
+     "token": "menuju",
+     "startMs": 2540,
+     "endMs": 3060
+    },
+    {
+     "token": "pohon",
+     "startMs": 3060,
+     "endMs": 3520
+    },
+    {
+     "token": "beringin",
+     "startMs": 3520,
+     "endMs": 4040
+    },
+    {
+     "token": "yang",
+     "startMs": 4040,
+     "endMs": 4200
+    },
+    {
+     "token": "rindang.",
+     "startMs": 4200,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Di dekat pohon, Bunga melihat tanda panah menuju kolam.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "dekat",
+     "startMs": 360,
+     "endMs": 760
+    },
+    {
+     "token": "pohon,",
+     "startMs": 760,
+     "endMs": 1280
+    },
+    {
+     "token": "Bunga",
+     "startMs": 1720,
+     "endMs": 2120
+    },
+    {
+     "token": "melihat",
+     "startMs": 2120,
+     "endMs": 2480
+    },
+    {
+     "token": "tanda",
+     "startMs": 2480,
+     "endMs": 3000
+    },
+    {
+     "token": "panah",
+     "startMs": 3000,
+     "endMs": 3520
+    },
+    {
+     "token": "menuju",
+     "startMs": 3520,
+     "endMs": 4000
+    },
+    {
+     "token": "kolam.",
+     "startMs": 4000,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Bunga berjalan pelan mengelilingi kolam biru yang tenang.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Bunga",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "berjalan",
+     "startMs": 680,
+     "endMs": 1260
+    },
+    {
+     "token": "pelan",
+     "startMs": 1260,
+     "endMs": 2040
+    },
+    {
+     "token": "mengelilingi",
+     "startMs": 2040,
+     "endMs": 2980
+    },
+    {
+     "token": "kolam",
+     "startMs": 2980,
+     "endMs": 3410
+    },
+    {
+     "token": "biru",
+     "startMs": 3410,
+     "endMs": 3840
+    },
+    {
+     "token": "yang",
+     "startMs": 3840,
+     "endMs": 4000
+    },
+    {
+     "token": "tenang.",
+     "startMs": 4000,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Ikan oranye kecil berenang mengikuti langkah Bunga di tepi kolam.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ikan",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "oranye",
+     "startMs": 320,
+     "endMs": 800
+    },
+    {
+     "token": "kecil",
+     "startMs": 800,
+     "endMs": 1260
+    },
+    {
+     "token": "berenang",
+     "startMs": 1260,
+     "endMs": 1980
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 1980,
+     "endMs": 2520
+    },
+    {
+     "token": "langkah",
+     "startMs": 2520,
+     "endMs": 2980
+    },
+    {
+     "token": "Bunga",
+     "startMs": 2980,
+     "endMs": 3580
+    },
+    {
+     "token": "di",
+     "startMs": 3580,
+     "endMs": 3740
+    },
+    {
+     "token": "tepi",
+     "startMs": 3740,
+     "endMs": 4140
+    },
+    {
+     "token": "kolam.",
+     "startMs": 4140,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Setelah kolam, peta menunjukkan jembatan kayu di depan Bunga.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Setelah",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "kolam,",
+     "startMs": 500,
+     "endMs": 980
+    },
+    {
+     "token": "peta",
+     "startMs": 1260,
+     "endMs": 1700
+    },
+    {
+     "token": "menunjukkan",
+     "startMs": 1700,
+     "endMs": 2500
+    },
+    {
+     "token": "jembatan",
+     "startMs": 2500,
+     "endMs": 3200
+    },
+    {
+     "token": "kayu",
+     "startMs": 3200,
+     "endMs": 3700
+    },
+    {
+     "token": "di",
+     "startMs": 3700,
+     "endMs": 3900
+    },
+    {
+     "token": "depan",
+     "startMs": 3900,
+     "endMs": 4280
+    },
+    {
+     "token": "Bunga.",
+     "startMs": 4280,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Bunga menyeberangi jembatan sambil memegang peta dengan hati-hati.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Bunga",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "menyeberangi",
+     "startMs": 680,
+     "endMs": 1260
+    },
+    {
+     "token": "jembatan",
+     "startMs": 1260,
+     "endMs": 2040
+    },
+    {
+     "token": "sambil",
+     "startMs": 2040,
+     "endMs": 2640
+    },
+    {
+     "token": "memegang",
+     "startMs": 2640,
+     "endMs": 3160
+    },
+    {
+     "token": "peta",
+     "startMs": 3160,
+     "endMs": 3620
+    },
+    {
+     "token": "dengan",
+     "startMs": 3620,
+     "endMs": 3880
+    },
+    {
+     "token": "hati-hati.",
+     "startMs": 3880,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "Di seberang, semak bunga kuning bergoyang tertiup angin lembut.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "seberang,",
+     "startMs": 260,
+     "endMs": 920
+    },
+    {
+     "token": "semak",
+     "startMs": 1160,
+     "endMs": 1600
+    },
+    {
+     "token": "bunga",
+     "startMs": 1600,
+     "endMs": 1920
+    },
+    {
+     "token": "kuning",
+     "startMs": 1920,
+     "endMs": 2340
+    },
+    {
+     "token": "bergoyang",
+     "startMs": 2340,
+     "endMs": 3200
+    },
+    {
+     "token": "tertiup",
+     "startMs": 3200,
+     "endMs": 3920
+    },
+    {
+     "token": "angin",
+     "startMs": 3920,
+     "endMs": 4180
+    },
+    {
+     "token": "lembut.",
+     "startMs": 4180,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Tanda silang merah berada tepat di dekat semak itu.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Tanda",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "silang",
+     "startMs": 440,
+     "endMs": 900
+    },
+    {
+     "token": "merah",
+     "startMs": 900,
+     "endMs": 1400
+    },
+    {
+     "token": "berada",
+     "startMs": 1400,
+     "endMs": 1940
+    },
+    {
+     "token": "tepat",
+     "startMs": 1940,
+     "endMs": 2540
+    },
+    {
+     "token": "di",
+     "startMs": 2540,
+     "endMs": 2760
+    },
+    {
+     "token": "dekat",
+     "startMs": 2760,
+     "endMs": 3080
+    },
+    {
+     "token": "semak",
+     "startMs": 3080,
+     "endMs": 3520
+    },
+    {
+     "token": "itu.",
+     "startMs": 3520,
+     "endMs": 3820
+    }
+   ]
+  },
+  {
+   "text": "Bunga membuka kotak kayu dan menemukan tiga buku cerita.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Bunga",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "membuka",
+     "startMs": 600,
+     "endMs": 1100
+    },
+    {
+     "token": "kotak",
+     "startMs": 1100,
+     "endMs": 1560
+    },
+    {
+     "token": "kayu",
+     "startMs": 1560,
+     "endMs": 2080
+    },
+    {
+     "token": "dan",
+     "startMs": 2080,
+     "endMs": 2420
+    },
+    {
+     "token": "menemukan",
+     "startMs": 2420,
+     "endMs": 3140
+    },
+    {
+     "token": "tiga",
+     "startMs": 3140,
+     "endMs": 3820
+    },
+    {
+     "token": "buku",
+     "startMs": 3820,
+     "endMs": 4220
+    },
+    {
+     "token": "cerita.",
+     "startMs": 4220,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Harta karun terbaik hari ini adalah cerita untuk dibaca bersama.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Harta",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "karun",
+     "startMs": 380,
+     "endMs": 860
+    },
+    {
+     "token": "terbaik",
+     "startMs": 860,
+     "endMs": 1500
+    },
+    {
+     "token": "hari",
+     "startMs": 1500,
+     "endMs": 1660
+    },
+    {
+     "token": "ini",
+     "startMs": 1660,
+     "endMs": 2040
+    },
+    {
+     "token": "adalah",
+     "startMs": 2040,
+     "endMs": 2400
+    },
+    {
+     "token": "cerita",
+     "startMs": 2400,
+     "endMs": 3220
+    },
+    {
+     "token": "untuk",
+     "startMs": 3220,
+     "endMs": 3580
+    },
+    {
+     "token": "dibaca",
+     "startMs": 3580,
+     "endMs": 4160
+    },
+    {
+     "token": "bersama.",
+     "startMs": 4160,
+     "endMs": 4740
+    }
+   ]
+  }
+ ]
+}

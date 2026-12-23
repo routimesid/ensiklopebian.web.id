@@ -1860,6 +1860,18 @@
     "description": "Sore ini Salsabila menunggu di balai desa bersama Ibu."
   },
   {
+    "code": "peta-harta-karun-taman",
+    "id": "peta-harta-karun-taman",
+    "title": "Peta Harta Karun Taman",
+    "category": "bergambar",
+    "label": "Cerita Bergambar",
+    "cover": "cover.webp",
+    "pages": 11,
+    "bytes": 2904070,
+    "durationMs": 53664,
+    "description": "Di taman pagi, Bunga menemukan peta di bawah bangku hijau."
+  },
+  {
     "code": "puasa-pertamaku",
     "id": "puasa-pertamaku",
     "title": "Puasa Pertamaku",
