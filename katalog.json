@@ -2160,6 +2160,18 @@
     "description": "Malam Ramadan tiba. Salma ingin belajar berpuasa seperti Ibu."
   },
   {
+    "code": "putri-hijau-dari-deli",
+    "id": "putri-hijau-dari-deli",
+    "title": "Putri Hijau dari Deli",
+    "category": "dongeng",
+    "label": "Cerita Rakyat dan Dongeng",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2961413,
+    "durationMs": 57240,
+    "description": "Di tepi Sungai Deli, Putri Hijau tinggal di istana kayu."
+  },
+  {
     "code": "putri-mandalika",
     "id": "putri-mandalika",
     "title": "Putri Mandalika",
