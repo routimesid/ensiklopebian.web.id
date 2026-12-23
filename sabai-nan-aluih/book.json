@@ -1,0 +1,619 @@
+{
+ "version": 1,
+ "id": "sabai-nan-aluih",
+ "title": "Sabai Nan Aluih",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di Padang Tarok, Sabai Nan Aluih tinggal bersama keluarganya.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "Padang",
+     "startMs": 380,
+     "endMs": 880
+    },
+    {
+     "token": "Tarok,",
+     "startMs": 880,
+     "endMs": 1460
+    },
+    {
+     "token": "Sabai",
+     "startMs": 1880,
+     "endMs": 2180
+    },
+    {
+     "token": "Nan",
+     "startMs": 2180,
+     "endMs": 2480
+    },
+    {
+     "token": "Aluih",
+     "startMs": 2480,
+     "endMs": 2920
+    },
+    {
+     "token": "tinggal",
+     "startMs": 2920,
+     "endMs": 3600
+    },
+    {
+     "token": "bersama",
+     "startMs": 3600,
+     "endMs": 4160
+    },
+    {
+     "token": "keluarganya.",
+     "startMs": 4160,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Sabai lembut, rajin menenun, dan selalu membantu ibunya.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Sabai",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "lembut,",
+     "startMs": 500,
+     "endMs": 1080
+    },
+    {
+     "token": "rajin",
+     "startMs": 1500,
+     "endMs": 1920
+    },
+    {
+     "token": "menenun,",
+     "startMs": 1920,
+     "endMs": 2500
+    },
+    {
+     "token": "dan",
+     "startMs": 2500,
+     "endMs": 2860
+    },
+    {
+     "token": "selalu",
+     "startMs": 2860,
+     "endMs": 3720
+    },
+    {
+     "token": "membantu",
+     "startMs": 3720,
+     "endMs": 4220
+    },
+    {
+     "token": "ibunya.",
+     "startMs": 4220,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Ayahnya, Rajo Babanding, dikenal adil dan disayangi warga kampung.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ayahnya,",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "Rajo",
+     "startMs": 980,
+     "endMs": 1260
+    },
+    {
+     "token": "Babanding,",
+     "startMs": 1260,
+     "endMs": 1860
+    },
+    {
+     "token": "dikenal",
+     "startMs": 2420,
+     "endMs": 2840
+    },
+    {
+     "token": "adil",
+     "startMs": 2840,
+     "endMs": 3360
+    },
+    {
+     "token": "dan",
+     "startMs": 3360,
+     "endMs": 3700
+    },
+    {
+     "token": "disayangi",
+     "startMs": 3700,
+     "endMs": 4620
+    },
+    {
+     "token": "warga",
+     "startMs": 4620,
+     "endMs": 5020
+    },
+    {
+     "token": "kampung.",
+     "startMs": 5020,
+     "endMs": 5540
+    }
+   ]
+  },
+  {
+   "text": "Suatu hari, Rajo Nan Panjang datang dengan wajah sombong.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Suatu",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "hari,",
+     "startMs": 400,
+     "endMs": 760
+    },
+    {
+     "token": "Rajo",
+     "startMs": 1280,
+     "endMs": 1620
+    },
+    {
+     "token": "Nan",
+     "startMs": 1620,
+     "endMs": 2030
+    },
+    {
+     "token": "Panjang",
+     "startMs": 2030,
+     "endMs": 2440
+    },
+    {
+     "token": "datang",
+     "startMs": 2440,
+     "endMs": 3220
+    },
+    {
+     "token": "dengan",
+     "startMs": 3220,
+     "endMs": 3520
+    },
+    {
+     "token": "wajah",
+     "startMs": 3520,
+     "endMs": 4240
+    },
+    {
+     "token": "sombong.",
+     "startMs": 4240,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Ia memaksa warga membayar utang dengan bunga sangat tinggi.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "memaksa",
+     "startMs": 460,
+     "endMs": 900
+    },
+    {
+     "token": "warga",
+     "startMs": 900,
+     "endMs": 1300
+    },
+    {
+     "token": "membayar",
+     "startMs": 1300,
+     "endMs": 1820
+    },
+    {
+     "token": "utang",
+     "startMs": 1820,
+     "endMs": 2340
+    },
+    {
+     "token": "dengan",
+     "startMs": 2340,
+     "endMs": 2580
+    },
+    {
+     "token": "bunga",
+     "startMs": 2580,
+     "endMs": 3320
+    },
+    {
+     "token": "sangat",
+     "startMs": 3320,
+     "endMs": 3620
+    },
+    {
+     "token": "tinggi.",
+     "startMs": 3620,
+     "endMs": 4140
+    }
+   ]
+  },
+  {
+   "text": "Ayah Sabai menolak permintaan tidak adil itu dengan tenang.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ayah",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "Sabai",
+     "startMs": 340,
+     "endMs": 840
+    },
+    {
+     "token": "menolak",
+     "startMs": 840,
+     "endMs": 1620
+    },
+    {
+     "token": "permintaan",
+     "startMs": 1620,
+     "endMs": 2300
+    },
+    {
+     "token": "tidak",
+     "startMs": 2300,
+     "endMs": 2620
+    },
+    {
+     "token": "adil",
+     "startMs": 2620,
+     "endMs": 3080
+    },
+    {
+     "token": "itu",
+     "startMs": 3080,
+     "endMs": 3340
+    },
+    {
+     "token": "dengan",
+     "startMs": 3340,
+     "endMs": 3660
+    },
+    {
+     "token": "tenang.",
+     "startMs": 3660,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Rajo Nan Panjang marah dan mengajak Ayah berunding jauh.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Rajo",
+     "startMs": 0,
+     "endMs": 410
+    },
+    {
+     "token": "Nan",
+     "startMs": 410,
+     "endMs": 820
+    },
+    {
+     "token": "Panjang",
+     "startMs": 820,
+     "endMs": 1280
+    },
+    {
+     "token": "marah",
+     "startMs": 1280,
+     "endMs": 2060
+    },
+    {
+     "token": "dan",
+     "startMs": 2060,
+     "endMs": 2300
+    },
+    {
+     "token": "mengajak",
+     "startMs": 2300,
+     "endMs": 3060
+    },
+    {
+     "token": "Ayah",
+     "startMs": 3060,
+     "endMs": 3440
+    },
+    {
+     "token": "berunding",
+     "startMs": 3440,
+     "endMs": 4100
+    },
+    {
+     "token": "jauh.",
+     "startMs": 4100,
+     "endMs": 4640
+    }
+   ]
+  },
+  {
+   "text": "Sabai cemas, lalu mengikuti Ayah dari jalan setapak.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Sabai",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "cemas,",
+     "startMs": 440,
+     "endMs": 900
+    },
+    {
+     "token": "lalu",
+     "startMs": 1260,
+     "endMs": 1660
+    },
+    {
+     "token": "mengikuti",
+     "startMs": 1660,
+     "endMs": 2300
+    },
+    {
+     "token": "Ayah",
+     "startMs": 2300,
+     "endMs": 2800
+    },
+    {
+     "token": "dari",
+     "startMs": 2800,
+     "endMs": 3000
+    },
+    {
+     "token": "jalan",
+     "startMs": 3000,
+     "endMs": 3520
+    },
+    {
+     "token": "setapak.",
+     "startMs": 3520,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Di Padang Panahunan, Sabai berdiri berani di samping Ayah.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "Padang",
+     "startMs": 320,
+     "endMs": 780
+    },
+    {
+     "token": "Panahunan,",
+     "startMs": 780,
+     "endMs": 1540
+    },
+    {
+     "token": "Sabai",
+     "startMs": 1920,
+     "endMs": 2320
+    },
+    {
+     "token": "berdiri",
+     "startMs": 2320,
+     "endMs": 2880
+    },
+    {
+     "token": "berani",
+     "startMs": 2880,
+     "endMs": 3500
+    },
+    {
+     "token": "di",
+     "startMs": 3500,
+     "endMs": 3840
+    },
+    {
+     "token": "samping",
+     "startMs": 3840,
+     "endMs": 4180
+    },
+    {
+     "token": "Ayah.",
+     "startMs": 4180,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Dengan suara lembut, Sabai mengajak semua bermusyawarah baik-baik.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Dengan",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "suara",
+     "startMs": 600,
+     "endMs": 1020
+    },
+    {
+     "token": "lembut,",
+     "startMs": 1020,
+     "endMs": 1720
+    },
+    {
+     "token": "Sabai",
+     "startMs": 2040,
+     "endMs": 2600
+    },
+    {
+     "token": "mengajak",
+     "startMs": 2600,
+     "endMs": 3140
+    },
+    {
+     "token": "semua",
+     "startMs": 3140,
+     "endMs": 3600
+    },
+    {
+     "token": "bermusyawarah",
+     "startMs": 3600,
+     "endMs": 4560
+    },
+    {
+     "token": "baik-baik.",
+     "startMs": 4560,
+     "endMs": 5360
+    }
+   ]
+  },
+  {
+   "text": "Rajo Nan Panjang malu, meminta maaf, dan berjanji berubah.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Rajo",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "Nan",
+     "startMs": 380,
+     "endMs": 760
+    },
+    {
+     "token": "Panjang",
+     "startMs": 760,
+     "endMs": 1260
+    },
+    {
+     "token": "malu,",
+     "startMs": 1260,
+     "endMs": 1940
+    },
+    {
+     "token": "meminta",
+     "startMs": 2180,
+     "endMs": 2480
+    },
+    {
+     "token": "maaf,",
+     "startMs": 2480,
+     "endMs": 3200
+    },
+    {
+     "token": "dan",
+     "startMs": 3200,
+     "endMs": 3460
+    },
+    {
+     "token": "berjanji",
+     "startMs": 3460,
+     "endMs": 4360
+    },
+    {
+     "token": "berubah.",
+     "startMs": 4360,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Ayah pulang selamat, dan kampung kembali rukun dan gembira.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Ayah",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "pulang",
+     "startMs": 440,
+     "endMs": 800
+    },
+    {
+     "token": "selamat,",
+     "startMs": 800,
+     "endMs": 1360
+    },
+    {
+     "token": "dan",
+     "startMs": 1360,
+     "endMs": 1920
+    },
+    {
+     "token": "kampung",
+     "startMs": 1920,
+     "endMs": 2620
+    },
+    {
+     "token": "kembali",
+     "startMs": 2620,
+     "endMs": 3020
+    },
+    {
+     "token": "rukun",
+     "startMs": 3020,
+     "endMs": 3640
+    },
+    {
+     "token": "dan",
+     "startMs": 3640,
+     "endMs": 4040
+    },
+    {
+     "token": "gembira.",
+     "startMs": 4040,
+     "endMs": 4840
+    }
+   ]
+  }
+ ]
+}

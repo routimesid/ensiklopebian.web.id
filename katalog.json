@@ -2136,6 +2136,18 @@
     "description": "Di dekat Prambanan tinggalah Putri Roro Jonggrang yang cerdik."
   },
   {
+    "code": "sabai-nan-aluih",
+    "id": "sabai-nan-aluih",
+    "title": "Sabai Nan Aluih",
+    "category": "dongeng",
+    "label": "Cerita Rakyat dan Dongeng",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 3148626,
+    "durationMs": 59880,
+    "description": "Di Padang Tarok, Sabai Nan Aluih tinggal bersama keluarganya."
+  },
+  {
     "code": "sabar-menunggu-giliran-ayunan",
     "id": "sabar-menunggu-giliran-ayunan",
     "title": "Sabar Menunggu Giliran Ayunan",
