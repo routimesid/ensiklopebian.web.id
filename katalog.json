@@ -2160,6 +2160,18 @@
     "description": "Pagi cerah, Damar berjalan di pematang bersama Pak Tani."
   },
   {
+    "code": "sayang-dan-hormat-kepada-orang-tua",
+    "id": "sayang-dan-hormat-kepada-orang-tua",
+    "title": "Sayang dan Hormat kepada Orang Tua",
+    "category": "islam",
+    "label": "Anak Shaleh",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2402453,
+    "durationMs": 53472,
+    "description": "Allah memerintahkan kita menyayangi dan menghormati Ayah Ibu."
+  },
+  {
     "code": "sayang-kucing-jalanan",
     "id": "sayang-kucing-jalanan",
     "title": "Sayang Kucing Jalanan",
