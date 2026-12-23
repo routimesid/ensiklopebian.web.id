@@ -1,0 +1,609 @@
+{
+ "version": 1,
+ "id": "kebersihan-sebagian-dari-iman",
+ "title": "Kebersihan Sebagian dari Iman",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi ini Fatimah bersiap pergi ke masjid bersama Ibu.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "ini",
+     "startMs": 340,
+     "endMs": 760
+    },
+    {
+     "token": "Fatimah",
+     "startMs": 1020,
+     "endMs": 1520
+    },
+    {
+     "token": "bersiap",
+     "startMs": 1520,
+     "endMs": 2300
+    },
+    {
+     "token": "pergi",
+     "startMs": 2300,
+     "endMs": 2580
+    },
+    {
+     "token": "ke",
+     "startMs": 2580,
+     "endMs": 2900
+    },
+    {
+     "token": "masjid",
+     "startMs": 2900,
+     "endMs": 3640
+    },
+    {
+     "token": "bersama",
+     "startMs": 3640,
+     "endMs": 4100
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 4100,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Ibu berkata, \"Bersuci itu separuh dari iman, Fatimah.\"",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "berkata,",
+     "startMs": 320,
+     "endMs": 900
+    },
+    {
+     "token": "\"Bersuci",
+     "startMs": 900,
+     "endMs": 1940
+    },
+    {
+     "token": "itu",
+     "startMs": 1940,
+     "endMs": 2320
+    },
+    {
+     "token": "separuh",
+     "startMs": 2320,
+     "endMs": 3220
+    },
+    {
+     "token": "dari",
+     "startMs": 3220,
+     "endMs": 3480
+    },
+    {
+     "token": "iman,",
+     "startMs": 3480,
+     "endMs": 4080
+    },
+    {
+     "token": "Fatimah.\"",
+     "startMs": 4080,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Fatimah mencuci tangan dengan sabun sampai bersih dan wangi.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Fatimah",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "mencuci",
+     "startMs": 460,
+     "endMs": 980
+    },
+    {
+     "token": "tangan",
+     "startMs": 980,
+     "endMs": 1500
+    },
+    {
+     "token": "dengan",
+     "startMs": 1500,
+     "endMs": 1840
+    },
+    {
+     "token": "sabun",
+     "startMs": 1840,
+     "endMs": 2600
+    },
+    {
+     "token": "sampai",
+     "startMs": 2760,
+     "endMs": 3080
+    },
+    {
+     "token": "bersih",
+     "startMs": 3080,
+     "endMs": 3760
+    },
+    {
+     "token": "dan",
+     "startMs": 3760,
+     "endMs": 3940
+    },
+    {
+     "token": "wangi.",
+     "startMs": 3940,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Ia menyikat gigi dan berkumur dengan air bersih.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "menyikat",
+     "startMs": 620,
+     "endMs": 1060
+    },
+    {
+     "token": "gigi",
+     "startMs": 1060,
+     "endMs": 1720
+    },
+    {
+     "token": "dan",
+     "startMs": 1720,
+     "endMs": 1940
+    },
+    {
+     "token": "berkumur",
+     "startMs": 1940,
+     "endMs": 2840
+    },
+    {
+     "token": "dengan",
+     "startMs": 2840,
+     "endMs": 3140
+    },
+    {
+     "token": "air",
+     "startMs": 3140,
+     "endMs": 3620
+    },
+    {
+     "token": "bersih.",
+     "startMs": 3620,
+     "endMs": 4120
+    }
+   ]
+  },
+  {
+   "text": "Fatimah memakai baju bersih berwarna hijau tosca kesayangannya.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Fatimah",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "memakai",
+     "startMs": 460,
+     "endMs": 1080
+    },
+    {
+     "token": "baju",
+     "startMs": 1080,
+     "endMs": 1500
+    },
+    {
+     "token": "bersih",
+     "startMs": 1500,
+     "endMs": 2080
+    },
+    {
+     "token": "berwarna",
+     "startMs": 2180,
+     "endMs": 2660
+    },
+    {
+     "token": "hijau",
+     "startMs": 2660,
+     "endMs": 3260
+    },
+    {
+     "token": "tosca",
+     "startMs": 3260,
+     "endMs": 3740
+    },
+    {
+     "token": "kesayangannya.",
+     "startMs": 3740,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Sajadah biru Fatimah bersih, kering, dan siap dipakai Sholat.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Sajadah",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "biru",
+     "startMs": 580,
+     "endMs": 980
+    },
+    {
+     "token": "Fatimah",
+     "startMs": 980,
+     "endMs": 1460
+    },
+    {
+     "token": "bersih,",
+     "startMs": 1460,
+     "endMs": 2360
+    },
+    {
+     "token": "kering,",
+     "startMs": 2700,
+     "endMs": 2980
+    },
+    {
+     "token": "dan",
+     "startMs": 2980,
+     "endMs": 3400
+    },
+    {
+     "token": "siap",
+     "startMs": 3400,
+     "endMs": 4020
+    },
+    {
+     "token": "dipakai",
+     "startMs": 4020,
+     "endMs": 4340
+    },
+    {
+     "token": "Sholat.",
+     "startMs": 4340,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Di teras, Fatimah membuang bungkus permen ke tempat sampah.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "teras,",
+     "startMs": 300,
+     "endMs": 1040
+    },
+    {
+     "token": "Fatimah",
+     "startMs": 1300,
+     "endMs": 1680
+    },
+    {
+     "token": "membuang",
+     "startMs": 1680,
+     "endMs": 2460
+    },
+    {
+     "token": "bungkus",
+     "startMs": 2460,
+     "endMs": 2840
+    },
+    {
+     "token": "permen",
+     "startMs": 2840,
+     "endMs": 3200
+    },
+    {
+     "token": "ke",
+     "startMs": 3200,
+     "endMs": 3600
+    },
+    {
+     "token": "tempat",
+     "startMs": 3600,
+     "endMs": 4060
+    },
+    {
+     "token": "sampah.",
+     "startMs": 4060,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Ia menyapu daun kering di halaman rumahnya dengan gembira.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "menyapu",
+     "startMs": 340,
+     "endMs": 1120
+    },
+    {
+     "token": "daun",
+     "startMs": 1120,
+     "endMs": 1480
+    },
+    {
+     "token": "kering",
+     "startMs": 1480,
+     "endMs": 1840
+    },
+    {
+     "token": "di",
+     "startMs": 1840,
+     "endMs": 2120
+    },
+    {
+     "token": "halaman",
+     "startMs": 2120,
+     "endMs": 2580
+    },
+    {
+     "token": "rumahnya",
+     "startMs": 2580,
+     "endMs": 3220
+    },
+    {
+     "token": "dengan",
+     "startMs": 3220,
+     "endMs": 3620
+    },
+    {
+     "token": "gembira.",
+     "startMs": 3620,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Sebelum Sholat, Fatimah berwudhu dengan tertib bersama Ibu.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Sebelum",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "Sholat,",
+     "startMs": 460,
+     "endMs": 980
+    },
+    {
+     "token": "Fatimah",
+     "startMs": 1260,
+     "endMs": 1760
+    },
+    {
+     "token": "berwudhu",
+     "startMs": 1760,
+     "endMs": 2400
+    },
+    {
+     "token": "dengan",
+     "startMs": 2400,
+     "endMs": 2680
+    },
+    {
+     "token": "tertib",
+     "startMs": 2680,
+     "endMs": 3460
+    },
+    {
+     "token": "bersama",
+     "startMs": 3460,
+     "endMs": 3940
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 3940,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Di masjid, Fatimah meletakkan sandal rapi di rak kayu.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 240
+    },
+    {
+     "token": "masjid,",
+     "startMs": 240,
+     "endMs": 780
+    },
+    {
+     "token": "Fatimah",
+     "startMs": 1160,
+     "endMs": 1560
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 1560,
+     "endMs": 2480
+    },
+    {
+     "token": "sandal",
+     "startMs": 2480,
+     "endMs": 2960
+    },
+    {
+     "token": "rapi",
+     "startMs": 2960,
+     "endMs": 3520
+    },
+    {
+     "token": "di",
+     "startMs": 3520,
+     "endMs": 3760
+    },
+    {
+     "token": "rak",
+     "startMs": 3760,
+     "endMs": 4050
+    },
+    {
+     "token": "kayu.",
+     "startMs": 4050,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Ia menggelar sajadah biru di lantai masjid yang bersih.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "menggelar",
+     "startMs": 260,
+     "endMs": 920
+    },
+    {
+     "token": "sajadah",
+     "startMs": 920,
+     "endMs": 1500
+    },
+    {
+     "token": "biru",
+     "startMs": 1500,
+     "endMs": 1980
+    },
+    {
+     "token": "di",
+     "startMs": 1980,
+     "endMs": 2160
+    },
+    {
+     "token": "lantai",
+     "startMs": 2160,
+     "endMs": 2780
+    },
+    {
+     "token": "masjid",
+     "startMs": 2780,
+     "endMs": 3380
+    },
+    {
+     "token": "yang",
+     "startMs": 3380,
+     "endMs": 3500
+    },
+    {
+     "token": "bersih.",
+     "startMs": 3500,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Fatimah tersenyum, badan bersih, hati pun terasa tenang.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Fatimah",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 420,
+     "endMs": 1180
+    },
+    {
+     "token": "badan",
+     "startMs": 1620,
+     "endMs": 1920
+    },
+    {
+     "token": "bersih,",
+     "startMs": 1920,
+     "endMs": 2520
+    },
+    {
+     "token": "hati",
+     "startMs": 3080,
+     "endMs": 3320
+    },
+    {
+     "token": "pun",
+     "startMs": 3320,
+     "endMs": 3560
+    },
+    {
+     "token": "terasa",
+     "startMs": 3560,
+     "endMs": 4040
+    },
+    {
+     "token": "tenang.",
+     "startMs": 4040,
+     "endMs": 4600
+    }
+   ]
+  }
+ ]
+}

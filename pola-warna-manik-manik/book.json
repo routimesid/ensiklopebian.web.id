@@ -1,0 +1,594 @@
+{
+ "version": 1,
+ "id": "pola-warna-manik-manik",
+ "title": "Pola Warna Manik-Manik",
+ "locale": "id-ID",
+ "category": "calistung",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Erna menyiapkan manik-manik merah dan kuning di meja kerajinannya.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Erna",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "menyiapkan",
+     "startMs": 500,
+     "endMs": 1260
+    },
+    {
+     "token": "manik-manik",
+     "startMs": 1260,
+     "endMs": 2120
+    },
+    {
+     "token": "merah",
+     "startMs": 2120,
+     "endMs": 2560
+    },
+    {
+     "token": "dan",
+     "startMs": 2560,
+     "endMs": 2800
+    },
+    {
+     "token": "kuning",
+     "startMs": 2800,
+     "endMs": 3340
+    },
+    {
+     "token": "di",
+     "startMs": 3340,
+     "endMs": 3620
+    },
+    {
+     "token": "meja",
+     "startMs": 3620,
+     "endMs": 4120
+    },
+    {
+     "token": "kerajinannya.",
+     "startMs": 4120,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Ia memasukkan manik merah pertama ke tali putihnya.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 380,
+     "endMs": 900
+    },
+    {
+     "token": "manik",
+     "startMs": 900,
+     "endMs": 1460
+    },
+    {
+     "token": "merah",
+     "startMs": 1460,
+     "endMs": 1760
+    },
+    {
+     "token": "pertama",
+     "startMs": 1760,
+     "endMs": 2300
+    },
+    {
+     "token": "ke",
+     "startMs": 2300,
+     "endMs": 2700
+    },
+    {
+     "token": "tali",
+     "startMs": 2700,
+     "endMs": 3200
+    },
+    {
+     "token": "putihnya.",
+     "startMs": 3200,
+     "endMs": 3720
+    }
+   ]
+  },
+  {
+   "text": "Sesudah merah, Erna memasukkan satu manik kuning berikutnya.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Sesudah",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "merah,",
+     "startMs": 560,
+     "endMs": 1060
+    },
+    {
+     "token": "Erna",
+     "startMs": 1460,
+     "endMs": 1800
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 1800,
+     "endMs": 2400
+    },
+    {
+     "token": "satu",
+     "startMs": 2400,
+     "endMs": 3100
+    },
+    {
+     "token": "manik",
+     "startMs": 3100,
+     "endMs": 3640
+    },
+    {
+     "token": "kuning",
+     "startMs": 3640,
+     "endMs": 4060
+    },
+    {
+     "token": "berikutnya.",
+     "startMs": 4060,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Lihat, merah lagi! Polanya merah, kuning, merah sekarang.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Lihat,",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "merah",
+     "startMs": 340,
+     "endMs": 1000
+    },
+    {
+     "token": "lagi!",
+     "startMs": 1000,
+     "endMs": 1300
+    },
+    {
+     "token": "Polanya",
+     "startMs": 1860,
+     "endMs": 2260
+    },
+    {
+     "token": "merah,",
+     "startMs": 2260,
+     "endMs": 2880
+    },
+    {
+     "token": "kuning,",
+     "startMs": 2880,
+     "endMs": 3480
+    },
+    {
+     "token": "merah",
+     "startMs": 3480,
+     "endMs": 4180
+    },
+    {
+     "token": "sekarang.",
+     "startMs": 4180,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Erna menambah manik kuning lagi, polanya berulang terus.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Erna",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "menambah",
+     "startMs": 440,
+     "endMs": 1040
+    },
+    {
+     "token": "manik",
+     "startMs": 1040,
+     "endMs": 1420
+    },
+    {
+     "token": "kuning",
+     "startMs": 1420,
+     "endMs": 1720
+    },
+    {
+     "token": "lagi,",
+     "startMs": 1720,
+     "endMs": 2140
+    },
+    {
+     "token": "polanya",
+     "startMs": 2540,
+     "endMs": 2960
+    },
+    {
+     "token": "berulang",
+     "startMs": 2960,
+     "endMs": 3720
+    },
+    {
+     "token": "terus.",
+     "startMs": 3720,
+     "endMs": 3960
+    }
+   ]
+  },
+  {
+   "text": "“Sesudah kuning, warna apa ya?” tanya Erna sambil berpikir.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "“Sesudah",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "kuning,",
+     "startMs": 580,
+     "endMs": 1140
+    },
+    {
+     "token": "warna",
+     "startMs": 1380,
+     "endMs": 1700
+    },
+    {
+     "token": "apa",
+     "startMs": 1700,
+     "endMs": 2060
+    },
+    {
+     "token": "ya?”",
+     "startMs": 2060,
+     "endMs": 2340
+    },
+    {
+     "token": "tanya",
+     "startMs": 2700,
+     "endMs": 2940
+    },
+    {
+     "token": "Erna",
+     "startMs": 2940,
+     "endMs": 3420
+    },
+    {
+     "token": "sambil",
+     "startMs": 3420,
+     "endMs": 3840
+    },
+    {
+     "token": "berpikir.",
+     "startMs": 3840,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Betul, merah! Erna mengambil manik merah berikutnya dengan gembira.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Betul,",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "merah!",
+     "startMs": 540,
+     "endMs": 1240
+    },
+    {
+     "token": "Erna",
+     "startMs": 1760,
+     "endMs": 2180
+    },
+    {
+     "token": "mengambil",
+     "startMs": 2180,
+     "endMs": 2660
+    },
+    {
+     "token": "manik",
+     "startMs": 2660,
+     "endMs": 3000
+    },
+    {
+     "token": "merah",
+     "startMs": 3000,
+     "endMs": 3300
+    },
+    {
+     "token": "berikutnya",
+     "startMs": 3300,
+     "endMs": 3800
+    },
+    {
+     "token": "dengan",
+     "startMs": 3800,
+     "endMs": 4100
+    },
+    {
+     "token": "gembira.",
+     "startMs": 4100,
+     "endMs": 4860
+    }
+   ]
+  },
+  {
+   "text": "Ia memasukkan manik kuning lagi sekarang dengan hati-hati.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 540,
+     "endMs": 1200
+    },
+    {
+     "token": "manik",
+     "startMs": 1200,
+     "endMs": 1640
+    },
+    {
+     "token": "kuning",
+     "startMs": 1640,
+     "endMs": 1960
+    },
+    {
+     "token": "lagi",
+     "startMs": 1960,
+     "endMs": 2340
+    },
+    {
+     "token": "sekarang",
+     "startMs": 2340,
+     "endMs": 3040
+    },
+    {
+     "token": "dengan",
+     "startMs": 3040,
+     "endMs": 3620
+    },
+    {
+     "token": "hati-hati.",
+     "startMs": 3620,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Merah lagi sekarang, talinya makin panjang dan cantik.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Merah",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "lagi",
+     "startMs": 400,
+     "endMs": 660
+    },
+    {
+     "token": "sekarang,",
+     "startMs": 660,
+     "endMs": 1000
+    },
+    {
+     "token": "talinya",
+     "startMs": 1540,
+     "endMs": 1860
+    },
+    {
+     "token": "makin",
+     "startMs": 1860,
+     "endMs": 2180
+    },
+    {
+     "token": "panjang",
+     "startMs": 2180,
+     "endMs": 2700
+    },
+    {
+     "token": "dan",
+     "startMs": 2700,
+     "endMs": 3020
+    },
+    {
+     "token": "cantik.",
+     "startMs": 3020,
+     "endMs": 3700
+    }
+   ]
+  },
+  {
+   "text": "Kuning lagi, Erna menghitung polanya pelan-pelan sambil tersenyum.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Kuning",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "lagi,",
+     "startMs": 420,
+     "endMs": 840
+    },
+    {
+     "token": "Erna",
+     "startMs": 1500,
+     "endMs": 1760
+    },
+    {
+     "token": "menghitung",
+     "startMs": 1760,
+     "endMs": 2160
+    },
+    {
+     "token": "polanya",
+     "startMs": 2160,
+     "endMs": 2620
+    },
+    {
+     "token": "pelan-pelan",
+     "startMs": 2620,
+     "endMs": 3340
+    },
+    {
+     "token": "sambil",
+     "startMs": 3340,
+     "endMs": 4120
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 4120,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Erna menambah merah dan kuning, lalu mengikat talinya.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Erna",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "menambah",
+     "startMs": 460,
+     "endMs": 1080
+    },
+    {
+     "token": "merah",
+     "startMs": 1080,
+     "endMs": 1600
+    },
+    {
+     "token": "dan",
+     "startMs": 1600,
+     "endMs": 1880
+    },
+    {
+     "token": "kuning,",
+     "startMs": 1880,
+     "endMs": 2520
+    },
+    {
+     "token": "lalu",
+     "startMs": 2900,
+     "endMs": 3400
+    },
+    {
+     "token": "mengikat",
+     "startMs": 3400,
+     "endMs": 4180
+    },
+    {
+     "token": "talinya.",
+     "startMs": 4180,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Gelang pola merah dan kuning Erna jadi, cantik sekali!",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Gelang",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "pola",
+     "startMs": 500,
+     "endMs": 860
+    },
+    {
+     "token": "merah",
+     "startMs": 860,
+     "endMs": 1240
+    },
+    {
+     "token": "dan",
+     "startMs": 1240,
+     "endMs": 1480
+    },
+    {
+     "token": "kuning",
+     "startMs": 1480,
+     "endMs": 1960
+    },
+    {
+     "token": "Erna",
+     "startMs": 1960,
+     "endMs": 2320
+    },
+    {
+     "token": "jadi,",
+     "startMs": 2320,
+     "endMs": 2680
+    },
+    {
+     "token": "cantik",
+     "startMs": 2680,
+     "endMs": 3700
+    },
+    {
+     "token": "sekali!",
+     "startMs": 3700,
+     "endMs": 4060
+    }
+   ]
+  }
+ ]
+}

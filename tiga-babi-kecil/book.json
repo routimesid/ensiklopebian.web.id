@@ -1,0 +1,654 @@
+{
+ "version": 1,
+ "id": "tiga-babi-kecil",
+ "title": "Tiga Babi Kecil",
+ "locale": "id-ID",
+ "category": "dongeng",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Tiga babi kecil ingin membangun rumah mereka sendiri di tepi hutan.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Tiga",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "babi",
+     "startMs": 440,
+     "endMs": 840
+    },
+    {
+     "token": "kecil",
+     "startMs": 840,
+     "endMs": 1300
+    },
+    {
+     "token": "ingin",
+     "startMs": 1420,
+     "endMs": 1880
+    },
+    {
+     "token": "membangun",
+     "startMs": 1880,
+     "endMs": 2420
+    },
+    {
+     "token": "rumah",
+     "startMs": 2420,
+     "endMs": 2660
+    },
+    {
+     "token": "mereka",
+     "startMs": 2660,
+     "endMs": 3020
+    },
+    {
+     "token": "sendiri",
+     "startMs": 3020,
+     "endMs": 3560
+    },
+    {
+     "token": "di",
+     "startMs": 3560,
+     "endMs": 3880
+    },
+    {
+     "token": "tepi",
+     "startMs": 3880,
+     "endMs": 4340
+    },
+    {
+     "token": "hutan.",
+     "startMs": 4340,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Babi berbaju biru membuat rumah jerami dengan cepat sekali.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Babi",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "berbaju",
+     "startMs": 540,
+     "endMs": 1020
+    },
+    {
+     "token": "biru",
+     "startMs": 1020,
+     "endMs": 1520
+    },
+    {
+     "token": "membuat",
+     "startMs": 1520,
+     "endMs": 2060
+    },
+    {
+     "token": "rumah",
+     "startMs": 2060,
+     "endMs": 2460
+    },
+    {
+     "token": "jerami",
+     "startMs": 2460,
+     "endMs": 3020
+    },
+    {
+     "token": "dengan",
+     "startMs": 3020,
+     "endMs": 3320
+    },
+    {
+     "token": "cepat",
+     "startMs": 3320,
+     "endMs": 4040
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4040,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Babi berbaju hijau membuat rumah kayu dengan cepat juga.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Babi",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "berbaju",
+     "startMs": 480,
+     "endMs": 900
+    },
+    {
+     "token": "hijau",
+     "startMs": 900,
+     "endMs": 1480
+    },
+    {
+     "token": "membuat",
+     "startMs": 1480,
+     "endMs": 2020
+    },
+    {
+     "token": "rumah",
+     "startMs": 2020,
+     "endMs": 2660
+    },
+    {
+     "token": "kayu",
+     "startMs": 2660,
+     "endMs": 2980
+    },
+    {
+     "token": "dengan",
+     "startMs": 2980,
+     "endMs": 3360
+    },
+    {
+     "token": "cepat",
+     "startMs": 3360,
+     "endMs": 4000
+    },
+    {
+     "token": "juga.",
+     "startMs": 4000,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Babi berbaju oranye menyusun bata satu demi satu dengan sabar.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Babi",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "berbaju",
+     "startMs": 500,
+     "endMs": 1040
+    },
+    {
+     "token": "oranye",
+     "startMs": 1040,
+     "endMs": 1580
+    },
+    {
+     "token": "menyusun",
+     "startMs": 1580,
+     "endMs": 2140
+    },
+    {
+     "token": "bata",
+     "startMs": 2140,
+     "endMs": 2760
+    },
+    {
+     "token": "satu",
+     "startMs": 2760,
+     "endMs": 3160
+    },
+    {
+     "token": "demi",
+     "startMs": 3160,
+     "endMs": 3400
+    },
+    {
+     "token": "satu",
+     "startMs": 3400,
+     "endMs": 3820
+    },
+    {
+     "token": "dengan",
+     "startMs": 3820,
+     "endMs": 4200
+    },
+    {
+     "token": "sabar.",
+     "startMs": 4200,
+     "endMs": 4920
+    }
+   ]
+  },
+  {
+   "text": "Rumah bata selesai, pintunya cokelat dan jendelanya bundar.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Rumah",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "bata",
+     "startMs": 420,
+     "endMs": 840
+    },
+    {
+     "token": "selesai,",
+     "startMs": 840,
+     "endMs": 1420
+    },
+    {
+     "token": "pintunya",
+     "startMs": 1840,
+     "endMs": 2220
+    },
+    {
+     "token": "cokelat",
+     "startMs": 2220,
+     "endMs": 2700
+    },
+    {
+     "token": "dan",
+     "startMs": 2700,
+     "endMs": 3380
+    },
+    {
+     "token": "jendelanya",
+     "startMs": 3380,
+     "endMs": 4120
+    },
+    {
+     "token": "bundar.",
+     "startMs": 4120,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Serigala bersyal ungu datang dan meniup rumah jerami.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Serigala",
+     "startMs": 0,
+     "endMs": 700
+    },
+    {
+     "token": "bersyal",
+     "startMs": 700,
+     "endMs": 1230
+    },
+    {
+     "token": "ungu",
+     "startMs": 1230,
+     "endMs": 1760
+    },
+    {
+     "token": "datang",
+     "startMs": 1760,
+     "endMs": 2520
+    },
+    {
+     "token": "dan",
+     "startMs": 2520,
+     "endMs": 2860
+    },
+    {
+     "token": "meniup",
+     "startMs": 2860,
+     "endMs": 3490
+    },
+    {
+     "token": "rumah",
+     "startMs": 3490,
+     "endMs": 4120
+    },
+    {
+     "token": "jerami.",
+     "startMs": 4120,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Wus! Rumah jerami roboh, babi biru berlari ke rumah kayu.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Wus!",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "Rumah",
+     "startMs": 840,
+     "endMs": 1140
+    },
+    {
+     "token": "jerami",
+     "startMs": 1140,
+     "endMs": 1440
+    },
+    {
+     "token": "roboh,",
+     "startMs": 1440,
+     "endMs": 1880
+    },
+    {
+     "token": "babi",
+     "startMs": 2140,
+     "endMs": 2650
+    },
+    {
+     "token": "biru",
+     "startMs": 2650,
+     "endMs": 3160
+    },
+    {
+     "token": "berlari",
+     "startMs": 3160,
+     "endMs": 3820
+    },
+    {
+     "token": "ke",
+     "startMs": 3820,
+     "endMs": 4020
+    },
+    {
+     "token": "rumah",
+     "startMs": 4020,
+     "endMs": 4220
+    },
+    {
+     "token": "kayu.",
+     "startMs": 4220,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Serigala meniup rumah kayu dengan napas yang lebih besar.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Serigala",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "meniup",
+     "startMs": 660,
+     "endMs": 1340
+    },
+    {
+     "token": "rumah",
+     "startMs": 1340,
+     "endMs": 1520
+    },
+    {
+     "token": "kayu",
+     "startMs": 1520,
+     "endMs": 2100
+    },
+    {
+     "token": "dengan",
+     "startMs": 2100,
+     "endMs": 2320
+    },
+    {
+     "token": "napas",
+     "startMs": 2320,
+     "endMs": 3020
+    },
+    {
+     "token": "yang",
+     "startMs": 3020,
+     "endMs": 3360
+    },
+    {
+     "token": "lebih",
+     "startMs": 3360,
+     "endMs": 3920
+    },
+    {
+     "token": "besar.",
+     "startMs": 3920,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Brak! Rumah kayu roboh, kedua babi berlari ke rumah bata.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Brak!",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "Rumah",
+     "startMs": 600,
+     "endMs": 1240
+    },
+    {
+     "token": "kayu",
+     "startMs": 1240,
+     "endMs": 1540
+    },
+    {
+     "token": "roboh,",
+     "startMs": 1540,
+     "endMs": 2040
+    },
+    {
+     "token": "kedua",
+     "startMs": 2040,
+     "endMs": 2480
+    },
+    {
+     "token": "babi",
+     "startMs": 2480,
+     "endMs": 2880
+    },
+    {
+     "token": "berlari",
+     "startMs": 2880,
+     "endMs": 3250
+    },
+    {
+     "token": "ke",
+     "startMs": 3250,
+     "endMs": 3620
+    },
+    {
+     "token": "rumah",
+     "startMs": 3620,
+     "endMs": 4040
+    },
+    {
+     "token": "bata.",
+     "startMs": 4040,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Serigala meniup rumah bata, tetapi rumah itu tetap kokoh.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Serigala",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "meniup",
+     "startMs": 720,
+     "endMs": 1180
+    },
+    {
+     "token": "rumah",
+     "startMs": 1180,
+     "endMs": 1640
+    },
+    {
+     "token": "bata,",
+     "startMs": 1640,
+     "endMs": 2200
+    },
+    {
+     "token": "tetapi",
+     "startMs": 2420,
+     "endMs": 2860
+    },
+    {
+     "token": "rumah",
+     "startMs": 2860,
+     "endMs": 3400
+    },
+    {
+     "token": "itu",
+     "startMs": 3400,
+     "endMs": 3740
+    },
+    {
+     "token": "tetap",
+     "startMs": 3740,
+     "endMs": 4380
+    },
+    {
+     "token": "kokoh.",
+     "startMs": 4380,
+     "endMs": 4740
+    }
+   ]
+  },
+  {
+   "text": "Serigala lelah, lalu meminta maaf kepada tiga babi kecil.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Serigala",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "lelah,",
+     "startMs": 940,
+     "endMs": 1520
+    },
+    {
+     "token": "lalu",
+     "startMs": 1700,
+     "endMs": 2180
+    },
+    {
+     "token": "meminta",
+     "startMs": 2180,
+     "endMs": 2780
+    },
+    {
+     "token": "maaf",
+     "startMs": 2780,
+     "endMs": 3200
+    },
+    {
+     "token": "kepada",
+     "startMs": 3200,
+     "endMs": 3480
+    },
+    {
+     "token": "tiga",
+     "startMs": 3480,
+     "endMs": 4160
+    },
+    {
+     "token": "babi",
+     "startMs": 4160,
+     "endMs": 4540
+    },
+    {
+     "token": "kecil.",
+     "startMs": 4540,
+     "endMs": 4940
+    }
+   ]
+  },
+  {
+   "text": "Tiga babi minum teh hangat di rumah bata yang kuat.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Tiga",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "babi",
+     "startMs": 340,
+     "endMs": 800
+    },
+    {
+     "token": "minum",
+     "startMs": 800,
+     "endMs": 1050
+    },
+    {
+     "token": "teh",
+     "startMs": 1050,
+     "endMs": 1300
+    },
+    {
+     "token": "hangat",
+     "startMs": 1300,
+     "endMs": 1840
+    },
+    {
+     "token": "di",
+     "startMs": 1840,
+     "endMs": 2060
+    },
+    {
+     "token": "rumah",
+     "startMs": 2060,
+     "endMs": 2400
+    },
+    {
+     "token": "bata",
+     "startMs": 2400,
+     "endMs": 2940
+    },
+    {
+     "token": "yang",
+     "startMs": 2940,
+     "endMs": 3100
+    },
+    {
+     "token": "kuat.",
+     "startMs": 3100,
+     "endMs": 3660
+    }
+   ]
+  }
+ ]
+}

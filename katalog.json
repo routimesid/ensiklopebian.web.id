@@ -936,6 +936,18 @@
     "description": "Dimas bermain bola bersama teman di halaman sekolah."
   },
   {
+    "code": "kakao-menjadi-cokelat",
+    "id": "kakao-menjadi-cokelat",
+    "title": "Kakao Menjadi Cokelat",
+    "category": "fakta",
+    "label": "Ensiklopedia dan Fakta",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 3004129,
+    "durationMs": 66936,
+    "description": "Di kebun Sulawesi, Meylani melihat buah kakao kuning di batang pohon."
+  },
+  {
     "code": "kancil-dan-buaya",
     "id": "kancil-dan-buaya",
     "title": "Kancil dan Buaya",
@@ -994,6 +1006,18 @@
     "bytes": 2528552,
     "durationMs": 52848,
     "description": "Di tepi kolam desa, Nadia menemukan gumpalan telur katak jernih."
+  },
+  {
+    "code": "kebersihan-sebagian-dari-iman",
+    "id": "kebersihan-sebagian-dari-iman",
+    "title": "Kebersihan Sebagian dari Iman",
+    "category": "islam",
+    "label": "Anak Shaleh",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2692263,
+    "durationMs": 56928,
+    "description": "Pagi ini Fatimah bersiap pergi ke masjid bersama Ibu."
   },
   {
     "code": "kebun-nenek-yang-rimbun",
@@ -1968,6 +1992,18 @@
     "description": "Di taman pagi, Bunga menemukan peta di bawah bangku hijau."
   },
   {
+    "code": "pola-warna-manik-manik",
+    "id": "pola-warna-manik-manik",
+    "title": "Pola Warna Manik-Manik",
+    "category": "calistung",
+    "label": "Baca Tulis dan Hitung",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2019950,
+    "durationMs": 56160,
+    "description": "Erna menyiapkan manik-manik merah dan kuning di meja kerajinannya."
+  },
+  {
     "code": "puasa-pertamaku",
     "id": "puasa-pertamaku",
     "title": "Puasa Pertamaku",
@@ -2326,6 +2362,18 @@
     "bytes": 2082935,
     "durationMs": 50448,
     "description": "Pagi ini Dinda membaca buku cerita bergambar di pojok kelas."
+  },
+  {
+    "code": "tiga-babi-kecil",
+    "id": "tiga-babi-kecil",
+    "title": "Tiga Babi Kecil",
+    "category": "dongeng",
+    "label": "Cerita Rakyat dan Dongeng",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 3133431,
+    "durationMs": 57816,
+    "description": "Tiga babi kecil ingin membangun rumah mereka sendiri di tepi hutan."
   },
   {
     "code": "tikus-kecil-dan-singa",
