@@ -1,0 +1,589 @@
+{
+ "version": 1,
+ "id": "kue-klepon-terakhir-di-piring-nenek",
+ "title": "Kue Klepon Terakhir di Piring Nenek",
+ "locale": "id-ID",
+ "category": "bergambar",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di dapur Nenek, klepon hijau wangi pandan sudah matang.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "dapur",
+     "startMs": 340,
+     "endMs": 800
+    },
+    {
+     "token": "Nenek,",
+     "startMs": 800,
+     "endMs": 1200
+    },
+    {
+     "token": "klepon",
+     "startMs": 1820,
+     "endMs": 2200
+    },
+    {
+     "token": "hijau",
+     "startMs": 2200,
+     "endMs": 2720
+    },
+    {
+     "token": "wangi",
+     "startMs": 2720,
+     "endMs": 3020
+    },
+    {
+     "token": "pandan",
+     "startMs": 3020,
+     "endMs": 3560
+    },
+    {
+     "token": "sudah",
+     "startMs": 3560,
+     "endMs": 4020
+    },
+    {
+     "token": "matang.",
+     "startMs": 4020,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Nara menghitung enam klepon di piring biru kesayangan Nenek.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Nara",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "menghitung",
+     "startMs": 480,
+     "endMs": 1120
+    },
+    {
+     "token": "enam",
+     "startMs": 1120,
+     "endMs": 1680
+    },
+    {
+     "token": "klepon",
+     "startMs": 1680,
+     "endMs": 2480
+    },
+    {
+     "token": "di",
+     "startMs": 2480,
+     "endMs": 2760
+    },
+    {
+     "token": "piring",
+     "startMs": 2760,
+     "endMs": 3200
+    },
+    {
+     "token": "biru",
+     "startMs": 3200,
+     "endMs": 3720
+    },
+    {
+     "token": "kesayangan",
+     "startMs": 3720,
+     "endMs": 4240
+    },
+    {
+     "token": "Nenek.",
+     "startMs": 4240,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Nenek mengambil satu klepon untuk dirinya sendiri lebih dulu.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Nenek",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "mengambil",
+     "startMs": 520,
+     "endMs": 1120
+    },
+    {
+     "token": "satu",
+     "startMs": 1120,
+     "endMs": 1540
+    },
+    {
+     "token": "klepon",
+     "startMs": 1540,
+     "endMs": 2220
+    },
+    {
+     "token": "untuk",
+     "startMs": 2220,
+     "endMs": 2520
+    },
+    {
+     "token": "dirinya",
+     "startMs": 2520,
+     "endMs": 3020
+    },
+    {
+     "token": "sendiri",
+     "startMs": 3020,
+     "endMs": 3440
+    },
+    {
+     "token": "lebih",
+     "startMs": 3440,
+     "endMs": 4000
+    },
+    {
+     "token": "dulu.",
+     "startMs": 4000,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Dito dan Nara masing-masing mengambil satu klepon juga.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Dito",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "dan",
+     "startMs": 520,
+     "endMs": 740
+    },
+    {
+     "token": "Nara",
+     "startMs": 740,
+     "endMs": 1340
+    },
+    {
+     "token": "masing-masing",
+     "startMs": 1340,
+     "endMs": 2160
+    },
+    {
+     "token": "mengambil",
+     "startMs": 2160,
+     "endMs": 2880
+    },
+    {
+     "token": "satu",
+     "startMs": 2880,
+     "endMs": 3280
+    },
+    {
+     "token": "klepon",
+     "startMs": 3280,
+     "endMs": 3940
+    },
+    {
+     "token": "juga.",
+     "startMs": 3940,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Mereka menggigit klepon, gula merah lumer manis sekali.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Mereka",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "menggigit",
+     "startMs": 460,
+     "endMs": 1080
+    },
+    {
+     "token": "klepon,",
+     "startMs": 1080,
+     "endMs": 1860
+    },
+    {
+     "token": "gula",
+     "startMs": 2060,
+     "endMs": 2240
+    },
+    {
+     "token": "merah",
+     "startMs": 2240,
+     "endMs": 2600
+    },
+    {
+     "token": "lumer",
+     "startMs": 2600,
+     "endMs": 3140
+    },
+    {
+     "token": "manis",
+     "startMs": 3140,
+     "endMs": 3920
+    },
+    {
+     "token": "sekali.",
+     "startMs": 3920,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Nenek tersenyum. “Tambah lagi, Nak, masih ada tiga.”",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Nenek",
+     "startMs": 0,
+     "endMs": 450
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 450,
+     "endMs": 900
+    },
+    {
+     "token": "“Tambah",
+     "startMs": 1340,
+     "endMs": 1680
+    },
+    {
+     "token": "lagi,",
+     "startMs": 1680,
+     "endMs": 1910
+    },
+    {
+     "token": "Nak,",
+     "startMs": 1910,
+     "endMs": 2140
+    },
+    {
+     "token": "masih",
+     "startMs": 2140,
+     "endMs": 2760
+    },
+    {
+     "token": "ada",
+     "startMs": 2760,
+     "endMs": 2960
+    },
+    {
+     "token": "tiga.”",
+     "startMs": 2960,
+     "endMs": 3420
+    }
+   ]
+  },
+  {
+   "text": "Keduanya mengambil klepon kedua dan memakannya dengan gembira.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Keduanya",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "mengambil",
+     "startMs": 500,
+     "endMs": 1280
+    },
+    {
+     "token": "klepon",
+     "startMs": 1280,
+     "endMs": 1760
+    },
+    {
+     "token": "kedua",
+     "startMs": 1760,
+     "endMs": 2200
+    },
+    {
+     "token": "dan",
+     "startMs": 2200,
+     "endMs": 2800
+    },
+    {
+     "token": "memakannya",
+     "startMs": 2800,
+     "endMs": 3660
+    },
+    {
+     "token": "dengan",
+     "startMs": 3660,
+     "endMs": 3940
+    },
+    {
+     "token": "gembira.",
+     "startMs": 3940,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Kini hanya satu klepon terakhir di piring biru.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Kini",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "hanya",
+     "startMs": 460,
+     "endMs": 1060
+    },
+    {
+     "token": "satu",
+     "startMs": 1060,
+     "endMs": 1680
+    },
+    {
+     "token": "klepon",
+     "startMs": 1680,
+     "endMs": 2240
+    },
+    {
+     "token": "terakhir",
+     "startMs": 2240,
+     "endMs": 2820
+    },
+    {
+     "token": "di",
+     "startMs": 2820,
+     "endMs": 3040
+    },
+    {
+     "token": "piring",
+     "startMs": 3040,
+     "endMs": 3500
+    },
+    {
+     "token": "biru.",
+     "startMs": 3500,
+     "endMs": 4000
+    }
+   ]
+  },
+  {
+   "text": "Nara dan Dito sama-sama ingin klepon terakhir itu.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Nara",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "dan",
+     "startMs": 520,
+     "endMs": 840
+    },
+    {
+     "token": "Dito",
+     "startMs": 840,
+     "endMs": 1640
+    },
+    {
+     "token": "sama-sama",
+     "startMs": 1640,
+     "endMs": 2620
+    },
+    {
+     "token": "ingin",
+     "startMs": 2620,
+     "endMs": 3160
+    },
+    {
+     "token": "klepon",
+     "startMs": 3160,
+     "endMs": 3640
+    },
+    {
+     "token": "terakhir",
+     "startMs": 3640,
+     "endMs": 4160
+    },
+    {
+     "token": "itu.",
+     "startMs": 4160,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Nenek membelah klepon terakhir menjadi dua sama besar.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Nenek",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "membelah",
+     "startMs": 500,
+     "endMs": 1100
+    },
+    {
+     "token": "klepon",
+     "startMs": 1100,
+     "endMs": 1540
+    },
+    {
+     "token": "terakhir",
+     "startMs": 1540,
+     "endMs": 2040
+    },
+    {
+     "token": "menjadi",
+     "startMs": 2040,
+     "endMs": 2520
+    },
+    {
+     "token": "dua",
+     "startMs": 2520,
+     "endMs": 3080
+    },
+    {
+     "token": "sama",
+     "startMs": 3080,
+     "endMs": 3760
+    },
+    {
+     "token": "besar.",
+     "startMs": 3760,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Separuh untuk Nara dan separuh untuk adik Dito.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Separuh",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "untuk",
+     "startMs": 600,
+     "endMs": 880
+    },
+    {
+     "token": "Nara",
+     "startMs": 880,
+     "endMs": 1360
+    },
+    {
+     "token": "dan",
+     "startMs": 1360,
+     "endMs": 1860
+    },
+    {
+     "token": "separuh",
+     "startMs": 1860,
+     "endMs": 2820
+    },
+    {
+     "token": "untuk",
+     "startMs": 2820,
+     "endMs": 3100
+    },
+    {
+     "token": "adik",
+     "startMs": 3100,
+     "endMs": 3620
+    },
+    {
+     "token": "Dito.",
+     "startMs": 3620,
+     "endMs": 3980
+    }
+   ]
+  },
+  {
+   "text": "Berbagi membuat klepon terakhir terasa jauh lebih manis.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Berbagi",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "membuat",
+     "startMs": 680,
+     "endMs": 1080
+    },
+    {
+     "token": "klepon",
+     "startMs": 1080,
+     "endMs": 2220
+    },
+    {
+     "token": "terakhir",
+     "startMs": 2220,
+     "endMs": 2450
+    },
+    {
+     "token": "terasa",
+     "startMs": 2450,
+     "endMs": 2680
+    },
+    {
+     "token": "jauh",
+     "startMs": 2680,
+     "endMs": 3500
+    },
+    {
+     "token": "lebih",
+     "startMs": 3500,
+     "endMs": 3660
+    },
+    {
+     "token": "manis.",
+     "startMs": 3660,
+     "endMs": 4260
+    }
+   ]
+  }
+ ]
+}

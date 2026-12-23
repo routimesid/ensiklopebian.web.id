@@ -1284,6 +1284,18 @@
     "description": "Pagi-pagi, kucing oren kecil datang ke pasar yang ramai."
   },
   {
+    "code": "kue-klepon-terakhir-di-piring-nenek",
+    "id": "kue-klepon-terakhir-di-piring-nenek",
+    "title": "Kue Klepon Terakhir di Piring Nenek",
+    "category": "bergambar",
+    "label": "Cerita Bergambar",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2856001,
+    "durationMs": 54528,
+    "description": "Di dapur Nenek, klepon hijau wangi pandan sudah matang."
+  },
+  {
     "code": "kunang-kunang-bercahaya",
     "id": "kunang-kunang-bercahaya",
     "title": "Kunang-Kunang Bercahaya",
