@@ -1,0 +1,589 @@
+{
+ "version": 1,
+ "id": "menyiapkan-bekal-sehat",
+ "title": "Menyiapkan Bekal Sehat",
+ "locale": "id-ID",
+ "category": "aktivitas",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi ini Dania menyiapkan bekal sehat bersama Ibu.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "ini",
+     "startMs": 300,
+     "endMs": 740
+    },
+    {
+     "token": "Dania",
+     "startMs": 1000,
+     "endMs": 1480
+    },
+    {
+     "token": "menyiapkan",
+     "startMs": 1480,
+     "endMs": 2160
+    },
+    {
+     "token": "bekal",
+     "startMs": 2160,
+     "endMs": 2620
+    },
+    {
+     "token": "sehat",
+     "startMs": 2620,
+     "endMs": 3100
+    },
+    {
+     "token": "bersama",
+     "startMs": 3100,
+     "endMs": 3680
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 3680,
+     "endMs": 4000
+    }
+   ]
+  },
+  {
+   "text": "Dania mencuci kedua tangan dengan sabun sampai bersih sekali.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Dania",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "mencuci",
+     "startMs": 520,
+     "endMs": 1220
+    },
+    {
+     "token": "kedua",
+     "startMs": 1220,
+     "endMs": 1740
+    },
+    {
+     "token": "tangan",
+     "startMs": 1740,
+     "endMs": 2240
+    },
+    {
+     "token": "dengan",
+     "startMs": 2240,
+     "endMs": 2460
+    },
+    {
+     "token": "sabun",
+     "startMs": 2460,
+     "endMs": 3080
+    },
+    {
+     "token": "sampai",
+     "startMs": 3080,
+     "endMs": 3500
+    },
+    {
+     "token": "bersih",
+     "startMs": 3500,
+     "endMs": 4260
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4260,
+     "endMs": 4660
+    }
+   ]
+  },
+  {
+   "text": "Ibu meletakkan kotak bekal biru di atas meja.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "meletakkan",
+     "startMs": 400,
+     "endMs": 1260
+    },
+    {
+     "token": "kotak",
+     "startMs": 1260,
+     "endMs": 1800
+    },
+    {
+     "token": "bekal",
+     "startMs": 1800,
+     "endMs": 2120
+    },
+    {
+     "token": "biru",
+     "startMs": 2120,
+     "endMs": 2720
+    },
+    {
+     "token": "di",
+     "startMs": 2720,
+     "endMs": 2940
+    },
+    {
+     "token": "atas",
+     "startMs": 2940,
+     "endMs": 3540
+    },
+    {
+     "token": "meja.",
+     "startMs": 3540,
+     "endMs": 4000
+    }
+   ]
+  },
+  {
+   "text": "Dania memasukkan nasi putih ke sekat terbesar kotak.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Dania",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 580,
+     "endMs": 1220
+    },
+    {
+     "token": "nasi",
+     "startMs": 1220,
+     "endMs": 1720
+    },
+    {
+     "token": "putih",
+     "startMs": 1720,
+     "endMs": 2280
+    },
+    {
+     "token": "ke",
+     "startMs": 2280,
+     "endMs": 2520
+    },
+    {
+     "token": "sekat",
+     "startMs": 2520,
+     "endMs": 3060
+    },
+    {
+     "token": "terbesar",
+     "startMs": 3060,
+     "endMs": 3820
+    },
+    {
+     "token": "kotak.",
+     "startMs": 3820,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Ibu menambahkan ayam goreng hangat dengan sendok bersih.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "menambahkan",
+     "startMs": 360,
+     "endMs": 1200
+    },
+    {
+     "token": "ayam",
+     "startMs": 1200,
+     "endMs": 1720
+    },
+    {
+     "token": "goreng",
+     "startMs": 1720,
+     "endMs": 2100
+    },
+    {
+     "token": "hangat",
+     "startMs": 2100,
+     "endMs": 2640
+    },
+    {
+     "token": "dengan",
+     "startMs": 2640,
+     "endMs": 3060
+    },
+    {
+     "token": "sendok",
+     "startMs": 3060,
+     "endMs": 3860
+    },
+    {
+     "token": "bersih.",
+     "startMs": 3860,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Dania menyusun wortel dan buncis hijau di sekat kecil.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Dania",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "menyusun",
+     "startMs": 560,
+     "endMs": 1260
+    },
+    {
+     "token": "wortel",
+     "startMs": 1260,
+     "endMs": 1980
+    },
+    {
+     "token": "dan",
+     "startMs": 1980,
+     "endMs": 2160
+    },
+    {
+     "token": "buncis",
+     "startMs": 2160,
+     "endMs": 2840
+    },
+    {
+     "token": "hijau",
+     "startMs": 2840,
+     "endMs": 3440
+    },
+    {
+     "token": "di",
+     "startMs": 3440,
+     "endMs": 3700
+    },
+    {
+     "token": "sekat",
+     "startMs": 3700,
+     "endMs": 4180
+    },
+    {
+     "token": "kecil.",
+     "startMs": 4180,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "Satu jeruk oranye masuk ke sekat terakhir kotak.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Satu",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "jeruk",
+     "startMs": 580,
+     "endMs": 940
+    },
+    {
+     "token": "oranye",
+     "startMs": 940,
+     "endMs": 1460
+    },
+    {
+     "token": "masuk",
+     "startMs": 1460,
+     "endMs": 2140
+    },
+    {
+     "token": "ke",
+     "startMs": 2140,
+     "endMs": 2560
+    },
+    {
+     "token": "sekat",
+     "startMs": 2560,
+     "endMs": 3260
+    },
+    {
+     "token": "terakhir",
+     "startMs": 3260,
+     "endMs": 3980
+    },
+    {
+     "token": "kotak.",
+     "startMs": 3980,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Dania mengisi botol hijau dengan air putih bersih.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Dania",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "mengisi",
+     "startMs": 580,
+     "endMs": 1220
+    },
+    {
+     "token": "botol",
+     "startMs": 1220,
+     "endMs": 1640
+    },
+    {
+     "token": "hijau",
+     "startMs": 1640,
+     "endMs": 2280
+    },
+    {
+     "token": "dengan",
+     "startMs": 2280,
+     "endMs": 2660
+    },
+    {
+     "token": "air",
+     "startMs": 2660,
+     "endMs": 3340
+    },
+    {
+     "token": "putih",
+     "startMs": 3340,
+     "endMs": 3820
+    },
+    {
+     "token": "bersih.",
+     "startMs": 3820,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Ibu memeriksa tutup kotak sampai tertutup rapat sekali.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "memeriksa",
+     "startMs": 340,
+     "endMs": 1060
+    },
+    {
+     "token": "tutup",
+     "startMs": 1060,
+     "endMs": 1460
+    },
+    {
+     "token": "kotak",
+     "startMs": 1460,
+     "endMs": 2000
+    },
+    {
+     "token": "sampai",
+     "startMs": 2000,
+     "endMs": 2400
+    },
+    {
+     "token": "tertutup",
+     "startMs": 2400,
+     "endMs": 3400
+    },
+    {
+     "token": "rapat",
+     "startMs": 3400,
+     "endMs": 4080
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4080,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Dania memasukkan kotak dan botol ke tas oranye.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Dania",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 480,
+     "endMs": 1100
+    },
+    {
+     "token": "kotak",
+     "startMs": 1100,
+     "endMs": 1680
+    },
+    {
+     "token": "dan",
+     "startMs": 1680,
+     "endMs": 1860
+    },
+    {
+     "token": "botol",
+     "startMs": 1860,
+     "endMs": 2480
+    },
+    {
+     "token": "ke",
+     "startMs": 2480,
+     "endMs": 2700
+    },
+    {
+     "token": "tas",
+     "startMs": 2700,
+     "endMs": 2980
+    },
+    {
+     "token": "oranye.",
+     "startMs": 2980,
+     "endMs": 3500
+    }
+   ]
+  },
+  {
+   "text": "Di sekolah, Dania membuka bekalnya saat istirahat tiba.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "sekolah,",
+     "startMs": 300,
+     "endMs": 1080
+    },
+    {
+     "token": "Dania",
+     "startMs": 1320,
+     "endMs": 1580
+    },
+    {
+     "token": "membuka",
+     "startMs": 1580,
+     "endMs": 2260
+    },
+    {
+     "token": "bekalnya",
+     "startMs": 2260,
+     "endMs": 2920
+    },
+    {
+     "token": "saat",
+     "startMs": 2920,
+     "endMs": 3420
+    },
+    {
+     "token": "istirahat",
+     "startMs": 3420,
+     "endMs": 4400
+    },
+    {
+     "token": "tiba.",
+     "startMs": 4400,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Bekal sehat membuat Dania kenyang, segar, dan bersemangat belajar.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Bekal",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "sehat",
+     "startMs": 460,
+     "endMs": 980
+    },
+    {
+     "token": "membuat",
+     "startMs": 980,
+     "endMs": 1400
+    },
+    {
+     "token": "Dania",
+     "startMs": 1400,
+     "endMs": 1920
+    },
+    {
+     "token": "kenyang,",
+     "startMs": 1920,
+     "endMs": 2560
+    },
+    {
+     "token": "segar,",
+     "startMs": 2760,
+     "endMs": 3160
+    },
+    {
+     "token": "dan",
+     "startMs": 3160,
+     "endMs": 3720
+    },
+    {
+     "token": "bersemangat",
+     "startMs": 3720,
+     "endMs": 4680
+    },
+    {
+     "token": "belajar.",
+     "startMs": 4680,
+     "endMs": 5220
+    }
+   ]
+  }
+ ]
+}

@@ -1632,6 +1632,18 @@
     "description": "Pagi cerah, Galih berjalan ke sekolah bersama Ibu. Di seberang jalan, gerbang sekolah terlihat."
   },
   {
+    "code": "menyiapkan-bekal-sehat",
+    "id": "menyiapkan-bekal-sehat",
+    "title": "Menyiapkan Bekal Sehat",
+    "category": "aktivitas",
+    "label": "Aktivitas",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2649263,
+    "durationMs": 55536,
+    "description": "Pagi ini Dania menyiapkan bekal sehat bersama Ibu."
+  },
+  {
     "code": "menyiram-tanaman",
     "id": "menyiram-tanaman",
     "title": "Menyiram Tanaman",
