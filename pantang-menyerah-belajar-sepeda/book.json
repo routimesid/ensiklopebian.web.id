@@ -1,0 +1,584 @@
+{
+ "version": 1,
+ "id": "pantang-menyerah-belajar-sepeda",
+ "title": "Pantang Menyerah Belajar Sepeda",
+ "locale": "id-ID",
+ "category": "akhlak",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Bian menatap sepeda birunya di taman pagi yang cerah.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Bian",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "menatap",
+     "startMs": 460,
+     "endMs": 1200
+    },
+    {
+     "token": "sepeda",
+     "startMs": 1200,
+     "endMs": 1620
+    },
+    {
+     "token": "birunya",
+     "startMs": 1620,
+     "endMs": 2180
+    },
+    {
+     "token": "di",
+     "startMs": 2180,
+     "endMs": 2580
+    },
+    {
+     "token": "taman",
+     "startMs": 2580,
+     "endMs": 3000
+    },
+    {
+     "token": "pagi",
+     "startMs": 3000,
+     "endMs": 3580
+    },
+    {
+     "token": "yang",
+     "startMs": 3580,
+     "endMs": 3680
+    },
+    {
+     "token": "cerah.",
+     "startMs": 3680,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Ia memakai helm oranye dan memegang setang erat-erat.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "memakai",
+     "startMs": 480,
+     "endMs": 1020
+    },
+    {
+     "token": "helm",
+     "startMs": 1020,
+     "endMs": 1380
+    },
+    {
+     "token": "oranye",
+     "startMs": 1380,
+     "endMs": 1860
+    },
+    {
+     "token": "dan",
+     "startMs": 1860,
+     "endMs": 2280
+    },
+    {
+     "token": "memegang",
+     "startMs": 2280,
+     "endMs": 3100
+    },
+    {
+     "token": "setang",
+     "startMs": 3100,
+     "endMs": 3740
+    },
+    {
+     "token": "erat-erat.",
+     "startMs": 3740,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Ayah memegang sadel, lalu Bian mulai mengayuh perlahan.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ayah",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "memegang",
+     "startMs": 500,
+     "endMs": 1020
+    },
+    {
+     "token": "sadel,",
+     "startMs": 1020,
+     "endMs": 1660
+    },
+    {
+     "token": "lalu",
+     "startMs": 2040,
+     "endMs": 2460
+    },
+    {
+     "token": "Bian",
+     "startMs": 2460,
+     "endMs": 2940
+    },
+    {
+     "token": "mulai",
+     "startMs": 2940,
+     "endMs": 3680
+    },
+    {
+     "token": "mengayuh",
+     "startMs": 3680,
+     "endMs": 4280
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 4280,
+     "endMs": 5020
+    }
+   ]
+  },
+  {
+   "text": "Sepeda bergoyang, Bian turun dan menapakkan kaki cepat.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Sepeda",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "bergoyang,",
+     "startMs": 580,
+     "endMs": 1380
+    },
+    {
+     "token": "Bian",
+     "startMs": 1660,
+     "endMs": 2040
+    },
+    {
+     "token": "turun",
+     "startMs": 2040,
+     "endMs": 2640
+    },
+    {
+     "token": "dan",
+     "startMs": 2640,
+     "endMs": 2880
+    },
+    {
+     "token": "menapakkan",
+     "startMs": 2880,
+     "endMs": 3700
+    },
+    {
+     "token": "kaki",
+     "startMs": 3700,
+     "endMs": 4040
+    },
+    {
+     "token": "cepat.",
+     "startMs": 4040,
+     "endMs": 4560
+    }
+   ]
+  },
+  {
+   "text": "“Tidak apa-apa, coba lagi,” kata Ayah sambil tersenyum.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "“Tidak",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "apa-apa,",
+     "startMs": 380,
+     "endMs": 1020
+    },
+    {
+     "token": "coba",
+     "startMs": 1480,
+     "endMs": 1640
+    },
+    {
+     "token": "lagi,”",
+     "startMs": 1640,
+     "endMs": 2020
+    },
+    {
+     "token": "kata",
+     "startMs": 2480,
+     "endMs": 2720
+    },
+    {
+     "token": "Ayah",
+     "startMs": 2720,
+     "endMs": 3300
+    },
+    {
+     "token": "sambil",
+     "startMs": 3300,
+     "endMs": 3980
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 3980,
+     "endMs": 4640
+    }
+   ]
+  },
+  {
+   "text": "Bian menarik napas panjang, lalu siap mencoba lagi.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Bian",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "menarik",
+     "startMs": 460,
+     "endMs": 1080
+    },
+    {
+     "token": "napas",
+     "startMs": 1080,
+     "endMs": 1400
+    },
+    {
+     "token": "panjang,",
+     "startMs": 1400,
+     "endMs": 2040
+    },
+    {
+     "token": "lalu",
+     "startMs": 2360,
+     "endMs": 2900
+    },
+    {
+     "token": "siap",
+     "startMs": 2900,
+     "endMs": 3620
+    },
+    {
+     "token": "mencoba",
+     "startMs": 3620,
+     "endMs": 4040
+    },
+    {
+     "token": "lagi.",
+     "startMs": 4040,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Kali ini kayuhannya terasa lebih tenang dan seimbang.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Kali",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "ini",
+     "startMs": 260,
+     "endMs": 640
+    },
+    {
+     "token": "kayuhannya",
+     "startMs": 640,
+     "endMs": 1480
+    },
+    {
+     "token": "terasa",
+     "startMs": 1480,
+     "endMs": 1880
+    },
+    {
+     "token": "lebih",
+     "startMs": 1880,
+     "endMs": 2200
+    },
+    {
+     "token": "tenang",
+     "startMs": 2200,
+     "endMs": 3080
+    },
+    {
+     "token": "dan",
+     "startMs": 3080,
+     "endMs": 3340
+    },
+    {
+     "token": "seimbang.",
+     "startMs": 3340,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Ayah melepaskan sadel, Bian terus mengayuh sendiri pelan-pelan.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ayah",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "melepaskan",
+     "startMs": 480,
+     "endMs": 1120
+    },
+    {
+     "token": "sadel,",
+     "startMs": 1120,
+     "endMs": 1720
+    },
+    {
+     "token": "Bian",
+     "startMs": 1720,
+     "endMs": 2420
+    },
+    {
+     "token": "terus",
+     "startMs": 2420,
+     "endMs": 3020
+    },
+    {
+     "token": "mengayuh",
+     "startMs": 3020,
+     "endMs": 3560
+    },
+    {
+     "token": "sendiri",
+     "startMs": 3560,
+     "endMs": 3960
+    },
+    {
+     "token": "pelan-pelan.",
+     "startMs": 3960,
+     "endMs": 4940
+    }
+   ]
+  },
+  {
+   "text": "Sepeda miring ke rumput, Bian jatuh dengan lembut.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Sepeda",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "miring",
+     "startMs": 640,
+     "endMs": 1160
+    },
+    {
+     "token": "ke",
+     "startMs": 1160,
+     "endMs": 1530
+    },
+    {
+     "token": "rumput,",
+     "startMs": 1530,
+     "endMs": 1900
+    },
+    {
+     "token": "Bian",
+     "startMs": 2340,
+     "endMs": 2740
+    },
+    {
+     "token": "jatuh",
+     "startMs": 2740,
+     "endMs": 3680
+    },
+    {
+     "token": "dengan",
+     "startMs": 3680,
+     "endMs": 3940
+    },
+    {
+     "token": "lembut.",
+     "startMs": 3940,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Bian bangkit, memeriksa helm, lalu tersenyum berani lagi.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Bian",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "bangkit,",
+     "startMs": 380,
+     "endMs": 1060
+    },
+    {
+     "token": "memeriksa",
+     "startMs": 1240,
+     "endMs": 1680
+    },
+    {
+     "token": "helm,",
+     "startMs": 1680,
+     "endMs": 2220
+    },
+    {
+     "token": "lalu",
+     "startMs": 2440,
+     "endMs": 2900
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 2900,
+     "endMs": 3720
+    },
+    {
+     "token": "berani",
+     "startMs": 3720,
+     "endMs": 4280
+    },
+    {
+     "token": "lagi.",
+     "startMs": 4280,
+     "endMs": 4680
+    }
+   ]
+  },
+  {
+   "text": "Ia mengayuh lagi, melewati bangku hijau taman dengan bangga.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "mengayuh",
+     "startMs": 300,
+     "endMs": 900
+    },
+    {
+     "token": "lagi,",
+     "startMs": 900,
+     "endMs": 1320
+    },
+    {
+     "token": "melewati",
+     "startMs": 1660,
+     "endMs": 2160
+    },
+    {
+     "token": "bangku",
+     "startMs": 2160,
+     "endMs": 2700
+    },
+    {
+     "token": "hijau",
+     "startMs": 2700,
+     "endMs": 3040
+    },
+    {
+     "token": "taman",
+     "startMs": 3040,
+     "endMs": 3400
+    },
+    {
+     "token": "dengan",
+     "startMs": 3400,
+     "endMs": 3720
+    },
+    {
+     "token": "bangga.",
+     "startMs": 3720,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "“Aku bisa!” seru Bian, Ayah bertepuk tangan gembira.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "“Aku",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "bisa!”",
+     "startMs": 280,
+     "endMs": 680
+    },
+    {
+     "token": "seru",
+     "startMs": 680,
+     "endMs": 1230
+    },
+    {
+     "token": "Bian,",
+     "startMs": 1230,
+     "endMs": 1780
+    },
+    {
+     "token": "Ayah",
+     "startMs": 1780,
+     "endMs": 2720
+    },
+    {
+     "token": "bertepuk",
+     "startMs": 2720,
+     "endMs": 3480
+    },
+    {
+     "token": "tangan",
+     "startMs": 3480,
+     "endMs": 3980
+    },
+    {
+     "token": "gembira.",
+     "startMs": 3980,
+     "endMs": 4460
+    }
+   ]
+  }
+ ]
+}

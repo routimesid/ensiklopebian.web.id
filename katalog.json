@@ -1872,6 +1872,18 @@
     "description": "Di meja kelas, Iqbal melihat pita merah dan pensil biru."
   },
   {
+    "code": "pantang-menyerah-belajar-sepeda",
+    "id": "pantang-menyerah-belajar-sepeda",
+    "title": "Pantang Menyerah Belajar Sepeda",
+    "category": "akhlak",
+    "label": "Akhlak dan Kebiasaan Baik",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 3133324,
+    "durationMs": 57840,
+    "description": "Bian menatap sepeda birunya di taman pagi yang cerah."
+  },
+  {
     "code": "pasang-dan-surut-air-laut",
     "id": "pasang-dan-surut-air-laut",
     "title": "Pasang dan Surut Air Laut",
