@@ -1,0 +1,584 @@
+{
+ "version": 1,
+ "id": "garam-dari-air-laut",
+ "title": "Garam dari Air Laut",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Di tepi pantai Madura, Intan mencicipi air laut.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "tepi",
+     "startMs": 320,
+     "endMs": 740
+    },
+    {
+     "token": "pantai",
+     "startMs": 740,
+     "endMs": 1160
+    },
+    {
+     "token": "Madura,",
+     "startMs": 1160,
+     "endMs": 1680
+    },
+    {
+     "token": "Intan",
+     "startMs": 2220,
+     "endMs": 2780
+    },
+    {
+     "token": "mencicipi",
+     "startMs": 2780,
+     "endMs": 3940
+    },
+    {
+     "token": "air",
+     "startMs": 3940,
+     "endMs": 4180
+    },
+    {
+     "token": "laut.",
+     "startMs": 4180,
+     "endMs": 4460
+    }
+   ]
+  },
+  {
+   "text": "Rasanya asin! Dari mana garamnya berasal? tanya Intan.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Rasanya",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "asin!",
+     "startMs": 540,
+     "endMs": 1200
+    },
+    {
+     "token": "Dari",
+     "startMs": 1540,
+     "endMs": 1840
+    },
+    {
+     "token": "mana",
+     "startMs": 1840,
+     "endMs": 2220
+    },
+    {
+     "token": "garamnya",
+     "startMs": 2220,
+     "endMs": 2760
+    },
+    {
+     "token": "berasal?",
+     "startMs": 2760,
+     "endMs": 3380
+    },
+    {
+     "token": "tanya",
+     "startMs": 3720,
+     "endMs": 3880
+    },
+    {
+     "token": "Intan.",
+     "startMs": 3880,
+     "endMs": 4440
+    }
+   ]
+  },
+  {
+   "text": "Pak Darsono tersenyum. Air laut memang mengandung garam.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Pak",
+     "startMs": 0,
+     "endMs": 220
+    },
+    {
+     "token": "Darsono",
+     "startMs": 220,
+     "endMs": 820
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 820,
+     "endMs": 1560
+    },
+    {
+     "token": "Air",
+     "startMs": 2160,
+     "endMs": 2340
+    },
+    {
+     "token": "laut",
+     "startMs": 2340,
+     "endMs": 2680
+    },
+    {
+     "token": "memang",
+     "startMs": 2680,
+     "endMs": 3340
+    },
+    {
+     "token": "mengandung",
+     "startMs": 3340,
+     "endMs": 4100
+    },
+    {
+     "token": "garam.",
+     "startMs": 4100,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Petani mengalirkan air laut ke tambak yang dangkal.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Petani",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "mengalirkan",
+     "startMs": 440,
+     "endMs": 1140
+    },
+    {
+     "token": "air",
+     "startMs": 1140,
+     "endMs": 1520
+    },
+    {
+     "token": "laut",
+     "startMs": 1520,
+     "endMs": 1900
+    },
+    {
+     "token": "ke",
+     "startMs": 1900,
+     "endMs": 2220
+    },
+    {
+     "token": "tambak",
+     "startMs": 2220,
+     "endMs": 2820
+    },
+    {
+     "token": "yang",
+     "startMs": 2820,
+     "endMs": 2960
+    },
+    {
+     "token": "dangkal.",
+     "startMs": 2960,
+     "endMs": 3580
+    }
+   ]
+  },
+  {
+   "text": "Matahari memanaskan air tambak sepanjang hari yang cerah.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Matahari",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "memanaskan",
+     "startMs": 720,
+     "endMs": 1700
+    },
+    {
+     "token": "air",
+     "startMs": 1700,
+     "endMs": 1980
+    },
+    {
+     "token": "tambak",
+     "startMs": 1980,
+     "endMs": 2620
+    },
+    {
+     "token": "sepanjang",
+     "startMs": 2620,
+     "endMs": 3340
+    },
+    {
+     "token": "hari",
+     "startMs": 3340,
+     "endMs": 3680
+    },
+    {
+     "token": "yang",
+     "startMs": 3680,
+     "endMs": 3860
+    },
+    {
+     "token": "cerah.",
+     "startMs": 3860,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Air berubah menjadi uap dan naik ke langit.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Air",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "berubah",
+     "startMs": 380,
+     "endMs": 940
+    },
+    {
+     "token": "menjadi",
+     "startMs": 940,
+     "endMs": 1180
+    },
+    {
+     "token": "uap",
+     "startMs": 1180,
+     "endMs": 1860
+    },
+    {
+     "token": "dan",
+     "startMs": 1860,
+     "endMs": 2200
+    },
+    {
+     "token": "naik",
+     "startMs": 2200,
+     "endMs": 2860
+    },
+    {
+     "token": "ke",
+     "startMs": 2860,
+     "endMs": 3200
+    },
+    {
+     "token": "langit.",
+     "startMs": 3200,
+     "endMs": 3540
+    }
+   ]
+  },
+  {
+   "text": "Sedikit demi sedikit, air di tambak makin berkurang.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Sedikit",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "demi",
+     "startMs": 580,
+     "endMs": 940
+    },
+    {
+     "token": "sedikit,",
+     "startMs": 940,
+     "endMs": 1480
+    },
+    {
+     "token": "air",
+     "startMs": 2040,
+     "endMs": 2380
+    },
+    {
+     "token": "di",
+     "startMs": 2380,
+     "endMs": 2730
+    },
+    {
+     "token": "tambak",
+     "startMs": 2730,
+     "endMs": 3080
+    },
+    {
+     "token": "makin",
+     "startMs": 3080,
+     "endMs": 3720
+    },
+    {
+     "token": "berkurang.",
+     "startMs": 3720,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Garam yang tertinggal membentuk kristal putih berkilau di tambak.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Garam",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "yang",
+     "startMs": 600,
+     "endMs": 720
+    },
+    {
+     "token": "tertinggal",
+     "startMs": 720,
+     "endMs": 1480
+    },
+    {
+     "token": "membentuk",
+     "startMs": 1480,
+     "endMs": 2140
+    },
+    {
+     "token": "kristal",
+     "startMs": 2140,
+     "endMs": 2760
+    },
+    {
+     "token": "putih",
+     "startMs": 2760,
+     "endMs": 3200
+    },
+    {
+     "token": "berkilau",
+     "startMs": 3200,
+     "endMs": 4020
+    },
+    {
+     "token": "di",
+     "startMs": 4020,
+     "endMs": 4160
+    },
+    {
+     "token": "tambak.",
+     "startMs": 4160,
+     "endMs": 4720
+    }
+   ]
+  },
+  {
+   "text": "Pak Darsono menggaruk garam dengan garu kayu panjang.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Pak",
+     "startMs": 0,
+     "endMs": 220
+    },
+    {
+     "token": "Darsono",
+     "startMs": 220,
+     "endMs": 900
+    },
+    {
+     "token": "menggaruk",
+     "startMs": 900,
+     "endMs": 1660
+    },
+    {
+     "token": "garam",
+     "startMs": 1660,
+     "endMs": 2160
+    },
+    {
+     "token": "dengan",
+     "startMs": 2160,
+     "endMs": 2440
+    },
+    {
+     "token": "garu",
+     "startMs": 2440,
+     "endMs": 3200
+    },
+    {
+     "token": "kayu",
+     "startMs": 3200,
+     "endMs": 3560
+    },
+    {
+     "token": "panjang.",
+     "startMs": 3560,
+     "endMs": 4040
+    }
+   ]
+  },
+  {
+   "text": "Garam dikumpulkan menjadi tumpukan putih seperti bukit kecil.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Garam",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "dikumpulkan",
+     "startMs": 660,
+     "endMs": 1500
+    },
+    {
+     "token": "menjadi",
+     "startMs": 1500,
+     "endMs": 1920
+    },
+    {
+     "token": "tumpukan",
+     "startMs": 1920,
+     "endMs": 2660
+    },
+    {
+     "token": "putih",
+     "startMs": 2660,
+     "endMs": 3260
+    },
+    {
+     "token": "seperti",
+     "startMs": 3260,
+     "endMs": 3700
+    },
+    {
+     "token": "bukit",
+     "startMs": 3700,
+     "endMs": 4420
+    },
+    {
+     "token": "kecil.",
+     "startMs": 4420,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Intan memasukkan garam ke keranjang anyaman dengan hati-hati.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Intan",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 620,
+     "endMs": 1240
+    },
+    {
+     "token": "garam",
+     "startMs": 1240,
+     "endMs": 1900
+    },
+    {
+     "token": "ke",
+     "startMs": 1900,
+     "endMs": 2160
+    },
+    {
+     "token": "keranjang",
+     "startMs": 2160,
+     "endMs": 2710
+    },
+    {
+     "token": "anyaman",
+     "startMs": 2710,
+     "endMs": 3260
+    },
+    {
+     "token": "dengan",
+     "startMs": 3260,
+     "endMs": 3720
+    },
+    {
+     "token": "hati-hati.",
+     "startMs": 3720,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Garam dari air laut siap dibawa pulang hari ini.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Garam",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "dari",
+     "startMs": 560,
+     "endMs": 860
+    },
+    {
+     "token": "air",
+     "startMs": 860,
+     "endMs": 1180
+    },
+    {
+     "token": "laut",
+     "startMs": 1180,
+     "endMs": 1540
+    },
+    {
+     "token": "siap",
+     "startMs": 1540,
+     "endMs": 2160
+    },
+    {
+     "token": "dibawa",
+     "startMs": 2160,
+     "endMs": 2480
+    },
+    {
+     "token": "pulang",
+     "startMs": 2480,
+     "endMs": 2880
+    },
+    {
+     "token": "hari",
+     "startMs": 2880,
+     "endMs": 3120
+    },
+    {
+     "token": "ini.",
+     "startMs": 3120,
+     "endMs": 3440
+    }
+   ]
+  }
+ ]
+}

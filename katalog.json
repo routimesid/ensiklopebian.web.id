@@ -720,6 +720,18 @@
     "description": "Sakina dan Naufal membawa layangan tosca-kuning ke lapangan festival."
   },
   {
+    "code": "garam-dari-air-laut",
+    "id": "garam-dari-air-laut",
+    "title": "Garam dari Air Laut",
+    "category": "fakta",
+    "label": "Ensiklopedia dan Fakta",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2741333,
+    "durationMs": 54384,
+    "description": "Di tepi pantai Madura, Intan mencicipi air laut."
+  },
+  {
     "code": "gema-di-dalam-gua",
     "id": "gema-di-dalam-gua",
     "title": "Gema di Dalam Gua",
