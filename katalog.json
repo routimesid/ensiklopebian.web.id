@@ -1584,6 +1584,18 @@
     "description": "Tasya melihat foto Ka'bah bersama Ibu di ruang keluarga."
   },
   {
+    "code": "menggambar-keluarga",
+    "id": "menggambar-keluarga",
+    "title": "Menggambar Keluarga",
+    "category": "aktivitas",
+    "label": "Aktivitas",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2413949,
+    "durationMs": 54696,
+    "description": "Bintang duduk di meja gambar, kertas kosong dan krayon warna-warni."
+  },
+  {
     "code": "menghargai-teman-yang-berbeda",
     "id": "menghargai-teman-yang-berbeda",
     "title": "Menghargai Teman yang Berbeda",

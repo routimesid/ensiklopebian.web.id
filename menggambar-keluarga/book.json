@@ -1,0 +1,599 @@
+{
+ "version": 1,
+ "id": "menggambar-keluarga",
+ "title": "Menggambar Keluarga",
+ "locale": "id-ID",
+ "category": "aktivitas",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Bintang duduk di meja gambar, kertas kosong dan krayon warna-warni.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Bintang",
+     "startMs": 0,
+     "endMs": 660
+    },
+    {
+     "token": "duduk",
+     "startMs": 660,
+     "endMs": 1160
+    },
+    {
+     "token": "di",
+     "startMs": 1160,
+     "endMs": 1360
+    },
+    {
+     "token": "meja",
+     "startMs": 1360,
+     "endMs": 1700
+    },
+    {
+     "token": "gambar,",
+     "startMs": 1700,
+     "endMs": 2460
+    },
+    {
+     "token": "kertas",
+     "startMs": 2700,
+     "endMs": 2940
+    },
+    {
+     "token": "kosong",
+     "startMs": 2940,
+     "endMs": 3620
+    },
+    {
+     "token": "dan",
+     "startMs": 3620,
+     "endMs": 3880
+    },
+    {
+     "token": "krayon",
+     "startMs": 3880,
+     "endMs": 4580
+    },
+    {
+     "token": "warna-warni.",
+     "startMs": 4580,
+     "endMs": 5380
+    }
+   ]
+  },
+  {
+   "text": "Ia menggambar matahari kuning besar di sudut kertas putih.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "menggambar",
+     "startMs": 320,
+     "endMs": 1220
+    },
+    {
+     "token": "matahari",
+     "startMs": 1220,
+     "endMs": 1760
+    },
+    {
+     "token": "kuning",
+     "startMs": 1760,
+     "endMs": 2120
+    },
+    {
+     "token": "besar",
+     "startMs": 2120,
+     "endMs": 2560
+    },
+    {
+     "token": "di",
+     "startMs": 2560,
+     "endMs": 3080
+    },
+    {
+     "token": "sudut",
+     "startMs": 3080,
+     "endMs": 3800
+    },
+    {
+     "token": "kertas",
+     "startMs": 3800,
+     "endMs": 4080
+    },
+    {
+     "token": "putih.",
+     "startMs": 4080,
+     "endMs": 4600
+    }
+   ]
+  },
+  {
+   "text": "Lalu Bintang menggambar rumah cokelat beratap merah di tengah.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Lalu",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "Bintang",
+     "startMs": 640,
+     "endMs": 1200
+    },
+    {
+     "token": "menggambar",
+     "startMs": 1200,
+     "endMs": 1860
+    },
+    {
+     "token": "rumah",
+     "startMs": 1860,
+     "endMs": 2120
+    },
+    {
+     "token": "cokelat",
+     "startMs": 2120,
+     "endMs": 2660
+    },
+    {
+     "token": "beratap",
+     "startMs": 2660,
+     "endMs": 3380
+    },
+    {
+     "token": "merah",
+     "startMs": 3380,
+     "endMs": 3800
+    },
+    {
+     "token": "di",
+     "startMs": 3800,
+     "endMs": 3960
+    },
+    {
+     "token": "tengah.",
+     "startMs": 3960,
+     "endMs": 4360
+    }
+   ]
+  },
+  {
+   "text": "Di depan rumah, ia menggambar Ayah berbaju hijau.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 260
+    },
+    {
+     "token": "depan",
+     "startMs": 260,
+     "endMs": 600
+    },
+    {
+     "token": "rumah,",
+     "startMs": 600,
+     "endMs": 920
+    },
+    {
+     "token": "ia",
+     "startMs": 1320,
+     "endMs": 1480
+    },
+    {
+     "token": "menggambar",
+     "startMs": 1480,
+     "endMs": 2220
+    },
+    {
+     "token": "Ayah",
+     "startMs": 2220,
+     "endMs": 2640
+    },
+    {
+     "token": "berbaju",
+     "startMs": 2640,
+     "endMs": 3120
+    },
+    {
+     "token": "hijau.",
+     "startMs": 3120,
+     "endMs": 3720
+    }
+   ]
+  },
+  {
+   "text": "Di samping Ayah, Bintang menggambar Ibu berhijab ungu.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 330
+    },
+    {
+     "token": "samping",
+     "startMs": 330,
+     "endMs": 660
+    },
+    {
+     "token": "Ayah,",
+     "startMs": 660,
+     "endMs": 1220
+    },
+    {
+     "token": "Bintang",
+     "startMs": 1460,
+     "endMs": 2040
+    },
+    {
+     "token": "menggambar",
+     "startMs": 2040,
+     "endMs": 2700
+    },
+    {
+     "token": "Ibu",
+     "startMs": 2700,
+     "endMs": 3100
+    },
+    {
+     "token": "berhijab",
+     "startMs": 3100,
+     "endMs": 3960
+    },
+    {
+     "token": "ungu.",
+     "startMs": 3960,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Kemudian ia menggambar dirinya berhijab biru malam tersenyum.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Kemudian",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "ia",
+     "startMs": 840,
+     "endMs": 980
+    },
+    {
+     "token": "menggambar",
+     "startMs": 980,
+     "endMs": 1620
+    },
+    {
+     "token": "dirinya",
+     "startMs": 1620,
+     "endMs": 2160
+    },
+    {
+     "token": "berhijab",
+     "startMs": 2160,
+     "endMs": 2960
+    },
+    {
+     "token": "biru",
+     "startMs": 2960,
+     "endMs": 3240
+    },
+    {
+     "token": "malam",
+     "startMs": 3240,
+     "endMs": 3840
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 3840,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Bintang menggambar adik kecil berbaju oranye di depan.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Bintang",
+     "startMs": 0,
+     "endMs": 540
+    },
+    {
+     "token": "menggambar",
+     "startMs": 540,
+     "endMs": 1100
+    },
+    {
+     "token": "adik",
+     "startMs": 1100,
+     "endMs": 1420
+    },
+    {
+     "token": "kecil",
+     "startMs": 1420,
+     "endMs": 1820
+    },
+    {
+     "token": "berbaju",
+     "startMs": 1820,
+     "endMs": 2380
+    },
+    {
+     "token": "oranye",
+     "startMs": 2380,
+     "endMs": 2880
+    },
+    {
+     "token": "di",
+     "startMs": 2880,
+     "endMs": 3140
+    },
+    {
+     "token": "depan.",
+     "startMs": 3140,
+     "endMs": 3560
+    }
+   ]
+  },
+  {
+   "text": "Ia menambahkan pohon hijau dan bunga merah muda.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "menambahkan",
+     "startMs": 280,
+     "endMs": 1060
+    },
+    {
+     "token": "pohon",
+     "startMs": 1060,
+     "endMs": 1480
+    },
+    {
+     "token": "hijau",
+     "startMs": 1480,
+     "endMs": 2120
+    },
+    {
+     "token": "dan",
+     "startMs": 2120,
+     "endMs": 2480
+    },
+    {
+     "token": "bunga",
+     "startMs": 2480,
+     "endMs": 2920
+    },
+    {
+     "token": "merah",
+     "startMs": 2920,
+     "endMs": 3160
+    },
+    {
+     "token": "muda.",
+     "startMs": 3160,
+     "endMs": 3580
+    }
+   ]
+  },
+  {
+   "text": "Bintang menggambar hati merah besar di atas keluarganya.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Bintang",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "menggambar",
+     "startMs": 680,
+     "endMs": 1400
+    },
+    {
+     "token": "hati",
+     "startMs": 1400,
+     "endMs": 1900
+    },
+    {
+     "token": "merah",
+     "startMs": 1900,
+     "endMs": 2340
+    },
+    {
+     "token": "besar",
+     "startMs": 2340,
+     "endMs": 2960
+    },
+    {
+     "token": "di",
+     "startMs": 2960,
+     "endMs": 3320
+    },
+    {
+     "token": "atas",
+     "startMs": 3320,
+     "endMs": 3640
+    },
+    {
+     "token": "keluarganya.",
+     "startMs": 3640,
+     "endMs": 4400
+    }
+   ]
+  },
+  {
+   "text": "Ia memeriksa gambar, semua anggota keluarga sudah ada.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 340
+    },
+    {
+     "token": "memeriksa",
+     "startMs": 520,
+     "endMs": 940
+    },
+    {
+     "token": "gambar,",
+     "startMs": 940,
+     "endMs": 1560
+    },
+    {
+     "token": "semua",
+     "startMs": 1960,
+     "endMs": 2440
+    },
+    {
+     "token": "anggota",
+     "startMs": 2440,
+     "endMs": 2940
+    },
+    {
+     "token": "keluarga",
+     "startMs": 2940,
+     "endMs": 3440
+    },
+    {
+     "token": "sudah",
+     "startMs": 3440,
+     "endMs": 4020
+    },
+    {
+     "token": "ada.",
+     "startMs": 4020,
+     "endMs": 4480
+    }
+   ]
+  },
+  {
+   "text": "Bintang menunjukkan gambar itu kepada Ayah, Ibu, dan adik.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Bintang",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "menunjukkan",
+     "startMs": 580,
+     "endMs": 1220
+    },
+    {
+     "token": "gambar",
+     "startMs": 1220,
+     "endMs": 1700
+    },
+    {
+     "token": "itu",
+     "startMs": 1700,
+     "endMs": 1960
+    },
+    {
+     "token": "kepada",
+     "startMs": 1960,
+     "endMs": 2300
+    },
+    {
+     "token": "Ayah,",
+     "startMs": 2300,
+     "endMs": 3140
+    },
+    {
+     "token": "Ibu,",
+     "startMs": 3420,
+     "endMs": 3740
+    },
+    {
+     "token": "dan",
+     "startMs": 3740,
+     "endMs": 4080
+    },
+    {
+     "token": "adik.",
+     "startMs": 4080,
+     "endMs": 4760
+    }
+   ]
+  },
+  {
+   "text": "Gambar keluarga Bintang ditempel di dinding ruang keluarga.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Gambar",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "keluarga",
+     "startMs": 500,
+     "endMs": 960
+    },
+    {
+     "token": "Bintang",
+     "startMs": 960,
+     "endMs": 1580
+    },
+    {
+     "token": "ditempel",
+     "startMs": 1580,
+     "endMs": 2500
+    },
+    {
+     "token": "di",
+     "startMs": 2500,
+     "endMs": 2800
+    },
+    {
+     "token": "dinding",
+     "startMs": 2800,
+     "endMs": 3360
+    },
+    {
+     "token": "ruang",
+     "startMs": 3360,
+     "endMs": 3740
+    },
+    {
+     "token": "keluarga.",
+     "startMs": 3740,
+     "endMs": 4340
+    }
+   ]
+  }
+ ]
+}
