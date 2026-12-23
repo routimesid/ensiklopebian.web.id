@@ -1500,6 +1500,18 @@
     "description": "Ibu membawa keranjang berisi kaus kaki bersih yang wangi."
   },
   {
+    "code": "memakai-kancing-baju-sendiri",
+    "id": "memakai-kancing-baju-sendiri",
+    "title": "Memakai Kancing Baju Sendiri",
+    "category": "aktivitas",
+    "label": "Aktivitas",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2340271,
+    "durationMs": 53112,
+    "description": "Velia ingin memakai kemeja oranye sendiri pagi ini."
+  },
+  {
     "code": "memakai-sepatu-sendiri",
     "id": "memakai-sepatu-sendiri",
     "title": "Memakai Sepatu Sendiri",

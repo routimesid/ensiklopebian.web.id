@@ -1,0 +1,584 @@
+{
+ "version": 1,
+ "id": "memakai-kancing-baju-sendiri",
+ "title": "Memakai Kancing Baju Sendiri",
+ "locale": "id-ID",
+ "category": "aktivitas",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Velia ingin memakai kemeja oranye sendiri pagi ini.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Velia",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "ingin",
+     "startMs": 720,
+     "endMs": 1340
+    },
+    {
+     "token": "memakai",
+     "startMs": 1340,
+     "endMs": 1900
+    },
+    {
+     "token": "kemeja",
+     "startMs": 1900,
+     "endMs": 2440
+    },
+    {
+     "token": "oranye",
+     "startMs": 2440,
+     "endMs": 2980
+    },
+    {
+     "token": "sendiri",
+     "startMs": 2980,
+     "endMs": 3440
+    },
+    {
+     "token": "pagi",
+     "startMs": 3440,
+     "endMs": 4080
+    },
+    {
+     "token": "ini.",
+     "startMs": 4080,
+     "endMs": 4340
+    }
+   ]
+  },
+  {
+   "text": "Ia sudah memasukkan kedua lengan ke kemeja oranye.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "sudah",
+     "startMs": 280,
+     "endMs": 520
+    },
+    {
+     "token": "memasukkan",
+     "startMs": 520,
+     "endMs": 1120
+    },
+    {
+     "token": "kedua",
+     "startMs": 1120,
+     "endMs": 1680
+    },
+    {
+     "token": "lengan",
+     "startMs": 1680,
+     "endMs": 2160
+    },
+    {
+     "token": "ke",
+     "startMs": 2160,
+     "endMs": 2420
+    },
+    {
+     "token": "kemeja",
+     "startMs": 2420,
+     "endMs": 2880
+    },
+    {
+     "token": "oranye.",
+     "startMs": 2880,
+     "endMs": 3380
+    }
+   ]
+  },
+  {
+   "text": "Velia meluruskan kedua sisi kemeja di depan cermin.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Velia",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "meluruskan",
+     "startMs": 600,
+     "endMs": 1400
+    },
+    {
+     "token": "kedua",
+     "startMs": 1400,
+     "endMs": 2000
+    },
+    {
+     "token": "sisi",
+     "startMs": 2000,
+     "endMs": 2340
+    },
+    {
+     "token": "kemeja",
+     "startMs": 2340,
+     "endMs": 2840
+    },
+    {
+     "token": "di",
+     "startMs": 2840,
+     "endMs": 3320
+    },
+    {
+     "token": "depan",
+     "startMs": 3320,
+     "endMs": 3740
+    },
+    {
+     "token": "cermin.",
+     "startMs": 3740,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Ia mulai dari kancing paling bawah dekat perut.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "mulai",
+     "startMs": 300,
+     "endMs": 640
+    },
+    {
+     "token": "dari",
+     "startMs": 640,
+     "endMs": 900
+    },
+    {
+     "token": "kancing",
+     "startMs": 900,
+     "endMs": 1540
+    },
+    {
+     "token": "paling",
+     "startMs": 1540,
+     "endMs": 1760
+    },
+    {
+     "token": "bawah",
+     "startMs": 1760,
+     "endMs": 2420
+    },
+    {
+     "token": "dekat",
+     "startMs": 2460,
+     "endMs": 2820
+    },
+    {
+     "token": "perut.",
+     "startMs": 2820,
+     "endMs": 3320
+    }
+   ]
+  },
+  {
+   "text": "Satu tangan memegang lubang, tangan lain mendorong kancing.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Satu",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "tangan",
+     "startMs": 380,
+     "endMs": 960
+    },
+    {
+     "token": "memegang",
+     "startMs": 960,
+     "endMs": 1520
+    },
+    {
+     "token": "lubang,",
+     "startMs": 1520,
+     "endMs": 2180
+    },
+    {
+     "token": "tangan",
+     "startMs": 2400,
+     "endMs": 2720
+    },
+    {
+     "token": "lain",
+     "startMs": 2720,
+     "endMs": 2960
+    },
+    {
+     "token": "mendorong",
+     "startMs": 2960,
+     "endMs": 3940
+    },
+    {
+     "token": "kancing.",
+     "startMs": 3940,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Kancing putih pertama masuk, Velia tersenyum bangga sekali.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Kancing",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "putih",
+     "startMs": 380,
+     "endMs": 800
+    },
+    {
+     "token": "pertama",
+     "startMs": 800,
+     "endMs": 1180
+    },
+    {
+     "token": "masuk,",
+     "startMs": 1180,
+     "endMs": 1660
+    },
+    {
+     "token": "Velia",
+     "startMs": 2320,
+     "endMs": 2680
+    },
+    {
+     "token": "tersenyum",
+     "startMs": 2680,
+     "endMs": 3620
+    },
+    {
+     "token": "bangga",
+     "startMs": 3620,
+     "endMs": 4420
+    },
+    {
+     "token": "sekali.",
+     "startMs": 4420,
+     "endMs": 4700
+    }
+   ]
+  },
+  {
+   "text": "Ia lanjut ke kancing kedua di atasnya perlahan.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "lanjut",
+     "startMs": 360,
+     "endMs": 1080
+    },
+    {
+     "token": "ke",
+     "startMs": 1080,
+     "endMs": 1400
+    },
+    {
+     "token": "kancing",
+     "startMs": 1400,
+     "endMs": 2060
+    },
+    {
+     "token": "kedua",
+     "startMs": 2060,
+     "endMs": 2640
+    },
+    {
+     "token": "di",
+     "startMs": 2640,
+     "endMs": 3100
+    },
+    {
+     "token": "atasnya",
+     "startMs": 3100,
+     "endMs": 3740
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 3740,
+     "endMs": 4580
+    }
+   ]
+  },
+  {
+   "text": "Kancing kedua masuk lurus, tidak miring ke samping.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Kancing",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "kedua",
+     "startMs": 400,
+     "endMs": 840
+    },
+    {
+     "token": "masuk",
+     "startMs": 840,
+     "endMs": 1260
+    },
+    {
+     "token": "lurus,",
+     "startMs": 1260,
+     "endMs": 2000
+    },
+    {
+     "token": "tidak",
+     "startMs": 2200,
+     "endMs": 2500
+    },
+    {
+     "token": "miring",
+     "startMs": 2500,
+     "endMs": 2980
+    },
+    {
+     "token": "ke",
+     "startMs": 2980,
+     "endMs": 3100
+    },
+    {
+     "token": "samping.",
+     "startMs": 3100,
+     "endMs": 3640
+    }
+   ]
+  },
+  {
+   "text": "Velia memasang kancing ketiga dengan jari yang sabar.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Velia",
+     "startMs": 0,
+     "endMs": 600
+    },
+    {
+     "token": "memasang",
+     "startMs": 600,
+     "endMs": 1280
+    },
+    {
+     "token": "kancing",
+     "startMs": 1280,
+     "endMs": 1760
+    },
+    {
+     "token": "ketiga",
+     "startMs": 1760,
+     "endMs": 2280
+    },
+    {
+     "token": "dengan",
+     "startMs": 2280,
+     "endMs": 2660
+    },
+    {
+     "token": "jari",
+     "startMs": 2660,
+     "endMs": 3420
+    },
+    {
+     "token": "yang",
+     "startMs": 3420,
+     "endMs": 3560
+    },
+    {
+     "token": "sabar.",
+     "startMs": 3560,
+     "endMs": 4300
+    }
+   ]
+  },
+  {
+   "text": "Kancing keempat paling atas masuk dengan bunyi klik.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Kancing",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "keempat",
+     "startMs": 500,
+     "endMs": 1060
+    },
+    {
+     "token": "paling",
+     "startMs": 1060,
+     "endMs": 1320
+    },
+    {
+     "token": "atas",
+     "startMs": 1320,
+     "endMs": 1940
+    },
+    {
+     "token": "masuk",
+     "startMs": 2180,
+     "endMs": 2500
+    },
+    {
+     "token": "dengan",
+     "startMs": 2500,
+     "endMs": 2820
+    },
+    {
+     "token": "bunyi",
+     "startMs": 2820,
+     "endMs": 3340
+    },
+    {
+     "token": "klik.",
+     "startMs": 3340,
+     "endMs": 3840
+    }
+   ]
+  },
+  {
+   "text": "Ia memeriksa semua kancing di cermin dari bawah ke atas.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "memeriksa",
+     "startMs": 520,
+     "endMs": 1000
+    },
+    {
+     "token": "semua",
+     "startMs": 1000,
+     "endMs": 1480
+    },
+    {
+     "token": "kancing",
+     "startMs": 1480,
+     "endMs": 2100
+    },
+    {
+     "token": "di",
+     "startMs": 2100,
+     "endMs": 2220
+    },
+    {
+     "token": "cermin",
+     "startMs": 2220,
+     "endMs": 2800
+    },
+    {
+     "token": "dari",
+     "startMs": 2800,
+     "endMs": 3120
+    },
+    {
+     "token": "bawah",
+     "startMs": 3120,
+     "endMs": 4060
+    },
+    {
+     "token": "ke",
+     "startMs": 4060,
+     "endMs": 4160
+    },
+    {
+     "token": "atas.",
+     "startMs": 4160,
+     "endMs": 4780
+    }
+   ]
+  },
+  {
+   "text": "Velia siap berangkat, kemejanya rapi dan hatinya gembira.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Velia",
+     "startMs": 0,
+     "endMs": 520
+    },
+    {
+     "token": "siap",
+     "startMs": 520,
+     "endMs": 880
+    },
+    {
+     "token": "berangkat,",
+     "startMs": 880,
+     "endMs": 1460
+    },
+    {
+     "token": "kemejanya",
+     "startMs": 1800,
+     "endMs": 2220
+    },
+    {
+     "token": "rapi",
+     "startMs": 2220,
+     "endMs": 2780
+    },
+    {
+     "token": "dan",
+     "startMs": 2780,
+     "endMs": 3100
+    },
+    {
+     "token": "hatinya",
+     "startMs": 3100,
+     "endMs": 3920
+    },
+    {
+     "token": "gembira.",
+     "startMs": 3920,
+     "endMs": 4440
+    }
+   ]
+  }
+ ]
+}
