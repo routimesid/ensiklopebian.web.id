@@ -1,0 +1,624 @@
+{
+ "version": 1,
+ "id": "haji-perjalanan-suci",
+ "title": "Haji, Perjalanan Suci",
+ "locale": "id-ID",
+ "category": "islam",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Humaira melihat foto Ka'bah di album cokelat Kakek.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Humaira",
+     "startMs": 0,
+     "endMs": 720
+    },
+    {
+     "token": "melihat",
+     "startMs": 720,
+     "endMs": 1120
+    },
+    {
+     "token": "foto",
+     "startMs": 1120,
+     "endMs": 1730
+    },
+    {
+     "token": "Ka'bah",
+     "startMs": 1730,
+     "endMs": 2340
+    },
+    {
+     "token": "di",
+     "startMs": 2340,
+     "endMs": 2620
+    },
+    {
+     "token": "album",
+     "startMs": 2620,
+     "endMs": 3140
+    },
+    {
+     "token": "cokelat",
+     "startMs": 3140,
+     "endMs": 3620
+    },
+    {
+     "token": "Kakek.",
+     "startMs": 3620,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Kakek bercerita tentang haji, perjalanan suci ke Makkah.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Kakek",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "bercerita",
+     "startMs": 620,
+     "endMs": 1480
+    },
+    {
+     "token": "tentang",
+     "startMs": 1480,
+     "endMs": 1900
+    },
+    {
+     "token": "haji,",
+     "startMs": 1900,
+     "endMs": 2640
+    },
+    {
+     "token": "perjalanan",
+     "startMs": 3000,
+     "endMs": 3580
+    },
+    {
+     "token": "suci",
+     "startMs": 3580,
+     "endMs": 4000
+    },
+    {
+     "token": "ke",
+     "startMs": 4000,
+     "endMs": 4300
+    },
+    {
+     "token": "Makkah.",
+     "startMs": 4300,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Haji wajib bagi muslim yang mampu, sekali seumur hidup.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Haji",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "wajib",
+     "startMs": 420,
+     "endMs": 1120
+    },
+    {
+     "token": "bagi",
+     "startMs": 1120,
+     "endMs": 1400
+    },
+    {
+     "token": "muslim",
+     "startMs": 1400,
+     "endMs": 1740
+    },
+    {
+     "token": "yang",
+     "startMs": 1740,
+     "endMs": 1940
+    },
+    {
+     "token": "mampu,",
+     "startMs": 1940,
+     "endMs": 2560
+    },
+    {
+     "token": "sekali",
+     "startMs": 2680,
+     "endMs": 3100
+    },
+    {
+     "token": "seumur",
+     "startMs": 3100,
+     "endMs": 3780
+    },
+    {
+     "token": "hidup.",
+     "startMs": 3780,
+     "endMs": 4200
+    }
+   ]
+  },
+  {
+   "text": "Anak-anak belum wajib haji, cukup belajar dan berdoa.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Anak-anak",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "belum",
+     "startMs": 620,
+     "endMs": 940
+    },
+    {
+     "token": "wajib",
+     "startMs": 940,
+     "endMs": 1580
+    },
+    {
+     "token": "haji,",
+     "startMs": 1580,
+     "endMs": 1920
+    },
+    {
+     "token": "cukup",
+     "startMs": 2240,
+     "endMs": 2660
+    },
+    {
+     "token": "belajar",
+     "startMs": 2660,
+     "endMs": 3280
+    },
+    {
+     "token": "dan",
+     "startMs": 3280,
+     "endMs": 3560
+    },
+    {
+     "token": "berdoa.",
+     "startMs": 3560,
+     "endMs": 4280
+    }
+   ]
+  },
+  {
+   "text": "Rukun pertama ihram, berniat memulai ibadah haji dengan sungguh-sungguh.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Rukun",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "pertama",
+     "startMs": 460,
+     "endMs": 960
+    },
+    {
+     "token": "ihram,",
+     "startMs": 960,
+     "endMs": 2000
+    },
+    {
+     "token": "berniat",
+     "startMs": 2380,
+     "endMs": 2780
+    },
+    {
+     "token": "memulai",
+     "startMs": 2780,
+     "endMs": 3540
+    },
+    {
+     "token": "ibadah",
+     "startMs": 3540,
+     "endMs": 3980
+    },
+    {
+     "token": "haji",
+     "startMs": 3980,
+     "endMs": 4340
+    },
+    {
+     "token": "dengan",
+     "startMs": 4340,
+     "endMs": 4680
+    },
+    {
+     "token": "sungguh-sungguh.",
+     "startMs": 4680,
+     "endMs": 5980
+    }
+   ]
+  },
+  {
+   "text": "Kakek memakai dua helai kain ihram putih yang sederhana.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Kakek",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "memakai",
+     "startMs": 400,
+     "endMs": 1200
+    },
+    {
+     "token": "dua",
+     "startMs": 1200,
+     "endMs": 1640
+    },
+    {
+     "token": "helai",
+     "startMs": 1640,
+     "endMs": 2020
+    },
+    {
+     "token": "kain",
+     "startMs": 2020,
+     "endMs": 2580
+    },
+    {
+     "token": "ihram",
+     "startMs": 2580,
+     "endMs": 3000
+    },
+    {
+     "token": "putih",
+     "startMs": 3000,
+     "endMs": 3580
+    },
+    {
+     "token": "yang",
+     "startMs": 3580,
+     "endMs": 3880
+    },
+    {
+     "token": "sederhana.",
+     "startMs": 3880,
+     "endMs": 4620
+    }
+   ]
+  },
+  {
+   "text": "Rukun kedua wukuf, berdoa di Padang Arafah sembilan Dzulhijjah.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Rukun",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "kedua",
+     "startMs": 400,
+     "endMs": 780
+    },
+    {
+     "token": "wukuf,",
+     "startMs": 780,
+     "endMs": 1460
+    },
+    {
+     "token": "berdoa",
+     "startMs": 1860,
+     "endMs": 2300
+    },
+    {
+     "token": "di",
+     "startMs": 2300,
+     "endMs": 2500
+    },
+    {
+     "token": "Padang",
+     "startMs": 2500,
+     "endMs": 2960
+    },
+    {
+     "token": "Arafah",
+     "startMs": 2960,
+     "endMs": 3720
+    },
+    {
+     "token": "sembilan",
+     "startMs": 3800,
+     "endMs": 4300
+    },
+    {
+     "token": "Dzulhijjah.",
+     "startMs": 4300,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Rukun ketiga tawaf ifadah, mengelilingi Ka'bah tujuh putaran.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Rukun",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "ketiga",
+     "startMs": 440,
+     "endMs": 960
+    },
+    {
+     "token": "tawaf",
+     "startMs": 1460,
+     "endMs": 1930
+    },
+    {
+     "token": "ifadah,",
+     "startMs": 1930,
+     "endMs": 2400
+    },
+    {
+     "token": "mengelilingi",
+     "startMs": 2880,
+     "endMs": 3660
+    },
+    {
+     "token": "Ka'bah",
+     "startMs": 3660,
+     "endMs": 4040
+    },
+    {
+     "token": "tujuh",
+     "startMs": 4040,
+     "endMs": 4660
+    },
+    {
+     "token": "putaran.",
+     "startMs": 4660,
+     "endMs": 5100
+    }
+   ]
+  },
+  {
+   "text": "Rukun keempat sa'i, berjalan antara Shafa dan Marwah tujuh kali.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Rukun",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "keempat",
+     "startMs": 480,
+     "endMs": 1000
+    },
+    {
+     "token": "sa'i,",
+     "startMs": 1000,
+     "endMs": 1940
+    },
+    {
+     "token": "berjalan",
+     "startMs": 2000,
+     "endMs": 2440
+    },
+    {
+     "token": "antara",
+     "startMs": 2440,
+     "endMs": 2920
+    },
+    {
+     "token": "Shafa",
+     "startMs": 2920,
+     "endMs": 3480
+    },
+    {
+     "token": "dan",
+     "startMs": 3480,
+     "endMs": 3720
+    },
+    {
+     "token": "Marwah",
+     "startMs": 3720,
+     "endMs": 4200
+    },
+    {
+     "token": "tujuh",
+     "startMs": 4200,
+     "endMs": 4820
+    },
+    {
+     "token": "kali.",
+     "startMs": 4820,
+     "endMs": 5060
+    }
+   ]
+  },
+  {
+   "text": "Rukun kelima tahallul, memotong sedikit rambut kepala sebagai tanda selesai.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Rukun",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "kelima",
+     "startMs": 500,
+     "endMs": 1120
+    },
+    {
+     "token": "tahallul,",
+     "startMs": 1280,
+     "endMs": 2000
+    },
+    {
+     "token": "memotong",
+     "startMs": 2420,
+     "endMs": 2980
+    },
+    {
+     "token": "sedikit",
+     "startMs": 2980,
+     "endMs": 3620
+    },
+    {
+     "token": "rambut",
+     "startMs": 3620,
+     "endMs": 4080
+    },
+    {
+     "token": "kepala",
+     "startMs": 4080,
+     "endMs": 4480
+    },
+    {
+     "token": "sebagai",
+     "startMs": 4480,
+     "endMs": 5040
+    },
+    {
+     "token": "tanda",
+     "startMs": 5040,
+     "endMs": 5680
+    },
+    {
+     "token": "selesai.",
+     "startMs": 5680,
+     "endMs": 6360
+    }
+   ]
+  },
+  {
+   "text": "Rukun keenam tertib, mengerjakan semua rukun secara berurutan dan rapi.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Rukun",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "keenam",
+     "startMs": 460,
+     "endMs": 880
+    },
+    {
+     "token": "tertib,",
+     "startMs": 880,
+     "endMs": 1720
+    },
+    {
+     "token": "mengerjakan",
+     "startMs": 2120,
+     "endMs": 2540
+    },
+    {
+     "token": "semua",
+     "startMs": 2540,
+     "endMs": 3040
+    },
+    {
+     "token": "rukun",
+     "startMs": 3040,
+     "endMs": 3600
+    },
+    {
+     "token": "secara",
+     "startMs": 3600,
+     "endMs": 4000
+    },
+    {
+     "token": "berurutan",
+     "startMs": 4000,
+     "endMs": 4640
+    },
+    {
+     "token": "dan",
+     "startMs": 4640,
+     "endMs": 4960
+    },
+    {
+     "token": "rapi.",
+     "startMs": 4960,
+     "endMs": 5540
+    }
+   ]
+  },
+  {
+   "text": "Humaira berdoa semoga kelak bisa berhaji bersama keluarga.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Humaira",
+     "startMs": 0,
+     "endMs": 740
+    },
+    {
+     "token": "berdoa",
+     "startMs": 740,
+     "endMs": 1540
+    },
+    {
+     "token": "semoga",
+     "startMs": 1540,
+     "endMs": 2160
+    },
+    {
+     "token": "kelak",
+     "startMs": 2160,
+     "endMs": 2740
+    },
+    {
+     "token": "bisa",
+     "startMs": 2740,
+     "endMs": 2980
+    },
+    {
+     "token": "berhaji",
+     "startMs": 2980,
+     "endMs": 3600
+    },
+    {
+     "token": "bersama",
+     "startMs": 3600,
+     "endMs": 4060
+    },
+    {
+     "token": "keluarga.",
+     "startMs": 4060,
+     "endMs": 4680
+    }
+   ]
+  }
+ ]
+}

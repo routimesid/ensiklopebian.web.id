@@ -708,6 +708,18 @@
     "description": "Kirana dan Pak Darma tiba di mulut gua pagi ini."
   },
   {
+    "code": "haji-perjalanan-suci",
+    "id": "haji-perjalanan-suci",
+    "title": "Haji, Perjalanan Suci",
+    "category": "islam",
+    "label": "Anak Shaleh",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2510931,
+    "durationMs": 62784,
+    "description": "Humaira melihat foto Ka'bah di album cokelat Kakek."
+  },
+  {
     "code": "hari-pertama-sekolah-baru",
     "id": "hari-pertama-sekolah-baru",
     "title": "Hari Pertama Sekolah Baru",
