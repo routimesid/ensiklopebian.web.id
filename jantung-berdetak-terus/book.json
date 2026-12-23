@@ -1,0 +1,582 @@
+{
+ "version": 1,
+ "id": "jantung-berdetak-terus",
+ "title": "Jantung Berdetak Terus",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Maya menempelkan tangan di dada, merasakan degup jantungnya berdetak.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Maya",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "menempelkan",
+     "startMs": 420,
+     "endMs": 1020
+    },
+    {
+     "token": "tangan",
+     "startMs": 1020,
+     "endMs": 1540
+    },
+    {
+     "token": "di",
+     "startMs": 1540,
+     "endMs": 1780
+    },
+    {
+     "token": "dada,",
+     "startMs": 1780,
+     "endMs": 2240
+    },
+    {
+     "token": "merasakan",
+     "startMs": 2740,
+     "endMs": 3320
+    },
+    {
+     "token": "degup",
+     "startMs": 3320,
+     "endMs": 3980
+    },
+    {
+     "token": "jantungnya",
+     "startMs": 3980,
+     "endMs": 4620
+    },
+    {
+     "token": "berdetak.",
+     "startMs": 4620,
+     "endMs": 5360
+    }
+   ]
+  },
+  {
+   "text": "Deg, deg, deg! Jantung Maya berdetak terus tanpa berhenti.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Deg,",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "deg,",
+     "startMs": 480,
+     "endMs": 700
+    },
+    {
+     "token": "deg!",
+     "startMs": 700,
+     "endMs": 1380
+    },
+    {
+     "token": "Jantung",
+     "startMs": 1380,
+     "endMs": 1840
+    },
+    {
+     "token": "Maya",
+     "startMs": 1840,
+     "endMs": 2180
+    },
+    {
+     "token": "berdetak",
+     "startMs": 2180,
+     "endMs": 2880
+    },
+    {
+     "token": "terus",
+     "startMs": 2880,
+     "endMs": 3340
+    },
+    {
+     "token": "tanpa",
+     "startMs": 3340,
+     "endMs": 4080
+    },
+    {
+     "token": "berhenti.",
+     "startMs": 4080,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Di klinik, Dokter Tania mendengarkan jantung Maya dengan stetoskop.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "klinik,",
+     "startMs": 360,
+     "endMs": 780
+    },
+    {
+     "token": "Dokter",
+     "startMs": 1360,
+     "endMs": 1560
+    },
+    {
+     "token": "Tania",
+     "startMs": 1760,
+     "endMs": 2120
+    },
+    {
+     "token": "mendengarkan",
+     "startMs": 2120,
+     "endMs": 2880
+    },
+    {
+     "token": "jantung",
+     "startMs": 2880,
+     "endMs": 3640
+    },
+    {
+     "token": "Maya",
+     "startMs": 3640,
+     "endMs": 3980
+    },
+    {
+     "token": "dengan",
+     "startMs": 3980,
+     "endMs": 4340
+    },
+    {
+     "token": "stetoskop.",
+     "startMs": 4340,
+     "endMs": 5200
+    }
+   ]
+  },
+  {
+   "text": "“Jantungmu sebesar kepalan tangan,” kata Dokter Tania sambil tersenyum.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "“Jantungmu",
+     "startMs": 0,
+     "endMs": 760
+    },
+    {
+     "token": "sebesar",
+     "startMs": 760,
+     "endMs": 1360
+    },
+    {
+     "token": "kepalan",
+     "startMs": 1360,
+     "endMs": 1840
+    },
+    {
+     "token": "tangan,”",
+     "startMs": 1840,
+     "endMs": 2320
+    },
+    {
+     "token": "kata",
+     "startMs": 2720,
+     "endMs": 2980
+    },
+    {
+     "token": "Dokter",
+     "startMs": 2980,
+     "endMs": 3400
+    },
+    {
+     "token": "Tania",
+     "startMs": 3520,
+     "endMs": 3900
+    },
+    {
+     "token": "sambil",
+     "startMs": 3900,
+     "endMs": 4340
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 4340,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Jantung berada di dada, sedikit ke kiri dari tengah.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Jantung",
+     "startMs": 0,
+     "endMs": 640
+    },
+    {
+     "token": "berada",
+     "startMs": 640,
+     "endMs": 1000
+    },
+    {
+     "token": "di",
+     "startMs": 1000,
+     "endMs": 1200
+    },
+    {
+     "token": "dada,",
+     "startMs": 1200,
+     "endMs": 1620
+    },
+    {
+     "token": "sedikit",
+     "startMs": 2020,
+     "endMs": 2500
+    },
+    {
+     "token": "ke",
+     "startMs": 2500,
+     "endMs": 2820
+    },
+    {
+     "token": "kiri",
+     "startMs": 2820,
+     "endMs": 3340
+    },
+    {
+     "token": "dari",
+     "startMs": 3340,
+     "endMs": 3560
+    },
+    {
+     "token": "tengah.",
+     "startMs": 3560,
+     "endMs": 4020
+    }
+   ]
+  },
+  {
+   "text": "Setiap detak, jantung memompa darah ke seluruh tubuh Maya.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Setiap",
+     "startMs": 0,
+     "endMs": 620
+    },
+    {
+     "token": "detak,",
+     "startMs": 620,
+     "endMs": 1180
+    },
+    {
+     "token": "jantung",
+     "startMs": 1500,
+     "endMs": 2000
+    },
+    {
+     "token": "memompa",
+     "startMs": 2000,
+     "endMs": 2430
+    },
+    {
+     "token": "darah",
+     "startMs": 2430,
+     "endMs": 2860
+    },
+    {
+     "token": "ke",
+     "startMs": 2860,
+     "endMs": 3200
+    },
+    {
+     "token": "seluruh",
+     "startMs": 3200,
+     "endMs": 3860
+    },
+    {
+     "token": "tubuh",
+     "startMs": 3860,
+     "endMs": 4160
+    },
+    {
+     "token": "Maya.",
+     "startMs": 4160,
+     "endMs": 4540
+    }
+   ]
+  },
+  {
+   "text": "Darah membawa oksigen dan makanan ke tangan dan kaki.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Darah",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "membawa",
+     "startMs": 580,
+     "endMs": 1240
+    },
+    {
+     "token": "oksigen",
+     "startMs": 1240,
+     "endMs": 1880
+    },
+    {
+     "token": "dan",
+     "startMs": 1880,
+     "endMs": 2180
+    },
+    {
+     "token": "makanan",
+     "startMs": 2180,
+     "endMs": 2760
+    },
+    {
+     "token": "ke",
+     "startMs": 2760,
+     "endMs": 3180
+    },
+    {
+     "token": "tangan",
+     "startMs": 3180,
+     "endMs": 3840
+    },
+    {
+     "token": "dan",
+     "startMs": 3840,
+     "endMs": 4020
+    },
+    {
+     "token": "kaki.",
+     "startMs": 4020,
+     "endMs": 4500
+    }
+   ]
+  },
+  {
+   "text": "Saat Maya berlari, jantungnya berdetak lebih cepat dari biasanya.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "Maya",
+     "startMs": 360,
+     "endMs": 860
+    },
+    {
+     "token": "berlari,",
+     "startMs": 860,
+     "endMs": 1580
+    },
+    {
+     "token": "jantungnya",
+     "startMs": 1840,
+     "endMs": 2460
+    },
+    {
+     "token": "berdetak",
+     "startMs": 2460,
+     "endMs": 3200
+    },
+    {
+     "token": "lebih",
+     "startMs": 3200,
+     "endMs": 3660
+    },
+    {
+     "token": "cepat",
+     "startMs": 3660,
+     "endMs": 4280
+    },
+    {
+     "token": "dari",
+     "startMs": 4280,
+     "endMs": 4440
+    },
+    {
+     "token": "biasanya.",
+     "startMs": 4440,
+     "endMs": 5060
+    }
+   ]
+  },
+  {
+   "text": "Saat Maya tidur, detaknya melambat, tetapi tidak pernah berhenti.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "Maya",
+     "startMs": 320,
+     "endMs": 800
+    },
+    {
+     "token": "tidur,",
+     "startMs": 800,
+     "endMs": 1240
+    },
+    {
+     "token": "detaknya",
+     "startMs": 1480,
+     "endMs": 2020
+    },
+    {
+     "token": "melambat,",
+     "startMs": 2020,
+     "endMs": 2820
+    },
+    {
+     "token": "tetapi",
+     "startMs": 2820,
+     "endMs": 3500
+    },
+    {
+     "token": "tidak",
+     "startMs": 3500,
+     "endMs": 3960
+    },
+    {
+     "token": "pernah",
+     "startMs": 3960,
+     "endMs": 4400
+    },
+    {
+     "token": "berhenti.",
+     "startMs": 4400,
+     "endMs": 4980
+    }
+   ]
+  },
+  {
+   "text": "Bergerak aktif dan makan bergizi membuat jantung tetap kuat.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Bergerak",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "aktif",
+     "startMs": 560,
+     "endMs": 1180
+    },
+    {
+     "token": "dan",
+     "startMs": 1180,
+     "endMs": 1380
+    },
+    {
+     "token": "makan",
+     "startMs": 1380,
+     "endMs": 1820
+    },
+    {
+     "token": "bergizi",
+     "startMs": 1820,
+     "endMs": 2420
+    },
+    {
+     "token": "membuat",
+     "startMs": 2420,
+     "endMs": 3040
+    },
+    {
+     "token": "jantung",
+     "startMs": 3040,
+     "endMs": 3740
+    },
+    {
+     "token": "tetap",
+     "startMs": 3740,
+     "endMs": 4340
+    },
+    {
+     "token": "kuat.",
+     "startMs": 4340,
+     "endMs": 4820
+    }
+   ]
+  },
+  {
+   "text": "Maya tersenyum, jantung kecilnya bekerja setia setiap hari untuknya.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Maya",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "tersenyum,",
+     "startMs": 400,
+     "endMs": 1100
+    },
+    {
+     "token": "jantung",
+     "startMs": 1420,
+     "endMs": 1840
+    },
+    {
+     "token": "kecilnya",
+     "startMs": 1840,
+     "endMs": 2360
+    },
+    {
+     "token": "bekerja",
+     "startMs": 2360,
+     "endMs": 2610
+    },
+    {
+     "token": "setia",
+     "startMs": 2610,
+     "endMs": 2860
+    },
+    {
+     "token": "setiap",
+     "startMs": 2860,
+     "endMs": 3680
+    },
+    {
+     "token": "hari",
+     "startMs": 3680,
+     "endMs": 4460
+    },
+    {
+     "token": "untuknya.",
+     "startMs": 4460,
+     "endMs": 5040
+    }
+   ]
+  }
+ ]
+}

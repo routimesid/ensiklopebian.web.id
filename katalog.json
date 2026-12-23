@@ -828,6 +828,18 @@
     "description": "Jaka Tarub petani muda tinggal dekat hutan bambu."
   },
   {
+    "code": "jantung-berdetak-terus",
+    "id": "jantung-berdetak-terus",
+    "title": "Jantung Berdetak Terus",
+    "category": "fakta",
+    "label": "Ensiklopedia dan Fakta",
+    "cover": "cover.webp",
+    "pages": 11,
+    "bytes": 1959122,
+    "durationMs": 55704,
+    "description": "Maya menempelkan tangan di dada, merasakan degup jantungnya berdetak."
+  },
+  {
     "code": "jaring-laba-laba-yang-kuat",
     "id": "jaring-laba-laba-yang-kuat",
     "title": "Jaring Laba-Laba yang Kuat",
