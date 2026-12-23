@@ -1,0 +1,515 @@
+{
+ "version": 1,
+ "id": "menyiapkan-botol-minum-sendiri",
+ "title": "Menyiapkan Botol Minum Sendiri",
+ "locale": "id-ID",
+ "category": "aktivitas",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Pagi ini, Tama mengambil botol minum kosong dari rak dapur.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Pagi",
+     "startMs": 0,
+     "endMs": 280
+    },
+    {
+     "token": "ini,",
+     "startMs": 280,
+     "endMs": 700
+    },
+    {
+     "token": "Tama",
+     "startMs": 1020,
+     "endMs": 1380
+    },
+    {
+     "token": "mengambil",
+     "startMs": 1380,
+     "endMs": 2180
+    },
+    {
+     "token": "botol",
+     "startMs": 2180,
+     "endMs": 2660
+    },
+    {
+     "token": "minum",
+     "startMs": 2660,
+     "endMs": 2960
+    },
+    {
+     "token": "kosong",
+     "startMs": 2960,
+     "endMs": 3520
+    },
+    {
+     "token": "dari",
+     "startMs": 3520,
+     "endMs": 3880
+    },
+    {
+     "token": "rak",
+     "startMs": 3880,
+     "endMs": 4520
+    },
+    {
+     "token": "dapur.",
+     "startMs": 4520,
+     "endMs": 4840
+    }
+   ]
+  },
+  {
+   "text": "Ia memeriksa botolnya. Botol itu bersih dan siap diisi.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "memeriksa",
+     "startMs": 480,
+     "endMs": 900
+    },
+    {
+     "token": "botolnya.",
+     "startMs": 900,
+     "endMs": 1520
+    },
+    {
+     "token": "Botol",
+     "startMs": 2160,
+     "endMs": 2520
+    },
+    {
+     "token": "itu",
+     "startMs": 2520,
+     "endMs": 2720
+    },
+    {
+     "token": "bersih",
+     "startMs": 2720,
+     "endMs": 3300
+    },
+    {
+     "token": "dan",
+     "startMs": 3300,
+     "endMs": 3640
+    },
+    {
+     "token": "siap",
+     "startMs": 3640,
+     "endMs": 4260
+    },
+    {
+     "token": "diisi.",
+     "startMs": 4260,
+     "endMs": 4640
+    }
+   ]
+  },
+  {
+   "text": "Tama membuka tutup oranye botolnya di atas meja dapur.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Tama",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "membuka",
+     "startMs": 420,
+     "endMs": 940
+    },
+    {
+     "token": "tutup",
+     "startMs": 940,
+     "endMs": 1400
+    },
+    {
+     "token": "oranye",
+     "startMs": 1400,
+     "endMs": 1900
+    },
+    {
+     "token": "botolnya",
+     "startMs": 1900,
+     "endMs": 2780
+    },
+    {
+     "token": "di",
+     "startMs": 2780,
+     "endMs": 3140
+    },
+    {
+     "token": "atas",
+     "startMs": 3140,
+     "endMs": 3660
+    },
+    {
+     "token": "meja",
+     "startMs": 3660,
+     "endMs": 4080
+    },
+    {
+     "token": "dapur.",
+     "startMs": 4080,
+     "endMs": 4520
+    }
+   ]
+  },
+  {
+   "text": "Ia mengisi botol dari dispenser dengan aliran air perlahan.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 320
+    },
+    {
+     "token": "mengisi",
+     "startMs": 320,
+     "endMs": 840
+    },
+    {
+     "token": "botol",
+     "startMs": 840,
+     "endMs": 1520
+    },
+    {
+     "token": "dari",
+     "startMs": 1520,
+     "endMs": 1820
+    },
+    {
+     "token": "dispenser",
+     "startMs": 1820,
+     "endMs": 2580
+    },
+    {
+     "token": "dengan",
+     "startMs": 2580,
+     "endMs": 3100
+    },
+    {
+     "token": "aliran",
+     "startMs": 3100,
+     "endMs": 3740
+    },
+    {
+     "token": "air",
+     "startMs": 3740,
+     "endMs": 4100
+    },
+    {
+     "token": "perlahan.",
+     "startMs": 4100,
+     "endMs": 4880
+    }
+   ]
+  },
+  {
+   "text": "Tama berhenti mengisi sebelum air mencapai leher botol.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Tama",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "berhenti",
+     "startMs": 460,
+     "endMs": 1280
+    },
+    {
+     "token": "mengisi",
+     "startMs": 1280,
+     "endMs": 1940
+    },
+    {
+     "token": "sebelum",
+     "startMs": 1940,
+     "endMs": 2800
+    },
+    {
+     "token": "air",
+     "startMs": 2800,
+     "endMs": 3080
+    },
+    {
+     "token": "mencapai",
+     "startMs": 3080,
+     "endMs": 3820
+    },
+    {
+     "token": "leher",
+     "startMs": 3820,
+     "endMs": 4300
+    },
+    {
+     "token": "botol.",
+     "startMs": 4300,
+     "endMs": 4900
+    }
+   ]
+  },
+  {
+   "text": "Ia memutar tutup oranye sampai rapat dan kuat.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Ia",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "memutar",
+     "startMs": 540,
+     "endMs": 1160
+    },
+    {
+     "token": "tutup",
+     "startMs": 1160,
+     "endMs": 1600
+    },
+    {
+     "token": "oranye",
+     "startMs": 1600,
+     "endMs": 2120
+    },
+    {
+     "token": "sampai",
+     "startMs": 2120,
+     "endMs": 2540
+    },
+    {
+     "token": "rapat",
+     "startMs": 2540,
+     "endMs": 3360
+    },
+    {
+     "token": "dan",
+     "startMs": 3360,
+     "endMs": 3500
+    },
+    {
+     "token": "kuat.",
+     "startMs": 3500,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Tama membalik botol sebentar. Tidak ada air yang menetes.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Tama",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "token": "membalik",
+     "startMs": 360,
+     "endMs": 1000
+    },
+    {
+     "token": "botol",
+     "startMs": 1000,
+     "endMs": 1420
+    },
+    {
+     "token": "sebentar.",
+     "startMs": 1420,
+     "endMs": 2040
+    },
+    {
+     "token": "Tidak",
+     "startMs": 2560,
+     "endMs": 2800
+    },
+    {
+     "token": "ada",
+     "startMs": 2800,
+     "endMs": 3140
+    },
+    {
+     "token": "air",
+     "startMs": 3140,
+     "endMs": 3460
+    },
+    {
+     "token": "yang",
+     "startMs": 3460,
+     "endMs": 3740
+    },
+    {
+     "token": "menetes.",
+     "startMs": 3740,
+     "endMs": 4420
+    }
+   ]
+  },
+  {
+   "text": "Botol dimasukkan tegak ke saku samping tas kuningnya.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Botol",
+     "startMs": 0,
+     "endMs": 680
+    },
+    {
+     "token": "dimasukkan",
+     "startMs": 680,
+     "endMs": 1320
+    },
+    {
+     "token": "tegak",
+     "startMs": 1320,
+     "endMs": 2080
+    },
+    {
+     "token": "ke",
+     "startMs": 2220,
+     "endMs": 2560
+    },
+    {
+     "token": "saku",
+     "startMs": 2560,
+     "endMs": 2900
+    },
+    {
+     "token": "samping",
+     "startMs": 2900,
+     "endMs": 3380
+    },
+    {
+     "token": "tas",
+     "startMs": 3380,
+     "endMs": 3580
+    },
+    {
+     "token": "kuningnya.",
+     "startMs": 3580,
+     "endMs": 4180
+    }
+   ]
+  },
+  {
+   "text": "Tama memakai tas dan berangkat sekolah dengan gembira.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Tama",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "memakai",
+     "startMs": 400,
+     "endMs": 880
+    },
+    {
+     "token": "tas",
+     "startMs": 880,
+     "endMs": 1240
+    },
+    {
+     "token": "dan",
+     "startMs": 1240,
+     "endMs": 1800
+    },
+    {
+     "token": "berangkat",
+     "startMs": 1800,
+     "endMs": 2500
+    },
+    {
+     "token": "sekolah",
+     "startMs": 2500,
+     "endMs": 2960
+    },
+    {
+     "token": "dengan",
+     "startMs": 2960,
+     "endMs": 3280
+    },
+    {
+     "token": "gembira.",
+     "startMs": 3280,
+     "endMs": 4160
+    }
+   ]
+  },
+  {
+   "text": "Di sekolah, Tama minum airnya. Segar dan tidak bocor!",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Di",
+     "startMs": 0,
+     "endMs": 300
+    },
+    {
+     "token": "sekolah,",
+     "startMs": 300,
+     "endMs": 960
+    },
+    {
+     "token": "Tama",
+     "startMs": 1300,
+     "endMs": 1560
+    },
+    {
+     "token": "minum",
+     "startMs": 1560,
+     "endMs": 2100
+    },
+    {
+     "token": "airnya.",
+     "startMs": 2100,
+     "endMs": 2540
+    },
+    {
+     "token": "Segar",
+     "startMs": 2940,
+     "endMs": 3420
+    },
+    {
+     "token": "dan",
+     "startMs": 3420,
+     "endMs": 3800
+    },
+    {
+     "token": "tidak",
+     "startMs": 3800,
+     "endMs": 4220
+    },
+    {
+     "token": "bocor!",
+     "startMs": 4220,
+     "endMs": 4740
+    }
+   ]
+  }
+ ]
+}
