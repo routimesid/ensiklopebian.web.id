@@ -1164,6 +1164,18 @@
     "description": "Bimo menatap kapal besi besar di pelabuhan. “Kenapa kapal seberat itu bisa mengapung?” tanyanya."
   },
   {
+    "code": "kenapa-kita-bersin",
+    "id": "kenapa-kita-bersin",
+    "title": "Kenapa Kita Bersin?",
+    "category": "fakta",
+    "label": "Ensiklopedia dan Fakta",
+    "cover": "cover.webp",
+    "pages": 12,
+    "bytes": 2122315,
+    "durationMs": 52296,
+    "description": "Hachi! Tania bersin keras di ruang keluarga sore ini."
+  },
+  {
     "code": "kenapa-langit-biru",
     "id": "kenapa-langit-biru",
     "title": "Kenapa Langit Biru?",

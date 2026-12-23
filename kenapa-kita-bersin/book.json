@@ -1,0 +1,584 @@
+{
+ "version": 1,
+ "id": "kenapa-kita-bersin",
+ "title": "Kenapa Kita Bersin?",
+ "locale": "id-ID",
+ "category": "fakta",
+ "cover": "cover.webp",
+ "pages": [
+  {
+   "text": "Hachi! Tania bersin keras di ruang keluarga sore ini.",
+   "image": "01.webp",
+   "audio": "01.mp3",
+   "words": [
+    {
+     "token": "Hachi!",
+     "startMs": 0,
+     "endMs": 440
+    },
+    {
+     "token": "Tania",
+     "startMs": 1020,
+     "endMs": 1360
+    },
+    {
+     "token": "bersin",
+     "startMs": 1360,
+     "endMs": 2100
+    },
+    {
+     "token": "keras",
+     "startMs": 2100,
+     "endMs": 2450
+    },
+    {
+     "token": "di",
+     "startMs": 2450,
+     "endMs": 2800
+    },
+    {
+     "token": "ruang",
+     "startMs": 2800,
+     "endMs": 3360
+    },
+    {
+     "token": "keluarga",
+     "startMs": 3360,
+     "endMs": 3840
+    },
+    {
+     "token": "sore",
+     "startMs": 3840,
+     "endMs": 4080
+    },
+    {
+     "token": "ini.",
+     "startMs": 4080,
+     "endMs": 4320
+    }
+   ]
+  },
+  {
+   "text": "Kenapa aku bersin, Bu? tanya Tania penasaran sekali.",
+   "image": "02.webp",
+   "audio": "02.mp3",
+   "words": [
+    {
+     "token": "Kenapa",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "aku",
+     "startMs": 400,
+     "endMs": 780
+    },
+    {
+     "token": "bersin,",
+     "startMs": 780,
+     "endMs": 1480
+    },
+    {
+     "token": "Bu?",
+     "startMs": 1480,
+     "endMs": 1680
+    },
+    {
+     "token": "tanya",
+     "startMs": 2160,
+     "endMs": 2460
+    },
+    {
+     "token": "Tania",
+     "startMs": 2460,
+     "endMs": 2980
+    },
+    {
+     "token": "penasaran",
+     "startMs": 2980,
+     "endMs": 3680
+    },
+    {
+     "token": "sekali.",
+     "startMs": 3680,
+     "endMs": 4040
+    }
+   ]
+  },
+  {
+   "text": "Ibu tersenyum. Hidungmu sedang membersihkan diri, jawab Ibu.",
+   "image": "03.webp",
+   "audio": "03.mp3",
+   "words": [
+    {
+     "token": "Ibu",
+     "startMs": 0,
+     "endMs": 400
+    },
+    {
+     "token": "tersenyum.",
+     "startMs": 400,
+     "endMs": 1120
+    },
+    {
+     "token": "Hidungmu",
+     "startMs": 1820,
+     "endMs": 2420
+    },
+    {
+     "token": "sedang",
+     "startMs": 2420,
+     "endMs": 2980
+    },
+    {
+     "token": "membersihkan",
+     "startMs": 2980,
+     "endMs": 3880
+    },
+    {
+     "token": "diri,",
+     "startMs": 3880,
+     "endMs": 4360
+    },
+    {
+     "token": "jawab",
+     "startMs": 4720,
+     "endMs": 5040
+    },
+    {
+     "token": "Ibu.",
+     "startMs": 5040,
+     "endMs": 5340
+    }
+   ]
+  },
+  {
+   "text": "Debu halus dan serbuk bunga bisa masuk hidung.",
+   "image": "04.webp",
+   "audio": "04.mp3",
+   "words": [
+    {
+     "token": "Debu",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "token": "halus",
+     "startMs": 420,
+     "endMs": 900
+    },
+    {
+     "token": "dan",
+     "startMs": 900,
+     "endMs": 1140
+    },
+    {
+     "token": "serbuk",
+     "startMs": 1140,
+     "endMs": 1720
+    },
+    {
+     "token": "bunga",
+     "startMs": 1720,
+     "endMs": 2140
+    },
+    {
+     "token": "bisa",
+     "startMs": 2140,
+     "endMs": 2420
+    },
+    {
+     "token": "masuk",
+     "startMs": 2420,
+     "endMs": 2880
+    },
+    {
+     "token": "hidung.",
+     "startMs": 2880,
+     "endMs": 3320
+    }
+   ]
+  },
+  {
+   "text": "Bagian dalam hidung terasa gatal dan terganggu olehnya.",
+   "image": "05.webp",
+   "audio": "05.mp3",
+   "words": [
+    {
+     "token": "Bagian",
+     "startMs": 0,
+     "endMs": 480
+    },
+    {
+     "token": "dalam",
+     "startMs": 480,
+     "endMs": 700
+    },
+    {
+     "token": "hidung",
+     "startMs": 700,
+     "endMs": 1140
+    },
+    {
+     "token": "terasa",
+     "startMs": 1140,
+     "endMs": 1580
+    },
+    {
+     "token": "gatal",
+     "startMs": 1580,
+     "endMs": 2540
+    },
+    {
+     "token": "dan",
+     "startMs": 2540,
+     "endMs": 2920
+    },
+    {
+     "token": "terganggu",
+     "startMs": 2920,
+     "endMs": 3780
+    },
+    {
+     "token": "olehnya.",
+     "startMs": 3780,
+     "endMs": 4260
+    }
+   ]
+  },
+  {
+   "text": "Hidung segera mengirim pesan cepat kepada otak Tania.",
+   "image": "06.webp",
+   "audio": "06.mp3",
+   "words": [
+    {
+     "token": "Hidung",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "segera",
+     "startMs": 460,
+     "endMs": 980
+    },
+    {
+     "token": "mengirim",
+     "startMs": 980,
+     "endMs": 1300
+    },
+    {
+     "token": "pesan",
+     "startMs": 1300,
+     "endMs": 1740
+    },
+    {
+     "token": "cepat",
+     "startMs": 1740,
+     "endMs": 2220
+    },
+    {
+     "token": "kepada",
+     "startMs": 2220,
+     "endMs": 2520
+    },
+    {
+     "token": "otak",
+     "startMs": 2520,
+     "endMs": 3140
+    },
+    {
+     "token": "Tania.",
+     "startMs": 3140,
+     "endMs": 3540
+    }
+   ]
+  },
+  {
+   "text": "Dada dan perut Tania bersiap mendorong udara keluar.",
+   "image": "07.webp",
+   "audio": "07.mp3",
+   "words": [
+    {
+     "token": "Dada",
+     "startMs": 0,
+     "endMs": 460
+    },
+    {
+     "token": "dan",
+     "startMs": 460,
+     "endMs": 840
+    },
+    {
+     "token": "perut",
+     "startMs": 840,
+     "endMs": 1280
+    },
+    {
+     "token": "Tania",
+     "startMs": 1280,
+     "endMs": 1640
+    },
+    {
+     "token": "bersiap",
+     "startMs": 1640,
+     "endMs": 2360
+    },
+    {
+     "token": "mendorong",
+     "startMs": 2360,
+     "endMs": 2880
+    },
+    {
+     "token": "udara",
+     "startMs": 2880,
+     "endMs": 3260
+    },
+    {
+     "token": "keluar.",
+     "startMs": 3260,
+     "endMs": 3780
+    }
+   ]
+  },
+  {
+   "text": "Hachi! Udara menyembur keluar dari hidung dan mulut.",
+   "image": "08.webp",
+   "audio": "08.mp3",
+   "words": [
+    {
+     "token": "Hachi!",
+     "startMs": 0,
+     "endMs": 380
+    },
+    {
+     "token": "Udara",
+     "startMs": 380,
+     "endMs": 1340
+    },
+    {
+     "token": "menyembur",
+     "startMs": 1340,
+     "endMs": 2120
+    },
+    {
+     "token": "keluar",
+     "startMs": 2120,
+     "endMs": 2500
+    },
+    {
+     "token": "dari",
+     "startMs": 2500,
+     "endMs": 2800
+    },
+    {
+     "token": "hidung",
+     "startMs": 2800,
+     "endMs": 3300
+    },
+    {
+     "token": "dan",
+     "startMs": 3300,
+     "endMs": 3500
+    },
+    {
+     "token": "mulut.",
+     "startMs": 3500,
+     "endMs": 4060
+    }
+   ]
+  },
+  {
+   "text": "Semburan itu juga mendorong debu dan lendir keluar.",
+   "image": "09.webp",
+   "audio": "09.mp3",
+   "words": [
+    {
+     "token": "Semburan",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "itu",
+     "startMs": 580,
+     "endMs": 780
+    },
+    {
+     "token": "juga",
+     "startMs": 780,
+     "endMs": 1120
+    },
+    {
+     "token": "mendorong",
+     "startMs": 1120,
+     "endMs": 1800
+    },
+    {
+     "token": "debu",
+     "startMs": 1800,
+     "endMs": 2280
+    },
+    {
+     "token": "dan",
+     "startMs": 2280,
+     "endMs": 2500
+    },
+    {
+     "token": "lendir",
+     "startMs": 2500,
+     "endMs": 3140
+    },
+    {
+     "token": "keluar.",
+     "startMs": 3140,
+     "endMs": 3720
+    }
+   ]
+  },
+  {
+   "text": "Bersin membantu menjaga saluran napas Tania tetap bersih.",
+   "image": "10.webp",
+   "audio": "10.mp3",
+   "words": [
+    {
+     "token": "Bersin",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "token": "membantu",
+     "startMs": 580,
+     "endMs": 1220
+    },
+    {
+     "token": "menjaga",
+     "startMs": 1220,
+     "endMs": 1800
+    },
+    {
+     "token": "saluran",
+     "startMs": 1800,
+     "endMs": 2280
+    },
+    {
+     "token": "napas",
+     "startMs": 2280,
+     "endMs": 2690
+    },
+    {
+     "token": "Tania",
+     "startMs": 2690,
+     "endMs": 3100
+    },
+    {
+     "token": "tetap",
+     "startMs": 3100,
+     "endMs": 3720
+    },
+    {
+     "token": "bersih.",
+     "startMs": 3720,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "text": "Saat bersin lagi, Tania menutup hidung dengan tisu.",
+   "image": "11.webp",
+   "audio": "11.mp3",
+   "words": [
+    {
+     "token": "Saat",
+     "startMs": 0,
+     "endMs": 560
+    },
+    {
+     "token": "bersin",
+     "startMs": 560,
+     "endMs": 1000
+    },
+    {
+     "token": "lagi,",
+     "startMs": 1000,
+     "endMs": 1460
+    },
+    {
+     "token": "Tania",
+     "startMs": 1720,
+     "endMs": 2240
+    },
+    {
+     "token": "menutup",
+     "startMs": 2240,
+     "endMs": 2780
+    },
+    {
+     "token": "hidung",
+     "startMs": 2780,
+     "endMs": 3220
+    },
+    {
+     "token": "dengan",
+     "startMs": 3220,
+     "endMs": 3480
+    },
+    {
+     "token": "tisu.",
+     "startMs": 3480,
+     "endMs": 3980
+    }
+   ]
+  },
+  {
+   "text": "Sesudah bersin, Tania mencuci tangan memakai sabun hingga bersih.",
+   "image": "12.webp",
+   "audio": "12.mp3",
+   "words": [
+    {
+     "token": "Sesudah",
+     "startMs": 0,
+     "endMs": 500
+    },
+    {
+     "token": "bersin,",
+     "startMs": 500,
+     "endMs": 1040
+    },
+    {
+     "token": "Tania",
+     "startMs": 1400,
+     "endMs": 1620
+    },
+    {
+     "token": "mencuci",
+     "startMs": 1620,
+     "endMs": 2170
+    },
+    {
+     "token": "tangan",
+     "startMs": 2170,
+     "endMs": 2720
+    },
+    {
+     "token": "memakai",
+     "startMs": 2720,
+     "endMs": 3180
+    },
+    {
+     "token": "sabun",
+     "startMs": 3180,
+     "endMs": 3660
+    },
+    {
+     "token": "hingga",
+     "startMs": 3660,
+     "endMs": 4120
+    },
+    {
+     "token": "bersih.",
+     "startMs": 4120,
+     "endMs": 4600
+    }
+   ]
+  }
+ ]
+}
